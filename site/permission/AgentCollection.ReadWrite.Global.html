@@ -96,8 +96,13 @@
 <blockquote>
 <p><strong>Merill's Note</strong></p>
 <p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>AgentCollection.ReadWrite.Global</code> permission.</p>
-<p>If you need to create an audit report of the permissions granted to all the apps in your tenant, you can run the <code>Export-MsIdAppConsentGrantReport</code> command. See <a href="https://www.youtube.com/watch?v=vO0m5yE3dZA">How To: Run a quick OAuth app audit of your tenant</a></p>
+<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
 </blockquote>
+<div class="TIP">
+<h5>Tip</h5>
+<p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
+<p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
+</div>
 <table>
 <thead>
 <tr>
@@ -148,9 +153,7 @@
 <section id="tabpanel_1_apiv1" role="tabpanel" data-tab="apiv1">
 
 <p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
+<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a></p>
 <table>
 <thead>
 <tr>
@@ -163,9 +166,7 @@
 <section id="tabpanel_1_apibeta" role="tabpanel" data-tab="apibeta" aria-hidden="true" hidden="hidden">
 
 <p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
+<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a></p>
 <table>
 <thead>
 <tr>
@@ -176,47 +177,11 @@
 <tbody>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentregistry-delete-agentcollections?view=graph-rest-beta&amp;tabs=http">DELETE /agentRegistry/agentCollections/{agentCollectionId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>DELETE /agentRegistry/agentCollections/{global-collection-id}/members/{member-id}/$ref <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentcollection-delete-members?view=graph-rest-beta&amp;tabs=http">DELETE /agentRegistry/agentInstances/{agentInstanceId}/collections/{agentCollectionId}/members/{id}/$ref</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentregistry-list-agentcollections?view=graph-rest-beta&amp;tabs=http">GET /agentRegistry/agentCollections</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentcollection-get?view=graph-rest-beta&amp;tabs=http">GET /agentRegistry/agentCollections/{agentCollectionId}</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>GET /agentRegistry/agentCollections/{global-collection-id}/members <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentcollection-list-members?view=graph-rest-beta&amp;tabs=http">GET /agentRegistry/agentInstances/{agentInstanceId}/collections/{agentCollectionId}/members</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentcollection-update?view=graph-rest-beta&amp;tabs=http">PATCH /agentRegistry/agentCollections/{agentCollectionId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentregistry-post-agentcollections?view=graph-rest-beta&amp;tabs=http">POST /agentRegistry/agentCollections</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>POST /agentRegistry/agentCollections/{global-collection-id}/members/$ref <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentcollection-post-members?view=graph-rest-beta&amp;tabs=http">POST /agentRegistry/agentInstances/{agentInstanceId}/collections/{agentCollectionId}/members/$ref</a></div></td>
 </tr>
 </tbody>
 </table>
@@ -254,9 +219,6 @@
 <ul role="tablist">
 <li role="presentation">
 <a href="#tabpanel_2_agentCollection1" role="tab" aria-controls="tabpanel_2_agentCollection1" data-tab="agentCollection1" tabindex="0" aria-selected="true">agentCollection</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_agentInstance2" role="tab" aria-controls="tabpanel_2_agentInstance2" data-tab="agentInstance2" tabindex="-1">agentInstance</a>
 </li>
 </ul>
 <section id="tabpanel_2_agentCollection1" role="tabpanel" data-tab="agentCollection1">
@@ -315,101 +277,6 @@
 <td style="text-align: left;">ownerIds</td>
 <td style="text-align: left;">String collection</td>
 <td style="text-align: left;">List of object IDs for the owners of the agent instance.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_agentInstance2" role="tabpanel" data-tab="agentInstance2" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/agentinstance?view=graph-rest-1.0&amp;tabs=http">agentInstance</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">additionalInterfaces</td>
-<td style="text-align: left;">agentInterface collection</td>
-<td style="text-align: left;">Additional interfaces/transports supported by the agent.</td>
-</tr>
-<tr>
-<td style="text-align: left;">agentIdentityBlueprintId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Object ID of the agentIdentityBlueprint object.</td>
-</tr>
-<tr>
-<td style="text-align: left;">agentIdentityId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Object ID of the agentIdentity object.</td>
-</tr>
-<tr>
-<td style="text-align: left;">agentUserId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Object ID of the agentUser associated with the agent. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">createdBy</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Object ID of the user or application that created the agent instance. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">createdDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Timestamp when agent instance was created. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Display name for the agent instance.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Unique identifier for the agent instance. Key. Inherited from entity.</td>
-</tr>
-<tr>
-<td style="text-align: left;">lastModifiedDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Timestamp of last modification.</td>
-</tr>
-<tr>
-<td style="text-align: left;">managedBy</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;"><strong>appId</strong> (referred to as <strong>Application (client) ID</strong> on the Microsoft Entra admin center) of the application managing this agent.</td>
-</tr>
-<tr>
-<td style="text-align: left;">originatingStore</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Name of the store/system where agent originated. For example <code>Copilot Studio</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">ownerIds</td>
-<td style="text-align: left;">String collection</td>
-<td style="text-align: left;">List of object IDs for the owners of the agent instance.</td>
-</tr>
-<tr>
-<td style="text-align: left;">preferredTransport</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Preferred transport protocol. The possible values are <code>JSONRPC</code>, <code>GRPC</code>, and <code>HTTP+JSON</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">signatures</td>
-<td style="text-align: left;">agentCardSignature collection</td>
-<td style="text-align: left;">Digital signatures for the agent instance.</td>
-</tr>
-<tr>
-<td style="text-align: left;">sourceAgentId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Identifier of the agent in the original source system.</td>
-</tr>
-<tr>
-<td style="text-align: left;">url</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Endpoint URL for the agent instance.</td>
 </tr>
 </tbody>
 </table>

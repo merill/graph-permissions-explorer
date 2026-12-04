@@ -96,8 +96,13 @@
 <blockquote>
 <p><strong>Merill's Note</strong></p>
 <p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>UserAuthenticationMethod.ReadWrite</code> permission.</p>
-<p>If you need to create an audit report of the permissions granted to all the apps in your tenant, you can run the <code>Export-MsIdAppConsentGrantReport</code> command. See <a href="https://www.youtube.com/watch?v=vO0m5yE3dZA">How To: Run a quick OAuth app audit of your tenant</a></p>
+<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
 </blockquote>
+<div class="TIP">
+<h5>Tip</h5>
+<p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
+<p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
+</div>
 <table>
 <thead>
 <tr>
@@ -148,9 +153,7 @@
 <section id="tabpanel_1_apiv1" role="tabpanel" data-tab="apiv1">
 
 <p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
+<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a></p>
 <table>
 <thead>
 <tr>
@@ -160,7 +163,7 @@
 </thead>
 <tbody>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/emailauthenticationmethod-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /me/authentication/emailMethods/{emailMethods-id}</a></div></td>
 </tr>
 <tr>
@@ -168,15 +171,15 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/fido2authenticationmethod-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /me/authentication/fido2Methods/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/microsoftauthenticatorauthenticationmethod-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /me/authentication/microsoftAuthenticatorMethods/{microsoftAuthenticatorAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/phoneauthenticationmethod-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /me/authentication/phoneMethods/{phoneMethodId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/platformcredentialauthenticationmethod-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /me/authentication/platformCredentialMethods/{platformCredentialAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -188,15 +191,15 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/qrcode-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /me/authentication/qrCodePinMethod/temporaryQRCode</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/softwareoathauthenticationmethod-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /me/authentication/softwareOathMethods/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/temporaryaccesspassauthenticationmethod-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /me/authentication/temporaryAccessPassMethods/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/windowshelloforbusinessauthenticationmethod-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /me/authentication/windowsHelloForBusinessMethods/{windowsHelloForBusinessAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -205,22 +208,14 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>DELETE /users/{id}/authentication/externalauthenticationmethods/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'>DELETE /users/{id}/authentication/federatedIdentityCredentialMethods/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-delete-externalauthenticationmethods?view=graph-rest-1.0&amp;tabs=http">DELETE /users/{usersId}/authentication/externalAuthenticationMethods/{externalAuthenticationMethodId}/$ref</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-list-emailmethods?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/emailMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/emailauthenticationmethod-get?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/emailMethods/{emailMethods-id}</a></div></td>
 </tr>
 <tr>
@@ -249,14 +244,10 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>GET /me/authentication/methods/{id}/isUpdateSupported <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/microsoftauthenticatorauthenticationmethod-list?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/microsoftAuthenticatorMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/microsoftauthenticatorauthenticationmethod-get?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/microsoftAuthenticatorMethods/{microsoftAuthenticatorAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -265,18 +256,14 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>GET /me/authentication/passwordmethods/{id}/isUpdateSupported <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/passwordauthenticationmethod-get?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/passwordMethods/{passwordMethods-id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-list-phonemethods?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/phoneMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/phoneauthenticationmethod-get?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/phoneMethods/{phoneMethodId}</a></div></td>
 </tr>
 <tr>
@@ -284,7 +271,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/platformcredentialauthenticationmethod-list?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/platformCredentialMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/platformcredentialauthenticationmethod-get?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/platformCredentialMethods/{platformCredentialAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -300,7 +287,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-list-softwareoathmethods?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/softwareOathMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/softwareoathauthenticationmethod-get?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/softwareOathMethods/{id}</a></div></td>
 </tr>
 <tr>
@@ -308,7 +295,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-list-temporaryaccesspassmethods?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/temporaryAccessPassMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/temporaryaccesspassauthenticationmethod-get?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/temporaryAccessPassMethods/{temporaryAccessPassAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -316,7 +303,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/windowshelloforbusinessauthenticationmethod-list?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/windowsHelloForBusinessMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/windowshelloforbusinessauthenticationmethod-get?view=graph-rest-1.0&amp;tabs=http">GET /me/authentication/windowsHelloForBusinessMethods/{windowsHelloForBusinessAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -326,18 +313,6 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/qrcodepinauthenticationmethod-get?view=graph-rest-1.0&amp;tabs=http">GET /users/{id | userPrincipalName}/authentication/qrCodePinMethod</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>GET /users/{id}/authentication/federatedIdentityCredentialMethods <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'>GET /users/{id}/authentication/federatedIdentityCredentialMethods/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>PATCH /me/authentication/fido2Methods/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -352,16 +327,12 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/qrcode-update?view=graph-rest-1.0&amp;tabs=http">PATCH /me/authentication/qrCodePinMethod/temporaryQRCode</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/emailauthenticationmethod-update?view=graph-rest-1.0&amp;tabs=http">PATCH /users/{id | userPrincipalName}/authentication/emailMethods/{emailMethods-id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/phoneauthenticationmethod-update?view=graph-rest-1.0&amp;tabs=http">PATCH /users/{id | userPrincipalName}/authentication/phoneMethods/{phoneMethodId}</a></div></td>
-</tr>
-<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>POST /me/authentication/fido2Methods <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/phoneauthenticationmethod-update?view=graph-rest-1.0&amp;tabs=http">PATCH /users/{id | userPrincipalName}/authentication/phoneMethods/{phoneMethodId}</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -372,11 +343,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/phoneauthenticationmethod-disablesmssignin?view=graph-rest-1.0&amp;tabs=http">POST /me/authentication/phoneMethods/{mobilePhoneMethodId}/disableSmsSignIn</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-post-emailmethods?view=graph-rest-1.0&amp;tabs=http">POST /users/{id | userPrincipalName}/authentication/emailMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-post-phonemethods?view=graph-rest-1.0&amp;tabs=http">POST /users/{id | userPrincipalName}/authentication/phoneMethods</a></div></td>
 </tr>
 <tr>
@@ -397,9 +368,7 @@
 <section id="tabpanel_1_apibeta" role="tabpanel" data-tab="apibeta" aria-hidden="true" hidden="hidden">
 
 <p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
+<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a></p>
 <table>
 <thead>
 <tr>
@@ -409,7 +378,7 @@
 </thead>
 <tbody>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/emailauthenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/emailMethods/{emailMethods-id}</a></div></td>
 </tr>
 <tr>
@@ -417,32 +386,28 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/fido2authenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/fido2Methods/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-delete-hardwareoathmethods?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/hardwareOathMethods/{hardwareOathAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/microsoftauthenticatorauthenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/microsoftAuthenticatorMethods/{microsoftAuthenticatorAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/passwordlessmicrosoftauthenticatorauthenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/passwordlessMicrosoftAuthenticatorMethods/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/phoneauthenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/phoneMethods/{phoneMethodId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/platformcredentialauthenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/platformCredentialMethods/{platformCredentialAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-delete-qrcodepinmethod?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/qrCodePinMethod</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>DELETE /me/authentication/qrcodepinmethod/pin <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -453,24 +418,16 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/qrcode-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/qrCodePinMethod/temporaryQRCode</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/softwareoathauthenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/softwareOathMethods/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/temporaryaccesspassauthenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/temporaryAccessPassMethods/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/windowshelloforbusinessauthenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/windowsHelloForBusinessMethods/{windowsHelloForBusinessAuthenticationMethodId}</a></div></td>
-</tr>
-<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>DELETE /users/{id}/authentication/externalauthenticationmethods/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'>DELETE /users/{id}/authentication/federatedIdentityCredentialMethods/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/windowshelloforbusinessauthenticationmethod-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/authentication/windowsHelloForBusinessMethods/{windowsHelloForBusinessAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -481,11 +438,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/longrunningoperation-get?view=graph-rest-beta&amp;tabs=http">GET /identityGovernance/roleManagementAlerts/operations/{longRunningOperationId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-list-emailmethods?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/emailMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/emailauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/emailMethods/{emailMethods-id}</a></div></td>
 </tr>
 <tr>
@@ -509,7 +466,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-list-hardwareoathmethods?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/hardwareOathMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/hardwareoathauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/hardwareOathMethods/{hardwareOathAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -522,14 +479,10 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>GET /me/authentication/methods/{id}/isUpdateSupported <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/microsoftauthenticatorauthenticationmethod-list?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/microsoftAuthenticatorMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/microsoftauthenticatorauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/microsoftAuthenticatorMethods/{microsoftAuthenticatorAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -537,7 +490,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/passwordlessmicrosoftauthenticatorauthenticationmethod-list?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/passwordlessMicrosoftAuthenticatorMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/passwordlessmicrosoftauthenticatorauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/passwordlessMicrosoftAuthenticatorMethods/{id}</a></div></td>
 </tr>
 <tr>
@@ -546,18 +499,14 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>GET /me/authentication/passwordmethods/{id}/isUpdateSupported <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/passwordauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/passwordMethods/{passwordMethods-id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-list-phonemethods?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/phoneMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/phoneauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/phoneMethods/{phoneMethodId}</a></div></td>
 </tr>
 <tr>
@@ -565,16 +514,12 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/platformcredentialauthenticationmethod-list?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/platformCredentialMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/platformcredentialauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/platformCredentialMethods/{platformCredentialAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/qrcodepinauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/qrCodePinMethod</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>GET /me/authentication/qrcodepinmethod/pin <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -589,7 +534,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-list-softwareoathmethods?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/softwareOathMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/softwareoathauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/softwareOathMethods/{id}</a></div></td>
 </tr>
 <tr>
@@ -597,7 +542,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-list-temporaryaccesspassmethods?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/temporaryAccessPassMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/temporaryaccesspassauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/temporaryAccessPassMethods/{temporaryAccessPassAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -605,7 +550,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/windowshelloforbusinessauthenticationmethod-list?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/windowsHelloForBusinessMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/windowshelloforbusinessauthenticationmethod-get?view=graph-rest-beta&amp;tabs=http">GET /me/authentication/windowsHelloForBusinessMethods/{windowsHelloForBusinessAuthenticationMethodId}</a></div></td>
 </tr>
 <tr>
@@ -615,22 +560,6 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-get?view=graph-rest-beta&amp;tabs=http">GET /users/{id | userPrincipalName}/authentication/signInPreferences</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>GET /users/{id}/authentication/federatedIdentityCredentialMethods <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'>GET /users/{id}/authentication/federatedIdentityCredentialMethods/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>PATCH /me/authentication/fido2Methods/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>PATCH /me/authentication/qrcodepinmethod <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -645,44 +574,36 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/qrcode-update?view=graph-rest-beta&amp;tabs=http">PATCH /me/authentication/qrCodePinMethod/temporaryQRCode</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/emailauthenticationmethod-update?view=graph-rest-beta&amp;tabs=http">PATCH /users/{id | userPrincipalName}/authentication/emailMethods/{emailMethods-id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/phoneauthenticationmethod-update?view=graph-rest-beta&amp;tabs=http">PATCH /users/{id | userPrincipalName}/authentication/phoneMethods/{phoneMethodId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-update?view=graph-rest-beta&amp;tabs=http">PATCH /users/{id | userPrincipalName}/authentication/signInPreferences</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>POST /me/authentication/fido2Methods <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-post-hardwareoathmethods?view=graph-rest-beta&amp;tabs=http">POST /me/authentication/hardwareOathMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/hardwareoathauthenticationmethod-activate?view=graph-rest-beta&amp;tabs=http">POST /me/authentication/hardwareOathMethods/{hardwareOathAuthenticationMethodId}/activate</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/hardwareoathauthenticationmethod-deactivate?view=graph-rest-beta&amp;tabs=http">POST /me/authentication/hardwareOathMethods/{hardwareOathAuthenticationMethodId}/deactivate</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/hardwareoathauthenticationmethod-assignandactivate?view=graph-rest-beta&amp;tabs=http">POST /me/authentication/hardwareOathMethods/assignAndActivate</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/hardwareoathauthenticationmethod-assignandactivatebyserialnumber?view=graph-rest-beta&amp;tabs=http">POST /me/authentication/hardwareOathMethods/assignAndActivateBySerialNumber</a></div></td>
-</tr>
-<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'>POST /me/authentication/hardwareOathMethods/deactivate <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/hardwareoathauthenticationmethod-assignandactivatebyserialnumber?view=graph-rest-beta&amp;tabs=http">POST /me/authentication/hardwareOathMethods/assignAndActivateBySerialNumber</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -693,11 +614,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/phoneauthenticationmethod-disablesmssignin?view=graph-rest-beta&amp;tabs=http">POST /me/authentication/phoneMethods/{mobilePhoneMethodId}/disableSmsSignIn</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-post-emailmethods?view=graph-rest-beta&amp;tabs=http">POST /users/{id | userPrincipalName}/authentication/emailMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-post-phonemethods?view=graph-rest-beta&amp;tabs=http">POST /users/{id | userPrincipalName}/authentication/phoneMethods</a></div></td>
 </tr>
 <tr>
@@ -709,7 +630,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-post-externalauthenticationmethods?view=graph-rest-beta&amp;tabs=http">POST /users/{usersId}/authentication/externalAuthenticationMethods</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/hardwareoathtokenauthenticationmethoddevice-put-assignto?view=graph-rest-beta&amp;tabs=http">PUT /me/authentication/hardwareOathMethods/{hardwareOathAuthenticationMethodId}/device/assignTo/$ref</a></div></td>
 </tr>
 <tr>
