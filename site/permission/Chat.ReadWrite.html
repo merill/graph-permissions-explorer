@@ -96,13 +96,8 @@
 <blockquote>
 <p><strong>Merill's Note</strong></p>
 <p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>Chat.ReadWrite</code> permission.</p>
-<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
+<p>If you need to create an audit report of the permissions granted to all the apps in your tenant, you can run the <code>Export-MsIdAppConsentGrantReport</code> command. See <a href="https://www.youtube.com/watch?v=vO0m5yE3dZA">How To: Run a quick OAuth app audit of your tenant</a></p>
 </blockquote>
-<div class="TIP">
-<h5>Tip</h5>
-<p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
-<p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
-</div>
 <table>
 <thead>
 <tr>
@@ -153,7 +148,8 @@
 <section id="tabpanel_1_apiv1" role="tabpanel" data-tab="apiv1">
 
 <p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a></p>
+<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
+<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)</p>
 <table>
 <thead>
 <tr>
@@ -163,11 +159,11 @@
 </thead>
 <tbody>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-delete-pinnedmessages?view=graph-rest-1.0&amp;tabs=http">DELETE /chats/{chat-id}/pinnedMessages/{pinnedChatMessageId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /subscriptions/{subscription-id}</a></div></td>
 </tr>
 <tr>
@@ -211,15 +207,15 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-list-messages?view=graph-rest-1.0&amp;tabs=http">GET /me/chats/{chat-id}/messages</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-list?view=graph-rest-1.0&amp;tabs=http">GET /subscriptions</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-get?view=graph-rest-1.0&amp;tabs=http">GET /subscriptions/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-getvapidpublickey?view=graph-rest-1.0&amp;tabs=http">GET /subscriptions/getVapidPublicKey</a></div></td>
 </tr>
 <tr>
@@ -267,19 +263,19 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-list-messages?view=graph-rest-1.0&amp;tabs=http">GET /users/{user-id | user-principal-name}/chats/{chat-id}/messages</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-patch?view=graph-rest-1.0&amp;tabs=http">PATCH /chats/{chat-id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-update?view=graph-rest-1.0&amp;tabs=http">PATCH /subscriptions/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-update?view=graph-rest-1.0&amp;tabs=http">PATCH /teams/(team-id)/channels/{channel-id}/messages/{message-id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-update?view=graph-rest-1.0&amp;tabs=http">PATCH /teams/(team-id)/channels/{channel-id}/messages/{message-id}/replies/{reply-id}</a></div></td>
 </tr>
 <tr>
@@ -287,11 +283,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-post?view=graph-rest-1.0&amp;tabs=http">POST /chats</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-markchatreadforuser?view=graph-rest-1.0&amp;tabs=http">POST /chats/{chat-id}/markChatReadForUser</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-markchatunreadforuser?view=graph-rest-1.0&amp;tabs=http">POST /chats/{chat-id}/markChatUnreadForUser</a></div></td>
 </tr>
 <tr>
@@ -307,19 +303,19 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-post-pinnedmessages?view=graph-rest-1.0&amp;tabs=http">POST /chats/{chat-Id}/pinnedMessages</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-hideforuser?view=graph-rest-1.0&amp;tabs=http">POST /chats/{chatsId}/hideForUser</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-unhideforuser?view=graph-rest-1.0&amp;tabs=http">POST /chats/{chatsId}/unhideForUser</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-post-subscriptions?view=graph-rest-1.0&amp;tabs=http">POST /subscriptions</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-reauthorize?view=graph-rest-1.0&amp;tabs=http">POST /subscriptions/{subscriptionsId}/reauthorize</a></div></td>
 </tr>
 <tr>
@@ -327,11 +323,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-setreaction?view=graph-rest-1.0&amp;tabs=http">POST /teams/{teamId}/channels/{channelId}/messages/{messageId}/replies/{replyId}/setReaction</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-softdelete?view=graph-rest-1.0&amp;tabs=http">POST /teams/{teamId}/channels/{channelId}/messages/{messageId}/replies/{replyId}/softDelete</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-undosoftdelete?view=graph-rest-1.0&amp;tabs=http">POST /teams/{teamId}/channels/{channelId}/messages/{messageId}/replies/{replyId}/undoSoftDelete</a></div></td>
 </tr>
 <tr>
@@ -343,11 +339,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-setreaction?view=graph-rest-1.0&amp;tabs=http">POST /teams/{teamsId}/channels/{channelId}/messages/{chatMessageId}/setReaction</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-softdelete?view=graph-rest-1.0&amp;tabs=http">POST /teams/{teamsId}/channels/{channelId}/messages/{chatMessageId}/softDelete</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-undosoftdelete?view=graph-rest-1.0&amp;tabs=http">POST /teams/{teamsId}/channels/{channelId}/messages/{chatMessageId}/undoSoftDelete</a></div></td>
 </tr>
 <tr>
@@ -360,7 +356,8 @@
 <section id="tabpanel_1_apibeta" role="tabpanel" data-tab="apibeta" aria-hidden="true" hidden="hidden">
 
 <p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a></p>
+<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
+<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)</p>
 <table>
 <thead>
 <tr>
@@ -370,11 +367,11 @@
 </thead>
 <tbody>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-delete-pinnedmessages?view=graph-rest-beta&amp;tabs=http">DELETE /chats/{chat-id}/pinnedMessages/{pinnedChatMessageId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-delete?view=graph-rest-beta&amp;tabs=http">DELETE /subscriptions/{subscription-id}</a></div></td>
 </tr>
 <tr>
@@ -418,15 +415,15 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-list-messages?view=graph-rest-beta&amp;tabs=http">GET /me/chats/{chat-id}/messages</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-list?view=graph-rest-beta&amp;tabs=http">GET /subscriptions</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-get?view=graph-rest-beta&amp;tabs=http">GET /subscriptions/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-getvapidpublickey?view=graph-rest-beta&amp;tabs=http">GET /subscriptions/getVapidPublicKey</a></div></td>
 </tr>
 <tr>
@@ -474,19 +471,19 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-list-messages?view=graph-rest-beta&amp;tabs=http">GET /users/{user-id | user-principal-name}/chats/{chat-id}/messages</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-patch?view=graph-rest-beta&amp;tabs=http">PATCH /chats/{chat-id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-update?view=graph-rest-beta&amp;tabs=http">PATCH /subscriptions/{id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-update?view=graph-rest-beta&amp;tabs=http">PATCH /teams/(team-id)/channels/{channel-id}/messages/{message-id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-update?view=graph-rest-beta&amp;tabs=http">PATCH /teams/(team-id)/channels/{channel-id}/messages/{message-id}/replies/{reply-id}</a></div></td>
 </tr>
 <tr>
@@ -494,11 +491,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-post?view=graph-rest-beta&amp;tabs=http">POST /chats</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-markchatreadforuser?view=graph-rest-beta&amp;tabs=http">POST /chats/{chat-id}/markChatReadForUser</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-markchatunreadforuser?view=graph-rest-beta&amp;tabs=http">POST /chats/{chat-id}/markChatUnreadForUser</a></div></td>
 </tr>
 <tr>
@@ -514,19 +511,19 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-post-pinnedmessages?view=graph-rest-beta&amp;tabs=http">POST /chats/{chat-Id}/pinnedMessages</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-hideforuser?view=graph-rest-beta&amp;tabs=http">POST /chats/{chatsId}/hideForUser</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chat-unhideforuser?view=graph-rest-beta&amp;tabs=http">POST /chats/{chatsId}/unhideForUser</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-post-subscriptions?view=graph-rest-beta&amp;tabs=http">POST /subscriptions</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-reauthorize?view=graph-rest-beta&amp;tabs=http">POST /subscriptions/{subscriptionsId}/reauthorize</a></div></td>
 </tr>
 <tr>
@@ -538,11 +535,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-setreaction?view=graph-rest-beta&amp;tabs=http">POST /teams/{teamId}/channels/{channelId}/messages/{messageId}/replies/{replyId}/setReaction</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-softdelete?view=graph-rest-beta&amp;tabs=http">POST /teams/{teamId}/channels/{channelId}/messages/{messageId}/replies/{replyId}/softDelete</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-undosoftdelete?view=graph-rest-beta&amp;tabs=http">POST /teams/{teamId}/channels/{channelId}/messages/{messageId}/replies/{replyId}/undoSoftDelete</a></div></td>
 </tr>
 <tr>
@@ -554,11 +551,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-setreaction?view=graph-rest-beta&amp;tabs=http">POST /teams/{teamsId}/channels/{channelId}/messages/{chatMessageId}/setReaction</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-softdelete?view=graph-rest-beta&amp;tabs=http">POST /teams/{teamsId}/channels/{channelId}/messages/{chatMessageId}/softDelete</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/chatmessage-undosoftdelete?view=graph-rest-beta&amp;tabs=http">POST /teams/{teamsId}/channels/{channelId}/messages/{chatMessageId}/undoSoftDelete</a></div></td>
 </tr>
 <tr>
