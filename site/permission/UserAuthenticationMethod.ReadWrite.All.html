@@ -96,8 +96,7 @@
 <blockquote>
 <p><strong>Merill's Note</strong></p>
 <p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>UserAuthenticationMethod.ReadWrite.All</code> permission.</p>
-<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
-<p>Want to keep an eye on this over time? <a href="https://maester.cloud">Maester Cloud</a> runs these tests on a schedule and alerts you when risky app permissions show up in your tenant.</p>
+<p>If you need to create an audit report of the permissions granted to all the apps in your tenant, you can run the <code>Export-MsIdAppConsentGrantReport</code> command. See <a href="https://www.youtube.com/watch?v=vO0m5yE3dZA">How To: Run a quick OAuth app audit of your tenant</a></p>
 </blockquote>
 <table>
 <thead>
@@ -590,6 +589,10 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/fido2authenticationmethod-creationoptions?view=graph-rest-beta&amp;tabs=http">GET /users/{user-id}/authentication/fido2Methods/creationOptions(challengeTimeoutInMinutes={challengeTimeoutInMinutes})</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authenticationmethoddevice-update?view=graph-rest-beta&amp;tabs=http">PATCH /directory/authenticationMethodDevices/hardwareOathDevices</a></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/qrpin-update?view=graph-rest-beta&amp;tabs=http">PATCH /me/authentication/qrCodePinMethod/pin</a></div></td>
 </tr>
@@ -612,6 +615,10 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authentication-update?view=graph-rest-beta&amp;tabs=http">PATCH /users/{id | userPrincipalName}/authentication/signInPreferences</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authenticationmethoddevice-post-hardwareoathdevices?view=graph-rest-beta&amp;tabs=http">POST /directory/authenticationMethodDevices/hardwareOathDevices</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -908,6 +915,10 @@
 <td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/invoke-mgbetadeactivateuserauthenticationhardwareoathmethod">Invoke-MgBetaDeactivateUserAuthenticationHardwareOathMethod</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/new-mgbetadirectoryauthenticationmethoddevicehardwareoathdevice">New-MgBetaDirectoryAuthenticationMethodDeviceHardwareOathDevice</a></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/new-mgbetauserauthenticationemailmethod">New-MgBetaUserAuthenticationEmailMethod</a></div></td>
 </tr>
@@ -1048,61 +1059,64 @@
 <a href="#tabpanel_2_hardwareOathTokenAuthenticationMethodDevice8" role="tab" aria-controls="tabpanel_2_hardwareOathTokenAuthenticationMethodDevice8" data-tab="hardwareOathTokenAuthenticationMethodDevice8" tabindex="-1">hardwareOathTokenAuthenticationMethodDevice</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_longRunningOperation9" role="tab" aria-controls="tabpanel_2_longRunningOperation9" data-tab="longRunningOperation9" tabindex="-1">longRunningOperation</a>
+<a href="#tabpanel_2_identity9" role="tab" aria-controls="tabpanel_2_identity9" data-tab="identity9" tabindex="-1">identity</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_microsoftAuthenticatorAuthenticationMethod10" role="tab" aria-controls="tabpanel_2_microsoftAuthenticatorAuthenticationMethod10" data-tab="microsoftAuthenticatorAuthenticationMethod10" tabindex="-1">microsoftAuthenticatorAuthenticationMethod</a>
+<a href="#tabpanel_2_longRunningOperation10" role="tab" aria-controls="tabpanel_2_longRunningOperation10" data-tab="longRunningOperation10" tabindex="-1">longRunningOperation</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_passwordAuthenticationMethod11" role="tab" aria-controls="tabpanel_2_passwordAuthenticationMethod11" data-tab="passwordAuthenticationMethod11" tabindex="-1">passwordAuthenticationMethod</a>
+<a href="#tabpanel_2_microsoftAuthenticatorAuthenticationMethod11" role="tab" aria-controls="tabpanel_2_microsoftAuthenticatorAuthenticationMethod11" data-tab="microsoftAuthenticatorAuthenticationMethod11" tabindex="-1">microsoftAuthenticatorAuthenticationMethod</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_passwordlessmicrosoftauthenticatorauthenticationmethod12" role="tab" aria-controls="tabpanel_2_passwordlessmicrosoftauthenticatorauthenticationmethod12" data-tab="passwordlessmicrosoftauthenticatorauthenticationmethod12" tabindex="-1">passwordlessmicrosoftauthenticatorauthenticationmethod</a>
+<a href="#tabpanel_2_passwordAuthenticationMethod12" role="tab" aria-controls="tabpanel_2_passwordAuthenticationMethod12" data-tab="passwordAuthenticationMethod12" tabindex="-1">passwordAuthenticationMethod</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_passwordResetResponse13" role="tab" aria-controls="tabpanel_2_passwordResetResponse13" data-tab="passwordResetResponse13" tabindex="-1">passwordResetResponse</a>
+<a href="#tabpanel_2_passwordlessmicrosoftauthenticatorauthenticationmethod13" role="tab" aria-controls="tabpanel_2_passwordlessmicrosoftauthenticatorauthenticationmethod13" data-tab="passwordlessmicrosoftauthenticatorauthenticationmethod13" tabindex="-1">passwordlessmicrosoftauthenticatorauthenticationmethod</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_phoneAuthenticationMethod14" role="tab" aria-controls="tabpanel_2_phoneAuthenticationMethod14" data-tab="phoneAuthenticationMethod14" tabindex="-1">phoneAuthenticationMethod</a>
+<a href="#tabpanel_2_passwordResetResponse14" role="tab" aria-controls="tabpanel_2_passwordResetResponse14" data-tab="passwordResetResponse14" tabindex="-1">passwordResetResponse</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_platformCredentialAuthenticationMethod15" role="tab" aria-controls="tabpanel_2_platformCredentialAuthenticationMethod15" data-tab="platformCredentialAuthenticationMethod15" tabindex="-1">platformCredentialAuthenticationMethod</a>
+<a href="#tabpanel_2_phoneAuthenticationMethod15" role="tab" aria-controls="tabpanel_2_phoneAuthenticationMethod15" data-tab="phoneAuthenticationMethod15" tabindex="-1">phoneAuthenticationMethod</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_qrCode16" role="tab" aria-controls="tabpanel_2_qrCode16" data-tab="qrCode16" tabindex="-1">qrCode</a>
+<a href="#tabpanel_2_platformCredentialAuthenticationMethod16" role="tab" aria-controls="tabpanel_2_platformCredentialAuthenticationMethod16" data-tab="platformCredentialAuthenticationMethod16" tabindex="-1">platformCredentialAuthenticationMethod</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_qrCodePinAuthenticationMethod17" role="tab" aria-controls="tabpanel_2_qrCodePinAuthenticationMethod17" data-tab="qrCodePinAuthenticationMethod17" tabindex="-1">qrCodePinAuthenticationMethod</a>
+<a href="#tabpanel_2_qrCode17" role="tab" aria-controls="tabpanel_2_qrCode17" data-tab="qrCode17" tabindex="-1">qrCode</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_qrPin18" role="tab" aria-controls="tabpanel_2_qrPin18" data-tab="qrPin18" tabindex="-1">qrPin</a>
+<a href="#tabpanel_2_qrCodePinAuthenticationMethod18" role="tab" aria-controls="tabpanel_2_qrCodePinAuthenticationMethod18" data-tab="qrCodePinAuthenticationMethod18" tabindex="-1">qrCodePinAuthenticationMethod</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_resourceAccountKeyAuthenticationMethod19" role="tab" aria-controls="tabpanel_2_resourceAccountKeyAuthenticationMethod19" data-tab="resourceAccountKeyAuthenticationMethod19" tabindex="-1">resourceAccountKeyAuthenticationMethod</a>
+<a href="#tabpanel_2_qrPin19" role="tab" aria-controls="tabpanel_2_qrPin19" data-tab="qrPin19" tabindex="-1">qrPin</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_softwareOathAuthenticationMethod20" role="tab" aria-controls="tabpanel_2_softwareOathAuthenticationMethod20" data-tab="softwareOathAuthenticationMethod20" tabindex="-1">softwareOathAuthenticationMethod</a>
+<a href="#tabpanel_2_resourceAccountKeyAuthenticationMethod20" role="tab" aria-controls="tabpanel_2_resourceAccountKeyAuthenticationMethod20" data-tab="resourceAccountKeyAuthenticationMethod20" tabindex="-1">resourceAccountKeyAuthenticationMethod</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_strongAuthenticationRequirements21" role="tab" aria-controls="tabpanel_2_strongAuthenticationRequirements21" data-tab="strongAuthenticationRequirements21" tabindex="-1">strongAuthenticationRequirements</a>
+<a href="#tabpanel_2_softwareOathAuthenticationMethod21" role="tab" aria-controls="tabpanel_2_softwareOathAuthenticationMethod21" data-tab="softwareOathAuthenticationMethod21" tabindex="-1">softwareOathAuthenticationMethod</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_temporaryAccessPassAuthenticationMethod22" role="tab" aria-controls="tabpanel_2_temporaryAccessPassAuthenticationMethod22" data-tab="temporaryAccessPassAuthenticationMethod22" tabindex="-1">temporaryAccessPassAuthenticationMethod</a>
+<a href="#tabpanel_2_strongAuthenticationRequirements22" role="tab" aria-controls="tabpanel_2_strongAuthenticationRequirements22" data-tab="strongAuthenticationRequirements22" tabindex="-1">strongAuthenticationRequirements</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_temporaryAccessPassAuthenticationMethodConfiguration23" role="tab" aria-controls="tabpanel_2_temporaryAccessPassAuthenticationMethodConfiguration23" data-tab="temporaryAccessPassAuthenticationMethodConfiguration23" tabindex="-1">temporaryAccessPassAuthenticationMethodConfiguration</a>
+<a href="#tabpanel_2_temporaryAccessPassAuthenticationMethod23" role="tab" aria-controls="tabpanel_2_temporaryAccessPassAuthenticationMethod23" data-tab="temporaryAccessPassAuthenticationMethod23" tabindex="-1">temporaryAccessPassAuthenticationMethod</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_user24" role="tab" aria-controls="tabpanel_2_user24" data-tab="user24" tabindex="-1">user</a>
+<a href="#tabpanel_2_temporaryAccessPassAuthenticationMethodConfiguration24" role="tab" aria-controls="tabpanel_2_temporaryAccessPassAuthenticationMethodConfiguration24" data-tab="temporaryAccessPassAuthenticationMethodConfiguration24" tabindex="-1">temporaryAccessPassAuthenticationMethodConfiguration</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_webauthnCredentialCreationOptions25" role="tab" aria-controls="tabpanel_2_webauthnCredentialCreationOptions25" data-tab="webauthnCredentialCreationOptions25" tabindex="-1">webauthnCredentialCreationOptions</a>
+<a href="#tabpanel_2_user25" role="tab" aria-controls="tabpanel_2_user25" data-tab="user25" tabindex="-1">user</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_webauthnPublicKeyCredential26" role="tab" aria-controls="tabpanel_2_webauthnPublicKeyCredential26" data-tab="webauthnPublicKeyCredential26" tabindex="-1">webauthnPublicKeyCredential</a>
+<a href="#tabpanel_2_webauthnCredentialCreationOptions26" role="tab" aria-controls="tabpanel_2_webauthnCredentialCreationOptions26" data-tab="webauthnCredentialCreationOptions26" tabindex="-1">webauthnCredentialCreationOptions</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_windowsHelloForBusinessAuthenticationMethod27" role="tab" aria-controls="tabpanel_2_windowsHelloForBusinessAuthenticationMethod27" data-tab="windowsHelloForBusinessAuthenticationMethod27" tabindex="-1">windowsHelloForBusinessAuthenticationMethod</a>
+<a href="#tabpanel_2_webauthnPublicKeyCredential27" role="tab" aria-controls="tabpanel_2_webauthnPublicKeyCredential27" data-tab="webauthnPublicKeyCredential27" tabindex="-1">webauthnPublicKeyCredential</a>
+</li>
+<li role="presentation">
+<a href="#tabpanel_2_windowsHelloForBusinessAuthenticationMethod28" role="tab" aria-controls="tabpanel_2_windowsHelloForBusinessAuthenticationMethod28" data-tab="windowsHelloForBusinessAuthenticationMethod28" tabindex="-1">windowsHelloForBusinessAuthenticationMethod</a>
 </li>
 </ul>
 <section id="tabpanel_2_authenticationMethod1" role="tabpanel" data-tab="authenticationMethod1">
@@ -1368,7 +1382,42 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_longRunningOperation9" role="tabpanel" data-tab="longRunningOperation9" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_identity9" role="tabpanel" data-tab="identity9" aria-hidden="true" hidden="hidden">
+
+<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/identity?view=graph-rest-1.0&amp;tabs=http">identity</a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Property</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">displayName</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">The display name of the identity.<br><br>For drive items, the display name might not always be available or up to date. For example, if a user changes their display name the API might show the new value in a future response, but the items associated with the user don't show up as changed when using delta.</td>
+</tr>
+<tr>
+<td style="text-align: left;">id</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">Unique identifier for the identity or actor. For example, in the access reviews decisions API, this property might record the <strong>id</strong> of the principal, that is, the group, user, or application that's subject to review.</td>
+</tr>
+<tr>
+<td style="text-align: left;">tenantId</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">Unique identity of the tenant. Optional.</td>
+</tr>
+<tr>
+<td style="text-align: left;">thumbnails</td>
+<td style="text-align: left;">thumbnailSet</td>
+<td style="text-align: left;">Keyed collection of thumbnail resources. Optional. Applies to drive items, for example.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="tabpanel_2_longRunningOperation10" role="tabpanel" data-tab="longRunningOperation10" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/longrunningoperation?view=graph-rest-1.0&amp;tabs=http">longRunningOperation</a></p>
 <table>
@@ -1413,7 +1462,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_microsoftAuthenticatorAuthenticationMethod10" role="tabpanel" data-tab="microsoftAuthenticatorAuthenticationMethod10" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_microsoftAuthenticatorAuthenticationMethod11" role="tabpanel" data-tab="microsoftAuthenticatorAuthenticationMethod11" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/microsoftauthenticatorauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">microsoftAuthenticatorAuthenticationMethod</a></p>
 <table>
@@ -1453,7 +1502,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_passwordAuthenticationMethod11" role="tabpanel" data-tab="passwordAuthenticationMethod11" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_passwordAuthenticationMethod12" role="tabpanel" data-tab="passwordAuthenticationMethod12" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/passwordauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">passwordAuthenticationMethod</a></p>
 <table>
@@ -1483,7 +1532,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_passwordlessmicrosoftauthenticatorauthenticationmethod12" role="tabpanel" data-tab="passwordlessmicrosoftauthenticatorauthenticationmethod12" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_passwordlessmicrosoftauthenticatorauthenticationmethod13" role="tabpanel" data-tab="passwordlessmicrosoftauthenticatorauthenticationmethod13" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/passwordlessmicrosoftauthenticatorauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">passwordlessmicrosoftauthenticatorauthenticationmethod</a></p>
 <table>
@@ -1513,7 +1562,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_passwordResetResponse13" role="tabpanel" data-tab="passwordResetResponse13" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_passwordResetResponse14" role="tabpanel" data-tab="passwordResetResponse14" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/passwordresetresponse?view=graph-rest-1.0&amp;tabs=http">passwordResetResponse</a></p>
 <table>
@@ -1533,7 +1582,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_phoneAuthenticationMethod14" role="tabpanel" data-tab="phoneAuthenticationMethod14" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_phoneAuthenticationMethod15" role="tabpanel" data-tab="phoneAuthenticationMethod15" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/phoneauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">phoneAuthenticationMethod</a></p>
 <table>
@@ -1568,7 +1617,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_platformCredentialAuthenticationMethod15" role="tabpanel" data-tab="platformCredentialAuthenticationMethod15" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_platformCredentialAuthenticationMethod16" role="tabpanel" data-tab="platformCredentialAuthenticationMethod16" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/platformcredentialauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">platformCredentialAuthenticationMethod</a></p>
 <table>
@@ -1608,7 +1657,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_qrCode16" role="tabpanel" data-tab="qrCode16" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_qrCode17" role="tabpanel" data-tab="qrCode17" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/qrcode?view=graph-rest-1.0&amp;tabs=http">qrCode</a></p>
 <table>
@@ -1653,7 +1702,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_qrCodePinAuthenticationMethod17" role="tabpanel" data-tab="qrCodePinAuthenticationMethod17" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_qrCodePinAuthenticationMethod18" role="tabpanel" data-tab="qrCodePinAuthenticationMethod18" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/qrcodepinauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">qrCodePinAuthenticationMethod</a></p>
 <table>
@@ -1678,7 +1727,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_qrPin18" role="tabpanel" data-tab="qrPin18" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_qrPin19" role="tabpanel" data-tab="qrPin19" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/qrpin?view=graph-rest-1.0&amp;tabs=http">qrPin</a></p>
 <table>
@@ -1718,7 +1767,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_resourceAccountKeyAuthenticationMethod19" role="tabpanel" data-tab="resourceAccountKeyAuthenticationMethod19" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_resourceAccountKeyAuthenticationMethod20" role="tabpanel" data-tab="resourceAccountKeyAuthenticationMethod20" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/resourceaccountkeyauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">resourceAccountKeyAuthenticationMethod</a></p>
 <table>
@@ -1763,7 +1812,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_softwareOathAuthenticationMethod20" role="tabpanel" data-tab="softwareOathAuthenticationMethod20" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_softwareOathAuthenticationMethod21" role="tabpanel" data-tab="softwareOathAuthenticationMethod21" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/softwareoathauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">softwareOathAuthenticationMethod</a></p>
 <table>
@@ -1788,7 +1837,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_strongAuthenticationRequirements21" role="tabpanel" data-tab="strongAuthenticationRequirements21" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_strongAuthenticationRequirements22" role="tabpanel" data-tab="strongAuthenticationRequirements22" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/strongauthenticationrequirements?view=graph-rest-1.0&amp;tabs=http">strongAuthenticationRequirements</a></p>
 <table>
@@ -1808,7 +1857,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_temporaryAccessPassAuthenticationMethod22" role="tabpanel" data-tab="temporaryAccessPassAuthenticationMethod22" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_temporaryAccessPassAuthenticationMethod23" role="tabpanel" data-tab="temporaryAccessPassAuthenticationMethod23" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/temporaryaccesspassauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">temporaryAccessPassAuthenticationMethod</a></p>
 <table>
@@ -1863,7 +1912,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_temporaryAccessPassAuthenticationMethodConfiguration23" role="tabpanel" data-tab="temporaryAccessPassAuthenticationMethodConfiguration23" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_temporaryAccessPassAuthenticationMethodConfiguration24" role="tabpanel" data-tab="temporaryAccessPassAuthenticationMethodConfiguration24" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/temporaryaccesspassauthenticationmethodconfiguration?view=graph-rest-1.0&amp;tabs=http">temporaryAccessPassAuthenticationMethodConfiguration</a></p>
 <table>
@@ -1918,7 +1967,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_user24" role="tabpanel" data-tab="user24" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_user25" role="tabpanel" data-tab="user25" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/user?view=graph-rest-1.0&amp;tabs=http">user</a></p>
 <table>
@@ -2323,7 +2372,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_webauthnCredentialCreationOptions25" role="tabpanel" data-tab="webauthnCredentialCreationOptions25" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_webauthnCredentialCreationOptions26" role="tabpanel" data-tab="webauthnCredentialCreationOptions26" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/webauthncredentialcreationoptions?view=graph-rest-1.0&amp;tabs=http">webauthnCredentialCreationOptions</a></p>
 <table>
@@ -2348,7 +2397,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_webauthnPublicKeyCredential26" role="tabpanel" data-tab="webauthnPublicKeyCredential26" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_webauthnPublicKeyCredential27" role="tabpanel" data-tab="webauthnPublicKeyCredential27" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/webauthnpublickeycredential?view=graph-rest-1.0&amp;tabs=http">webauthnPublicKeyCredential</a></p>
 <table>
@@ -2378,7 +2427,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_windowsHelloForBusinessAuthenticationMethod27" role="tabpanel" data-tab="windowsHelloForBusinessAuthenticationMethod27" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_windowsHelloForBusinessAuthenticationMethod28" role="tabpanel" data-tab="windowsHelloForBusinessAuthenticationMethod28" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/windowshelloforbusinessauthenticationmethod?view=graph-rest-1.0&amp;tabs=http">windowsHelloForBusinessAuthenticationMethod</a></p>
 <table>

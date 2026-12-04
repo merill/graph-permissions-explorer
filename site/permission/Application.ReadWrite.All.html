@@ -98,8 +98,7 @@
 <blockquote>
 <p><strong>Merill's Note</strong></p>
 <p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>Application.ReadWrite.All</code> permission.</p>
-<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
-<p>Want to keep an eye on this over time? <a href="https://maester.cloud">Maester Cloud</a> runs these tests on a schedule and alerts you when risky app permissions show up in your tenant.</p>
+<p>If you need to create an audit report of the permissions granted to all the apps in your tenant, you can run the <code>Export-MsIdAppConsentGrantReport</code> command. See <a href="https://www.youtube.com/watch?v=vO0m5yE3dZA">How To: Run a quick OAuth app audit of your tenant</a></p>
 </blockquote>
 <table>
 <thead>
@@ -717,6 +716,10 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/group-post-members?view=graph-rest-1.0&amp;tabs=http">POST /groups/{group-id}/members/$ref</a></div><code>GroupMember.ReadWrite.All and Application.ReadWrite.All</code></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/entitlementmanagement-post-resourcerequests?view=graph-rest-1.0&amp;tabs=http">POST /identityGovernance/entitlementManagement/resourceRequests</a></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/schemaextension-post-schemaextensions?view=graph-rest-1.0&amp;tabs=http">POST /schemaExtensions</a></div><code>Application.ReadWrite.All and Directory.ReadWrite.All</code></td>
 </tr>
@@ -937,7 +940,7 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/application-delete-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">DELETE /servicePrincipals(appId='{appId}')/tokenLifetimePolicies/{tokenLifetimePolicyId}/$ref</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/serviceprincipal-delete-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">DELETE /servicePrincipals(appId='{appId}')/tokenLifetimePolicies/{tokenLifetimePolicyId}/$ref</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -981,7 +984,7 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/application-delete-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">DELETE /servicePrincipals/{servicePrincipalObjectId}/tokenLifetimePolicies/{tokenLifetimePolicyId}/$ref</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/serviceprincipal-delete-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">DELETE /servicePrincipals/{servicePrincipalObjectId}/tokenLifetimePolicies/{tokenLifetimePolicyId}/$ref</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -1101,7 +1104,7 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/serviceprincipal-list-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">GET /servicePrincipals(appId='{appId}')/tokenLifetimePolicies</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/application-list-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">GET /servicePrincipals(appId='{appId}')/tokenLifetimePolicies</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -1161,7 +1164,7 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/serviceprincipal-list-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">GET /servicePrincipals/{id}/tokenLifetimePolicies</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/application-list-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">GET /servicePrincipals/{id}/tokenLifetimePolicies</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -1392,6 +1395,10 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/group-getpasswordsinglesignoncredentials?view=graph-rest-beta&amp;tabs=http">POST /groups/{groupsId}/getPasswordSingleSignOnCredentials</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/entitlementmanagement-post-accesspackageresourcerequests?view=graph-rest-beta&amp;tabs=http">POST /identityGovernance/entitlementManagement/accessPackageResourceRequests</a></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/schemaextension-post-schemaextensions?view=graph-rest-beta&amp;tabs=http">POST /schemaExtensions</a></div><code>Application.ReadWrite.All and Directory.ReadWrite.All</code></td>
 </tr>
@@ -1457,7 +1464,7 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/serviceprincipal-post-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">POST /servicePrincipals(appId='{appId}')/tokenLifetimePolicies/$ref</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/application-post-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">POST /servicePrincipals(appId='{appId}')/tokenLifetimePolicies/$ref</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -1525,7 +1532,7 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/serviceprincipal-post-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">POST /servicePrincipals/{id}/tokenLifetimePolicies/$ref</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/application-post-tokenlifetimepolicies?view=graph-rest-beta&amp;tabs=http">POST /servicePrincipals/{id}/tokenLifetimePolicies/$ref</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -1713,6 +1720,10 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.applications/new-mgapplicationtokenlifetimepolicybyref">New-MgApplicationTokenLifetimePolicyByRef</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/new-mgentitlementmanagementresourcerequest">New-MgEntitlementManagementResourceRequest</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -2078,6 +2089,10 @@
 <td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/new-mgbetaapplicationtokenlifetimepolicybyref">New-MgBetaApplicationTokenLifetimePolicyByRef</a></div><code>Application.ReadWrite.All and Policy.Read.All</code> ▪️ <code>Application.ReadWrite.All and Policy.ReadWrite.ApplicationConfiguration</code> ▪️ <code>Policy.Read.All and Application.ReadWrite.All</code> ▪️ <code>Policy.ReadWrite.ApplicationConfiguration and Application.ReadWrite.All</code></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetaentitlementmanagementaccesspackageresourcerequest">New-MgBetaEntitlementManagementAccessPackageResourceRequest</a></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.schemaextensions/new-mgbetaschemaextension">New-MgBetaSchemaExtension</a></div><code>Application.ReadWrite.All and Directory.ReadWrite.All</code></td>
 </tr>
@@ -2278,175 +2293,322 @@
 <div class="tabGroup" id="tabgroup_2">
 <ul role="tablist">
 <li role="presentation">
-<a href="#tabpanel_2_addIn1" role="tab" aria-controls="tabpanel_2_addIn1" data-tab="addIn1" tabindex="0" aria-selected="true">addIn</a>
+<a href="#tabpanel_2_accessPackageResource1" role="tab" aria-controls="tabpanel_2_accessPackageResource1" data-tab="accessPackageResource1" tabindex="0" aria-selected="true">accessPackageResource</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_administrativeUnit2" role="tab" aria-controls="tabpanel_2_administrativeUnit2" data-tab="administrativeUnit2" tabindex="-1">administrativeUnit</a>
+<a href="#tabpanel_2_accessPackageResourceRequest2" role="tab" aria-controls="tabpanel_2_accessPackageResourceRequest2" data-tab="accessPackageResourceRequest2" tabindex="-1">accessPackageResourceRequest</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_agentIdentity3" role="tab" aria-controls="tabpanel_2_agentIdentity3" data-tab="agentIdentity3" tabindex="-1">agentIdentity</a>
+<a href="#tabpanel_2_accessPackageResourceRole3" role="tab" aria-controls="tabpanel_2_accessPackageResourceRole3" data-tab="accessPackageResourceRole3" tabindex="-1">accessPackageResourceRole</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_agentIdentityBlueprint4" role="tab" aria-controls="tabpanel_2_agentIdentityBlueprint4" data-tab="agentIdentityBlueprint4" tabindex="-1">agentIdentityBlueprint</a>
+<a href="#tabpanel_2_addIn4" role="tab" aria-controls="tabpanel_2_addIn4" data-tab="addIn4" tabindex="-1">addIn</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_agentIdentityBlueprintPrincipal5" role="tab" aria-controls="tabpanel_2_agentIdentityBlueprintPrincipal5" data-tab="agentIdentityBlueprintPrincipal5" tabindex="-1">agentIdentityBlueprintPrincipal</a>
+<a href="#tabpanel_2_administrativeUnit5" role="tab" aria-controls="tabpanel_2_administrativeUnit5" data-tab="administrativeUnit5" tabindex="-1">administrativeUnit</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_agentUser6" role="tab" aria-controls="tabpanel_2_agentUser6" data-tab="agentUser6" tabindex="-1">agentUser</a>
+<a href="#tabpanel_2_agentIdentity6" role="tab" aria-controls="tabpanel_2_agentIdentity6" data-tab="agentIdentity6" tabindex="-1">agentIdentity</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_allowedTenantsAudience7" role="tab" aria-controls="tabpanel_2_allowedTenantsAudience7" data-tab="allowedTenantsAudience7" tabindex="-1">allowedTenantsAudience</a>
+<a href="#tabpanel_2_agentIdentityBlueprint7" role="tab" aria-controls="tabpanel_2_agentIdentityBlueprint7" data-tab="agentIdentityBlueprint7" tabindex="-1">agentIdentityBlueprint</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_apiApplication8" role="tab" aria-controls="tabpanel_2_apiApplication8" data-tab="apiApplication8" tabindex="-1">apiApplication</a>
+<a href="#tabpanel_2_agentIdentityBlueprintPrincipal8" role="tab" aria-controls="tabpanel_2_agentIdentityBlueprintPrincipal8" data-tab="agentIdentityBlueprintPrincipal8" tabindex="-1">agentIdentityBlueprintPrincipal</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_application9" role="tab" aria-controls="tabpanel_2_application9" data-tab="application9" tabindex="-1">application</a>
+<a href="#tabpanel_2_agentUser9" role="tab" aria-controls="tabpanel_2_agentUser9" data-tab="agentUser9" tabindex="-1">agentUser</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_applicationServicePrincipal10" role="tab" aria-controls="tabpanel_2_applicationServicePrincipal10" data-tab="applicationServicePrincipal10" tabindex="-1">applicationServicePrincipal</a>
+<a href="#tabpanel_2_allowedTenantsAudience10" role="tab" aria-controls="tabpanel_2_allowedTenantsAudience10" data-tab="allowedTenantsAudience10" tabindex="-1">allowedTenantsAudience</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_applicationTemplate11" role="tab" aria-controls="tabpanel_2_applicationTemplate11" data-tab="applicationTemplate11" tabindex="-1">applicationTemplate</a>
+<a href="#tabpanel_2_apiApplication11" role="tab" aria-controls="tabpanel_2_apiApplication11" data-tab="apiApplication11" tabindex="-1">apiApplication</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_appRole12" role="tab" aria-controls="tabpanel_2_appRole12" data-tab="appRole12" tabindex="-1">appRole</a>
+<a href="#tabpanel_2_application12" role="tab" aria-controls="tabpanel_2_application12" data-tab="application12" tabindex="-1">application</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_appRoleAssignment13" role="tab" aria-controls="tabpanel_2_appRoleAssignment13" data-tab="appRoleAssignment13" tabindex="-1">appRoleAssignment</a>
+<a href="#tabpanel_2_applicationServicePrincipal13" role="tab" aria-controls="tabpanel_2_applicationServicePrincipal13" data-tab="applicationServicePrincipal13" tabindex="-1">applicationServicePrincipal</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_approvedClientApp14" role="tab" aria-controls="tabpanel_2_approvedClientApp14" data-tab="approvedClientApp14" tabindex="-1">approvedClientApp</a>
+<a href="#tabpanel_2_applicationTemplate14" role="tab" aria-controls="tabpanel_2_applicationTemplate14" data-tab="applicationTemplate14" tabindex="-1">applicationTemplate</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_certificateAuthorityDetail15" role="tab" aria-controls="tabpanel_2_certificateAuthorityDetail15" data-tab="certificateAuthorityDetail15" tabindex="-1">certificateAuthorityDetail</a>
+<a href="#tabpanel_2_appRole15" role="tab" aria-controls="tabpanel_2_appRole15" data-tab="appRole15" tabindex="-1">appRole</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_certificateBasedAuthPki16" role="tab" aria-controls="tabpanel_2_certificateBasedAuthPki16" data-tab="certificateBasedAuthPki16" tabindex="-1">certificateBasedAuthPki</a>
+<a href="#tabpanel_2_appRoleAssignment16" role="tab" aria-controls="tabpanel_2_appRoleAssignment16" data-tab="appRoleAssignment16" tabindex="-1">appRoleAssignment</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_claimsMappingPolicy17" role="tab" aria-controls="tabpanel_2_claimsMappingPolicy17" data-tab="claimsMappingPolicy17" tabindex="-1">claimsMappingPolicy</a>
+<a href="#tabpanel_2_approvedClientApp17" role="tab" aria-controls="tabpanel_2_approvedClientApp17" data-tab="approvedClientApp17" tabindex="-1">approvedClientApp</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_credential18" role="tab" aria-controls="tabpanel_2_credential18" data-tab="credential18" tabindex="-1">credential</a>
+<a href="#tabpanel_2_certificateAuthorityDetail18" role="tab" aria-controls="tabpanel_2_certificateAuthorityDetail18" data-tab="certificateAuthorityDetail18" tabindex="-1">certificateAuthorityDetail</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_customSecurityAttributeValue19" role="tab" aria-controls="tabpanel_2_customSecurityAttributeValue19" data-tab="customSecurityAttributeValue19" tabindex="-1">customSecurityAttributeValue</a>
+<a href="#tabpanel_2_certificateBasedAuthPki19" role="tab" aria-controls="tabpanel_2_certificateBasedAuthPki19" data-tab="certificateBasedAuthPki19" tabindex="-1">certificateBasedAuthPki</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_device20" role="tab" aria-controls="tabpanel_2_device20" data-tab="device20" tabindex="-1">device</a>
+<a href="#tabpanel_2_claimsMappingPolicy20" role="tab" aria-controls="tabpanel_2_claimsMappingPolicy20" data-tab="claimsMappingPolicy20" tabindex="-1">claimsMappingPolicy</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_directory21" role="tab" aria-controls="tabpanel_2_directory21" data-tab="directory21" tabindex="-1">directory</a>
+<a href="#tabpanel_2_credential21" role="tab" aria-controls="tabpanel_2_credential21" data-tab="credential21" tabindex="-1">credential</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_directoryObject22" role="tab" aria-controls="tabpanel_2_directoryObject22" data-tab="directoryObject22" tabindex="-1">directoryObject</a>
+<a href="#tabpanel_2_customSecurityAttributeValue22" role="tab" aria-controls="tabpanel_2_customSecurityAttributeValue22" data-tab="customSecurityAttributeValue22" tabindex="-1">customSecurityAttributeValue</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_extensionproperty23" role="tab" aria-controls="tabpanel_2_extensionproperty23" data-tab="extensionproperty23" tabindex="-1">extensionproperty</a>
+<a href="#tabpanel_2_device23" role="tab" aria-controls="tabpanel_2_device23" data-tab="device23" tabindex="-1">device</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_extensionSchemaProperty24" role="tab" aria-controls="tabpanel_2_extensionSchemaProperty24" data-tab="extensionSchemaProperty24" tabindex="-1">extensionSchemaProperty</a>
+<a href="#tabpanel_2_directory24" role="tab" aria-controls="tabpanel_2_directory24" data-tab="directory24" tabindex="-1">directory</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_externalUserProfile25" role="tab" aria-controls="tabpanel_2_externalUserProfile25" data-tab="externalUserProfile25" tabindex="-1">externalUserProfile</a>
+<a href="#tabpanel_2_directoryObject25" role="tab" aria-controls="tabpanel_2_directoryObject25" data-tab="directoryObject25" tabindex="-1">directoryObject</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_federatedIdentityCredential26" role="tab" aria-controls="tabpanel_2_federatedIdentityCredential26" data-tab="federatedIdentityCredential26" tabindex="-1">federatedIdentityCredential</a>
+<a href="#tabpanel_2_extensionproperty26" role="tab" aria-controls="tabpanel_2_extensionproperty26" data-tab="extensionproperty26" tabindex="-1">extensionproperty</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_federatedIdentityExpression27" role="tab" aria-controls="tabpanel_2_federatedIdentityExpression27" data-tab="federatedIdentityExpression27" tabindex="-1">federatedIdentityExpression</a>
+<a href="#tabpanel_2_extensionSchemaProperty27" role="tab" aria-controls="tabpanel_2_extensionSchemaProperty27" data-tab="extensionSchemaProperty27" tabindex="-1">extensionSchemaProperty</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_group28" role="tab" aria-controls="tabpanel_2_group28" data-tab="group28" tabindex="-1">group</a>
+<a href="#tabpanel_2_externalUserProfile28" role="tab" aria-controls="tabpanel_2_externalUserProfile28" data-tab="externalUserProfile28" tabindex="-1">externalUserProfile</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_groups-overview29" role="tab" aria-controls="tabpanel_2_groups-overview29" data-tab="groups-overview29" tabindex="-1">groups-overview</a>
+<a href="#tabpanel_2_federatedIdentityCredential29" role="tab" aria-controls="tabpanel_2_federatedIdentityCredential29" data-tab="federatedIdentityCredential29" tabindex="-1">federatedIdentityCredential</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_homeRealmDiscoveryPolicy30" role="tab" aria-controls="tabpanel_2_homeRealmDiscoveryPolicy30" data-tab="homeRealmDiscoveryPolicy30" tabindex="-1">homeRealmDiscoveryPolicy</a>
+<a href="#tabpanel_2_federatedIdentityExpression30" role="tab" aria-controls="tabpanel_2_federatedIdentityExpression30" data-tab="federatedIdentityExpression30" tabindex="-1">federatedIdentityExpression</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_informationalUrl31" role="tab" aria-controls="tabpanel_2_informationalUrl31" data-tab="informationalUrl31" tabindex="-1">informationalUrl</a>
+<a href="#tabpanel_2_group31" role="tab" aria-controls="tabpanel_2_group31" data-tab="group31" tabindex="-1">group</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_ipApplicationSegment32" role="tab" aria-controls="tabpanel_2_ipApplicationSegment32" data-tab="ipApplicationSegment32" tabindex="-1">ipApplicationSegment</a>
+<a href="#tabpanel_2_groups-overview32" role="tab" aria-controls="tabpanel_2_groups-overview32" data-tab="groups-overview32" tabindex="-1">groups-overview</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_keyCredential33" role="tab" aria-controls="tabpanel_2_keyCredential33" data-tab="keyCredential33" tabindex="-1">keyCredential</a>
+<a href="#tabpanel_2_homeRealmDiscoveryPolicy33" role="tab" aria-controls="tabpanel_2_homeRealmDiscoveryPolicy33" data-tab="homeRealmDiscoveryPolicy33" tabindex="-1">homeRealmDiscoveryPolicy</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_onPremisesPublishing34" role="tab" aria-controls="tabpanel_2_onPremisesPublishing34" data-tab="onPremisesPublishing34" tabindex="-1">onPremisesPublishing</a>
+<a href="#tabpanel_2_informationalUrl34" role="tab" aria-controls="tabpanel_2_informationalUrl34" data-tab="informationalUrl34" tabindex="-1">informationalUrl</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_orgContact35" role="tab" aria-controls="tabpanel_2_orgContact35" data-tab="orgContact35" tabindex="-1">orgContact</a>
+<a href="#tabpanel_2_ipApplicationSegment35" role="tab" aria-controls="tabpanel_2_ipApplicationSegment35" data-tab="ipApplicationSegment35" tabindex="-1">ipApplicationSegment</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_parentalControlSettings36" role="tab" aria-controls="tabpanel_2_parentalControlSettings36" data-tab="parentalControlSettings36" tabindex="-1">parentalControlSettings</a>
+<a href="#tabpanel_2_keyCredential36" role="tab" aria-controls="tabpanel_2_keyCredential36" data-tab="keyCredential36" tabindex="-1">keyCredential</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_passwordCredential37" role="tab" aria-controls="tabpanel_2_passwordCredential37" data-tab="passwordCredential37" tabindex="-1">passwordCredential</a>
+<a href="#tabpanel_2_onPremisesPublishing37" role="tab" aria-controls="tabpanel_2_onPremisesPublishing37" data-tab="onPremisesPublishing37" tabindex="-1">onPremisesPublishing</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_passwordSingleSignOnCredentialSet38" role="tab" aria-controls="tabpanel_2_passwordSingleSignOnCredentialSet38" data-tab="passwordSingleSignOnCredentialSet38" tabindex="-1">passwordSingleSignOnCredentialSet</a>
+<a href="#tabpanel_2_orgContact38" role="tab" aria-controls="tabpanel_2_orgContact38" data-tab="orgContact38" tabindex="-1">orgContact</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_pendingExternalUserProfile39" role="tab" aria-controls="tabpanel_2_pendingExternalUserProfile39" data-tab="pendingExternalUserProfile39" tabindex="-1">pendingExternalUserProfile</a>
+<a href="#tabpanel_2_parentalControlSettings39" role="tab" aria-controls="tabpanel_2_parentalControlSettings39" data-tab="parentalControlSettings39" tabindex="-1">parentalControlSettings</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_permissionGrantPreApprovalPolicy40" role="tab" aria-controls="tabpanel_2_permissionGrantPreApprovalPolicy40" data-tab="permissionGrantPreApprovalPolicy40" tabindex="-1">permissionGrantPreApprovalPolicy</a>
+<a href="#tabpanel_2_passwordCredential40" role="tab" aria-controls="tabpanel_2_passwordCredential40" data-tab="passwordCredential40" tabindex="-1">passwordCredential</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_publicClientApplication41" role="tab" aria-controls="tabpanel_2_publicClientApplication41" data-tab="publicClientApplication41" tabindex="-1">publicClientApplication</a>
+<a href="#tabpanel_2_passwordSingleSignOnCredentialSet41" role="tab" aria-controls="tabpanel_2_passwordSingleSignOnCredentialSet41" data-tab="passwordSingleSignOnCredentialSet41" tabindex="-1">passwordSingleSignOnCredentialSet</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_remoteDesktopSecurityConfiguration42" role="tab" aria-controls="tabpanel_2_remoteDesktopSecurityConfiguration42" data-tab="remoteDesktopSecurityConfiguration42" tabindex="-1">remoteDesktopSecurityConfiguration</a>
+<a href="#tabpanel_2_pendingExternalUserProfile42" role="tab" aria-controls="tabpanel_2_pendingExternalUserProfile42" data-tab="pendingExternalUserProfile42" tabindex="-1">pendingExternalUserProfile</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_requiredResourceAccess43" role="tab" aria-controls="tabpanel_2_requiredResourceAccess43" data-tab="requiredResourceAccess43" tabindex="-1">requiredResourceAccess</a>
+<a href="#tabpanel_2_permissionGrantPreApprovalPolicy43" role="tab" aria-controls="tabpanel_2_permissionGrantPreApprovalPolicy43" data-tab="permissionGrantPreApprovalPolicy43" tabindex="-1">permissionGrantPreApprovalPolicy</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_samlSingleSignOnSettings44" role="tab" aria-controls="tabpanel_2_samlSingleSignOnSettings44" data-tab="samlSingleSignOnSettings44" tabindex="-1">samlSingleSignOnSettings</a>
+<a href="#tabpanel_2_publicClientApplication44" role="tab" aria-controls="tabpanel_2_publicClientApplication44" data-tab="publicClientApplication44" tabindex="-1">publicClientApplication</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_schemaextension45" role="tab" aria-controls="tabpanel_2_schemaextension45" data-tab="schemaextension45" tabindex="-1">schemaextension</a>
+<a href="#tabpanel_2_remoteDesktopSecurityConfiguration45" role="tab" aria-controls="tabpanel_2_remoteDesktopSecurityConfiguration45" data-tab="remoteDesktopSecurityConfiguration45" tabindex="-1">remoteDesktopSecurityConfiguration</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_selfSignedCertificate46" role="tab" aria-controls="tabpanel_2_selfSignedCertificate46" data-tab="selfSignedCertificate46" tabindex="-1">selfSignedCertificate</a>
+<a href="#tabpanel_2_requiredResourceAccess46" role="tab" aria-controls="tabpanel_2_requiredResourceAccess46" data-tab="requiredResourceAccess46" tabindex="-1">requiredResourceAccess</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_servicePrincipal47" role="tab" aria-controls="tabpanel_2_servicePrincipal47" data-tab="servicePrincipal47" tabindex="-1">servicePrincipal</a>
+<a href="#tabpanel_2_samlSingleSignOnSettings47" role="tab" aria-controls="tabpanel_2_samlSingleSignOnSettings47" data-tab="samlSingleSignOnSettings47" tabindex="-1">samlSingleSignOnSettings</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_signInAudienceRestrictionsBase48" role="tab" aria-controls="tabpanel_2_signInAudienceRestrictionsBase48" data-tab="signInAudienceRestrictionsBase48" tabindex="-1">signInAudienceRestrictionsBase</a>
+<a href="#tabpanel_2_schemaextension48" role="tab" aria-controls="tabpanel_2_schemaextension48" data-tab="schemaextension48" tabindex="-1">schemaextension</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_spaApplication49" role="tab" aria-controls="tabpanel_2_spaApplication49" data-tab="spaApplication49" tabindex="-1">spaApplication</a>
+<a href="#tabpanel_2_selfSignedCertificate49" role="tab" aria-controls="tabpanel_2_selfSignedCertificate49" data-tab="selfSignedCertificate49" tabindex="-1">selfSignedCertificate</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_targetDeviceGroup50" role="tab" aria-controls="tabpanel_2_targetDeviceGroup50" data-tab="targetDeviceGroup50" tabindex="-1">targetDeviceGroup</a>
+<a href="#tabpanel_2_servicePrincipal50" role="tab" aria-controls="tabpanel_2_servicePrincipal50" data-tab="servicePrincipal50" tabindex="-1">servicePrincipal</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_tokenIssuancePolicy51" role="tab" aria-controls="tabpanel_2_tokenIssuancePolicy51" data-tab="tokenIssuancePolicy51" tabindex="-1">tokenIssuancePolicy</a>
+<a href="#tabpanel_2_signInAudienceRestrictionsBase51" role="tab" aria-controls="tabpanel_2_signInAudienceRestrictionsBase51" data-tab="signInAudienceRestrictionsBase51" tabindex="-1">signInAudienceRestrictionsBase</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_tokenLifetimePolicy52" role="tab" aria-controls="tabpanel_2_tokenLifetimePolicy52" data-tab="tokenLifetimePolicy52" tabindex="-1">tokenLifetimePolicy</a>
+<a href="#tabpanel_2_site52" role="tab" aria-controls="tabpanel_2_site52" data-tab="site52" tabindex="-1">site</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_unrestrictedAudience53" role="tab" aria-controls="tabpanel_2_unrestrictedAudience53" data-tab="unrestrictedAudience53" tabindex="-1">unrestrictedAudience</a>
+<a href="#tabpanel_2_spaApplication53" role="tab" aria-controls="tabpanel_2_spaApplication53" data-tab="spaApplication53" tabindex="-1">spaApplication</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_user54" role="tab" aria-controls="tabpanel_2_user54" data-tab="user54" tabindex="-1">user</a>
+<a href="#tabpanel_2_targetDeviceGroup54" role="tab" aria-controls="tabpanel_2_targetDeviceGroup54" data-tab="targetDeviceGroup54" tabindex="-1">targetDeviceGroup</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_webApplication55" role="tab" aria-controls="tabpanel_2_webApplication55" data-tab="webApplication55" tabindex="-1">webApplication</a>
+<a href="#tabpanel_2_tokenIssuancePolicy55" role="tab" aria-controls="tabpanel_2_tokenIssuancePolicy55" data-tab="tokenIssuancePolicy55" tabindex="-1">tokenIssuancePolicy</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_windowsApplication56" role="tab" aria-controls="tabpanel_2_windowsApplication56" data-tab="windowsApplication56" tabindex="-1">windowsApplication</a>
+<a href="#tabpanel_2_tokenLifetimePolicy56" role="tab" aria-controls="tabpanel_2_tokenLifetimePolicy56" data-tab="tokenLifetimePolicy56" tabindex="-1">tokenLifetimePolicy</a>
+</li>
+<li role="presentation">
+<a href="#tabpanel_2_unrestrictedAudience57" role="tab" aria-controls="tabpanel_2_unrestrictedAudience57" data-tab="unrestrictedAudience57" tabindex="-1">unrestrictedAudience</a>
+</li>
+<li role="presentation">
+<a href="#tabpanel_2_user58" role="tab" aria-controls="tabpanel_2_user58" data-tab="user58" tabindex="-1">user</a>
+</li>
+<li role="presentation">
+<a href="#tabpanel_2_webApplication59" role="tab" aria-controls="tabpanel_2_webApplication59" data-tab="webApplication59" tabindex="-1">webApplication</a>
+</li>
+<li role="presentation">
+<a href="#tabpanel_2_windowsApplication60" role="tab" aria-controls="tabpanel_2_windowsApplication60" data-tab="windowsApplication60" tabindex="-1">windowsApplication</a>
 </li>
 </ul>
-<section id="tabpanel_2_addIn1" role="tabpanel" data-tab="addIn1">
+<section id="tabpanel_2_accessPackageResource1" role="tabpanel" data-tab="accessPackageResource1">
+
+<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/accesspackageresource?view=graph-rest-1.0&amp;tabs=http">accessPackageResource</a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Property</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">attributes</td>
+<td style="text-align: left;">accessPackageResourceAttribute collection</td>
+<td style="text-align: left;">Contains information about the attributes to be collected from the requestor and sent to the resource application.</td>
+</tr>
+<tr>
+<td style="text-align: left;">createdDateTime</td>
+<td style="text-align: left;">DateTimeOffset</td>
+<td style="text-align: left;">The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;">description</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">A description for the resource.</td>
+</tr>
+<tr>
+<td style="text-align: left;">displayName</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">The display name of the resource, such as the application name, group name or site name.</td>
+</tr>
+<tr>
+<td style="text-align: left;">id</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;">modifiedDateTime</td>
+<td style="text-align: left;">DateTimeOffset</td>
+<td style="text-align: left;">The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;">originId</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">The unique identifier of the resource in the origin system. For a Microsoft Entra group, this is the identifier of the group.</td>
+</tr>
+<tr>
+<td style="text-align: left;">originSystem</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">The type of the resource in the origin system, such as <code>SharePointOnline</code>, <code>AadApplication</code> or <code>AadGroup</code>.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="tabpanel_2_accessPackageResourceRequest2" role="tabpanel" data-tab="accessPackageResourceRequest2" aria-hidden="true" hidden="hidden">
+
+<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/accesspackageresourcerequest?view=graph-rest-1.0&amp;tabs=http">accessPackageResourceRequest</a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Property</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">createdDateTime</td>
+<td style="text-align: left;">DateTimeOffset</td>
+<td style="text-align: left;">The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;">id</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;">requestType</td>
+<td style="text-align: left;">accessPackageRequestType</td>
+<td style="text-align: left;">The type of the request. Use <code>adminAdd</code> to add a resource, if the caller is an administrator or resource owner, <code>adminUpdate</code> to update a resource, or <code>adminRemove</code> to remove a resource.</td>
+</tr>
+<tr>
+<td style="text-align: left;">state</td>
+<td style="text-align: left;">accessPackageRequestState</td>
+<td style="text-align: left;">The outcome of whether the service was able to add the resource to the catalog. The value is <code>delivered</code> if the resource was added or removed, and <code>deliveryFailed</code> if it couldn't be added or removed. Read-only.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="tabpanel_2_accessPackageResourceRole3" role="tabpanel" data-tab="accessPackageResourceRole3" aria-hidden="true" hidden="hidden">
+
+<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/accesspackageresourcerole?view=graph-rest-1.0&amp;tabs=http">accessPackageResourceRole</a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Property</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">description</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">A description for the resource role.</td>
+</tr>
+<tr>
+<td style="text-align: left;">displayName</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">The display name of the resource role such as the role defined by the application.</td>
+</tr>
+<tr>
+<td style="text-align: left;">id</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;">originId</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">The unique identifier of the resource role in the origin system. For a SharePoint Online site, the originId is the sequence number of the role in the site.</td>
+</tr>
+<tr>
+<td style="text-align: left;">originSystem</td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">The type of the resource in the origin system, such as <code>SharePointOnline</code>, <code>AadApplication</code>, <code>AzureResources</code>, or <code>AadGroup</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;">type</td>
+<td style="text-align: left;">roleType</td>
+<td style="text-align: left;">The role type for the Azure resource role. The possible values are: <code>active</code>, <code>eligible</code>, <code>application</code>, <code>delegated</code>, <code>unknownFutureValue</code>. The values <code>active</code> and <code>eligible</code> are only supported where **o</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="tabpanel_2_addIn4" role="tabpanel" data-tab="addIn4" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/addin?view=graph-rest-1.0&amp;tabs=http">addIn</a></p>
 <table>
@@ -2476,7 +2638,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_administrativeUnit2" role="tabpanel" data-tab="administrativeUnit2" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_administrativeUnit5" role="tabpanel" data-tab="administrativeUnit5" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/administrativeunit?view=graph-rest-1.0&amp;tabs=http">administrativeUnit</a></p>
 <table>
@@ -2531,7 +2693,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_agentIdentity3" role="tabpanel" data-tab="agentIdentity3" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_agentIdentity6" role="tabpanel" data-tab="agentIdentity6" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/agentidentity?view=graph-rest-1.0&amp;tabs=http">agentIdentity</a></p>
 <table>
@@ -2606,7 +2768,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_agentIdentityBlueprint4" role="tabpanel" data-tab="agentIdentityBlueprint4" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_agentIdentityBlueprint7" role="tabpanel" data-tab="agentIdentityBlueprint7" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/agentidentityblueprint?view=graph-rest-1.0&amp;tabs=http">agentIdentityBlueprint</a></p>
 <table>
@@ -2751,7 +2913,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_agentIdentityBlueprintPrincipal5" role="tabpanel" data-tab="agentIdentityBlueprintPrincipal5" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_agentIdentityBlueprintPrincipal8" role="tabpanel" data-tab="agentIdentityBlueprintPrincipal8" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/agentidentityblueprintprincipal?view=graph-rest-1.0&amp;tabs=http">agentIdentityBlueprintPrincipal</a></p>
 <table>
@@ -2866,7 +3028,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_agentUser6" role="tabpanel" data-tab="agentUser6" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_agentUser9" role="tabpanel" data-tab="agentUser9" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/agentuser?view=graph-rest-1.0&amp;tabs=http">agentUser</a></p>
 <table>
@@ -3131,7 +3293,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_allowedTenantsAudience7" role="tabpanel" data-tab="allowedTenantsAudience7" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_allowedTenantsAudience10" role="tabpanel" data-tab="allowedTenantsAudience10" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/allowedtenantsaudience?view=graph-rest-1.0&amp;tabs=http">allowedTenantsAudience</a></p>
 <table>
@@ -3161,7 +3323,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_apiApplication8" role="tabpanel" data-tab="apiApplication8" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_apiApplication11" role="tabpanel" data-tab="apiApplication11" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/apiapplication?view=graph-rest-1.0&amp;tabs=http">apiApplication</a></p>
 <table>
@@ -3201,7 +3363,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_application9" role="tabpanel" data-tab="application9" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_application12" role="tabpanel" data-tab="application12" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/application?view=graph-rest-1.0&amp;tabs=http">application</a></p>
 <table>
@@ -3426,7 +3588,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_applicationServicePrincipal10" role="tabpanel" data-tab="applicationServicePrincipal10" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_applicationServicePrincipal13" role="tabpanel" data-tab="applicationServicePrincipal13" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/applicationserviceprincipal?view=graph-rest-1.0&amp;tabs=http">applicationServicePrincipal</a></p>
 <table>
@@ -3451,7 +3613,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_applicationTemplate11" role="tabpanel" data-tab="applicationTemplate11" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_applicationTemplate14" role="tabpanel" data-tab="applicationTemplate14" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/applicationtemplate?view=graph-rest-1.0&amp;tabs=http">applicationTemplate</a></p>
 <table>
@@ -3541,7 +3703,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_appRole12" role="tabpanel" data-tab="appRole12" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_appRole15" role="tabpanel" data-tab="appRole15" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/approle?view=graph-rest-1.0&amp;tabs=http">appRole</a></p>
 <table>
@@ -3591,7 +3753,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_appRoleAssignment13" role="tabpanel" data-tab="appRoleAssignment13" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_appRoleAssignment16" role="tabpanel" data-tab="appRoleAssignment16" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/approleassignment?view=graph-rest-1.0&amp;tabs=http">appRoleAssignment</a></p>
 <table>
@@ -3651,7 +3813,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_approvedClientApp14" role="tabpanel" data-tab="approvedClientApp14" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_approvedClientApp17" role="tabpanel" data-tab="approvedClientApp17" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/approvedclientapp?view=graph-rest-1.0&amp;tabs=http">approvedClientApp</a></p>
 <table>
@@ -3676,7 +3838,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_certificateAuthorityDetail15" role="tabpanel" data-tab="certificateAuthorityDetail15" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_certificateAuthorityDetail18" role="tabpanel" data-tab="certificateAuthorityDetail18" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/certificateauthoritydetail?view=graph-rest-1.0&amp;tabs=http">certificateAuthorityDetail</a></p>
 <table>
@@ -3756,7 +3918,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_certificateBasedAuthPki16" role="tabpanel" data-tab="certificateBasedAuthPki16" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_certificateBasedAuthPki19" role="tabpanel" data-tab="certificateBasedAuthPki19" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/certificatebasedauthpki?view=graph-rest-1.0&amp;tabs=http">certificateBasedAuthPki</a></p>
 <table>
@@ -3801,7 +3963,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_claimsMappingPolicy17" role="tabpanel" data-tab="claimsMappingPolicy17" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_claimsMappingPolicy20" role="tabpanel" data-tab="claimsMappingPolicy20" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/claimsmappingpolicy?view=graph-rest-1.0&amp;tabs=http">claimsMappingPolicy</a></p>
 <table>
@@ -3836,7 +3998,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_credential18" role="tabpanel" data-tab="credential18" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_credential21" role="tabpanel" data-tab="credential21" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/credential?view=graph-rest-1.0&amp;tabs=http">credential</a></p>
 <table>
@@ -3866,11 +4028,11 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_customSecurityAttributeValue19" role="tabpanel" data-tab="customSecurityAttributeValue19" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_customSecurityAttributeValue22" role="tabpanel" data-tab="customSecurityAttributeValue22" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/customsecurityattributevalue?view=graph-rest-1.0&amp;tabs=http">customSecurityAttributeValue</a></p>
 </section>
-<section id="tabpanel_2_device20" role="tabpanel" data-tab="device20" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_device23" role="tabpanel" data-tab="device23" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/device?view=graph-rest-1.0&amp;tabs=http">device</a></p>
 <table>
@@ -4045,7 +4207,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_directory21" role="tabpanel" data-tab="directory21" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_directory24" role="tabpanel" data-tab="directory24" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/directory?view=graph-rest-1.0&amp;tabs=http">directory</a></p>
 <table>
@@ -4065,7 +4227,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_directoryObject22" role="tabpanel" data-tab="directoryObject22" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_directoryObject25" role="tabpanel" data-tab="directoryObject25" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/directoryobject?view=graph-rest-1.0&amp;tabs=http">directoryObject</a></p>
 <table>
@@ -4090,7 +4252,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_extensionproperty23" role="tabpanel" data-tab="extensionproperty23" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_extensionproperty26" role="tabpanel" data-tab="extensionproperty26" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/extensionproperty?view=graph-rest-1.0&amp;tabs=http">extensionproperty</a></p>
 <table>
@@ -4140,7 +4302,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_extensionSchemaProperty24" role="tabpanel" data-tab="extensionSchemaProperty24" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_extensionSchemaProperty27" role="tabpanel" data-tab="extensionSchemaProperty27" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/extensionschemaproperty?view=graph-rest-1.0&amp;tabs=http">extensionSchemaProperty</a></p>
 <table>
@@ -4165,7 +4327,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_externalUserProfile25" role="tabpanel" data-tab="externalUserProfile25" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_externalUserProfile28" role="tabpanel" data-tab="externalUserProfile28" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/externaluserprofile?view=graph-rest-1.0&amp;tabs=http">externalUserProfile</a></p>
 <table>
@@ -4245,7 +4407,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_federatedIdentityCredential26" role="tabpanel" data-tab="federatedIdentityCredential26" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_federatedIdentityCredential29" role="tabpanel" data-tab="federatedIdentityCredential29" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/federatedidentitycredential?view=graph-rest-1.0&amp;tabs=http">federatedIdentityCredential</a></p>
 <table>
@@ -4290,7 +4452,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_federatedIdentityExpression27" role="tabpanel" data-tab="federatedIdentityExpression27" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_federatedIdentityExpression30" role="tabpanel" data-tab="federatedIdentityExpression30" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/federatedidentityexpression?view=graph-rest-1.0&amp;tabs=http">federatedIdentityExpression</a></p>
 <table>
@@ -4315,7 +4477,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_group28" role="tabpanel" data-tab="group28" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_group31" role="tabpanel" data-tab="group31" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/group?view=graph-rest-1.0&amp;tabs=http">group</a></p>
 <table>
@@ -4580,11 +4742,11 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_groups-overview29" role="tabpanel" data-tab="groups-overview29" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_groups-overview32" role="tabpanel" data-tab="groups-overview32" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/groups-overview?view=graph-rest-1.0&amp;tabs=http">groups-overview</a></p>
 </section>
-<section id="tabpanel_2_homeRealmDiscoveryPolicy30" role="tabpanel" data-tab="homeRealmDiscoveryPolicy30" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_homeRealmDiscoveryPolicy33" role="tabpanel" data-tab="homeRealmDiscoveryPolicy33" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/homerealmdiscoverypolicy?view=graph-rest-1.0&amp;tabs=http">homeRealmDiscoveryPolicy</a></p>
 <table>
@@ -4624,7 +4786,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_informationalUrl31" role="tabpanel" data-tab="informationalUrl31" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_informationalUrl34" role="tabpanel" data-tab="informationalUrl34" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/informationalurl?view=graph-rest-1.0&amp;tabs=http">informationalUrl</a></p>
 <table>
@@ -4664,7 +4826,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_ipApplicationSegment32" role="tabpanel" data-tab="ipApplicationSegment32" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_ipApplicationSegment35" role="tabpanel" data-tab="ipApplicationSegment35" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/ipapplicationsegment?view=graph-rest-1.0&amp;tabs=http">ipApplicationSegment</a></p>
 <table>
@@ -4709,7 +4871,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_keyCredential33" role="tabpanel" data-tab="keyCredential33" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_keyCredential36" role="tabpanel" data-tab="keyCredential36" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/keycredential?view=graph-rest-1.0&amp;tabs=http">keyCredential</a></p>
 <table>
@@ -4764,7 +4926,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_onPremisesPublishing34" role="tabpanel" data-tab="onPremisesPublishing34" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_onPremisesPublishing37" role="tabpanel" data-tab="onPremisesPublishing37" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/onpremisespublishing?view=graph-rest-1.0&amp;tabs=http">onPremisesPublishing</a></p>
 <table>
@@ -4909,7 +5071,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_orgContact35" role="tabpanel" data-tab="orgContact35" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_orgContact38" role="tabpanel" data-tab="orgContact38" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/orgcontact?view=graph-rest-1.0&amp;tabs=http">orgContact</a></p>
 <table>
@@ -5004,7 +5166,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_parentalControlSettings36" role="tabpanel" data-tab="parentalControlSettings36" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_parentalControlSettings39" role="tabpanel" data-tab="parentalControlSettings39" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/parentalcontrolsettings?view=graph-rest-1.0&amp;tabs=http">parentalControlSettings</a></p>
 <table>
@@ -5029,7 +5191,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_passwordCredential37" role="tabpanel" data-tab="passwordCredential37" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_passwordCredential40" role="tabpanel" data-tab="passwordCredential40" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/passwordcredential?view=graph-rest-1.0&amp;tabs=http">passwordCredential</a></p>
 <table>
@@ -5079,7 +5241,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_passwordSingleSignOnCredentialSet38" role="tabpanel" data-tab="passwordSingleSignOnCredentialSet38" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_passwordSingleSignOnCredentialSet41" role="tabpanel" data-tab="passwordSingleSignOnCredentialSet41" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/passwordsinglesignoncredentialset?view=graph-rest-1.0&amp;tabs=http">passwordSingleSignOnCredentialSet</a></p>
 <table>
@@ -5104,7 +5266,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_pendingExternalUserProfile39" role="tabpanel" data-tab="pendingExternalUserProfile39" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_pendingExternalUserProfile42" role="tabpanel" data-tab="pendingExternalUserProfile42" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/pendingexternaluserprofile?view=graph-rest-1.0&amp;tabs=http">pendingExternalUserProfile</a></p>
 <table>
@@ -5184,7 +5346,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_permissionGrantPreApprovalPolicy40" role="tabpanel" data-tab="permissionGrantPreApprovalPolicy40" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_permissionGrantPreApprovalPolicy43" role="tabpanel" data-tab="permissionGrantPreApprovalPolicy43" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/permissiongrantpreapprovalpolicy?view=graph-rest-1.0&amp;tabs=http">permissionGrantPreApprovalPolicy</a></p>
 <table>
@@ -5214,7 +5376,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_publicClientApplication41" role="tabpanel" data-tab="publicClientApplication41" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_publicClientApplication44" role="tabpanel" data-tab="publicClientApplication44" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/publicclientapplication?view=graph-rest-1.0&amp;tabs=http">publicClientApplication</a></p>
 <table>
@@ -5234,7 +5396,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_remoteDesktopSecurityConfiguration42" role="tabpanel" data-tab="remoteDesktopSecurityConfiguration42" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_remoteDesktopSecurityConfiguration45" role="tabpanel" data-tab="remoteDesktopSecurityConfiguration45" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/remotedesktopsecurityconfiguration?view=graph-rest-1.0&amp;tabs=http">remoteDesktopSecurityConfiguration</a></p>
 <table>
@@ -5259,7 +5421,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_requiredResourceAccess43" role="tabpanel" data-tab="requiredResourceAccess43" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_requiredResourceAccess46" role="tabpanel" data-tab="requiredResourceAccess46" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/requiredresourceaccess?view=graph-rest-1.0&amp;tabs=http">requiredResourceAccess</a></p>
 <table>
@@ -5284,7 +5446,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_samlSingleSignOnSettings44" role="tabpanel" data-tab="samlSingleSignOnSettings44" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_samlSingleSignOnSettings47" role="tabpanel" data-tab="samlSingleSignOnSettings47" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/samlsinglesignonsettings?view=graph-rest-1.0&amp;tabs=http">samlSingleSignOnSettings</a></p>
 <table>
@@ -5304,7 +5466,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_schemaextension45" role="tabpanel" data-tab="schemaextension45" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_schemaextension48" role="tabpanel" data-tab="schemaextension48" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/schemaextension?view=graph-rest-1.0&amp;tabs=http">schemaextension</a></p>
 <table>
@@ -5349,7 +5511,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_selfSignedCertificate46" role="tabpanel" data-tab="selfSignedCertificate46" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_selfSignedCertificate49" role="tabpanel" data-tab="selfSignedCertificate49" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/selfsignedcertificate?view=graph-rest-1.0&amp;tabs=http">selfSignedCertificate</a></p>
 <table>
@@ -5409,7 +5571,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_servicePrincipal47" role="tabpanel" data-tab="servicePrincipal47" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_servicePrincipal50" role="tabpanel" data-tab="servicePrincipal50" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/serviceprincipal?view=graph-rest-1.0&amp;tabs=http">servicePrincipal</a></p>
 <table>
@@ -5609,7 +5771,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_signInAudienceRestrictionsBase48" role="tabpanel" data-tab="signInAudienceRestrictionsBase48" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_signInAudienceRestrictionsBase51" role="tabpanel" data-tab="signInAudienceRestrictionsBase51" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/signinaudiencerestrictionsbase?view=graph-rest-1.0&amp;tabs=http">signInAudienceRestrictionsBase</a></p>
 <table>
@@ -5629,7 +5791,82 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_spaApplication49" role="tabpanel" data-tab="spaApplication49" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_site52" role="tabpanel" data-tab="site52" aria-hidden="true" hidden="hidden">
+
+<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/site?view=graph-rest-1.0&amp;tabs=http">site</a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Property</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>createdDateTime</strong></td>
+<td style="text-align: left;">DateTimeOffset</td>
+<td style="text-align: left;">The date and time the item was created. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>description</strong></td>
+<td style="text-align: left;">string</td>
+<td style="text-align: left;">The descriptive text for the site.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>displayName</strong></td>
+<td style="text-align: left;">string</td>
+<td style="text-align: left;">The full title for the site. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>eTag</strong></td>
+<td style="text-align: left;">string</td>
+<td style="text-align: left;">ETag for the item. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>id</strong></td>
+<td style="text-align: left;">string</td>
+<td style="text-align: left;">The unique identifier of the item. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>isPersonalSite</strong></td>
+<td style="text-align: left;">bool</td>
+<td style="text-align: left;">Identifies whether the site is personal or not. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>lastModifiedDateTime</strong></td>
+<td style="text-align: left;">DateTimeOffset</td>
+<td style="text-align: left;">The date and time the item was last modified. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>name</strong></td>
+<td style="text-align: left;">string</td>
+<td style="text-align: left;">The name/title of the item.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>root</strong></td>
+<td style="text-align: left;">root</td>
+<td style="text-align: left;">If present, provides the root site in the site collection. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>sharepointIds</strong></td>
+<td style="text-align: left;">sharepointIds</td>
+<td style="text-align: left;">Returns identifiers useful for SharePoint REST compatibility. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>siteCollection</strong></td>
+<td style="text-align: left;">siteCollection</td>
+<td style="text-align: left;">Provides details about the site's site collection. Available only on the root site. Read-only.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>webUrl</strong></td>
+<td style="text-align: left;">string (url)</td>
+<td style="text-align: left;">URL that displays the item in the browser. Read-only.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="tabpanel_2_spaApplication53" role="tabpanel" data-tab="spaApplication53" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/spaapplication?view=graph-rest-1.0&amp;tabs=http">spaApplication</a></p>
 <table>
@@ -5649,7 +5886,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_targetDeviceGroup50" role="tabpanel" data-tab="targetDeviceGroup50" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_targetDeviceGroup54" role="tabpanel" data-tab="targetDeviceGroup54" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/targetdevicegroup?view=graph-rest-1.0&amp;tabs=http">targetDeviceGroup</a></p>
 <table>
@@ -5674,7 +5911,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_tokenIssuancePolicy51" role="tabpanel" data-tab="tokenIssuancePolicy51" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_tokenIssuancePolicy55" role="tabpanel" data-tab="tokenIssuancePolicy55" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/tokenissuancepolicy?view=graph-rest-1.0&amp;tabs=http">tokenIssuancePolicy</a></p>
 <table>
@@ -5714,7 +5951,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_tokenLifetimePolicy52" role="tabpanel" data-tab="tokenLifetimePolicy52" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_tokenLifetimePolicy56" role="tabpanel" data-tab="tokenLifetimePolicy56" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/tokenlifetimepolicy?view=graph-rest-1.0&amp;tabs=http">tokenLifetimePolicy</a></p>
 <table>
@@ -5749,7 +5986,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_unrestrictedAudience53" role="tabpanel" data-tab="unrestrictedAudience53" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_unrestrictedAudience57" role="tabpanel" data-tab="unrestrictedAudience57" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/unrestrictedaudience?view=graph-rest-1.0&amp;tabs=http">unrestrictedAudience</a></p>
 <table>
@@ -5769,7 +6006,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_user54" role="tabpanel" data-tab="user54" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_user58" role="tabpanel" data-tab="user58" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/user?view=graph-rest-1.0&amp;tabs=http">user</a></p>
 <table>
@@ -6174,7 +6411,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_webApplication55" role="tabpanel" data-tab="webApplication55" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_webApplication59" role="tabpanel" data-tab="webApplication59" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/webapplication?view=graph-rest-1.0&amp;tabs=http">webApplication</a></p>
 <table>
@@ -6209,7 +6446,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_windowsApplication56" role="tabpanel" data-tab="windowsApplication56" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_windowsApplication60" role="tabpanel" data-tab="windowsApplication60" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/windowsapplication?view=graph-rest-1.0&amp;tabs=http">windowsApplication</a></p>
 <table>
