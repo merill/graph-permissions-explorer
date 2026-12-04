@@ -96,8 +96,13 @@
 <blockquote>
 <p><strong>Merill's Note</strong></p>
 <p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>CallRecordings.Read.All</code> permission.</p>
-<p>If you need to create an audit report of the permissions granted to all the apps in your tenant, you can run the <code>Export-MsIdAppConsentGrantReport</code> command. See <a href="https://www.youtube.com/watch?v=vO0m5yE3dZA">How To: Run a quick OAuth app audit of your tenant</a></p>
+<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
 </blockquote>
+<div class="TIP">
+<h5>Tip</h5>
+<p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
+<p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
+</div>
 <table>
 <thead>
 <tr>
@@ -159,14 +164,6 @@
 <tbody>
 <tr>
 <td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/callrecording-get?view=graph-rest-1.0&amp;tabs=http">GET /me/onlineMeetings/{meetingId}/recordings/{recordingId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/callrecording-get?view=graph-rest-1.0&amp;tabs=http">GET /users/{userId}/onlineMeetings/{meetingId}/recordings/{recordingId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/adhoccall-getallrecordings?view=graph-rest-1.0&amp;tabs=http">GET /users/{usersId}/adhocCalls/getAllRecordings(userId={userId},startDateTime={startDateTime},endDateTime={endDateTime})</a></div></td>
 </tr>
 </tbody>
@@ -186,14 +183,6 @@
 <tbody>
 <tr>
 <td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/callrecording-get?view=graph-rest-beta&amp;tabs=http">GET /me/onlineMeetings/{meetingId}/recordings/{recordingId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/callrecording-get?view=graph-rest-beta&amp;tabs=http">GET /users/{userId}/onlineMeetings/{meetingId}/recordings/{recordingId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/adhoccall-getallrecordings?view=graph-rest-beta&amp;tabs=http">GET /users/{usersId}/adhocCalls/getAllRecordings(userId={userId},startDateTime={startDateTime},endDateTime={endDateTime})</a></div></td>
 </tr>
 </tbody>
@@ -210,12 +199,6 @@
 <th>Commands</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingrecording">Get-MgUserOnlineMeetingRecording</a></div></td>
-</tr>
-</tbody>
 </table>
 </section>
 <section id="tabpanel_1_psbeta" role="tabpanel" data-tab="psbeta" aria-hidden="true" hidden="hidden">
@@ -229,12 +212,6 @@
 <th>Commands</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeetingrecording">Get-MgBetaUserOnlineMeetingRecording</a></div></td>
-</tr>
-</tbody>
 </table>
 </section>
 </div>
@@ -247,9 +224,6 @@
 </li>
 <li role="presentation">
 <a href="#tabpanel_2_callRecording2" role="tab" aria-controls="tabpanel_2_callRecording2" data-tab="callRecording2" tabindex="-1">callRecording</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_onlineMeeting3" role="tab" aria-controls="tabpanel_2_onlineMeeting3" data-tab="onlineMeeting3" tabindex="-1">onlineMeeting</a>
 </li>
 </ul>
 <section id="tabpanel_2_adhocCall1" role="tabpanel" data-tab="adhocCall1">
@@ -338,246 +312,6 @@
 <td style="text-align: left;">recordingContentUrl</td>
 <td style="text-align: left;">String</td>
 <td style="text-align: left;">The URL that can be used to access the content of the recording. Read-only.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_onlineMeeting3" role="tabpanel" data-tab="onlineMeeting3" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/onlinemeeting?view=graph-rest-1.0&amp;tabs=http">onlineMeeting</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">allowAttendeeToEnableCamera</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether attendees can turn on their camera. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowAttendeeToEnableMic</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether attendees can turn on their microphone. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowBreakoutRooms</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether breakout rooms are enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowCopyingAndSharingMeetingContent</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether the ability to copy and share meeting content is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowedLobbyAdmitters</td>
-<td style="text-align: left;">allowedLobbyAdmitterRoles</td>
-<td style="text-align: left;">Specifies the users who can admit from the lobby. The possible values are: <code>organizerAndCoOrganizersAndPresenters</code>, <code>organizerAndCoOrganizers</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowedPresenters</td>
-<td style="text-align: left;">onlineMeetingPresenters</td>
-<td style="text-align: left;">Specifies who can be a presenter in a meeting. Possible values are listed in the following table. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowLiveShare</td>
-<td style="text-align: left;">meetingLiveShareOptions</td>
-<td style="text-align: left;">Indicates whether live share is enabled for the meeting. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowMeetingChat</td>
-<td style="text-align: left;">meetingChatMode</td>
-<td style="text-align: left;">Specifies the mode of meeting chat. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowParticipantsToChangeName</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Specifies if participants are allowed to rename themselves in an instance of the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowPowerPointSharing</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether PowerPoint live is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowTeamworkReactions</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether Teams reactions are enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowRecording</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether recording is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowTeamworkReactions</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether Teams reactions are enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowTranscription</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether transcription is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowWhiteboard</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether whiteboard is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">audioConferencing</td>
-<td style="text-align: left;">audioConferencing</td>
-<td style="text-align: left;">The phone access (dial-in) information for an online meeting. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">chatInfo</td>
-<td style="text-align: left;">chatInfo</td>
-<td style="text-align: left;">The chat information associated with this online meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">chatRestrictions</td>
-<td style="text-align: left;">chatRestrictions</td>
-<td style="text-align: left;">Specifies the configuration settings for meeting chat restrictions. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">cloudVideoInteropInfo</td>
-<td style="text-align: left;">cloudVideoInteropInfo</td>
-<td style="text-align: left;">Conferencing device integration settings for Cloud Video Interop (CVI). Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">creationDateTime</td>
-<td style="text-align: left;">DateTime</td>
-<td style="text-align: left;">The meeting creation time in UTC. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">endDateTime</td>
-<td style="text-align: left;">DateTime</td>
-<td style="text-align: left;">The meeting end time in UTC. Required when you create an online meeting.</td>
-</tr>
-<tr>
-<td style="text-align: left;">expiryDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Indicates the date and time when the meeting resource expires. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">externalId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The external ID that is a custom identifier. Optional.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The default ID associated with the online meeting. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">isEndToEndEncryptionEnabled</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether end-to-end encryption (E2EE) is enabled for the online meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">isEntryExitAnnounced</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether to announce when callers join or leave. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">joinInformation</td>
-<td style="text-align: left;">itemBody</td>
-<td style="text-align: left;">The join information in the language and locale variant specified in the <code>Accept-Language</code> request HTTP header. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">joinMeetingIdSettings</td>
-<td style="text-align: left;">joinMeetingIdSettings</td>
-<td style="text-align: left;">Specifies the <strong>joinMeetingId</strong>, the meeting passcode, and the requirement for the passcode. Once an <strong>onlineMeeting</strong> is created, the <strong>joinMeetingIdSettings</strong> can't be modified. To make any changes to this property, the meeting needs to be canceled and a new one needs to be created. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">joinWebUrl</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The join URL of the online meeting. The format of the URL may change; therefore, users shouldn't rely on any information extracted from parsing the URL. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">lobbyBypassSettings</td>
-<td style="text-align: left;">lobbyBypassSettings</td>
-<td style="text-align: left;">Specifies which participants can bypass the meeting lobby. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingOptionsWebUrl</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Provides the URL to the Teams meeting options page for the specified meeting. This link allows <em>only the organizer</em> to configure meeting settings. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingSpokenLanguageTag</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Specifies the spoken language used during the meeting for recording and transcription purposes. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingTemplateId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The ID of the meeting template.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingType</td>
-<td style="text-align: left;">onlineMeetingType</td>
-<td style="text-align: left;">The type of the online meeting. The possible values are: <code>adhoc</code>, <code>scheduled</code>, <code>recurring</code>, <code>broadcast</code>, <code>meetnow</code>, <code>unknownFutureValue</code>. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">participants</td>
-<td style="text-align: left;">meetingParticipants</td>
-<td style="text-align: left;">The participants associated with the online meeting, including the organizer and the attendees.</td>
-</tr>
-<tr>
-<td style="text-align: left;">recordAutomatically</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether to record the meeting automatically. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">sensitivityLabelAssignment</td>
-<td style="text-align: left;">onlineMeetingSensitivityLabelAssignment</td>
-<td style="text-align: left;">Specifies the sensitivity label applied to the Teams meeting.</td>
-</tr>
-<tr>
-<td style="text-align: left;">shareMeetingChatHistoryDefault</td>
-<td style="text-align: left;">meetingChatHistoryDefaultMode</td>
-<td style="text-align: left;">Specifies whether meeting chat history is shared with participants. The possible values are: <code>all</code>, <code>none</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">startDateTime</td>
-<td style="text-align: left;">DateTime</td>
-<td style="text-align: left;">The meeting start time in UTC.</td>
-</tr>
-<tr>
-<td style="text-align: left;">subject</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The subject of the online meeting. Required when you create an online meeting.</td>
-</tr>
-<tr>
-<td style="text-align: left;">videoTeleconferenceId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The video teleconferencing ID. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">watermarkProtection</td>
-<td style="text-align: left;">watermarkProtectionValues</td>
-<td style="text-align: left;">Specifies whether the client application should apply a watermark a content type. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">attendeeReport (deprecated)</td>
-<td style="text-align: left;">Stream</td>
-<td style="text-align: left;">The content stream of the attendee report of a Microsoft Teams live event. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">broadcastSettings (deprecated)</td>
-<td style="text-align: left;">broadcastMeetingSettings</td>
-<td style="text-align: left;">Settings related to a live event.</td>
-</tr>
-<tr>
-<td style="text-align: left;">isBroadcast (deprecated)</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether this meeting is a Teams live event.</td>
 </tr>
 </tbody>
 </table>

@@ -96,8 +96,13 @@
 <blockquote>
 <p><strong>Merill's Note</strong></p>
 <p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>User.Read.All</code> permission.</p>
-<p>If you need to create an audit report of the permissions granted to all the apps in your tenant, you can run the <code>Export-MsIdAppConsentGrantReport</code> command. See <a href="https://www.youtube.com/watch?v=vO0m5yE3dZA">How To: Run a quick OAuth app audit of your tenant</a></p>
+<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
 </blockquote>
+<div class="TIP">
+<h5>Tip</h5>
+<p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
+<p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
+</div>
 <table>
 <thead>
 <tr>
@@ -515,19 +520,7 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/group-upsert?view=graph-rest-1.0&amp;tabs=http">PATCH /groups(uniqueName='uniqueName')</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/user-update?view=graph-rest-1.0&amp;tabs=http">PATCH /me</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/subscription-update?view=graph-rest-1.0&amp;tabs=http">PATCH /subscriptions/{id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentuser-update?view=graph-rest-1.0&amp;tabs=http">PATCH /users/microsoft.graph.agentUser/{userId}</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -544,10 +537,6 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/directoryobject-getmemberobjects?view=graph-rest-1.0&amp;tabs=http">POST /directoryObjects/{id}/getMemberObjects</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/group-post-groups?view=graph-rest-1.0&amp;tabs=http">POST /groups</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -658,11 +647,11 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/intune-books-iosvppebookassignment-list?view=graph-rest-beta&amp;tabs=http">GET /deviceAppManagement/managedEBooks/{managedEBookId}/assignments</a></div></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/intune-books-managedebookassignment-list?view=graph-rest-beta&amp;tabs=http">GET /deviceAppManagement/managedEBooks/{managedEBookId}/assignments</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/intune-books-iosvppebookassignment-get?view=graph-rest-beta&amp;tabs=http">GET /deviceAppManagement/managedEBooks/{managedEBookId}/assignments/{managedEBookAssignmentId}</a></div></td>
+<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/intune-books-managedebookassignment-get?view=graph-rest-beta&amp;tabs=http">GET /deviceAppManagement/managedEBooks/{managedEBookId}/assignments/{managedEBookAssignmentId}</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -1465,14 +1454,6 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentuser-get?view=graph-rest-beta&amp;tabs=http">GET /users/microsoft.graph.agentUser/{userId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/group-upsert?view=graph-rest-beta&amp;tabs=http">PATCH /groups(uniqueName='uniqueName')</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/user-update?view=graph-rest-beta&amp;tabs=http">PATCH /me</a></div></td>
-</tr>
-<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/personannotation-update?view=graph-rest-beta&amp;tabs=http">PATCH /me/profile/notes/{id}</a></div></td>
 </tr>
@@ -1494,10 +1475,6 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/agentuser-update?view=graph-rest-beta&amp;tabs=http">PATCH /users/microsoft.graph.agentUser/{userId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/directoryobject-checkmembergroups?view=graph-rest-beta&amp;tabs=http">POST /directoryObjects/{id}/checkMemberGroups</a></div><code>User.Read.All and Group.Read.All</code> ▪️ <code>User.Read.All and GroupMember.Read.All</code></td>
 </tr>
 <tr>
@@ -1511,10 +1488,6 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/directoryobject-getmemberobjects?view=graph-rest-beta&amp;tabs=http">POST /directoryObjects/{id}/getMemberObjects</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/group-post-groups?view=graph-rest-beta&amp;tabs=http">POST /groups</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -1701,10 +1674,6 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.groups/new-mggroup">New-MgGroup</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.changenotifications/new-mgsubscription">New-MgSubscription</a></div></td>
 </tr>
 <tr>
@@ -1714,10 +1683,6 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.changenotifications/update-mgsubscription">Update-MgSubscription</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.users/update-mguser">Update-MgUser</a></div></td>
 </tr>
 </tbody>
 </table>
@@ -2032,10 +1997,6 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.groups/new-mgbetagroup">New-MgBetaGroup</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.changenotifications/new-mgbetasubscription">New-MgBetaSubscription</a></div></td>
 </tr>
 <tr>
@@ -2057,10 +2018,6 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.changenotifications/update-mgbetasubscription">Update-MgBetaSubscription</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.users/update-mgbetauser">Update-MgBetaUser</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -2102,331 +2059,310 @@
 <a href="#tabpanel_2_approvalItem9" role="tab" aria-controls="tabpanel_2_approvalItem9" data-tab="approvalItem9" tabindex="-1">approvalItem</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_assignedLicense10" role="tab" aria-controls="tabpanel_2_assignedLicense10" data-tab="assignedLicense10" tabindex="-1">assignedLicense</a>
+<a href="#tabpanel_2_basetask10" role="tab" aria-controls="tabpanel_2_basetask10" data-tab="basetask10" tabindex="-1">basetask</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_basetask11" role="tab" aria-controls="tabpanel_2_basetask11" data-tab="basetask11" tabindex="-1">basetask</a>
+<a href="#tabpanel_2_basetasklist11" role="tab" aria-controls="tabpanel_2_basetasklist11" data-tab="basetasklist11" tabindex="-1">basetasklist</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_basetasklist12" role="tab" aria-controls="tabpanel_2_basetasklist12" data-tab="basetasklist12" tabindex="-1">basetasklist</a>
+<a href="#tabpanel_2_callRecording12" role="tab" aria-controls="tabpanel_2_callRecording12" data-tab="callRecording12" tabindex="-1">callRecording</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_callRecording13" role="tab" aria-controls="tabpanel_2_callRecording13" data-tab="callRecording13" tabindex="-1">callRecording</a>
+<a href="#tabpanel_2_callRecord13" role="tab" aria-controls="tabpanel_2_callRecord13" data-tab="callRecord13" tabindex="-1">callRecord</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_callRecord14" role="tab" aria-controls="tabpanel_2_callRecord14" data-tab="callRecord14" tabindex="-1">callRecord</a>
+<a href="#tabpanel_2_callTranscript14" role="tab" aria-controls="tabpanel_2_callTranscript14" data-tab="callTranscript14" tabindex="-1">callTranscript</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_callTranscript15" role="tab" aria-controls="tabpanel_2_callTranscript15" data-tab="callTranscript15" tabindex="-1">callTranscript</a>
+<a href="#tabpanel_2_certificateAuthorityDetail15" role="tab" aria-controls="tabpanel_2_certificateAuthorityDetail15" data-tab="certificateAuthorityDetail15" tabindex="-1">certificateAuthorityDetail</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_certificateAuthorityDetail16" role="tab" aria-controls="tabpanel_2_certificateAuthorityDetail16" data-tab="certificateAuthorityDetail16" tabindex="-1">certificateAuthorityDetail</a>
+<a href="#tabpanel_2_certificateBasedAuthPki16" role="tab" aria-controls="tabpanel_2_certificateBasedAuthPki16" data-tab="certificateBasedAuthPki16" tabindex="-1">certificateBasedAuthPki</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_certificateBasedAuthPki17" role="tab" aria-controls="tabpanel_2_certificateBasedAuthPki17" data-tab="certificateBasedAuthPki17" tabindex="-1">certificateBasedAuthPki</a>
+<a href="#tabpanel_2_channel17" role="tab" aria-controls="tabpanel_2_channel17" data-tab="channel17" tabindex="-1">channel</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_channel18" role="tab" aria-controls="tabpanel_2_channel18" data-tab="channel18" tabindex="-1">channel</a>
+<a href="#tabpanel_2_chat18" role="tab" aria-controls="tabpanel_2_chat18" data-tab="chat18" tabindex="-1">chat</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_chat19" role="tab" aria-controls="tabpanel_2_chat19" data-tab="chat19" tabindex="-1">chat</a>
+<a href="#tabpanel_2_chatMessage19" role="tab" aria-controls="tabpanel_2_chatMessage19" data-tab="chatMessage19" tabindex="-1">chatMessage</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_chatMessage20" role="tab" aria-controls="tabpanel_2_chatMessage20" data-tab="chatMessage20" tabindex="-1">chatMessage</a>
+<a href="#tabpanel_2_allotment20" role="tab" aria-controls="tabpanel_2_allotment20" data-tab="allotment20" tabindex="-1">allotment</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_allotment21" role="tab" aria-controls="tabpanel_2_allotment21" data-tab="allotment21" tabindex="-1">allotment</a>
+<a href="#tabpanel_2_assignment21" role="tab" aria-controls="tabpanel_2_assignment21" data-tab="assignment21" tabindex="-1">assignment</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_assignment22" role="tab" aria-controls="tabpanel_2_assignment22" data-tab="assignment22" tabindex="-1">assignment</a>
+<a href="#tabpanel_2_assignmentError22" role="tab" aria-controls="tabpanel_2_assignmentError22" data-tab="assignmentError22" tabindex="-1">assignmentError</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_assignmentError23" role="tab" aria-controls="tabpanel_2_assignmentError23" data-tab="assignmentError23" tabindex="-1">assignmentError</a>
+<a href="#tabpanel_2_waitingMember24" role="tab" aria-controls="tabpanel_2_waitingMember24" data-tab="waitingMember24" tabindex="-1">waitingMember</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_waitingMember25" role="tab" aria-controls="tabpanel_2_waitingMember25" data-tab="waitingMember25" tabindex="-1">waitingMember</a>
+<a href="#tabpanel_2_contact25" role="tab" aria-controls="tabpanel_2_contact25" data-tab="contact25" tabindex="-1">contact</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_contact26" role="tab" aria-controls="tabpanel_2_contact26" data-tab="contact26" tabindex="-1">contact</a>
+<a href="#tabpanel_2_conversation26" role="tab" aria-controls="tabpanel_2_conversation26" data-tab="conversation26" tabindex="-1">conversation</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_conversation27" role="tab" aria-controls="tabpanel_2_conversation27" data-tab="conversation27" tabindex="-1">conversation</a>
+<a href="#tabpanel_2_conversationMember27" role="tab" aria-controls="tabpanel_2_conversationMember27" data-tab="conversationMember27" tabindex="-1">conversationMember</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_conversationMember28" role="tab" aria-controls="tabpanel_2_conversationMember28" data-tab="conversationMember28" tabindex="-1">conversationMember</a>
+<a href="#tabpanel_2_convertIdResult28" role="tab" aria-controls="tabpanel_2_convertIdResult28" data-tab="convertIdResult28" tabindex="-1">convertIdResult</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_convertIdResult29" role="tab" aria-controls="tabpanel_2_convertIdResult29" data-tab="convertIdResult29" tabindex="-1">convertIdResult</a>
+<a href="#tabpanel_2_dataPolicyOperation29" role="tab" aria-controls="tabpanel_2_dataPolicyOperation29" data-tab="dataPolicyOperation29" tabindex="-1">dataPolicyOperation</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_customSecurityAttributeValue30" role="tab" aria-controls="tabpanel_2_customSecurityAttributeValue30" data-tab="customSecurityAttributeValue30" tabindex="-1">customSecurityAttributeValue</a>
+<a href="#tabpanel_2_device30" role="tab" aria-controls="tabpanel_2_device30" data-tab="device30" tabindex="-1">device</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_dataPolicyOperation31" role="tab" aria-controls="tabpanel_2_dataPolicyOperation31" data-tab="dataPolicyOperation31" tabindex="-1">dataPolicyOperation</a>
+<a href="#tabpanel_2_directory31" role="tab" aria-controls="tabpanel_2_directory31" data-tab="directory31" tabindex="-1">directory</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_device32" role="tab" aria-controls="tabpanel_2_device32" data-tab="device32" tabindex="-1">device</a>
+<a href="#tabpanel_2_directoryObject32" role="tab" aria-controls="tabpanel_2_directoryObject32" data-tab="directoryObject32" tabindex="-1">directoryObject</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_directory33" role="tab" aria-controls="tabpanel_2_directory33" data-tab="directory33" tabindex="-1">directory</a>
+<a href="#tabpanel_2_directoryRole33" role="tab" aria-controls="tabpanel_2_directoryRole33" data-tab="directoryRole33" tabindex="-1">directoryRole</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_directoryObject34" role="tab" aria-controls="tabpanel_2_directoryObject34" data-tab="directoryObject34" tabindex="-1">directoryObject</a>
+<a href="#tabpanel_2_driveItem34" role="tab" aria-controls="tabpanel_2_driveItem34" data-tab="driveItem34" tabindex="-1">driveItem</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_directoryRole35" role="tab" aria-controls="tabpanel_2_directoryRole35" data-tab="directoryRole35" tabindex="-1">directoryRole</a>
+<a href="#tabpanel_2_educationalActivity35" role="tab" aria-controls="tabpanel_2_educationalActivity35" data-tab="educationalActivity35" tabindex="-1">educationalActivity</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_driveItem36" role="tab" aria-controls="tabpanel_2_driveItem36" data-tab="driveItem36" tabindex="-1">driveItem</a>
+<a href="#tabpanel_2_emailAddress36" role="tab" aria-controls="tabpanel_2_emailAddress36" data-tab="emailAddress36" tabindex="-1">emailAddress</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_educationalActivity37" role="tab" aria-controls="tabpanel_2_educationalActivity37" data-tab="educationalActivity37" tabindex="-1">educationalActivity</a>
+<a href="#tabpanel_2_entity37" role="tab" aria-controls="tabpanel_2_entity37" data-tab="entity37" tabindex="-1">entity</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_emailAddress38" role="tab" aria-controls="tabpanel_2_emailAddress38" data-tab="emailAddress38" tabindex="-1">emailAddress</a>
+<a href="#tabpanel_2_evaluateDynamicMembershipResult38" role="tab" aria-controls="tabpanel_2_evaluateDynamicMembershipResult38" data-tab="evaluateDynamicMembershipResult38" tabindex="-1">evaluateDynamicMembershipResult</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_employeeOrgData39" role="tab" aria-controls="tabpanel_2_employeeOrgData39" data-tab="employeeOrgData39" tabindex="-1">employeeOrgData</a>
+<a href="#tabpanel_2_event39" role="tab" aria-controls="tabpanel_2_event39" data-tab="event39" tabindex="-1">event</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_entity40" role="tab" aria-controls="tabpanel_2_entity40" data-tab="entity40" tabindex="-1">entity</a>
+<a href="#tabpanel_2_exchangeSettings40" role="tab" aria-controls="tabpanel_2_exchangeSettings40" data-tab="exchangeSettings40" tabindex="-1">exchangeSettings</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_evaluateDynamicMembershipResult41" role="tab" aria-controls="tabpanel_2_evaluateDynamicMembershipResult41" data-tab="evaluateDynamicMembershipResult41" tabindex="-1">evaluateDynamicMembershipResult</a>
+<a href="#tabpanel_2_externalUserProfile41" role="tab" aria-controls="tabpanel_2_externalUserProfile41" data-tab="externalUserProfile41" tabindex="-1">externalUserProfile</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_event42" role="tab" aria-controls="tabpanel_2_event42" data-tab="event42" tabindex="-1">event</a>
+<a href="#tabpanel_2_group42" role="tab" aria-controls="tabpanel_2_group42" data-tab="group42" tabindex="-1">group</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_exchangeSettings43" role="tab" aria-controls="tabpanel_2_exchangeSettings43" data-tab="exchangeSettings43" tabindex="-1">exchangeSettings</a>
+<a href="#tabpanel_2_alert43" role="tab" aria-controls="tabpanel_2_alert43" data-tab="alert43" tabindex="-1">alert</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_externalUserProfile44" role="tab" aria-controls="tabpanel_2_externalUserProfile44" data-tab="externalUserProfile44" tabindex="-1">externalUserProfile</a>
+<a href="#tabpanel_2_inferenceData44" role="tab" aria-controls="tabpanel_2_inferenceData44" data-tab="inferenceData44" tabindex="-1">inferenceData</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_group45" role="tab" aria-controls="tabpanel_2_group45" data-tab="group45" tabindex="-1">group</a>
+<a href="#tabpanel_2_insightsSettings45" role="tab" aria-controls="tabpanel_2_insightsSettings45" data-tab="insightsSettings45" tabindex="-1">insightsSettings</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_alert46" role="tab" aria-controls="tabpanel_2_alert46" data-tab="alert46" tabindex="-1">alert</a>
+<a href="#tabpanel_2_deviceInstallState46" role="tab" aria-controls="tabpanel_2_deviceInstallState46" data-tab="deviceInstallState46" tabindex="-1">deviceInstallState</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_inferenceData47" role="tab" aria-controls="tabpanel_2_inferenceData47" data-tab="inferenceData47" tabindex="-1">inferenceData</a>
+<a href="#tabpanel_2_eBookInstallSummary47" role="tab" aria-controls="tabpanel_2_eBookInstallSummary47" data-tab="eBookInstallSummary47" tabindex="-1">eBookInstallSummary</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_insightsSettings48" role="tab" aria-controls="tabpanel_2_insightsSettings48" data-tab="insightsSettings48" tabindex="-1">insightsSettings</a>
+<a href="#tabpanel_2_iosVppEBook48" role="tab" aria-controls="tabpanel_2_iosVppEBook48" data-tab="iosVppEBook48" tabindex="-1">iosVppEBook</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_deviceInstallState49" role="tab" aria-controls="tabpanel_2_deviceInstallState49" data-tab="deviceInstallState49" tabindex="-1">deviceInstallState</a>
+<a href="#tabpanel_2_iosVppEBookAssignment49" role="tab" aria-controls="tabpanel_2_iosVppEBookAssignment49" data-tab="iosVppEBookAssignment49" tabindex="-1">iosVppEBookAssignment</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_eBookInstallSummary50" role="tab" aria-controls="tabpanel_2_eBookInstallSummary50" data-tab="eBookInstallSummary50" tabindex="-1">eBookInstallSummary</a>
+<a href="#tabpanel_2_managedEBook50" role="tab" aria-controls="tabpanel_2_managedEBook50" data-tab="managedEBook50" tabindex="-1">managedEBook</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_iosVppEBook51" role="tab" aria-controls="tabpanel_2_iosVppEBook51" data-tab="iosVppEBook51" tabindex="-1">iosVppEBook</a>
+<a href="#tabpanel_2_managedEBookAssignment51" role="tab" aria-controls="tabpanel_2_managedEBookAssignment51" data-tab="managedEBookAssignment51" tabindex="-1">managedEBookAssignment</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_iosVppEBookAssignment52" role="tab" aria-controls="tabpanel_2_iosVppEBookAssignment52" data-tab="iosVppEBookAssignment52" tabindex="-1">iosVppEBookAssignment</a>
+<a href="#tabpanel_2_managedEBookCategory52" role="tab" aria-controls="tabpanel_2_managedEBookCategory52" data-tab="managedEBookCategory52" tabindex="-1">managedEBookCategory</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_managedEBook53" role="tab" aria-controls="tabpanel_2_managedEBook53" data-tab="managedEBook53" tabindex="-1">managedEBook</a>
+<a href="#tabpanel_2_userInstallStateSummary53" role="tab" aria-controls="tabpanel_2_userInstallStateSummary53" data-tab="userInstallStateSummary53" tabindex="-1">userInstallStateSummary</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_managedEBookAssignment54" role="tab" aria-controls="tabpanel_2_managedEBookAssignment54" data-tab="managedEBookAssignment54" tabindex="-1">managedEBookAssignment</a>
+<a href="#tabpanel_2_itemAddress54" role="tab" aria-controls="tabpanel_2_itemAddress54" data-tab="itemAddress54" tabindex="-1">itemAddress</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_managedEBookCategory55" role="tab" aria-controls="tabpanel_2_managedEBookCategory55" data-tab="managedEBookCategory55" tabindex="-1">managedEBookCategory</a>
+<a href="#tabpanel_2_itemBody55" role="tab" aria-controls="tabpanel_2_itemBody55" data-tab="itemBody55" tabindex="-1">itemBody</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_userInstallStateSummary56" role="tab" aria-controls="tabpanel_2_userInstallStateSummary56" data-tab="userInstallStateSummary56" tabindex="-1">userInstallStateSummary</a>
+<a href="#tabpanel_2_itemEmail56" role="tab" aria-controls="tabpanel_2_itemEmail56" data-tab="itemEmail56" tabindex="-1">itemEmail</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_itemAddress57" role="tab" aria-controls="tabpanel_2_itemAddress57" data-tab="itemAddress57" tabindex="-1">itemAddress</a>
+<a href="#tabpanel_2_itemFacet57" role="tab" aria-controls="tabpanel_2_itemFacet57" data-tab="itemFacet57" tabindex="-1">itemFacet</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_itemBody58" role="tab" aria-controls="tabpanel_2_itemBody58" data-tab="itemBody58" tabindex="-1">itemBody</a>
+<a href="#tabpanel_2_itemPatent58" role="tab" aria-controls="tabpanel_2_itemPatent58" data-tab="itemPatent58" tabindex="-1">itemPatent</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_itemEmail59" role="tab" aria-controls="tabpanel_2_itemEmail59" data-tab="itemEmail59" tabindex="-1">itemEmail</a>
+<a href="#tabpanel_2_itemPhone59" role="tab" aria-controls="tabpanel_2_itemPhone59" data-tab="itemPhone59" tabindex="-1">itemPhone</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_itemFacet60" role="tab" aria-controls="tabpanel_2_itemFacet60" data-tab="itemFacet60" tabindex="-1">itemFacet</a>
+<a href="#tabpanel_2_itemPublication60" role="tab" aria-controls="tabpanel_2_itemPublication60" data-tab="itemPublication60" tabindex="-1">itemPublication</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_itemPatent61" role="tab" aria-controls="tabpanel_2_itemPatent61" data-tab="itemPatent61" tabindex="-1">itemPatent</a>
+<a href="#tabpanel_2_languageProficiency61" role="tab" aria-controls="tabpanel_2_languageProficiency61" data-tab="languageProficiency61" tabindex="-1">languageProficiency</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_itemPhone62" role="tab" aria-controls="tabpanel_2_itemPhone62" data-tab="itemPhone62" tabindex="-1">itemPhone</a>
+<a href="#tabpanel_2_licenseDetails62" role="tab" aria-controls="tabpanel_2_licenseDetails62" data-tab="licenseDetails62" tabindex="-1">licenseDetails</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_itemPublication63" role="tab" aria-controls="tabpanel_2_itemPublication63" data-tab="itemPublication63" tabindex="-1">itemPublication</a>
+<a href="#tabpanel_2_List63" role="tab" aria-controls="tabpanel_2_List63" data-tab="List63" tabindex="-1">List</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_languageProficiency64" role="tab" aria-controls="tabpanel_2_languageProficiency64" data-tab="languageProficiency64" tabindex="-1">languageProficiency</a>
+<a href="#tabpanel_2_localeInfo64" role="tab" aria-controls="tabpanel_2_localeInfo64" data-tab="localeInfo64" tabindex="-1">localeInfo</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_licenseDetails65" role="tab" aria-controls="tabpanel_2_licenseDetails65" data-tab="licenseDetails65" tabindex="-1">licenseDetails</a>
+<a href="#tabpanel_2_message65" role="tab" aria-controls="tabpanel_2_message65" data-tab="message65" tabindex="-1">message</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_List66" role="tab" aria-controls="tabpanel_2_List66" data-tab="List66" tabindex="-1">List</a>
+<a href="#tabpanel_2_note66" role="tab" aria-controls="tabpanel_2_note66" data-tab="note66" tabindex="-1">note</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_localeInfo67" role="tab" aria-controls="tabpanel_2_localeInfo67" data-tab="localeInfo67" tabindex="-1">localeInfo</a>
+<a href="#tabpanel_2_offerShiftRequest67" role="tab" aria-controls="tabpanel_2_offerShiftRequest67" data-tab="offerShiftRequest67" tabindex="-1">offerShiftRequest</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_message68" role="tab" aria-controls="tabpanel_2_message68" data-tab="message68" tabindex="-1">message</a>
+<a href="#tabpanel_2_onlineMeeting68" role="tab" aria-controls="tabpanel_2_onlineMeeting68" data-tab="onlineMeeting68" tabindex="-1">onlineMeeting</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_note69" role="tab" aria-controls="tabpanel_2_note69" data-tab="note69" tabindex="-1">note</a>
+<a href="#tabpanel_2_openShiftChangeRequest69" role="tab" aria-controls="tabpanel_2_openShiftChangeRequest69" data-tab="openShiftChangeRequest69" tabindex="-1">openShiftChangeRequest</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_objectIdentity70" role="tab" aria-controls="tabpanel_2_objectIdentity70" data-tab="objectIdentity70" tabindex="-1">objectIdentity</a>
+<a href="#tabpanel_2_opentypeextension70" role="tab" aria-controls="tabpanel_2_opentypeextension70" data-tab="opentypeextension70" tabindex="-1">opentypeextension</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_offerShiftRequest71" role="tab" aria-controls="tabpanel_2_offerShiftRequest71" data-tab="offerShiftRequest71" tabindex="-1">offerShiftRequest</a>
+<a href="#tabpanel_2_organization71" role="tab" aria-controls="tabpanel_2_organization71" data-tab="organization71" tabindex="-1">organization</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_onlineMeeting72" role="tab" aria-controls="tabpanel_2_onlineMeeting72" data-tab="onlineMeeting72" tabindex="-1">onlineMeeting</a>
+<a href="#tabpanel_2_organizationalBranding72" role="tab" aria-controls="tabpanel_2_organizationalBranding72" data-tab="organizationalBranding72" tabindex="-1">organizationalBranding</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_onPremisesExtensionAttributes73" role="tab" aria-controls="tabpanel_2_onPremisesExtensionAttributes73" data-tab="onPremisesExtensionAttributes73" tabindex="-1">onPremisesExtensionAttributes</a>
+<a href="#tabpanel_2_organizationalBrandingLocalization73" role="tab" aria-controls="tabpanel_2_organizationalBrandingLocalization73" data-tab="organizationalBrandingLocalization73" tabindex="-1">organizationalBrandingLocalization</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_openShiftChangeRequest74" role="tab" aria-controls="tabpanel_2_openShiftChangeRequest74" data-tab="openShiftChangeRequest74" tabindex="-1">openShiftChangeRequest</a>
+<a href="#tabpanel_2_orgContact74" role="tab" aria-controls="tabpanel_2_orgContact74" data-tab="orgContact74" tabindex="-1">orgContact</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_opentypeextension75" role="tab" aria-controls="tabpanel_2_opentypeextension75" data-tab="opentypeextension75" tabindex="-1">opentypeextension</a>
+<a href="#tabpanel_2_pendingExternalUserProfile75" role="tab" aria-controls="tabpanel_2_pendingExternalUserProfile75" data-tab="pendingExternalUserProfile75" tabindex="-1">pendingExternalUserProfile</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_organization76" role="tab" aria-controls="tabpanel_2_organization76" data-tab="organization76" tabindex="-1">organization</a>
+<a href="#tabpanel_2_personAnniversary76" role="tab" aria-controls="tabpanel_2_personAnniversary76" data-tab="personAnniversary76" tabindex="-1">personAnniversary</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_organizationalBranding77" role="tab" aria-controls="tabpanel_2_organizationalBranding77" data-tab="organizationalBranding77" tabindex="-1">organizationalBranding</a>
+<a href="#tabpanel_2_personAnnotation77" role="tab" aria-controls="tabpanel_2_personAnnotation77" data-tab="personAnnotation77" tabindex="-1">personAnnotation</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_organizationalBrandingLocalization78" role="tab" aria-controls="tabpanel_2_organizationalBrandingLocalization78" data-tab="organizationalBrandingLocalization78" tabindex="-1">organizationalBrandingLocalization</a>
+<a href="#tabpanel_2_personAward78" role="tab" aria-controls="tabpanel_2_personAward78" data-tab="personAward78" tabindex="-1">personAward</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_orgContact79" role="tab" aria-controls="tabpanel_2_orgContact79" data-tab="orgContact79" tabindex="-1">orgContact</a>
+<a href="#tabpanel_2_personCertification79" role="tab" aria-controls="tabpanel_2_personCertification79" data-tab="personCertification79" tabindex="-1">personCertification</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_passwordProfile80" role="tab" aria-controls="tabpanel_2_passwordProfile80" data-tab="passwordProfile80" tabindex="-1">passwordProfile</a>
+<a href="#tabpanel_2_personInterest80" role="tab" aria-controls="tabpanel_2_personInterest80" data-tab="personInterest80" tabindex="-1">personInterest</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_pendingExternalUserProfile81" role="tab" aria-controls="tabpanel_2_pendingExternalUserProfile81" data-tab="pendingExternalUserProfile81" tabindex="-1">pendingExternalUserProfile</a>
+<a href="#tabpanel_2_personName81" role="tab" aria-controls="tabpanel_2_personName81" data-tab="personName81" tabindex="-1">personName</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_personAnniversary82" role="tab" aria-controls="tabpanel_2_personAnniversary82" data-tab="personAnniversary82" tabindex="-1">personAnniversary</a>
+<a href="#tabpanel_2_personResponsibility82" role="tab" aria-controls="tabpanel_2_personResponsibility82" data-tab="personResponsibility82" tabindex="-1">personResponsibility</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_personAnnotation83" role="tab" aria-controls="tabpanel_2_personAnnotation83" data-tab="personAnnotation83" tabindex="-1">personAnnotation</a>
+<a href="#tabpanel_2_personWebsite83" role="tab" aria-controls="tabpanel_2_personWebsite83" data-tab="personWebsite83" tabindex="-1">personWebsite</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_personAward84" role="tab" aria-controls="tabpanel_2_personAward84" data-tab="personAward84" tabindex="-1">personAward</a>
+<a href="#tabpanel_2_post84" role="tab" aria-controls="tabpanel_2_post84" data-tab="post84" tabindex="-1">post</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_personCertification85" role="tab" aria-controls="tabpanel_2_personCertification85" data-tab="personCertification85" tabindex="-1">personCertification</a>
+<a href="#tabpanel_2_presence85" role="tab" aria-controls="tabpanel_2_presence85" data-tab="presence85" tabindex="-1">presence</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_personInterest86" role="tab" aria-controls="tabpanel_2_personInterest86" data-tab="personInterest86" tabindex="-1">personInterest</a>
+<a href="#tabpanel_2_printer86" role="tab" aria-controls="tabpanel_2_printer86" data-tab="printer86" tabindex="-1">printer</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_personName87" role="tab" aria-controls="tabpanel_2_personName87" data-tab="personName87" tabindex="-1">personName</a>
+<a href="#tabpanel_2_printTaskDefinition87" role="tab" aria-controls="tabpanel_2_printTaskDefinition87" data-tab="printTaskDefinition87" tabindex="-1">printTaskDefinition</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_personResponsibility88" role="tab" aria-controls="tabpanel_2_personResponsibility88" data-tab="personResponsibility88" tabindex="-1">personResponsibility</a>
+<a href="#tabpanel_2_profile88" role="tab" aria-controls="tabpanel_2_profile88" data-tab="profile88" tabindex="-1">profile</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_personWebsite89" role="tab" aria-controls="tabpanel_2_personWebsite89" data-tab="personWebsite89" tabindex="-1">personWebsite</a>
+<a href="#tabpanel_2_profilePhoto89" role="tab" aria-controls="tabpanel_2_profilePhoto89" data-tab="profilePhoto89" tabindex="-1">profilePhoto</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_post90" role="tab" aria-controls="tabpanel_2_post90" data-tab="post90" tabindex="-1">post</a>
+<a href="#tabpanel_2_projectParticipation90" role="tab" aria-controls="tabpanel_2_projectParticipation90" data-tab="projectParticipation90" tabindex="-1">projectParticipation</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_presence91" role="tab" aria-controls="tabpanel_2_presence91" data-tab="presence91" tabindex="-1">presence</a>
+<a href="#tabpanel_2_regionalAndLanguageSettings91" role="tab" aria-controls="tabpanel_2_regionalAndLanguageSettings91" data-tab="regionalAndLanguageSettings91" tabindex="-1">regionalAndLanguageSettings</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_printer92" role="tab" aria-controls="tabpanel_2_printer92" data-tab="printer92" tabindex="-1">printer</a>
+<a href="#tabpanel_2_servicePrincipal92" role="tab" aria-controls="tabpanel_2_servicePrincipal92" data-tab="servicePrincipal92" tabindex="-1">servicePrincipal</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_printTaskDefinition93" role="tab" aria-controls="tabpanel_2_printTaskDefinition93" data-tab="printTaskDefinition93" tabindex="-1">printTaskDefinition</a>
+<a href="#tabpanel_2_shift93" role="tab" aria-controls="tabpanel_2_shift93" data-tab="shift93" tabindex="-1">shift</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_profile94" role="tab" aria-controls="tabpanel_2_profile94" data-tab="profile94" tabindex="-1">profile</a>
+<a href="#tabpanel_2_shiftPreferences94" role="tab" aria-controls="tabpanel_2_shiftPreferences94" data-tab="shiftPreferences94" tabindex="-1">shiftPreferences</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_profilePhoto95" role="tab" aria-controls="tabpanel_2_profilePhoto95" data-tab="profilePhoto95" tabindex="-1">profilePhoto</a>
+<a href="#tabpanel_2_site95" role="tab" aria-controls="tabpanel_2_site95" data-tab="site95" tabindex="-1">site</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_projectParticipation96" role="tab" aria-controls="tabpanel_2_projectParticipation96" data-tab="projectParticipation96" tabindex="-1">projectParticipation</a>
+<a href="#tabpanel_2_skillProficiency96" role="tab" aria-controls="tabpanel_2_skillProficiency96" data-tab="skillProficiency96" tabindex="-1">skillProficiency</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_regionalAndLanguageSettings97" role="tab" aria-controls="tabpanel_2_regionalAndLanguageSettings97" data-tab="regionalAndLanguageSettings97" tabindex="-1">regionalAndLanguageSettings</a>
+<a href="#tabpanel_2_subscription97" role="tab" aria-controls="tabpanel_2_subscription97" data-tab="subscription97" tabindex="-1">subscription</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_servicePrincipal98" role="tab" aria-controls="tabpanel_2_servicePrincipal98" data-tab="servicePrincipal98" tabindex="-1">servicePrincipal</a>
+<a href="#tabpanel_2_swapShiftsChangeRequest98" role="tab" aria-controls="tabpanel_2_swapShiftsChangeRequest98" data-tab="swapShiftsChangeRequest98" tabindex="-1">swapShiftsChangeRequest</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_shift99" role="tab" aria-controls="tabpanel_2_shift99" data-tab="shift99" tabindex="-1">shift</a>
+<a href="#tabpanel_2_team99" role="tab" aria-controls="tabpanel_2_team99" data-tab="team99" tabindex="-1">team</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_shiftPreferences100" role="tab" aria-controls="tabpanel_2_shiftPreferences100" data-tab="shiftPreferences100" tabindex="-1">shiftPreferences</a>
+<a href="#tabpanel_2_timeOffRequest100" role="tab" aria-controls="tabpanel_2_timeOffRequest100" data-tab="timeOffRequest100" tabindex="-1">timeOffRequest</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_site101" role="tab" aria-controls="tabpanel_2_site101" data-tab="site101" tabindex="-1">site</a>
+<a href="#tabpanel_2_timeZoneInformation101" role="tab" aria-controls="tabpanel_2_timeZoneInformation101" data-tab="timeZoneInformation101" tabindex="-1">timeZoneInformation</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_skillProficiency102" role="tab" aria-controls="tabpanel_2_skillProficiency102" data-tab="skillProficiency102" tabindex="-1">skillProficiency</a>
+<a href="#tabpanel_2_todoTask102" role="tab" aria-controls="tabpanel_2_todoTask102" data-tab="todoTask102" tabindex="-1">todoTask</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_subscription103" role="tab" aria-controls="tabpanel_2_subscription103" data-tab="subscription103" tabindex="-1">subscription</a>
+<a href="#tabpanel_2_todoTaskList103" role="tab" aria-controls="tabpanel_2_todoTaskList103" data-tab="todoTaskList103" tabindex="-1">todoTaskList</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_swapShiftsChangeRequest104" role="tab" aria-controls="tabpanel_2_swapShiftsChangeRequest104" data-tab="swapShiftsChangeRequest104" tabindex="-1">swapShiftsChangeRequest</a>
+<a href="#tabpanel_2_usageRight104" role="tab" aria-controls="tabpanel_2_usageRight104" data-tab="usageRight104" tabindex="-1">usageRight</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_team105" role="tab" aria-controls="tabpanel_2_team105" data-tab="team105" tabindex="-1">team</a>
+<a href="#tabpanel_2_user105" role="tab" aria-controls="tabpanel_2_user105" data-tab="user105" tabindex="-1">user</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_timeOffRequest106" role="tab" aria-controls="tabpanel_2_timeOffRequest106" data-tab="timeOffRequest106" tabindex="-1">timeOffRequest</a>
+<a href="#tabpanel_2_userAccountInformation106" role="tab" aria-controls="tabpanel_2_userAccountInformation106" data-tab="userAccountInformation106" tabindex="-1">userAccountInformation</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_timeZoneInformation107" role="tab" aria-controls="tabpanel_2_timeZoneInformation107" data-tab="timeZoneInformation107" tabindex="-1">timeZoneInformation</a>
+<a href="#tabpanel_2_userSettings107" role="tab" aria-controls="tabpanel_2_userSettings107" data-tab="userSettings107" tabindex="-1">userSettings</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_todoTask108" role="tab" aria-controls="tabpanel_2_todoTask108" data-tab="todoTask108" tabindex="-1">todoTask</a>
+<a href="#tabpanel_2_virtualEventTownhall108" role="tab" aria-controls="tabpanel_2_virtualEventTownhall108" data-tab="virtualEventTownhall108" tabindex="-1">virtualEventTownhall</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_todoTaskList109" role="tab" aria-controls="tabpanel_2_todoTaskList109" data-tab="todoTaskList109" tabindex="-1">todoTaskList</a>
+<a href="#tabpanel_2_virtualEventWebinar109" role="tab" aria-controls="tabpanel_2_virtualEventWebinar109" data-tab="virtualEventWebinar109" tabindex="-1">virtualEventWebinar</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_usageRight110" role="tab" aria-controls="tabpanel_2_usageRight110" data-tab="usageRight110" tabindex="-1">usageRight</a>
+<a href="#tabpanel_2_webAccount110" role="tab" aria-controls="tabpanel_2_webAccount110" data-tab="webAccount110" tabindex="-1">webAccount</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_user111" role="tab" aria-controls="tabpanel_2_user111" data-tab="user111" tabindex="-1">user</a>
+<a href="#tabpanel_2_workPosition111" role="tab" aria-controls="tabpanel_2_workPosition111" data-tab="workPosition111" tabindex="-1">workPosition</a>
 </li>
 <li role="presentation">
-<a href="#tabpanel_2_userAccountInformation112" role="tab" aria-controls="tabpanel_2_userAccountInformation112" data-tab="userAccountInformation112" tabindex="-1">userAccountInformation</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_users113" role="tab" aria-controls="tabpanel_2_users113" data-tab="users113" tabindex="-1">users</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_userSettings114" role="tab" aria-controls="tabpanel_2_userSettings114" data-tab="userSettings114" tabindex="-1">userSettings</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_virtualEventTownhall115" role="tab" aria-controls="tabpanel_2_virtualEventTownhall115" data-tab="virtualEventTownhall115" tabindex="-1">virtualEventTownhall</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_virtualEventWebinar116" role="tab" aria-controls="tabpanel_2_virtualEventWebinar116" data-tab="virtualEventWebinar116" tabindex="-1">virtualEventWebinar</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_webAccount117" role="tab" aria-controls="tabpanel_2_webAccount117" data-tab="webAccount117" tabindex="-1">webAccount</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_workPosition118" role="tab" aria-controls="tabpanel_2_workPosition118" data-tab="workPosition118" tabindex="-1">workPosition</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_yomiPersonName119" role="tab" aria-controls="tabpanel_2_yomiPersonName119" data-tab="yomiPersonName119" tabindex="-1">yomiPersonName</a>
+<a href="#tabpanel_2_yomiPersonName112" role="tab" aria-controls="tabpanel_2_yomiPersonName112" data-tab="yomiPersonName112" tabindex="-1">yomiPersonName</a>
 </li>
 </ul>
 <section id="tabpanel_2_administrativeUnit1" role="tabpanel" data-tab="administrativeUnit1">
@@ -3639,32 +3575,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_assignedLicense10" role="tabpanel" data-tab="assignedLicense10" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/assignedlicense?view=graph-rest-1.0&amp;tabs=http">assignedLicense</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">disabledPlans</td>
-<td style="text-align: left;">Guid collection</td>
-<td style="text-align: left;">A collection of the unique identifiers for plans that have been disabled. IDs are available in <strong>servicePlans</strong> &gt; <strong>servicePlanId</strong> in the tenant's subscribedSkus or <strong>serviceStatus</strong> &gt; <strong>servicePlanId</strong> in the tenant's companySubscription.</td>
-</tr>
-<tr>
-<td style="text-align: left;">skuId</td>
-<td style="text-align: left;">Guid</td>
-<td style="text-align: left;">The unique identifier for the SKU. Corresponds to the **s</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_basetask11" role="tabpanel" data-tab="basetask11" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_basetask10" role="tabpanel" data-tab="basetask10" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0&amp;tabs=http">basetask</a></p>
 <table>
@@ -3744,7 +3655,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_basetasklist12" role="tabpanel" data-tab="basetasklist12" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_basetasklist11" role="tabpanel" data-tab="basetasklist11" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/basetasklist?view=graph-rest-1.0&amp;tabs=http">basetasklist</a></p>
 <table>
@@ -3769,7 +3680,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_callRecording13" role="tabpanel" data-tab="callRecording13" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_callRecording12" role="tabpanel" data-tab="callRecording12" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/callrecording?view=graph-rest-1.0&amp;tabs=http">callRecording</a></p>
 <table>
@@ -3829,7 +3740,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_callRecord14" role="tabpanel" data-tab="callRecord14" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_callRecord13" role="tabpanel" data-tab="callRecord13" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/callrecords-callrecord?view=graph-rest-1.0&amp;tabs=http">callRecord</a></p>
 <table>
@@ -3894,7 +3805,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_callTranscript15" role="tabpanel" data-tab="callTranscript15" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_callTranscript14" role="tabpanel" data-tab="callTranscript14" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/calltranscript?view=graph-rest-1.0&amp;tabs=http">callTranscript</a></p>
 <table>
@@ -3959,7 +3870,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_certificateAuthorityDetail16" role="tabpanel" data-tab="certificateAuthorityDetail16" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_certificateAuthorityDetail15" role="tabpanel" data-tab="certificateAuthorityDetail15" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/certificateauthoritydetail?view=graph-rest-1.0&amp;tabs=http">certificateAuthorityDetail</a></p>
 <table>
@@ -4039,7 +3950,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_certificateBasedAuthPki17" role="tabpanel" data-tab="certificateBasedAuthPki17" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_certificateBasedAuthPki16" role="tabpanel" data-tab="certificateBasedAuthPki16" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/certificatebasedauthpki?view=graph-rest-1.0&amp;tabs=http">certificateBasedAuthPki</a></p>
 <table>
@@ -4084,7 +3995,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_channel18" role="tabpanel" data-tab="channel18" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_channel17" role="tabpanel" data-tab="channel17" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/channel?view=graph-rest-1.0&amp;tabs=http">channel</a></p>
 <table>
@@ -4169,7 +4080,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_chat19" role="tabpanel" data-tab="chat19" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_chat18" role="tabpanel" data-tab="chat18" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/chat?view=graph-rest-1.0&amp;tabs=http">chat</a></p>
 <table>
@@ -4244,7 +4155,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_chatMessage20" role="tabpanel" data-tab="chatMessage20" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_chatMessage19" role="tabpanel" data-tab="chatMessage19" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/chatmessage?view=graph-rest-1.0&amp;tabs=http">chatMessage</a></p>
 <table>
@@ -4374,7 +4285,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_allotment21" role="tabpanel" data-tab="allotment21" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_allotment20" role="tabpanel" data-tab="allotment20" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/cloudlicensing-allotment?view=graph-rest-1.0&amp;tabs=http">allotment</a></p>
 <table>
@@ -4429,7 +4340,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_assignment22" role="tabpanel" data-tab="assignment22" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_assignment21" role="tabpanel" data-tab="assignment21" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/cloudlicensing-assignment?view=graph-rest-1.0&amp;tabs=http">assignment</a></p>
 <table>
@@ -4454,7 +4365,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_assignmentError23" role="tabpanel" data-tab="assignmentError23" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_assignmentError22" role="tabpanel" data-tab="assignmentError22" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/cloudlicensing-assignmenterror?view=graph-rest-1.0&amp;tabs=http">assignmentError</a></p>
 <table>
@@ -4493,7 +4404,7 @@
 </tr>
 </tbody>
 </table>
-<h1 id="cloudlicensing-usagerighttabcloudlicensing-usageright24">[cloudLicensing usageRight](#tab/cloudLicensing usageRight24)</h1>
+<h1 id="cloudlicensing-usagerighttabcloudlicensing-usageright23">[cloudLicensing usageRight](#tab/cloudLicensing usageRight23)</h1>
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/cloudlicensing-usageright?view=graph-rest-1.0&amp;tabs=http">cloudLicensing usageRight</a></p>
 <table>
 <thead>
@@ -4527,7 +4438,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_waitingMember25" role="tabpanel" data-tab="waitingMember25" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_waitingMember24" role="tabpanel" data-tab="waitingMember24" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/cloudlicensing-waitingmember?view=graph-rest-1.0&amp;tabs=http">waitingMember</a></p>
 <table>
@@ -4552,7 +4463,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_contact26" role="tabpanel" data-tab="contact26" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_contact25" role="tabpanel" data-tab="contact25" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/contact?view=graph-rest-1.0&amp;tabs=http">contact</a></p>
 <table>
@@ -4772,7 +4683,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_conversation27" role="tabpanel" data-tab="conversation27" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_conversation26" role="tabpanel" data-tab="conversation26" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/conversation?view=graph-rest-1.0&amp;tabs=http">conversation</a></p>
 <table>
@@ -4817,7 +4728,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_conversationMember28" role="tabpanel" data-tab="conversationMember28" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_conversationMember27" role="tabpanel" data-tab="conversationMember27" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/conversationmember?view=graph-rest-1.0&amp;tabs=http">conversationMember</a></p>
 <table>
@@ -4852,7 +4763,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_convertIdResult29" role="tabpanel" data-tab="convertIdResult29" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_convertIdResult28" role="tabpanel" data-tab="convertIdResult28" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/convertidresult?view=graph-rest-1.0&amp;tabs=http">convertIdResult</a></p>
 <table>
@@ -4882,11 +4793,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_customSecurityAttributeValue30" role="tabpanel" data-tab="customSecurityAttributeValue30" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/customsecurityattributevalue?view=graph-rest-1.0&amp;tabs=http">customSecurityAttributeValue</a></p>
-</section>
-<section id="tabpanel_2_dataPolicyOperation31" role="tabpanel" data-tab="dataPolicyOperation31" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_dataPolicyOperation29" role="tabpanel" data-tab="dataPolicyOperation29" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/datapolicyoperation?view=graph-rest-1.0&amp;tabs=http">dataPolicyOperation</a></p>
 <table>
@@ -4936,7 +4843,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_device32" role="tabpanel" data-tab="device32" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_device30" role="tabpanel" data-tab="device30" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/device?view=graph-rest-1.0&amp;tabs=http">device</a></p>
 <table>
@@ -5111,7 +5018,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_directory33" role="tabpanel" data-tab="directory33" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_directory31" role="tabpanel" data-tab="directory31" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/directory?view=graph-rest-1.0&amp;tabs=http">directory</a></p>
 <table>
@@ -5131,7 +5038,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_directoryObject34" role="tabpanel" data-tab="directoryObject34" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_directoryObject32" role="tabpanel" data-tab="directoryObject32" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/directoryobject?view=graph-rest-1.0&amp;tabs=http">directoryObject</a></p>
 <table>
@@ -5156,7 +5063,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_directoryRole35" role="tabpanel" data-tab="directoryRole35" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_directoryRole33" role="tabpanel" data-tab="directoryRole33" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/directoryrole?view=graph-rest-1.0&amp;tabs=http">directoryRole</a></p>
 <table>
@@ -5191,7 +5098,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_driveItem36" role="tabpanel" data-tab="driveItem36" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_driveItem34" role="tabpanel" data-tab="driveItem34" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/driveitem?view=graph-rest-1.0&amp;tabs=http">driveItem</a></p>
 <table>
@@ -5376,7 +5283,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_educationalActivity37" role="tabpanel" data-tab="educationalActivity37" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_educationalActivity35" role="tabpanel" data-tab="educationalActivity35" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/educationalactivity?view=graph-rest-1.0&amp;tabs=http">educationalActivity</a></p>
 <table>
@@ -5456,7 +5363,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_emailAddress38" role="tabpanel" data-tab="emailAddress38" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_emailAddress36" role="tabpanel" data-tab="emailAddress36" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/emailaddress?view=graph-rest-1.0&amp;tabs=http">emailAddress</a></p>
 <table>
@@ -5481,32 +5388,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_employeeOrgData39" role="tabpanel" data-tab="employeeOrgData39" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/employeeorgdata?view=graph-rest-1.0&amp;tabs=http">employeeOrgData</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">division</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The name of the division in which the user works. <br><br>Requires <code>$select</code> to retrieve. Supports <code>$filter</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">costCenter</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The cost center associated with the user. <br><br>Requires <code>$select</code> to retrieve. Supports <code>$filter</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_entity40" role="tabpanel" data-tab="entity40" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_entity37" role="tabpanel" data-tab="entity37" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/entity?view=graph-rest-1.0&amp;tabs=http">entity</a></p>
 <table>
@@ -5526,7 +5408,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_evaluateDynamicMembershipResult41" role="tabpanel" data-tab="evaluateDynamicMembershipResult41" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_evaluateDynamicMembershipResult38" role="tabpanel" data-tab="evaluateDynamicMembershipResult38" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/evaluatedynamicmembershipresult?view=graph-rest-1.0&amp;tabs=http">evaluateDynamicMembershipResult</a></p>
 <table>
@@ -5556,7 +5438,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_event42" role="tabpanel" data-tab="event42" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_event39" role="tabpanel" data-tab="event39" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/event?view=graph-rest-1.0&amp;tabs=http">event</a></p>
 <table>
@@ -5781,7 +5663,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_exchangeSettings43" role="tabpanel" data-tab="exchangeSettings43" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_exchangeSettings40" role="tabpanel" data-tab="exchangeSettings40" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/exchangesettings?view=graph-rest-1.0&amp;tabs=http">exchangeSettings</a></p>
 <table>
@@ -5801,7 +5683,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_externalUserProfile44" role="tabpanel" data-tab="externalUserProfile44" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_externalUserProfile41" role="tabpanel" data-tab="externalUserProfile41" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/externaluserprofile?view=graph-rest-1.0&amp;tabs=http">externalUserProfile</a></p>
 <table>
@@ -5881,7 +5763,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_group45" role="tabpanel" data-tab="group45" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_group42" role="tabpanel" data-tab="group42" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/group?view=graph-rest-1.0&amp;tabs=http">group</a></p>
 <table>
@@ -6146,7 +6028,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_alert46" role="tabpanel" data-tab="alert46" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_alert43" role="tabpanel" data-tab="alert43" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/healthmonitoring-alert?view=graph-rest-1.0&amp;tabs=http">alert</a></p>
 <table>
@@ -6206,7 +6088,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_inferenceData47" role="tabpanel" data-tab="inferenceData47" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_inferenceData44" role="tabpanel" data-tab="inferenceData44" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/inferencedata?view=graph-rest-1.0&amp;tabs=http">inferenceData</a></p>
 <table>
@@ -6231,7 +6113,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_insightsSettings48" role="tabpanel" data-tab="insightsSettings48" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_insightsSettings45" role="tabpanel" data-tab="insightsSettings45" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/insightssettings?view=graph-rest-1.0&amp;tabs=http">insightsSettings</a></p>
 <table>
@@ -6256,7 +6138,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_deviceInstallState49" role="tabpanel" data-tab="deviceInstallState49" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_deviceInstallState46" role="tabpanel" data-tab="deviceInstallState46" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/intune-books-deviceinstallstate?view=graph-rest-1.0&amp;tabs=http">deviceInstallState</a></p>
 <table>
@@ -6316,7 +6198,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_eBookInstallSummary50" role="tabpanel" data-tab="eBookInstallSummary50" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_eBookInstallSummary47" role="tabpanel" data-tab="eBookInstallSummary47" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/intune-books-ebookinstallsummary?view=graph-rest-1.0&amp;tabs=http">eBookInstallSummary</a></p>
 <table>
@@ -6366,7 +6248,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_iosVppEBook51" role="tabpanel" data-tab="iosVppEBook51" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_iosVppEBook48" role="tabpanel" data-tab="iosVppEBook48" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/intune-books-iosvppebook?view=graph-rest-1.0&amp;tabs=http">iosVppEBook</a></p>
 <table>
@@ -6471,7 +6353,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_iosVppEBookAssignment52" role="tabpanel" data-tab="iosVppEBookAssignment52" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_iosVppEBookAssignment49" role="tabpanel" data-tab="iosVppEBookAssignment49" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/intune-books-iosvppebookassignment?view=graph-rest-1.0&amp;tabs=http">iosVppEBookAssignment</a></p>
 <table>
@@ -6501,7 +6383,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_managedEBook53" role="tabpanel" data-tab="managedEBook53" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_managedEBook50" role="tabpanel" data-tab="managedEBook50" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/intune-books-managedebook?view=graph-rest-1.0&amp;tabs=http">managedEBook</a></p>
 <table>
@@ -6566,7 +6448,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_managedEBookAssignment54" role="tabpanel" data-tab="managedEBookAssignment54" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_managedEBookAssignment51" role="tabpanel" data-tab="managedEBookAssignment51" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/intune-books-managedebookassignment?view=graph-rest-1.0&amp;tabs=http">managedEBookAssignment</a></p>
 <table>
@@ -6596,7 +6478,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_managedEBookCategory55" role="tabpanel" data-tab="managedEBookCategory55" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_managedEBookCategory52" role="tabpanel" data-tab="managedEBookCategory52" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/intune-books-managedebookcategory?view=graph-rest-1.0&amp;tabs=http">managedEBookCategory</a></p>
 <table>
@@ -6626,7 +6508,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_userInstallStateSummary56" role="tabpanel" data-tab="userInstallStateSummary56" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_userInstallStateSummary53" role="tabpanel" data-tab="userInstallStateSummary53" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/intune-books-userinstallstatesummary?view=graph-rest-1.0&amp;tabs=http">userInstallStateSummary</a></p>
 <table>
@@ -6666,7 +6548,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_itemAddress57" role="tabpanel" data-tab="itemAddress57" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_itemAddress54" role="tabpanel" data-tab="itemAddress54" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/itemaddress?view=graph-rest-1.0&amp;tabs=http">itemAddress</a></p>
 <table>
@@ -6736,7 +6618,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_itemBody58" role="tabpanel" data-tab="itemBody58" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_itemBody55" role="tabpanel" data-tab="itemBody55" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/itembody?view=graph-rest-1.0&amp;tabs=http">itemBody</a></p>
 <table>
@@ -6761,7 +6643,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_itemEmail59" role="tabpanel" data-tab="itemEmail59" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_itemEmail56" role="tabpanel" data-tab="itemEmail56" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/itememail?view=graph-rest-1.0&amp;tabs=http">itemEmail</a></p>
 <table>
@@ -6831,7 +6713,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_itemFacet60" role="tabpanel" data-tab="itemFacet60" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_itemFacet57" role="tabpanel" data-tab="itemFacet57" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/itemfacet?view=graph-rest-1.0&amp;tabs=http">itemFacet</a></p>
 <table>
@@ -6891,7 +6773,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_itemPatent61" role="tabpanel" data-tab="itemPatent61" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_itemPatent58" role="tabpanel" data-tab="itemPatent58" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/itempatent?view=graph-rest-1.0&amp;tabs=http">itemPatent</a></p>
 <table>
@@ -6981,7 +6863,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_itemPhone62" role="tabpanel" data-tab="itemPhone62" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_itemPhone59" role="tabpanel" data-tab="itemPhone59" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/itemphone?view=graph-rest-1.0&amp;tabs=http">itemPhone</a></p>
 <table>
@@ -7051,7 +6933,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_itemPublication63" role="tabpanel" data-tab="itemPublication63" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_itemPublication60" role="tabpanel" data-tab="itemPublication60" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/itempublication?view=graph-rest-1.0&amp;tabs=http">itemPublication</a></p>
 <table>
@@ -7136,7 +7018,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_languageProficiency64" role="tabpanel" data-tab="languageProficiency64" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_languageProficiency61" role="tabpanel" data-tab="languageProficiency61" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/languageproficiency?view=graph-rest-1.0&amp;tabs=http">languageProficiency</a></p>
 <table>
@@ -7216,7 +7098,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_licenseDetails65" role="tabpanel" data-tab="licenseDetails65" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_licenseDetails62" role="tabpanel" data-tab="licenseDetails62" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/licensedetails?view=graph-rest-1.0&amp;tabs=http">licenseDetails</a></p>
 <table>
@@ -7251,7 +7133,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_List66" role="tabpanel" data-tab="List66" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_List63" role="tabpanel" data-tab="List63" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/list?view=graph-rest-1.0&amp;tabs=http">List</a></p>
 <table>
@@ -7336,7 +7218,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_localeInfo67" role="tabpanel" data-tab="localeInfo67" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_localeInfo64" role="tabpanel" data-tab="localeInfo64" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/localeinfo?view=graph-rest-1.0&amp;tabs=http">localeInfo</a></p>
 <table>
@@ -7361,7 +7243,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_message68" role="tabpanel" data-tab="message68" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_message65" role="tabpanel" data-tab="message65" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/message?view=graph-rest-1.0&amp;tabs=http">message</a></p>
 <table>
@@ -7526,7 +7408,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_note69" role="tabpanel" data-tab="note69" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_note66" role="tabpanel" data-tab="note66" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/note?view=graph-rest-1.0&amp;tabs=http">note</a></p>
 <table>
@@ -7591,37 +7473,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_objectIdentity70" role="tabpanel" data-tab="objectIdentity70" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/objectidentity?view=graph-rest-1.0&amp;tabs=http">objectIdentity</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">signInType</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Specifies the user sign-in types in your directory, such as <code>emailAddress</code>, <code>userName</code>, <code>federated</code>, or <code>userPrincipalName</code>. <code>federated</code> represents a unique identifier for a user from an issuer that can be in any format chosen by the issuer. Setting or updating a <code>userPrincipalName</code> identity updates the value of the <strong>userPrincipalName</strong> property on the user object. The validations performed on the <code>userPrincipalName</code> property on the user object, for example, verified domains and acceptable characters, are performed when setting or updating a <code>userPrincipalName</code> identity. Extra validation is enforced on <strong>issuerAssignedId</strong> when the sign-in type is set to <code>emailAddress</code> or <code>userName</code>. This property can also be set to any custom string. <br> For more information about filtering behavior for this property, see Filtering on the identities property of a user.</td>
-</tr>
-<tr>
-<td style="text-align: left;">issuer</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Specifies the issuer of the identity, for example <code>facebook.com</code>. 512 character limit. <br><br>For local accounts (where <strong>signInType</strong> isn't <code>federated</code>), this property is the local default domain name for the tenant, for example <code>contoso.com</code>. <br> For guests from other Microsoft Entra organizations, this is the domain of the federated organization, for example <code>contoso.com</code>. For more information about filtering behavior for this property, see Filtering on the identities property of a user.</td>
-</tr>
-<tr>
-<td style="text-align: left;">issuerAssignedId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Specifies the unique identifier assigned to the user by the issuer. 64 character limit. The combination of **i</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_offerShiftRequest71" role="tabpanel" data-tab="offerShiftRequest71" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_offerShiftRequest67" role="tabpanel" data-tab="offerShiftRequest67" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/offershiftrequest?view=graph-rest-1.0&amp;tabs=http">offerShiftRequest</a></p>
 <table>
@@ -7721,7 +7573,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_onlineMeeting72" role="tabpanel" data-tab="onlineMeeting72" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_onlineMeeting68" role="tabpanel" data-tab="onlineMeeting68" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/onlinemeeting?view=graph-rest-1.0&amp;tabs=http">onlineMeeting</a></p>
 <table>
@@ -7961,97 +7813,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_onPremisesExtensionAttributes73" role="tabpanel" data-tab="onPremisesExtensionAttributes73" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/onpremisesextensionattributes?view=graph-rest-1.0&amp;tabs=http">onPremisesExtensionAttributes</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">extensionAttribute1</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">First customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute2</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Second customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute3</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Third customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute4</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Fourth customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute5</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Fifth customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute6</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Sixth customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute7</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Seventh customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute8</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Eighth customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute9</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Ninth customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute10</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Tenth customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute11</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Eleventh customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute12</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Twelfth customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute13</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Thirteenth customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute14</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Fourteenth customizable extension attribute.</td>
-</tr>
-<tr>
-<td style="text-align: left;">extensionAttribute15</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Fifteenth customizable extension attribute.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_openShiftChangeRequest74" role="tabpanel" data-tab="openShiftChangeRequest74" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_openShiftChangeRequest69" role="tabpanel" data-tab="openShiftChangeRequest69" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/openshiftchangerequest?view=graph-rest-1.0&amp;tabs=http">openShiftChangeRequest</a></p>
 <table>
@@ -8136,7 +7898,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_opentypeextension75" role="tabpanel" data-tab="opentypeextension75" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_opentypeextension70" role="tabpanel" data-tab="opentypeextension70" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/opentypeextension?view=graph-rest-1.0&amp;tabs=http">opentypeextension</a></p>
 <table>
@@ -8161,7 +7923,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_organization76" role="tabpanel" data-tab="organization76" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_organization71" role="tabpanel" data-tab="organization71" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/organization?view=graph-rest-1.0&amp;tabs=http">organization</a></p>
 <table>
@@ -8306,7 +8068,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_organizationalBranding77" role="tabpanel" data-tab="organizationalBranding77" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_organizationalBranding72" role="tabpanel" data-tab="organizationalBranding72" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/organizationalbranding?view=graph-rest-1.0&amp;tabs=http">organizationalBranding</a></p>
 <table>
@@ -8481,7 +8243,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_organizationalBrandingLocalization78" role="tabpanel" data-tab="organizationalBrandingLocalization78" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_organizationalBrandingLocalization73" role="tabpanel" data-tab="organizationalBrandingLocalization73" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/organizationalbrandinglocalization?view=graph-rest-1.0&amp;tabs=http">organizationalBrandingLocalization</a></p>
 <table>
@@ -8656,7 +8418,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_orgContact79" role="tabpanel" data-tab="orgContact79" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_orgContact74" role="tabpanel" data-tab="orgContact74" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/orgcontact?view=graph-rest-1.0&amp;tabs=http">orgContact</a></p>
 <table>
@@ -8751,37 +8513,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_passwordProfile80" role="tabpanel" data-tab="passwordProfile80" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/passwordprofile?view=graph-rest-1.0&amp;tabs=http">passwordProfile</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">forceChangePasswordNextSignIn</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;"><code>true</code> if the user must change their password on the next sign-in; otherwise <code>false</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">forceChangePasswordNextSignInWithMfa</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">If <code>true</code>, at next sign-in, the user must perform a multifactor authentication (MFA) before being forced to change their password. The behavior is identical to <strong>forceChangePasswordNextSignIn</strong> except that the user is required to first perform a multifactor authentication before password change. After a password change, this property will be automatically reset to <code>false</code>. If not set, default is <code>false</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">password</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The password for the user. This property is required when a user is created. It can be updated, but the user will be required to change the password on the next sign-in. The password must satisfy minimum requirements as specified by the user's **p</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_pendingExternalUserProfile81" role="tabpanel" data-tab="pendingExternalUserProfile81" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_pendingExternalUserProfile75" role="tabpanel" data-tab="pendingExternalUserProfile75" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/pendingexternaluserprofile?view=graph-rest-1.0&amp;tabs=http">pendingExternalUserProfile</a></p>
 <table>
@@ -8861,7 +8593,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_personAnniversary82" role="tabpanel" data-tab="personAnniversary82" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_personAnniversary76" role="tabpanel" data-tab="personAnniversary76" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/personanniversary?view=graph-rest-1.0&amp;tabs=http">personAnniversary</a></p>
 <table>
@@ -8926,7 +8658,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_personAnnotation83" role="tabpanel" data-tab="personAnnotation83" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_personAnnotation77" role="tabpanel" data-tab="personAnnotation77" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/personannotation?view=graph-rest-1.0&amp;tabs=http">personAnnotation</a></p>
 <table>
@@ -8991,7 +8723,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_personAward84" role="tabpanel" data-tab="personAward84" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_personAward78" role="tabpanel" data-tab="personAward78" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/personaward?view=graph-rest-1.0&amp;tabs=http">personAward</a></p>
 <table>
@@ -9076,7 +8808,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_personCertification85" role="tabpanel" data-tab="personCertification85" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_personCertification79" role="tabpanel" data-tab="personCertification79" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/personcertification?view=graph-rest-1.0&amp;tabs=http">personCertification</a></p>
 <table>
@@ -9181,7 +8913,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_personInterest86" role="tabpanel" data-tab="personInterest86" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_personInterest80" role="tabpanel" data-tab="personInterest80" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/personinterest?view=graph-rest-1.0&amp;tabs=http">personInterest</a></p>
 <table>
@@ -9261,7 +8993,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_personName87" role="tabpanel" data-tab="personName87" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_personName81" role="tabpanel" data-tab="personName81" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/personname?view=graph-rest-1.0&amp;tabs=http">personName</a></p>
 <table>
@@ -9371,7 +9103,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_personResponsibility88" role="tabpanel" data-tab="personResponsibility88" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_personResponsibility82" role="tabpanel" data-tab="personResponsibility82" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/personresponsibility?view=graph-rest-1.0&amp;tabs=http">personResponsibility</a></p>
 <table>
@@ -9446,7 +9178,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_personWebsite89" role="tabpanel" data-tab="personWebsite89" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_personWebsite83" role="tabpanel" data-tab="personWebsite83" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/personwebsite?view=graph-rest-1.0&amp;tabs=http">personWebsite</a></p>
 <table>
@@ -9481,7 +9213,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_post90" role="tabpanel" data-tab="post90" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_post84" role="tabpanel" data-tab="post84" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/post?view=graph-rest-1.0&amp;tabs=http">post</a></p>
 <table>
@@ -9561,7 +9293,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_presence91" role="tabpanel" data-tab="presence91" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_presence85" role="tabpanel" data-tab="presence85" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/presence?view=graph-rest-1.0&amp;tabs=http">presence</a></p>
 <table>
@@ -9611,7 +9343,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_printer92" role="tabpanel" data-tab="printer92" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_printer86" role="tabpanel" data-tab="printer86" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0&amp;tabs=http">printer</a></p>
 <table>
@@ -9696,7 +9428,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_printTaskDefinition93" role="tabpanel" data-tab="printTaskDefinition93" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_printTaskDefinition87" role="tabpanel" data-tab="printTaskDefinition87" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/printtaskdefinition?view=graph-rest-1.0&amp;tabs=http">printTaskDefinition</a></p>
 <table>
@@ -9726,7 +9458,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_profile94" role="tabpanel" data-tab="profile94" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_profile88" role="tabpanel" data-tab="profile88" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/profile?view=graph-rest-1.0&amp;tabs=http">profile</a></p>
 <table>
@@ -9746,7 +9478,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_profilePhoto95" role="tabpanel" data-tab="profilePhoto95" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_profilePhoto89" role="tabpanel" data-tab="profilePhoto89" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/profilephoto?view=graph-rest-1.0&amp;tabs=http">profilePhoto</a></p>
 <table>
@@ -9776,7 +9508,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_projectParticipation96" role="tabpanel" data-tab="projectParticipation96" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_projectParticipation90" role="tabpanel" data-tab="projectParticipation90" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/projectparticipation?view=graph-rest-1.0&amp;tabs=http">projectParticipation</a></p>
 <table>
@@ -9866,7 +9598,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_regionalAndLanguageSettings97" role="tabpanel" data-tab="regionalAndLanguageSettings97" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_regionalAndLanguageSettings91" role="tabpanel" data-tab="regionalAndLanguageSettings91" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/regionalandlanguagesettings?view=graph-rest-1.0&amp;tabs=http">regionalAndLanguageSettings</a></p>
 <table>
@@ -9916,7 +9648,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_servicePrincipal98" role="tabpanel" data-tab="servicePrincipal98" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_servicePrincipal92" role="tabpanel" data-tab="servicePrincipal92" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/serviceprincipal?view=graph-rest-1.0&amp;tabs=http">servicePrincipal</a></p>
 <table>
@@ -10116,11 +9848,11 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_shift99" role="tabpanel" data-tab="shift99" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_shift93" role="tabpanel" data-tab="shift93" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/shift?view=graph-rest-1.0&amp;tabs=http">shift</a></p>
 </section>
-<section id="tabpanel_2_shiftPreferences100" role="tabpanel" data-tab="shiftPreferences100" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_shiftPreferences94" role="tabpanel" data-tab="shiftPreferences94" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/shiftpreferences?view=graph-rest-1.0&amp;tabs=http">shiftPreferences</a></p>
 <table>
@@ -10165,7 +9897,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_site101" role="tabpanel" data-tab="site101" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_site95" role="tabpanel" data-tab="site95" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/site?view=graph-rest-1.0&amp;tabs=http">site</a></p>
 <table>
@@ -10240,7 +9972,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_skillProficiency102" role="tabpanel" data-tab="skillProficiency102" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_skillProficiency96" role="tabpanel" data-tab="skillProficiency96" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/skillproficiency?view=graph-rest-1.0&amp;tabs=http">skillProficiency</a></p>
 <table>
@@ -10320,7 +10052,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_subscription103" role="tabpanel" data-tab="subscription103" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_subscription97" role="tabpanel" data-tab="subscription97" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/subscription?view=graph-rest-1.0&amp;tabs=http">subscription</a></p>
 <table>
@@ -10425,7 +10157,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_swapShiftsChangeRequest104" role="tabpanel" data-tab="swapShiftsChangeRequest104" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_swapShiftsChangeRequest98" role="tabpanel" data-tab="swapShiftsChangeRequest98" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/swapshiftschangerequest?view=graph-rest-1.0&amp;tabs=http">swapShiftsChangeRequest</a></p>
 <table>
@@ -10530,7 +10262,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_team105" role="tabpanel" data-tab="team105" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_team99" role="tabpanel" data-tab="team99" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/team?view=graph-rest-1.0&amp;tabs=http">team</a></p>
 <table>
@@ -10635,7 +10367,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_timeOffRequest106" role="tabpanel" data-tab="timeOffRequest106" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_timeOffRequest100" role="tabpanel" data-tab="timeOffRequest100" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/timeoffrequest?view=graph-rest-1.0&amp;tabs=http">timeOffRequest</a></p>
 <table>
@@ -10730,7 +10462,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_timeZoneInformation107" role="tabpanel" data-tab="timeZoneInformation107" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_timeZoneInformation101" role="tabpanel" data-tab="timeZoneInformation101" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/timezoneinformation?view=graph-rest-1.0&amp;tabs=http">timeZoneInformation</a></p>
 <table>
@@ -10755,7 +10487,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_todoTask108" role="tabpanel" data-tab="todoTask108" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_todoTask102" role="tabpanel" data-tab="todoTask102" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/todotask?view=graph-rest-1.0&amp;tabs=http">todoTask</a></p>
 <table>
@@ -10850,7 +10582,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_todoTaskList109" role="tabpanel" data-tab="todoTaskList109" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_todoTaskList103" role="tabpanel" data-tab="todoTaskList103" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/todotasklist?view=graph-rest-1.0&amp;tabs=http">todoTaskList</a></p>
 <table>
@@ -10890,7 +10622,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_usageRight110" role="tabpanel" data-tab="usageRight110" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_usageRight104" role="tabpanel" data-tab="usageRight104" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/usageright?view=graph-rest-1.0&amp;tabs=http">usageRight</a></p>
 <table>
@@ -10925,7 +10657,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_user111" role="tabpanel" data-tab="user111" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_user105" role="tabpanel" data-tab="user105" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/user?view=graph-rest-1.0&amp;tabs=http">user</a></p>
 <table>
@@ -11330,7 +11062,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_userAccountInformation112" role="tabpanel" data-tab="userAccountInformation112" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_userAccountInformation106" role="tabpanel" data-tab="userAccountInformation106" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/useraccountinformation?view=graph-rest-1.0&amp;tabs=http">userAccountInformation</a></p>
 <table>
@@ -11415,11 +11147,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_users113" role="tabpanel" data-tab="users113" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/users?view=graph-rest-1.0&amp;tabs=http">users</a></p>
-</section>
-<section id="tabpanel_2_userSettings114" role="tabpanel" data-tab="userSettings114" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_userSettings107" role="tabpanel" data-tab="userSettings107" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/usersettings?view=graph-rest-1.0&amp;tabs=http">userSettings</a></p>
 <table>
@@ -11454,7 +11182,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_virtualEventTownhall115" role="tabpanel" data-tab="virtualEventTownhall115" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_virtualEventTownhall108" role="tabpanel" data-tab="virtualEventTownhall108" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/virtualeventtownhall?view=graph-rest-1.0&amp;tabs=http">virtualEventTownhall</a></p>
 <table>
@@ -11544,7 +11272,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_virtualEventWebinar116" role="tabpanel" data-tab="virtualEventWebinar116" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_virtualEventWebinar109" role="tabpanel" data-tab="virtualEventWebinar109" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/virtualeventwebinar?view=graph-rest-1.0&amp;tabs=http">virtualEventWebinar</a></p>
 <table>
@@ -11619,7 +11347,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_webAccount117" role="tabpanel" data-tab="webAccount117" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_webAccount110" role="tabpanel" data-tab="webAccount110" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/webaccount?view=graph-rest-1.0&amp;tabs=http">webAccount</a></p>
 <table>
@@ -11699,7 +11427,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_workPosition118" role="tabpanel" data-tab="workPosition118" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_workPosition111" role="tabpanel" data-tab="workPosition111" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/workposition?view=graph-rest-1.0&amp;tabs=http">workPosition</a></p>
 <table>
@@ -11779,7 +11507,7 @@
 </tbody>
 </table>
 </section>
-<section id="tabpanel_2_yomiPersonName119" role="tabpanel" data-tab="yomiPersonName119" aria-hidden="true" hidden="hidden">
+<section id="tabpanel_2_yomiPersonName112" role="tabpanel" data-tab="yomiPersonName112" aria-hidden="true" hidden="hidden">
 
 <p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/yomipersonname?view=graph-rest-1.0&amp;tabs=http">yomiPersonName</a></p>
 <table>
