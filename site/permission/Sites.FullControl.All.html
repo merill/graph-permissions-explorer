@@ -103,6 +103,15 @@
 <p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
 <p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
 </div>
+<div class='alert alert-primary border-primary' role='note'>
+<h5 class='alert-heading'><i class='bi bi-robot me-2'></i>Using Microsoft Graph with AI agents like GitHub Copilot and Claude?</h5>
+<p class='mb-2'>Two free tools from Merill:</p>
+<ul>
+<li><a href='https://graph.pm' target='_blank'><strong>graph.pm</strong></a> is a Microsoft Graph skill for AI agents. It gives your agent up-to-date knowledge of every Graph API, with the permissions each one needs, searched locally in milliseconds.</li>
+<li><a href='https://lokka.dev' target='_blank'><strong>Lokka</strong></a> is a Microsoft 365 MCP server. It lets your agent query and manage your tenant through Microsoft Graph, right from your own computer.</li>
+</ul>
+<a class='btn btn-primary me-2' href='https://graph.pm' target='_blank'>Get graph.pm</a><a class='btn btn-outline-primary' href='https://lokka.dev' target='_blank'>Get Lokka</a>
+</div>
 <table>
 <thead>
 <tr>
@@ -153,7 +162,9 @@
 <section id="tabpanel_1_apiv1" role="tabpanel" data-tab="apiv1">
 
 <p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a></p>
+<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
+<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
+<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
 <table>
 <thead>
 <tr>
@@ -167,12 +178,40 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-removeretentionlabel?view=graph-rest-1.0&amp;tabs=http">DELETE /drives/{drive-id}/items/{item-id}/retentionLabel</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /drives/{drive-id}/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /drives/{id}/items/{id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /groups/{group-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-removeretentionlabel?view=graph-rest-1.0&amp;tabs=http">DELETE /groups/{group-id}/drive/items/{item-id}/retentionLabel</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /groups/{group-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /me/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-removeretentionlabel?view=graph-rest-1.0&amp;tabs=http">DELETE /me/drive/items/{item-id}/retentionLabel</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /me/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>DELETE /sites/{id}/lists/{id}/items/{id}/permissions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -185,6 +224,14 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/columndefinition-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /sites/{site-id}/contentTypes/{contentType-id}/columns/{column-id}</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /sites/{site-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /sites/{site-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -203,12 +250,64 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/documentsetversion-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /sites/{siteId}/lists/{listId}/items/{itemId}/documentSetVersions/{documentSetVersionId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-delete-permission?view=graph-rest-1.0&amp;tabs=http">DELETE /sites/{sitesId}/permissions/{permissionId}</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-removeretentionlabel?view=graph-rest-1.0&amp;tabs=http">DELETE /users/{user-id}/drive/items/{item-id}/retentionLabel</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /drives/{drive-id}/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets/{id}/sprites <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets/{id}/sprites/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets/{id}/sprites/{id}/content <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /groups/{group-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /groups/{group-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /me/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /me/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /sites/{id}/lists/{id}/permissions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /sites/{id}/searchCustomIndex(q={value}) <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -233,6 +332,14 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/columndefinition-get?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/contentTypes/{contentType-id}/columns/{column-id}</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /sites/{site-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /sites/{site-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -267,7 +374,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/list-list-permissions?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/lists/{list-id}/permissions</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-ispublished?view=graph-rest-1.0&amp;tabs=http">GET /sites/{siteId}/contentTypes/{contentTypeId}/isPublished</a></div></td>
 </tr>
 <tr>
@@ -307,11 +414,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/richlongrunningoperation-get?view=graph-rest-1.0&amp;tabs=http">GET /sites/{siteId}/operations/{richLongRunningOperation-ID}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-list-permissions?view=graph-rest-1.0&amp;tabs=http">GET /sites/{sitesId}/permissions</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-get-permission?view=graph-rest-1.0&amp;tabs=http">GET /sites/{sitesId}/permissions/{permissionId}</a></div></td>
 </tr>
 <tr>
@@ -343,7 +450,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/columndefinition-update?view=graph-rest-1.0&amp;tabs=http">PATCH /sites/{site-id}/lists/{list-id}/contentTypes/{contentType-id}/columns/{column-id}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-update-permission?view=graph-rest-1.0&amp;tabs=http">PATCH /sites/{sitesId}/permissions/{permissionId}</a></div></td>
 </tr>
 <tr>
@@ -351,12 +458,44 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-post-permissions?view=graph-rest-1.0&amp;tabs=http">POST /drives/{drive-id}/items/{item-id}/permissions</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /drives/{drive-id}/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='text-break'>POST /drives/{id}/items/{id}/checkAccess <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /drives/{id}/items/{id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /groups/{group-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-post-permissions?view=graph-rest-1.0&amp;tabs=http">POST /groups/{group-id}/drive/items/{item-id}/permissions</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /groups/{group-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /me/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-post-permissions?view=graph-rest-1.0&amp;tabs=http">POST /me/drive/items/{item-id}/permissions</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /me/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>POST /sites/{id}/pages/{id}/saveAsTemplate <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -369,6 +508,14 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-post-columns?view=graph-rest-1.0&amp;tabs=http">POST /sites/{site-id}/contentTypes/{contentType-id}/columns</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /sites/{site-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /sites/{site-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -407,11 +554,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-copytodefaultcontentlocation?view=graph-rest-1.0&amp;tabs=http">POST /sites/{siteId}/contentTypes/{contentTypeId}/copyToDefaultContentLocation </a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-publish?view=graph-rest-1.0&amp;tabs=http">POST /sites/{siteId}/contentTypes/{contentTypeId}/publish</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-unpublish?view=graph-rest-1.0&amp;tabs=http">POST /sites/{siteId}/contentTypes/{contentTypeId}/unpublish</a></div></td>
 </tr>
 <tr>
@@ -435,7 +582,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/documentsetversion-restore?view=graph-rest-1.0&amp;tabs=http">POST /sites/{siteId}/lists/{listId}/items/{itemId}/documentSetVersions/{documentSetVersionId}/restore</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-post-permissions?view=graph-rest-1.0&amp;tabs=http">POST /sites/{sitesId}/permissions</a></div></td>
 </tr>
 <tr>
@@ -448,7 +595,9 @@
 <section id="tabpanel_1_apibeta" role="tabpanel" data-tab="apibeta" aria-hidden="true" hidden="hidden">
 
 <p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a></p>
+<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
+<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
+<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
 <table>
 <thead>
 <tr>
@@ -462,8 +611,32 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-removeretentionlabel?view=graph-rest-beta&amp;tabs=http">DELETE /drives/{drive-id}/items/{item-id}/retentionLabel</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /drives/{drive-id}/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>DELETE /drives/{id}/items/{id}/extensions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>DELETE /drives/{id}/items/{id}/extensions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /drives/{id}/items/{id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /groups/{group-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-removeretentionlabel?view=graph-rest-beta&amp;tabs=http">DELETE /groups/{group-id}/drive/items/{item-id}/retentionLabel</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /groups/{group-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -472,6 +645,10 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/nameditem-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/drive/items/{id}/workbook/worksheets/{id|name}/names/{name}</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /me/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
@@ -486,6 +663,26 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/nameditem-delete?view=graph-rest-beta&amp;tabs=http">DELETE /me/drive/root:/{item-path}:/workbook/worksheets/{id|name}/names/{name}</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /me/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>DELETE /sites/{id}/extensions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>DELETE /sites/{id}/extensions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>DELETE /sites/{id}/lists/{id}/items/{id}/permissions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>DELETE /sites/{id}/pageTemplates/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/columndefinition-delete?view=graph-rest-beta&amp;tabs=http">DELETE /sites/{site-id}/columns/{column-id}</a></div></td>
 </tr>
@@ -496,6 +693,14 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/columndefinition-delete?view=graph-rest-beta&amp;tabs=http">DELETE /sites/{site-id}/contentTypes/{contentType-id}/columns/{column-id}</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /sites/{site-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>DELETE /sites/{site-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -522,12 +727,88 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/documentsetversion-delete?view=graph-rest-beta&amp;tabs=http">DELETE /sites/{siteId}/lists/{listId}/items/{itemId}/documentSetVersions/{documentSetVersionId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-delete-permission?view=graph-rest-beta&amp;tabs=http">DELETE /sites/{sitesId}/permissions/{permissionId}</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-removeretentionlabel?view=graph-rest-beta&amp;tabs=http">DELETE /users/{user-id}/drive/items/{item-id}/retentionLabel</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /drives/{drive-id}/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/extensions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/extensions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets/{id}/sprites <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets/{id}/sprites/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/previewThumbnailsQualitySets/{id}/sprites/{id}/content <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /drives/{id}/items/{id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /groups/{group-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /groups/{group-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /me/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /me/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /sites/{id}/extensions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /sites/{id}/extensions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /sites/{id}/lists/{id}/permissions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /sites/{id}/pageTemplates <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /sites/{id}/pageTemplates/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>GET /sites/{id}/searchCustomIndex(q={value}) <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -552,6 +833,14 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/columndefinition-get?view=graph-rest-beta&amp;tabs=http">GET /sites/{site-id}/contentTypes/{contentType-id}/columns/{column-id}</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /sites/{site-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>GET /sites/{site-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -598,7 +887,7 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/pagetemplate-list?view=graph-rest-beta&amp;tabs=http">GET /sites/{site-id}/pageTemplates/microsoft.graph.pageTemplate</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-ispublished?view=graph-rest-beta&amp;tabs=http">GET /sites/{siteId}/contentTypes/{contentTypeId}/isPublished</a></div></td>
 </tr>
 <tr>
@@ -638,11 +927,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/richlongrunningoperation-get?view=graph-rest-beta&amp;tabs=http">GET /sites/{siteId}/operations/{richLongRunningOperation-ID}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-list-permissions?view=graph-rest-beta&amp;tabs=http">GET /sites/{sitesId}/permissions</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-get-permission?view=graph-rest-beta&amp;tabs=http">GET /sites/{sitesId}/permissions/{permissionId}</a></div></td>
 </tr>
 <tr>
@@ -652,6 +941,26 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-getoperationstatus?view=graph-rest-beta&amp;tabs=http">GET /sites/getOperationStatus(operationId='{siteOperationId}')</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>PATCH /drives/{id}/items/{id}/extensions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>PATCH /drives/{id}/items/{id}/extensions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>PATCH /sites/{id}/extensions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>PATCH /sites/{id}/extensions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>PATCH /sites/{id}/pageTemplates/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -686,8 +995,12 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/list-update-permissions?view=graph-rest-beta&amp;tabs=http">PATCH /sites/{site-id}/lists/{list-id}/permissions/{permissionId}</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-update-permission?view=graph-rest-beta&amp;tabs=http">PATCH /sites/{sitesId}/permissions/{permissionId}</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='text-break'>POST /copilot/sharepoint/grounding/fetchResources <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -734,6 +1047,10 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-post-permissions?view=graph-rest-beta&amp;tabs=http">POST /drives/{drive-id}/items/{item-id}/permissions</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /drives/{drive-id}/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-archive?view=graph-rest-beta&amp;tabs=http">POST /drives/{drivesId}/items/{driveItemId}/archive</a></div></td>
 </tr>
@@ -750,12 +1067,44 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-unarchive?view=graph-rest-beta&amp;tabs=http">POST /drives/{drivesId}/root/unarchive</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
+<td><div class='text-break'>POST /drives/{id}/items/{id}/checkAccess <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>POST /drives/{id}/items/{id}/extensions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>POST /drives/{id}/items/{id}/extensions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /drives/{id}/items/{id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /groups/{group-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-post-permissions?view=graph-rest-beta&amp;tabs=http">POST /groups/{group-id}/drive/items/{item-id}/permissions</a></div></td>
 </tr>
 <tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /groups/{group-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /me/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/driveitem-post-permissions?view=graph-rest-beta&amp;tabs=http">POST /me/drive/items/{item-id}/permissions</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /me/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -779,6 +1128,22 @@
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>POST /sites/{id}/extensions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>POST /sites/{id}/extensions/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>POST /sites/{id}/pages/{id}/saveAsTemplate <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>POST /sites/{id}/pageTemplates <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-archive?view=graph-rest-beta&amp;tabs=http">POST /sites/{site-id}/archive</a></div></td>
 </tr>
 <tr>
@@ -792,6 +1157,14 @@
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-post-columns?view=graph-rest-beta&amp;tabs=http">POST /sites/{site-id}/contentTypes/{contentType-id}/columns</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /sites/{site-id}/drive/items/{item-id}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
+<td><div class='text-break'>POST /sites/{site-id}/drive/root:/{item-path}/media/reactions <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -834,11 +1207,11 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-copytodefaultcontentlocation?view=graph-rest-beta&amp;tabs=http">POST /sites/{siteId}/contentTypes/{contentTypeId}/copyToDefaultContentLocation</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-publish?view=graph-rest-beta&amp;tabs=http">POST /sites/{siteId}/contentTypes/{contentTypeId}/publish</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/contenttype-unpublish?view=graph-rest-beta&amp;tabs=http">POST /sites/{siteId}/contentTypes/{contentTypeId}/unpublish</a></div></td>
 </tr>
 <tr>
@@ -862,12 +1235,16 @@
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/documentsetversion-restore?view=graph-rest-beta&amp;tabs=http">POST /sites/{siteId}/lists/{listId}/items/{itemId}/documentSetVersions/{documentSetVersionId}/restore</a></div></td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/site-post-permissions?view=graph-rest-beta&amp;tabs=http">POST /sites/{sitesId}/permissions</a></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
 <td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/list-post-permissions?view=graph-rest-beta&amp;tabs=http">POST /sites/f2d90359-865b-4b6c-8848-d2722dd630e5/lists/1d702d60-503c-4924-abfd-028c65fc89ed/permissions</a></div></td>
+</tr>
+<tr>
+<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
+<td><div class='text-break'>POST /sites/id/contenttypes/id/copytodefaultcontentlocation <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
 </tr>
 <tr>
 <td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
@@ -2683,7 +3060,7 @@
     <footer class="border-top text-secondary">
       <div class="container-xxl">
         <div class="flex-fill">
-          <span>Created by <strong><a href='https://merill.net'>merill</a></strong></span> | <span>Sign up to my weekly <a href='https://entra.news'>Entra newsletter</a></span> | <span><a href='https://github.com/merill/graphpermissions.github.io/issues'>Submit feedback</a></span>
+          <span>Created by <strong><a href='https://merill.net'>merill</a></strong></span> | <span>Sign up to my weekly <a href='https://entra.news'>Entra newsletter</a></span> | <span>Graph for AI agents: <a href='https://graph.pm'>graph.pm</a> and <a href='https://lokka.dev'>Lokka</a></span> | <span><a href='https://github.com/merill/graphpermissions.github.io/issues'>Submit feedback</a></span>
         </div>
       </div>
     </footer>
