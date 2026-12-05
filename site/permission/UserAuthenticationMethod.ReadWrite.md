@@ -3,6 +3,7 @@
 > Allows the app to read and write the signed-in user's authentication methods, including phone numbers and Authenticator app settings.                       This does not allow the app to see secret information like the signed-in user's passwords, or                      to sign-in or otherwise use the signed-in user's authentication methods.  
 
 Source: https://graphpermissions.merill.net/permission/UserAuthenticationMethod.ReadWrite.html
+Last changed: 2026-12-05 (60 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,14 +24,16 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (80)
+## APIs (140)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | GET | `/identityGovernance/roleManagementAlerts/operations/{id}` | beta | Delegated |  | UserAuthenticationMethod.Read.All (Delegated) | Get-MgBetaIdentityGovernanceRoleManagementAlertOperation |
+| POST | `/me/authentication/emailmethods` | v1.0, beta | Delegated | Delegated |  | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
 | GET | `/me/authentication/emailMethods` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
+| PATCH | `/me/authentication/emailmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserAuthenticationEmailMethod, Update-MgBetaUserAuthenticationEmailMethod |
 | GET | `/me/authentication/emailMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | DELETE | `/me/authentication/emailMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationEmailMethod, Remove-MgBetaUserAuthenticationEmailMethod |
 | GET | `/me/authentication/externalAuthenticationMethods` | v1.0, beta | Delegated |  | UserAuthMethod-External.Read (Delegated) | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |
@@ -62,7 +65,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/authentication/passwordMethods` | v1.0, beta | Delegated |  | UserAuthMethod-Password.Read (Delegated) | Get-MgUserAuthenticationPasswordMethod, Get-MgBetaUserAuthenticationPasswordMethod |
 | GET | `/me/authentication/passwordMethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Password.Read (Delegated) | Get-MgUserAuthenticationPasswordMethod, Get-MgBetaUserAuthenticationPasswordMethod |
 | GET | `/me/authentication/passwordmethods/{id}/isUpdateSupported` | v1.0, beta | Delegated |  | UserAuthMethod-Password.Read (Delegated) |  |
+| POST | `/me/authentication/phonemethods` | v1.0, beta | Delegated | Delegated |  | New-MgUserAuthenticationPhoneMethod, New-MgBetaUserAuthenticationPhoneMethod |
 | GET | `/me/authentication/phoneMethods` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
+| PATCH | `/me/authentication/phonemethods/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserAuthenticationPhoneMethod, Update-MgBetaUserAuthenticationPhoneMethod |
 | GET | `/me/authentication/phoneMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
 | DELETE | `/me/authentication/phoneMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationPhoneMethod, Remove-MgBetaUserAuthenticationPhoneMethod |
 | POST | `/me/authentication/phoneMethods/{id}/disableSmsSignIn` | v1.0, beta | Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | Disable-MgUserAuthenticationPhoneMethodSmsSignIn |
@@ -92,23 +97,79 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/authentication/windowsHelloForBusinessMethods` | v1.0, beta | Delegated |  | UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 | GET | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 | DELETE | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
-| POST | `/users/{id}/authentication/emailMethods` | v1.0, beta | Delegated | Delegated |  | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
-| PATCH | `/users/{id}/authentication/emailMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserAuthenticationEmailMethod, Update-MgBetaUserAuthenticationEmailMethod |
+| GET | `/users/{id}/authentication/emailmethods` | v1.0, beta | Delegated |  | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
+| POST | `/users/{id}/authentication/emailMethods` | v1.0, beta | Delegated |  | UserAuthMethod-Email.ReadWrite (Delegated) | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
+| GET | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
+| DELETE | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Email.ReadWrite (Delegated) | Remove-MgUserAuthenticationEmailMethod, Remove-MgBetaUserAuthenticationEmailMethod |
+| PATCH | `/users/{id}/authentication/emailMethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Email.ReadWrite (Delegated) | Update-MgUserAuthenticationEmailMethod, Update-MgBetaUserAuthenticationEmailMethod |
+| GET | `/users/{id}/authentication/externalauthenticationmethods` | v1.0, beta | Delegated |  | UserAuthMethod-External.Read (Delegated) | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |
 | POST | `/users/{id}/authentication/externalAuthenticationMethods` | v1.0, beta | Delegated |  | UserAuthMethod-External.ReadWrite (Delegated) | New-MgUserAuthenticationExternalAuthenticationMethod, New-MgBetaUserAuthenticationExternalAuthenticationMethod |
+| GET | `/users/{id}/authentication/externalauthenticationmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-External.Read (Delegated) | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |
 | DELETE | `/users/{id}/authentication/externalauthenticationmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-External.ReadWrite (Delegated) | Remove-MgUserAuthenticationExternalAuthenticationMethod, Remove-MgBetaUserAuthenticationExternalAuthenticationMethod |
 | DELETE | `/users/{id}/authentication/externalAuthenticationMethods/{id}/$ref` | v1.0, beta | Delegated |  | UserAuthMethod-External.ReadWrite (Delegated) |  |
 | GET | `/users/{id}/authentication/federatedIdentityCredentialMethods` | v1.0, beta | Delegated |  | UserAuthenticationMethod.Read (Delegated) |  |
 | GET | `/users/{id}/authentication/federatedIdentityCredentialMethods/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/authentication/federatedIdentityCredentialMethods/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/authentication/fido2Methods` | v1.0, beta | Delegated |  | UserAuthMethod-Passkey.Read (Delegated) | Get-MgUserAuthenticationFido2Method, Get-MgBetaUserAuthenticationFido2Method |
+| GET | `/users/{id}/authentication/fido2Methods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Passkey.Read (Delegated) | Get-MgUserAuthenticationFido2Method, Get-MgBetaUserAuthenticationFido2Method |
+| PATCH | `/users/{id}/authentication/fido2Methods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Passkey.ReadWrite (Delegated) |  |
+| DELETE | `/users/{id}/authentication/fido2Methods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Passkey.ReadWrite (Delegated) | Remove-MgUserAuthenticationFido2Method, Remove-MgBetaUserAuthenticationFido2Method |
+| GET | `/users/{id}/authentication/hardwareOathMethods` | beta | Delegated |  | UserAuthMethod-HardwareOATH.Read (Delegated) | Get-MgBetaUserAuthenticationHardwareOathMethod |
+| POST | `/users/{id}/authentication/hardwareOathMethods` | beta | Delegated |  | UserAuthMethod-HardwareOATH.ReadWrite (Delegated) | New-MgBetaUserAuthenticationHardwareOathMethod |
+| GET | `/users/{id}/authentication/hardwareOathMethods/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserAuthenticationHardwareOathMethod |
+| DELETE | `/users/{id}/authentication/hardwareOathMethods/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserAuthenticationHardwareOathMethod |
+| POST | `/users/{id}/authentication/hardwareOathMethods/{id}/activate` | beta | Delegated |  | UserAuthMethod-HardwareOATH.ReadWrite (Delegated) | Initialize-MgBetaUserAuthenticationHardwareOathMethod |
+| POST | `/users/{id}/authentication/hardwareOathMethods/assignAndActivate` | beta | Delegated |  | UserAuthMethod-HardwareOATH.ReadWrite (Delegated) | Set-MgBetaUserAuthenticationHardwareOathMethodAndActivate |
+| POST | `/users/{id}/authentication/hardwareOathMethods/assignAndActivateBySerialNumber` | beta | Delegated |  | UserAuthMethod-HardwareOATH.ReadWrite (Delegated) | Set-MgBetaUserAuthenticationHardwareOathMethodAndActivateBySerialNumber |
+| POST | `/users/{id}/authentication/hardwareOathMethods/deactivate` | beta | Delegated |  | UserAuthMethod-HardwareOATH.ReadWrite (Delegated) |  |
+| GET | `/users/{id}/authentication/methods` | v1.0, beta | Delegated |  | UserAuthenticationMethod.Read.All (Delegated) | Get-MgUserAuthenticationMethod, Get-MgBetaUserAuthenticationMethod |
 | GET | `/users/{id}/authentication/methods/{id}` | beta | Delegated |  | UserAuthenticationMethod.Read (Delegated) | Get-MgBetaUserAuthenticationMethod |
+| GET | `/users/{id}/authentication/methods/{id}/isUpdateSupported` | v1.0, beta | Delegated |  | UserAuthenticationMethod.Read (Delegated) |  |
+| GET | `/users/{id}/authentication/microsoftauthenticatormethods` | v1.0, beta | Delegated |  | UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
+| GET | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
+| DELETE | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationMicrosoftAuthenticatorMethod, Remove-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
 | GET | `/users/{id}/authentication/operations/{id}` | v1.0 | Delegated |  | UserAuthenticationMethod.Read.All (Delegated) | Get-MgUserAuthenticationOperation |
-| POST | `/users/{id}/authentication/phoneMethods` | v1.0, beta | Delegated | Delegated |  | New-MgUserAuthenticationPhoneMethod, New-MgBetaUserAuthenticationPhoneMethod |
-| PATCH | `/users/{id}/authentication/phoneMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserAuthenticationPhoneMethod, Update-MgBetaUserAuthenticationPhoneMethod |
+| GET | `/users/{id}/authentication/passwordlessmicrosoftauthenticatormethods` | beta | Delegated |  | UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |
+| GET | `/users/{id}/authentication/passwordlessmicrosoftauthenticatormethods/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |
+| DELETE | `/users/{id}/authentication/passwordlessmicrosoftauthenticatormethods/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |
+| GET | `/users/{id}/authentication/passwordmethods` | v1.0, beta | Delegated |  | UserAuthMethod-Password.Read (Delegated) | Get-MgUserAuthenticationPasswordMethod, Get-MgBetaUserAuthenticationPasswordMethod |
+| GET | `/users/{id}/authentication/passwordmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Password.Read (Delegated) | Get-MgUserAuthenticationPasswordMethod, Get-MgBetaUserAuthenticationPasswordMethod |
+| GET | `/users/{id}/authentication/passwordmethods/{id}/isUpdateSupported` | v1.0, beta | Delegated |  | UserAuthMethod-Password.Read (Delegated) |  |
+| GET | `/users/{id}/authentication/phonemethods` | v1.0, beta | Delegated |  | UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
+| POST | `/users/{id}/authentication/phoneMethods` | v1.0, beta | Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | New-MgUserAuthenticationPhoneMethod, New-MgBetaUserAuthenticationPhoneMethod |
+| GET | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
+| DELETE | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | Remove-MgUserAuthenticationPhoneMethod, Remove-MgBetaUserAuthenticationPhoneMethod |
+| PATCH | `/users/{id}/authentication/phoneMethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | Update-MgUserAuthenticationPhoneMethod, Update-MgBetaUserAuthenticationPhoneMethod |
+| POST | `/users/{id}/authentication/phonemethods/{id}/disablesmssignin` | v1.0 | Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | Disable-MgUserAuthenticationPhoneMethodSmsSignIn |
+| POST | `/users/{id}/authentication/phonemethods/{id}/enablesmssignin` | v1.0 | Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | Enable-MgUserAuthenticationPhoneMethodSmsSignIn |
+| GET | `/users/{id}/authentication/platformCredentialMethods` | v1.0, beta | Delegated |  | UserAuthMethod-PlatformCred.Read (Delegated) | Get-MgUserAuthenticationPlatformCredentialMethod, Get-MgBetaUserAuthenticationPlatformCredentialMethod |
+| GET | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationPlatformCredentialMethod, Get-MgBetaUserAuthenticationPlatformCredentialMethod |
+| DELETE | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationPlatformCredentialMethod, Remove-MgBetaUserAuthenticationPlatformCredentialMethod |
+| PUT | `/users/{id}/authentication/qrcodepinmethod` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) |  |
+| PATCH | `/users/{id}/authentication/qrcodepinmethod` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) |  |
 | GET | `/users/{id}/authentication/qrCodePinMethod` | v1.0 | Delegated |  | UserAuthMethod-QR.Read (Delegated) |  |
 | DELETE | `/users/{id}/authentication/qrCodePinMethod` | v1.0 | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) |  |
+| GET | `/users/{id}/authentication/qrcodepinmethod/pin` | beta | Delegated |  | UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodPin |
+| PATCH | `/users/{id}/authentication/qrcodepinmethod/pin` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) | Update-MgBetaUserAuthenticationQrCodePinMethodPin |
+| DELETE | `/users/{id}/authentication/qrcodepinmethod/pin` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) | Remove-MgBetaUserAuthenticationQrCodePinMethodPin |
+| GET | `/users/{id}/authentication/qrcodepinmethod/standardqrcode` | beta | Delegated |  | UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodStandardQrCode |
+| PATCH | `/users/{id}/authentication/qrcodepinmethod/standardqrcode` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) | Update-MgBetaUserAuthenticationQrCodePinMethodStandardQrCode |
+| DELETE | `/users/{id}/authentication/qrcodepinmethod/standardqrcode` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) | Remove-MgBetaUserAuthenticationQrCodePinMethodStandardQrCode |
+| GET | `/users/{id}/authentication/qrcodepinmethod/temporaryqrcode` | beta | Delegated |  | UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
+| PATCH | `/users/{id}/authentication/qrcodepinmethod/temporaryqrcode` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) | Update-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
+| DELETE | `/users/{id}/authentication/qrcodepinmethod/temporaryqrcode` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) | Remove-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
 | GET | `/users/{id}/authentication/signInPreferences` | beta | Application, Delegated |  | Policy.Read.All (Application), UserAuthenticationMethod.Read (Delegated) | Get-MgBetaUserAuthenticationSignInPreference |
 | PATCH | `/users/{id}/authentication/signInPreferences` | beta | Application, Delegated | Application, Delegated |  | Update-MgBetaUserAuthenticationSignInPreference |
+| GET | `/users/{id}/authentication/softwareoathmethods` | v1.0, beta | Delegated |  | UserAuthMethod-SoftwareOATH.Read (Delegated) | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
+| GET | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
+| DELETE | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationSoftwareOathMethod, Remove-MgBetaUserAuthenticationSoftwareOathMethod |
+| GET | `/users/{id}/authentication/temporaryaccesspassmethods` | v1.0, beta | Delegated |  | UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | POST | `/users/{id}/authentication/temporaryAccessPassMethods` | v1.0, beta | Delegated |  | UserAuthMethod-TAP.Read (Delegated) | New-MgUserAuthenticationTemporaryAccessPassMethod, New-MgBetaUserAuthenticationTemporaryAccessPassMethod |
+| GET | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
+| DELETE | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationTemporaryAccessPassMethod, Remove-MgBetaUserAuthenticationTemporaryAccessPassMethod |
+| GET | `/users/{id}/authentication/windowshelloforbusinessmethods` | v1.0, beta | Delegated |  | UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| GET | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| DELETE | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 
 ## Data it exposes
 

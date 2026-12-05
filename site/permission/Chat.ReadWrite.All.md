@@ -3,6 +3,7 @@
 > Allows an app to read and write all one-to-one and group chats in Microsoft Teams, without a signed-in user. Does not allow sending messages.
 
 Source: https://graphpermissions.merill.net/permission/Chat.ReadWrite.All.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (50)
+## APIs (52)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -70,10 +71,12 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/teams/{id}/channels/{id}/messages/{id}/replies/{id}` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgTeamChannelMessageReply, Get-MgBetaTeamChannelMessageReply |
 | GET | `/teams/{id}/channels/{id}/messages/{id}/replies/{id}/hostedContents` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgTeamChannelMessageReplyHostedContent, Get-MgBetaTeamChannelMessageReplyHostedContent |
 | GET | `/teams/{id}/channels/{id}/messages/{id}/replies/{id}/hostedContents/{id}` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgTeamChannelMessageReplyHostedContent, Get-MgBetaTeamChannelMessageReplyHostedContent |
+| GET | `/users/{id}/chats` | v1.0, beta | Application |  | Chat.ReadBasic.All (Application) | Get-MgUserChat, Get-MgBetaUserChat |
 | GET | `/users/{id}/chats/{id}` | v1.0, beta | Application |  | Chat.ReadBasic.WhereInstalled (Application) | Get-MgUserChat, Get-MgBetaUserChat |
 | GET | `/users/{id}/chats/{id}/members` | v1.0, beta | Application |  | ChatMember.Read.All (Application) | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 | GET | `/users/{id}/chats/{id}/members/{id}` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 | GET | `/users/{id}/chats/{id}/messages` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
+| GET | `/users/{id}/chats/{id}/messages/{id}` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents/{id}` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
 | GET | `/users/{id}/chats/getAllMessages` | v1.0, beta | Application |  | Chat.Read.All (Application) |  |

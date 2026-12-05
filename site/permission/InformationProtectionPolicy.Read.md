@@ -3,6 +3,7 @@
 > Allows an app to read information protection sensitivity labels and label policy settings, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/InformationProtectionPolicy.Read.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (36)
+## APIs (37)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -30,6 +31,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/informationprotection/policy/labels/extractLabel` | beta | Delegated | Delegated |  | Invoke-MgBetaExtractInformationProtectionPolicyLabel |
 | GET | `/me/informationProtection/policy/labels` | beta | Delegated | Delegated |  | Get-MgBetaUserInformationProtectionPolicyLabel |
 | GET | `/me/informationProtection/policy/labels/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserInformationProtectionPolicyLabel |
+| POST | `/me/informationprotection/policy/labels/evaluateapplication` | beta | Delegated | Delegated |  | Test-MgBetaUserInformationProtectionPolicyLabelApplication |
 | GET | `/me/security/informationProtection/labelPolicySettings` | beta | Delegated | Delegated |  | Get-MgBetaUserSecurityInformationProtectionLabelPolicySetting |
 | GET | `/me/security/informationProtection/sensitivityLabels` | beta | Delegated | Delegated |  | Get-MgBetaUserSecurityInformationProtectionSensitivityLabel |
 | GET | `/me/security/informationProtection/sensitivityLabels/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserSecurityInformationProtectionSensitivityLabel |

@@ -3,6 +3,7 @@
 > Allows the app to read and write Windows Hello authentication methods of all users in your organization that the signed-in user has access to. This does not allow the app to see secret information like passwords, or to sign-in or otherwise use the authentication methods.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-WindowsHello.ReadWrite.All.html
+Last changed: 2026-12-05 (3 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (3)
+## APIs (6)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -31,7 +32,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/me/authentication/windowsHelloForBusinessMethods` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 | GET | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
-| DELETE | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| DELETE | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| GET | `/users/{id}/authentication/windowshelloforbusinessmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-WindowsHello.Read.All (Application), UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| GET | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-WindowsHello.Read.All (Application), UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| DELETE | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 
 ## Data it exposes
 

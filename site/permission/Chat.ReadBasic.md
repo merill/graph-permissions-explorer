@@ -3,6 +3,7 @@
 > Allows an app to read the members and descriptions of one-to-one and group chat threads, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Chat.ReadBasic.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (19)
+## APIs (20)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -38,6 +39,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Delegated | Delegated |  | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
 | GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/teams/{id}/channels/{id}/members/{id}` | v1.0 | Delegated |  |  |  |
+| GET | `/users/{id}/chats` | v1.0, beta | Delegated | Delegated |  | Get-MgUserChat, Get-MgBetaUserChat |
 | GET | `/users/{id}/chats/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserChat, Get-MgBetaUserChat |
 | GET | `/users/{id}/chats/{id}/members` | v1.0, beta | Delegated | Delegated |  | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 | GET | `/users/{id}/chats/{id}/members/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserChatMember, Get-MgBetaUserChatMember |

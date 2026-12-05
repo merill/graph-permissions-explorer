@@ -3,6 +3,7 @@
 > Allows the app to create, read, update and delete applications and service principals on behalf of the signed-in user. Allows management of app role assignments, except those exposed by Microsoft Graph. Does not allow management of delegated permission grants.
 
 Source: https://graphpermissions.merill.net/permission/Application.ReadWrite.All.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 Permissions that allow managing credentials, such as *Application.ReadWrite.All*, allow an application to act as other entities, and use the privileges they were granted. Use caution when granting any of these permissions.
 
-## APIs (303)
+## APIs (307)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -334,7 +335,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/servicePrincipals/delta` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application), Directory.Read.All (Delegated) | Get-MgServicePrincipalDelta, Get-MgBetaServicePrincipalDelta |
 | GET | `/servicePrincipals/microsoft.graph.agentIdentity/{id}/inheritedAppRoleAssignments` | beta | Application, Delegated |  | Application.Read.All (Application) |  |
 | GET | `/serviceTreeAttributionServices` | beta | Delegated | Delegated |  |  |
+| POST | `/users/{id}/checkmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
+| POST | `/users/{id}/checkmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
 | POST | `/users/{id}/deletePasswordSingleSignOnCredentials` | beta | Delegated |  | Directory.AccessAsUser.All (Delegated) | Remove-MgBetaUserPasswordSingleSignOnCredential |
+| POST | `/users/{id}/getmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgUserMemberGroup, Get-MgBetaUserMemberGroup |
+| POST | `/users/{id}/getmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
 | POST | `/users/{id}/getPasswordSingleSignOnCredentials` | beta | Delegated |  | Directory.AccessAsUser.All (Delegated) | Get-MgBetaUserPasswordSingleSignOnCredential |
 
 ## Data it exposes

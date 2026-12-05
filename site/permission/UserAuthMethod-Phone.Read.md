@@ -3,6 +3,7 @@
 > Allows the app to read the signed-in user's phone authentication methods. This does not allow the app to see secret information like passwords, or to sign-in or otherwise use the authentication methods.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-Phone.Read.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (2)
+## APIs (4)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -24,6 +25,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/me/authentication/phoneMethods` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
 | GET | `/me/authentication/phoneMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
+| GET | `/users/{id}/authentication/phonemethods` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
+| GET | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
 
 ## Data it exposes
 

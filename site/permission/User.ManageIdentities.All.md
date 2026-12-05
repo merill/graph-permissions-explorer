@@ -3,6 +3,7 @@
 > Allows the app to read, update and delete identities that are associated with a user's account that the signed-in user has access to. This controls the identities users can sign-in with.
 
 Source: https://graphpermissions.merill.net/permission/User.ManageIdentities.All.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,13 +24,14 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (3)
+## APIs (4)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | PATCH | `/me` | v1.0, beta | Application, Delegated |  | User-Mail.ReadWrite.All (Application), User.ReadWrite (Delegated) | Update-MgUser, Update-MgBetaUser |
+| PATCH | `/users/{id}` | v1.0, beta | Application, Delegated |  |  | Update-MgUser, Update-MgBetaUser |
 | POST | `/users/{id}/retryServiceProvisioning` | v1.0, beta | Application, Delegated | Application | User.ReadWrite (Delegated) | Invoke-MgRetryUserServiceProvisioning, Invoke-MgBetaRetryUserServiceProvisioning |
 | PATCH | `/users/microsoft.graph.agentUser/{id}` | v1.0, beta | Application, Delegated |  | User-Mail.ReadWrite.All (Application) |  |
 

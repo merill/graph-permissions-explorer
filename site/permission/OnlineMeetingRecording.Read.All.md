@@ -3,6 +3,7 @@
 > Allows the app to read all recordings of online meetings, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OnlineMeetingRecording.Read.All.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 Administrators can configure [application access policy](https://docs.microsoft.com/graph/cloud-communication-online-meeting-application-access-policy) to allow apps to access online meetings on behalf of a user.
 
-## APIs (15)
+## APIs (16)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -45,6 +46,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/users/{id}/onlineMeetings/{id}/recordings` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingRecording, Get-MgBetaUserOnlineMeetingRecording |
 | GET | `/users/{id}/onlineMeetings/{id}/recordings/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingRecording |
+| GET | `/users/{id}/onlinemeetings/{id}/recordings/{id}/content` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingRecordingContent, Get-MgBetaUserOnlineMeetingRecordingContent |
 | GET | `/users/{id}/onlinemeetings/getAllRecordings` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/onlineMeetings/getAllRecordings(meetingOrganizerUserId='{id}',startDateTime={id},endDateTime={id})` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/onlineMeetings/getAllRecordings(meetingOrganizerUserId='{id}',startDateTime={id})/delta` | v1.0, beta | Application | Application |  |  |

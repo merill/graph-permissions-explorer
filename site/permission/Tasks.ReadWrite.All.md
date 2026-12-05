@@ -3,6 +3,7 @@
 > Allows the app to create, read, update and delete all users’ tasks and task lists in your organization, without a signed-in user
 
 Source: https://graphpermissions.merill.net/permission/Tasks.ReadWrite.All.html
+Last changed: 2026-12-05 (8 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Microsoft privilege level: 4 (Critical)
 
 
-## APIs (198)
+## APIs (206)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -55,7 +56,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/mailFolders` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | New-MgUserMailFolder, New-MgBetaUserMailFolder |
 | POST | `/me/mailFolders/{id}/messages` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | New-MgUserMailFolderMessage, New-MgBetaUserMailFolderMessage |
 | POST | `/me/messages` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | New-MgUserMessage, New-MgBetaUserMessage |
-| POST | `/me/notes` | v1.0, beta | Application |  | ShortNotes.ReadWrite.All (Application) |  |
+| POST | `/me/notes` | v1.0, beta | Application |  | Mail.ReadWrite (Application) |  |
 | POST | `/me/outlook/taskFolders` | beta | Application |  | Mail.ReadWrite (Application) | New-MgBetaUserOutlookTaskFolder |
 | POST | `/me/outlook/taskFolders/{id}/tasks` | beta | Application |  | Mail.ReadWrite (Application) | New-MgBetaUserOutlookTaskFolderTask |
 | POST | `/me/outlook/taskGroups/{id}/taskFolders` | beta | Application |  | Mail.ReadWrite (Application) | New-MgBetaUserOutlookTaskGroupTaskFolder |
@@ -64,7 +65,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/planner` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaUserPlanner |
 | GET | `/me/planner/myDayTasks` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaUserPlannerMyDayTask |
 | GET | `/me/planner/tasks` | v1.0, beta | Application |  | Tasks.Read.All (Application) | Get-MgUserPlannerTask, Get-MgBetaUserPlannerTask |
-| POST | `/me/todo/lists` | v1.0, beta | Application | Application |  | New-MgUserTodoList, New-MgBetaUserTodoList |
+| GET | `/me/planner/tasks_v2` | beta | Application |  | Tasks.Read.All (Application) |  |
+| POST | `/me/todo/lists` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | New-MgUserTodoList, New-MgBetaUserTodoList |
 | POST | `/me/todo/lists?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | beta | Application |  | Mail.ReadWrite (Application) | New-MgBetaUserTodoList |
 | PATCH | `/me/todo/lists/{id}` | beta | Application | Application |  | Update-MgBetaUserTodoList |
 | DELETE | `/me/todo/lists/{id}` | beta | Application | Application |  | Remove-MgBetaUserTodoList |
@@ -75,7 +77,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/me/todo/lists/{id}/tasks/{id}` | beta | Application | Application |  | Remove-MgBetaUserTodoListTask |
 | POST | `/me/todo/lists/{id}/tasks/{id}/checklistItems` | beta | Application | Application |  | New-MgBetaUserTodoListTaskChecklistItem |
 | DELETE | `/me/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0 | Application |  | Mail.ReadWrite (Application) | Remove-MgUserTodoListTaskExtension |
-| GET | `/me/todo/lists/{id}/tasks/{id}/linkedResources` | beta | Application | Application |  | Get-MgBetaUserTodoTaskLinkedResource |
+| GET | `/me/todo/lists/{id}/tasks/{id}/linkedResources` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaUserTodoTaskLinkedResource |
 | POST | `/me/todo/lists/{id}/tasks/{id}/linkedResources` | beta | Application | Application |  |  |
 | GET | `/me/todo/lists/{id}/tasks/delta` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |
 | GET | `/me/todo/lists/delta` | v1.0, beta | Application |  | Tasks.Read.All (Application) | Get-MgUserTodoListDelta, Get-MgBetaUserTodoListDelta |
@@ -192,29 +194,36 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Application | Application |  |  |
 | DELETE | `/users/{id}/tasks/lists/{id}/tasks/{id}/extensions/{id}` | beta | Application |  | Mail.ReadWrite (Application) |  |
 | GET | `/users/{id}/todo/lists` | v1.0, beta | Application | Application |  | Get-MgUserTodoList, Get-MgBetaUserTodoList |
-| POST | `/users/{id}/todo/lists` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | New-MgUserTodoList, New-MgBetaUserTodoList |
+| POST | `/users/{id}/todo/lists` | v1.0, beta | Application | Application |  | New-MgUserTodoList, New-MgBetaUserTodoList |
 | POST | `/users/{id}/todo/lists?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | beta | Application |  | Mail.ReadWrite (Application) | New-MgBetaUserTodoList |
 | GET | `/users/{id}/todo/lists/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoList, Get-MgBetaUserTodoList |
+| PATCH | `/users/{id}/todo/lists/{id}` | v1.0, beta | Application | Application |  | Update-MgUserTodoList, Update-MgBetaUserTodoList |
+| DELETE | `/users/{id}/todo/lists/{id}` | v1.0, beta | Application | Application |  | Remove-MgUserTodoList, Remove-MgBetaUserTodoList |
 | GET | `/users/{id}/todo/lists/{id}/extensions/{id}` | v1.0 | Application |  | Mail.Read (Application) | Get-MgUserTodoListExtension |
 | PATCH | `/users/{id}/todo/lists/{id}/extensions/{id}` | v1.0 | Application |  | Mail.ReadWrite (Application) | Update-MgUserTodoListExtension |
 | DELETE | `/users/{id}/todo/lists/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | Remove-MgUserTodoListExtension, Remove-MgBetaUserTodoListExtension |
 | GET | `/users/{id}/todo/lists/{id}/tasks` | v1.0, beta | Application | Application |  | Get-MgUserTodoTask, Get-MgBetaUserTodoTask |
-| POST | `/users/{id}/todo/lists/{id}/tasks` | v1.0 | Application |  | Mail.ReadWrite (Application) | New-MgUserTodoListTask |
+| POST | `/users/{id}/todo/lists/{id}/tasks` | v1.0 | Application | Application |  | New-MgUserTodoListTask |
 | PATCH | `/users/{id}/todo/lists/{id}/tasks` | v1.0, beta | Application | Application |  |  |
 | POST | `/users/{id}/todo/lists/{id}/tasks?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | beta | Application |  | Mail.ReadWrite (Application) | New-MgBetaUserTodoListTask |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoTask, Get-MgBetaUserTodoTask |
+| PATCH | `/users/{id}/todo/lists/{id}/tasks/{id}` | v1.0, beta | Application | Application |  | Update-MgUserTodoListTask, Update-MgBetaUserTodoListTask |
+| DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}` | v1.0, beta | Application | Application |  | Remove-MgUserTodoListTask, Remove-MgBetaUserTodoListTask |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskAttachment, Get-MgBetaUserTodoTaskAttachment |
 | POST | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments` | v1.0, beta | Application | Application |  | New-MgUserTodoListTaskAttachment, New-MgBetaUserTodoListTaskAttachment |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskAttachment, Get-MgBetaUserTodoTaskAttachment |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments/{id}` | v1.0, beta | Application | Application |  | Remove-MgUserTodoListTaskAttachment, Remove-MgBetaUserTodoListTaskAttachment |
 | POST | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments/createuploadsession` | v1.0, beta | Application | Application |  | New-MgUserTodoListTaskAttachmentUploadSession, New-MgBetaUserTodoListTaskAttachmentUploadSession |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistitems` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
+| POST | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistitems` | v1.0, beta | Application | Application |  | New-MgUserTodoListTaskChecklistItem, New-MgBetaUserTodoListTaskChecklistItem |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
 | PATCH | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Application | Application |  | Update-MgUserTodoListTaskChecklistItem, Update-MgBetaUserTodoListTaskChecklistItem |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Application | Application |  | Remove-MgUserTodoListTaskChecklistItem, Remove-MgBetaUserTodoListTaskChecklistItem |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0 | Application |  | Mail.Read (Application) | Get-MgUserTodoTaskExtension |
 | PATCH | `/users/{id}/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0 | Application |  | Mail.ReadWrite (Application) | Update-MgUserTodoListTaskExtension |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | Remove-MgUserTodoListTaskExtension, Remove-MgBetaUserTodoListTaskExtension |
+| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedresources` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
+| POST | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedresources` | v1.0, beta | Application | Application |  | New-MgUserTodoListTaskLinkedResource |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedresources/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
 | PATCH | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedresources/{id}` | v1.0, beta | Application | Application |  | Update-MgUserTodoListTaskLinkedResource, Update-MgBetaUserTodoListTaskLinkedResource |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedresources/{id}` | v1.0, beta | Application | Application |  | Remove-MgUserTodoListTaskLinkedResource, Remove-MgBetaUserTodoListTaskLinkedResource |

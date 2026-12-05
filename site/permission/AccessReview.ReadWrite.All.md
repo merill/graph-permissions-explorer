@@ -3,6 +3,7 @@
 > Allows the app to read, update, delete and perform actions on access reviews, reviewers, decisions and settings that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/AccessReview.ReadWrite.All.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (94)
+## APIs (98)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -123,6 +124,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/pendingAccessReviewInstances/{id}/acceptRecommendations` | beta | Delegated | Delegated |  |  |
 | POST | `/me/pendingAccessReviewInstances/{id}/batchRecordDecisions` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/me/pendingAccessReviewInstances/{id}/decisions` | beta | Delegated |  | AccessReview.Read.All (Delegated) |  |
+| GET | `/users/{id}/pendingaccessreviewinstances` | beta | Delegated |  | AccessReview.Read.All (Delegated) |  |
+| POST | `/users/{id}/pendingaccessreviewinstances/{id}/acceptrecommendations` | beta | Delegated | Delegated |  |  |
+| POST | `/users/{id}/pendingaccessreviewinstances/{id}/batchrecorddecisions` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/pendingaccessreviewinstances/{id}/decisions` | beta | Delegated |  | AccessReview.Read.All (Delegated) |  |
 
 ## Data it exposes
 

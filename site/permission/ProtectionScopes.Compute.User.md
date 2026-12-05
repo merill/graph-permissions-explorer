@@ -3,6 +3,7 @@
 > Allows the app to identify Purview data protection, compliance and governance policy scopes defined for an individual user.
 
 Source: https://graphpermissions.merill.net/permission/ProtectionScopes.Compute.User.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,13 +24,14 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 1 (Low)
 
-## APIs (2)
+## APIs (3)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | POST | `/me/dataSecurityAndGovernance/protectionScopes/compute` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/users/{id}/dataSecurityAndGovernance/protectionScopes/compute` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/dataSecurityAndGovernance/protectionScopes/computePolicyXml` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 
 ## Data it exposes

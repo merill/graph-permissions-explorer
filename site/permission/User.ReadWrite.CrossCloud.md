@@ -25,9 +25,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/directory/deletedItems/{id}/restore` | v1.0, beta | Application |  |  | Restore-MgDirectoryDeletedItem, Restore-MgBetaDirectoryDeletedItem |
 | GET | `/users` | v1.0, beta | Application |  | User.Read.All (Application) | Get-MgUser, Get-MgBetaUser |
 | GET | `/users/{id}` | v1.0, beta | Application |  | User.Read.All (Application) | Get-MgUser, Get-MgBetaUser |
-| PATCH | `/users/{id}` | v1.0, beta | Application |  | User-Mail.ReadWrite.All (Application) | Update-MgUser, Update-MgBetaUser |
+| PATCH | `/users/{id}` | v1.0, beta | Application |  |  | Update-MgUser, Update-MgBetaUser |
 | DELETE | `/users/{id}` | v1.0, beta | Application |  |  | Remove-MgUser, Remove-MgBetaUser |
-| GET | `/users/{id}/photo` | v1.0, beta | Application |  |  | Get-MgUserPhoto, Get-MgBetaUserPhoto |
+| GET | `/users/{id}/photo` | v1.0, beta | Application |  | ProfilePhoto.Read.All (Application) | Get-MgUserPhoto, Get-MgBetaUserPhoto |
 | GET | `/users/microsoft.graph.AgentUser` | v1.0, beta | Application |  | User.ReadBasic.All (Application) |  |
 
 ## Data it exposes

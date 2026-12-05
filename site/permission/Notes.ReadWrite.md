@@ -3,6 +3,7 @@
 > Allows the app to read, share, and modify OneNote notebooks on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Notes.ReadWrite.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (118)
+## APIs (120)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -124,7 +125,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/onenote/operations/{id}` | v1.0, beta | Delegated |  | Notes.Create (Delegated) | Get-MgUserOnenoteOperation, Get-MgBetaUserOnenoteOperation |
 | GET | `/users/{id}/onenote/pages` | v1.0, beta | Delegated |  | Notes.Read (Delegated) | Get-MgUserOnenotePage, Get-MgBetaUserOnenotePage |
 | POST | `/users/{id}/onenote/pages` | v1.0, beta | Delegated |  | Notes.Create (Delegated) | New-MgUserOnenotePage, New-MgBetaUserOnenotePage |
+| GET | `/users/{id}/onenote/pages/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserOnenotePage, Get-MgBetaUserOnenotePage |
 | DELETE | `/users/{id}/onenote/pages/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserOnenotePage, Remove-MgBetaUserOnenotePage |
+| GET | `/users/{id}/onenote/pages/{id}/content` | v1.0, beta | Delegated | Delegated |  | Get-MgUserOnenotePageContent, Get-MgBetaUserOnenotePageContent |
 | PATCH | `/users/{id}/onenote/pages/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/onenote/pages/{id}/copyToSection` | v1.0, beta | Delegated |  | Notes.Create (Delegated) | Copy-MgUserOnenotePageToSection, Copy-MgBetaUserOnenotePageToSection |
 | GET | `/users/{id}/onenote/resources/{id}/content` | v1.0, beta | Delegated |  | Notes.Read (Delegated) | Get-MgUserOnenoteResourceContent, Get-MgBetaUserOnenoteResourceContent |

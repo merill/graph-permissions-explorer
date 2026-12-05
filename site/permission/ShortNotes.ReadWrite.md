@@ -3,6 +3,7 @@
 > Allows the app to read, create, edit, and delete short notes of a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ShortNotes.ReadWrite.html
+Last changed: 2026-12-05 (3 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (102)
+## APIs (105)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -61,7 +62,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/mailFolders/{id}/messages` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMailFolderMessage, New-MgBetaUserMailFolderMessage |
 | POST | `/me/messages` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMessage, New-MgBetaUserMessage |
 | GET | `/me/notes` | v1.0, beta | Delegated |  | ShortNotes.Read (Delegated) |  |
-| POST | `/me/notes` | v1.0, beta | Application, Delegated | Delegated | ShortNotes.ReadWrite.All (Application) |  |
+| POST | `/me/notes` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) |  |
 | GET | `/me/notes/{id}` | v1.0, beta | Delegated |  | ShortNotes.Read (Delegated) |  |
 | PATCH | `/me/notes/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | DELETE | `/me/notes/{id}` | v1.0, beta | Delegated | Delegated |  |  |
@@ -77,7 +78,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/outlook/taskGroups/{id}/taskFolders/{id}/tasks` | beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgBetaUserOutlookTaskGroupTaskFolderTask |
 | POST | `/me/outlook/tasks` | beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgBetaUserOutlookTask |
 | POST | `/me/todo/lists` | v1.0 | Delegated | Delegated |  | New-MgUserTodoList |
-| POST | `/me/todo/lists?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | beta | Application, Delegated | Delegated | Tasks.ReadWrite.All (Application) | New-MgBetaUserTodoList |
+| POST | `/me/todo/lists?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgBetaUserTodoList |
 | DELETE | `/me/todo/lists/{id}/extensions/{id}` | v1.0 | Delegated | Delegated |  | Remove-MgUserTodoListExtension |
 | POST | `/me/todo/lists/{id}/tasks` | v1.0 | Delegated | Delegated |  | New-MgUserTodoListTask |
 | POST | `/me/todo/lists/{id}/tasks?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | beta | Application, Delegated | Delegated | Tasks.ReadWrite.All (Application) | New-MgBetaUserTodoListTask |
@@ -109,6 +110,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/notes/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/notes/{id}/attachments` | v1.0, beta | Delegated |  | ShortNotes.Read (Delegated) |  |
 | POST | `/users/{id}/notes/{id}/attachments` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/notes/{id}/attachments/{id}` | v1.0 | Delegated |  | ShortNotes.Read (Delegated) |  |
+| DELETE | `/users/{id}/notes/{id}/attachments/{id}` | v1.0 | Delegated | Delegated |  |  |
+| GET | `/users/{id}/notes/{id}/attachments/{id}/$value` | v1.0 | Delegated |  | ShortNotes.Read (Delegated) |  |
 | PATCH | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/notes/delta` | v1.0, beta | Delegated |  | ShortNotes.Read (Delegated) |  |

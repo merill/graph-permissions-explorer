@@ -47,7 +47,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/messages` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | New-MgUserMessage, New-MgBetaUserMessage |
 | GET | `/me/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application |  | Mail.Read (Application) | Get-MgUserMessage, Get-MgBetaUserMessage |
 | GET | `/me/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application |  | Mail.Read (Application) | Get-MgUserMessage, Get-MgBetaUserMessage |
-| POST | `/me/notes` | v1.0, beta | Application |  | ShortNotes.ReadWrite.All (Application) |  |
+| POST | `/me/notes` | v1.0, beta | Application |  |  |  |
 | POST | `/me/outlook/taskFolders` | beta | Application |  |  | New-MgBetaUserOutlookTaskFolder |
 | POST | `/me/outlook/taskFolders/{id}/tasks` | beta | Application |  |  | New-MgBetaUserOutlookTaskFolderTask |
 | POST | `/me/outlook/taskGroups/{id}/taskFolders` | beta | Application |  |  | New-MgBetaUserOutlookTaskGroupTaskFolder |

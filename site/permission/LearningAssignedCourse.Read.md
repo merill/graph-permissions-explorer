@@ -3,6 +3,7 @@
 > Allows the app to read data for the learner's assignments in the organization's directory, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LearningAssignedCourse.Read.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: unknown
 
-## APIs (3)
+## APIs (4)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -25,6 +26,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/employeeExperience/learningCourseActivities/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/employeeexperience/learningproviders/{id}/learningcourseactivities(externalcourseactivityid={id})` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/employeeexperience/learningcourseactivities/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/employeeexperience/learningcourseactivities/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 
 ## Data it exposes
 

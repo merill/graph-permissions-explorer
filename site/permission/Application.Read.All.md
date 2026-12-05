@@ -3,6 +3,7 @@
 > Allows the app to read applications and service principals on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Application.Read.All.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (164)
+## APIs (168)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -193,6 +194,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/servicePrincipals/microsoft.graph.agentIdentity/{id}/inheritedAppRoleAssignments` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/tenantRelationships/managedTenants/conditionalAccessPolicyCoverages` | beta | Delegated |  | Policy.Read.All (Delegated) | Get-MgBetaTenantRelationshipManagedTenantConditionalAccessPolicyCoverage |
 | GET | `/tenantRelationships/managedTenants/conditionalAccessPolicyCoverages/{id}` | beta | Delegated |  | Policy.Read.All (Delegated) | Get-MgBetaTenantRelationshipManagedTenantConditionalAccessPolicyCoverage |
+| POST | `/users/{id}/checkmembergroups` | v1.0, beta | Application, Delegated | Application, Delegated |  | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
+| POST | `/users/{id}/checkmemberobjects` | v1.0, beta | Application, Delegated | Application, Delegated |  | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
+| POST | `/users/{id}/getmembergroups` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMemberGroup, Get-MgBetaUserMemberGroup |
+| POST | `/users/{id}/getmemberobjects` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
 
 ## Data it exposes
 

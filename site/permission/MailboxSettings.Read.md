@@ -3,6 +3,7 @@
 > Allows the app to the read user's mailbox settings. Does not include permission to send mail.
 
 Source: https://graphpermissions.merill.net/permission/MailboxSettings.Read.html
+Last changed: 2026-12-05 (9 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -29,7 +30,7 @@ Administrators can configure [application access policy](https://docs.microsoft.
 
 *MailboxSettings.Read* is valid valid for both Microsoft accounts and work or school accounts.
 
-## APIs (19)
+## APIs (28)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -50,10 +51,19 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/outlook/masterCategories/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOutlookMasterCategory, Get-MgBetaUserOutlookMasterCategory |
 | GET | `/me/settings/workHoursAndLocations` | v1.0, beta | Delegated | Delegated |  | Get-MgUserSettingWorkHourAndLocation, Get-MgBetaUserSettingWorkHourAndLocation |
 | GET | `/users/{id}/mailboxSettings` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailboxSetting, Get-MgBetaUserMailboxSetting |
+| GET | `/users/{id}/mailboxsettings/automaticrepliessetting` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/mailboxsettings/dateformat` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/mailboxsettings/delegatemeetingmessagedeliveryoptions` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/mailboxsettings/language` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/mailboxsettings/timeformat` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/mailboxsettings/timezone` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/mailboxsettings/userpurpose` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/mailboxsettings/workinghours` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/mailFolders/inbox/messageRules` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/mailFolders/inbox/messageRules/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/outlook/masterCategories` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOutlookMasterCategory, Get-MgBetaUserOutlookMasterCategory |
 | GET | `/users/{id}/outlook/masterCategories/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOutlookMasterCategory, Get-MgBetaUserOutlookMasterCategory |
+| GET | `/users/{id}/settings/workHoursAndLocations` | v1.0, beta | Delegated | Delegated |  | Get-MgUserSettingWorkHourAndLocation, Get-MgBetaUserSettingWorkHourAndLocation |
 
 ## Data it exposes
 

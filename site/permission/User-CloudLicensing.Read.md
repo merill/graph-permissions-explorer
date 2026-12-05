@@ -32,7 +32,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/cloudLicensing/usageRights` | beta | Delegated |  | User-UsageRight.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}` | beta | Delegated |  | User-UsageRight.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}/assignments` | beta | Delegated | Delegated |  |  |
-| GET | `/me/cloudLicensing/waitingMembers` | beta | Delegated |  | CloudLicensing.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/waitingMembers` | beta | Delegated |  | User-UsageRight.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/waitingMembers/{id}` | beta | Delegated |  | CloudLicensing.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}` | beta | Delegated |  | User-UsageRight.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}/assignments` | beta | Delegated | Delegated |  |  |

@@ -3,6 +3,7 @@
 > Allows the app to read and update the on-premises sync behavior of contacts a user has permissions to, including their own and shared contacts.
 
 Source: https://graphpermissions.merill.net/permission/Contacts-OnPremisesSyncBehavior.ReadWrite.All.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (10)
+## APIs (14)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -37,6 +38,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/me/contacts/{id}/onPremisesSyncBehavior` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/me/contacts/onPremisesSyncBehavior` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | PATCH | `/me/contacts/onPremisesSyncBehavior` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/contacts/{id}/onPremisesSyncBehavior` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| PATCH | `/users/{id}/contacts/{id}/onPremisesSyncBehavior` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/contacts/onPremisesSyncBehavior` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| PATCH | `/users/{id}/contacts/onPremisesSyncBehavior` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/onPremisesSyncBehavior` | beta | Application, Delegated | Delegated | User-OnPremisesSyncBehavior.ReadWrite.All (Application) | Get-MgBetaUserOnPremiseSyncBehavior |
 | PATCH | `/users/{id}/onPremisesSyncBehavior` | beta | Application, Delegated | Delegated | User-OnPremisesSyncBehavior.ReadWrite.All (Application) | Update-MgBetaUserOnPremiseSyncBehavior |
 

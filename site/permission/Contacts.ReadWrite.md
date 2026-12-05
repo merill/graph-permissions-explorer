@@ -3,6 +3,7 @@
 > Allows the app to create, read, update, and delete user contacts.
 
 Source: https://graphpermissions.merill.net/permission/Contacts.ReadWrite.html
+Last changed: 2026-12-05 (15 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 Administrators can configure [application access policy](https://docs.microsoft.com/graph/auth-limit-mailbox-access) to limit app access to specific mailboxes and not to all the mailboxes in the organization, even if the app has been granted the *Contacts.ReadWrite* application permission.
 
-## APIs (158)
+## APIs (173)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -67,23 +68,27 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/contactfolders/{id}/childfolders/{id}/.../contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | PATCH | `/me/contactfolders/{id}/childfolders/{id}/.../contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/me/contactfolders/{id}/childfolders/{id}/.../contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/me/contactfolders/{id}/childfolders/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolderChildFolderPermanent, Remove-MgBetaUserContactFolderChildFolderPermanent |
 | GET | `/me/contactFolders/{id}/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderContact, Get-MgBetaUserContactFolderContact |
 | POST | `/me/contactFolders/{id}/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserContactFolderContact, New-MgBetaUserContactFolderContact |
 | GET | `/me/contactfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderContact, Get-MgBetaUserContactFolderContact |
 | PATCH | `/me/contactfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserContactFolderContact, Update-MgBetaUserContactFolderContact |
 | DELETE | `/me/contactfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolderContact, Remove-MgBetaUserContactFolderContact |
+| POST | `/me/contactfolders/{id}/contacts/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolderContactPermanent, Remove-MgBetaUserContactFolderContactPermanent |
 | PUT | `/me/contactfolders/{id}/contacts/{id}/photo` | v1.0, beta | Delegated | Delegated |  |  |
 | PATCH | `/me/contactfolders/{id}/contacts/{id}/photo` | v1.0, beta | Delegated | Delegated |  | Update-MgUserContactFolderContactPhoto, Update-MgBetaUserContactFolderContactPhoto |
 | GET | `/me/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderContactPhotoContent, Get-MgBetaUserContactFolderContactPhotoContent |
 | PUT | `/me/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  | Set-MgUserContactFolderContactPhotoContent, Set-MgBetaUserContactFolderContactPhotoContent |
 | PATCH | `/me/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/me/contactFolders/{id}/contacts/delta` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderContactDelta, Get-MgBetaUserContactFolderContactDelta |
+| POST | `/me/contactfolders/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolderPermanent, Remove-MgBetaUserContactFolderPermanent |
 | GET | `/me/contactFolders/delta` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderDelta, Get-MgBetaUserContactFolderDelta |
 | GET | `/me/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContact, Get-MgBetaUserContact |
 | POST | `/me/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserContact, New-MgBetaUserContact |
 | GET | `/me/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContact, Get-MgBetaUserContact |
 | PATCH | `/me/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserContact, Update-MgBetaUserContact |
 | DELETE | `/me/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContact, Remove-MgBetaUserContact |
+| POST | `/me/contacts/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactPermanent, Remove-MgBetaUserContactPermanent |
 | PUT | `/me/contacts/{id}/photo` | v1.0, beta | Delegated | Delegated |  |  |
 | PATCH | `/me/contacts/{id}/photo` | v1.0, beta | Delegated | Delegated |  | Update-MgUserContactPhoto, Update-MgBetaUserContactPhoto |
 | GET | `/me/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactPhotoContent, Get-MgBetaUserContactPhotoContent |
@@ -101,7 +106,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/mailFolders` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMailFolder, New-MgBetaUserMailFolder |
 | POST | `/me/mailFolders/{id}/messages` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMailFolderMessage, New-MgBetaUserMailFolderMessage |
 | POST | `/me/messages` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMessage, New-MgBetaUserMessage |
-| POST | `/me/notes` | v1.0, beta | Application, Delegated | Delegated | ShortNotes.ReadWrite.All (Application) |  |
+| POST | `/me/notes` | v1.0, beta | Application, Delegated | Delegated |  |  |
 | POST | `/me/outlook/taskFolders` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolder |
 | POST | `/me/outlook/taskFolders/{id}/tasks` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolderTask |
 | POST | `/me/outlook/taskGroups/{id}/taskFolders` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroupTaskFolder |
@@ -120,41 +125,52 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/sites/{id}/extensions/{id}` | beta | Application, Delegated | Delegated |  |  |
 | GET | `/teams/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgTeamPhotoContent, Get-MgBetaTeamPhotoContent |
 | POST | `/users/{id}/calendars` | v1.0, beta | Application, Delegated | Delegated | Calendars.ReadWrite (Application) | New-MgUserCalendar, New-MgBetaUserCalendar |
-| GET | `/users/{id}/contactFolders` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolder, Get-MgBetaUserContactFolder |
-| POST | `/users/{id}/contactFolders` | v1.0, beta | Application, Delegated | Delegated |  | New-MgUserContactFolder, New-MgBetaUserContactFolder |
-| GET | `/users/{id}/contactFolders/{id}` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolder, Get-MgBetaUserContactFolder |
+| GET | `/users/{id}/contactFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolder, Get-MgBetaUserContactFolder |
+| POST | `/users/{id}/contactFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserContactFolder, New-MgBetaUserContactFolder |
+| GET | `/users/{id}/contactFolders/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolder, Get-MgBetaUserContactFolder |
 | PATCH | `/users/{id}/contactFolders/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserContactFolder, Update-MgBetaUserContactFolder |
 | DELETE | `/users/{id}/contactFolders/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolder, Remove-MgBetaUserContactFolder |
-| GET | `/users/{id}/contactFolders/{id}/childFolders` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderChildFolder, Get-MgBetaUserContactFolderChildFolder |
+| GET | `/users/{id}/contactFolders/{id}/childFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderChildFolder, Get-MgBetaUserContactFolderChildFolder |
 | POST | `/users/{id}/contactFolders/{id}/childFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserContactFolderChildFolder, New-MgBetaUserContactFolderChildFolder |
+| GET | `/users/{id}/contactfolders/{id}/childfolders/{id}/.../contacts` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) |  |
+| GET | `/users/{id}/contactfolders/{id}/childfolders/{id}/.../contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| PATCH | `/users/{id}/contactfolders/{id}/childfolders/{id}/.../contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/users/{id}/contactfolders/{id}/childfolders/{id}/.../contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/contactfolders/{id}/childfolders/{id}/contacts` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderChildFolderContact, Get-MgBetaUserContactFolderChildFolderContact |
 | GET | `/users/{id}/contactfolders/{id}/childfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderChildFolderContact, Get-MgBetaUserContactFolderChildFolderContact |
 | PATCH | `/users/{id}/contactfolders/{id}/childfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserContactFolderChildFolderContact, Update-MgBetaUserContactFolderChildFolderContact |
 | DELETE | `/users/{id}/contactfolders/{id}/childfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolderChildFolderContact, Remove-MgBetaUserContactFolderChildFolderContact |
 | POST | `/users/{id}/contactFolders/{id}/childFolders/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolderChildFolderPermanent, Remove-MgBetaUserContactFolderChildFolderPermanent |
-| GET | `/users/{id}/contactFolders/{id}/contacts` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderContact, Get-MgBetaUserContactFolderContact |
-| POST | `/users/{id}/contactFolders/{id}/contacts` | v1.0, beta | Application, Delegated |  |  | New-MgUserContactFolderContact, New-MgBetaUserContactFolderContact |
+| GET | `/users/{id}/contactFolders/{id}/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderContact, Get-MgBetaUserContactFolderContact |
+| POST | `/users/{id}/contactFolders/{id}/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserContactFolderContact, New-MgBetaUserContactFolderContact |
+| GET | `/users/{id}/contactfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderContact, Get-MgBetaUserContactFolderContact |
+| PATCH | `/users/{id}/contactfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserContactFolderContact, Update-MgBetaUserContactFolderContact |
+| DELETE | `/users/{id}/contactfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolderContact, Remove-MgBetaUserContactFolderContact |
 | POST | `/users/{id}/contactFolders/{id}/contacts/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolderContactPermanent, Remove-MgBetaUserContactFolderContactPermanent |
+| PUT | `/users/{id}/contactfolders/{id}/contacts/{id}/photo` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| PATCH | `/users/{id}/contactfolders/{id}/contacts/{id}/photo` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserContactFolderContactPhoto, Update-MgBetaUserContactFolderContactPhoto |
 | GET | `/users/{id}/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderContactPhotoContent, Get-MgBetaUserContactFolderContactPhotoContent |
 | PUT | `/users/{id}/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  | Set-MgUserContactFolderContactPhotoContent, Set-MgBetaUserContactFolderContactPhotoContent |
 | PATCH | `/users/{id}/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/contactFolders/{id}/contacts/delta` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderContactDelta, Get-MgBetaUserContactFolderContactDelta |
 | POST | `/users/{id}/contactFolders/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactFolderPermanent, Remove-MgBetaUserContactFolderPermanent |
 | GET | `/users/{id}/contactFolders/delta` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderDelta, Get-MgBetaUserContactFolderDelta |
-| GET | `/users/{id}/contacts` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContact, Get-MgBetaUserContact |
-| POST | `/users/{id}/contacts` | v1.0, beta | Application, Delegated | Delegated |  | New-MgUserContact, New-MgBetaUserContact |
-| GET | `/users/{id}/contacts/{id}` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContact, Get-MgBetaUserContact |
-| PATCH | `/users/{id}/contacts/{id}` | v1.0, beta | Application, Delegated |  |  | Update-MgUserContact, Update-MgBetaUserContact |
+| GET | `/users/{id}/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContact, Get-MgBetaUserContact |
+| POST | `/users/{id}/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserContact, New-MgBetaUserContact |
+| GET | `/users/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContact, Get-MgBetaUserContact |
+| PATCH | `/users/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserContact, Update-MgBetaUserContact |
 | DELETE | `/users/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContact, Remove-MgBetaUserContact |
 | PATCH | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Update-MgUserContactExtension, Update-MgBetaUserContactExtension |
 | DELETE | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Remove-MgUserContactExtension, Remove-MgBetaUserContactExtension |
 | POST | `/users/{id}/contacts/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserContactPermanent, Remove-MgBetaUserContactPermanent |
+| PUT | `/users/{id}/contacts/{id}/photo` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| PATCH | `/users/{id}/contacts/{id}/photo` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserContactPhoto, Update-MgBetaUserContactPhoto |
 | GET | `/users/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactPhotoContent, Get-MgBetaUserContactPhotoContent |
 | PUT | `/users/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  | Set-MgUserContactPhotoContent, Set-MgBetaUserContactPhotoContent |
 | PATCH | `/users/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/users/{id}/distributionLists` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) |  |
+| GET | `/users/{id}/distributionLists` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/distributionLists` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/users/{id}/distributionLists/{id}` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) |  |
+| GET | `/users/{id}/distributionLists/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | PATCH | `/users/{id}/distributionLists/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/users/{id}/distributionLists/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/distributionLists/{id}/addMembers` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |

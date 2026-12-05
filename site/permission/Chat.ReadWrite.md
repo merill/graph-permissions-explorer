@@ -3,6 +3,7 @@
 > Allows an app to read and write 1 on 1 or group chats threads, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Chat.ReadWrite.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (72)
+## APIs (74)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -83,10 +84,12 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/teams/{id}/channels/{id}/messages/{id}/softDelete` | v1.0, beta | Delegated | Delegated |  | Invoke-MgSoftTeamChannelMessageDelete, Invoke-MgBetaSoftTeamChannelMessageDelete |
 | POST | `/teams/{id}/channels/{id}/messages/{id}/undoSoftDelete` | v1.0, beta | Delegated | Delegated |  | Undo-MgTeamChannelMessageSoftDelete, Undo-MgBetaTeamChannelMessageSoftDelete |
 | POST | `/teams/{id}/channels/{id}/messages/{id}/unsetReaction` | v1.0, beta | Delegated |  | ChannelMessage.Send (Delegated) | Clear-MgTeamChannelMessageReaction, Clear-MgBetaTeamChannelMessageReaction |
+| GET | `/users/{id}/chats` | v1.0, beta | Delegated |  | Chat.ReadBasic (Delegated) | Get-MgUserChat, Get-MgBetaUserChat |
 | GET | `/users/{id}/chats/{id}` | v1.0, beta | Delegated |  | Chat.ReadBasic (Delegated) | Get-MgUserChat, Get-MgBetaUserChat |
 | GET | `/users/{id}/chats/{id}/members` | v1.0, beta | Delegated |  | Chat.ReadBasic (Delegated) | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 | GET | `/users/{id}/chats/{id}/members/{id}` | v1.0, beta | Delegated |  | Chat.ReadBasic (Delegated) | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 | GET | `/users/{id}/chats/{id}/messages` | v1.0, beta | Delegated |  | Chat.Read (Delegated) | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
+| GET | `/users/{id}/chats/{id}/messages/{id}` | v1.0, beta | Delegated |  | Chat.Read (Delegated) | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents` | v1.0, beta | Delegated |  | Chat.Read (Delegated) | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents/{id}` | v1.0, beta | Delegated |  | Chat.Read (Delegated) | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
 | POST | `/users/{id}/chats/{id}/messages/{id}/replies` | v1.0, beta | Delegated |  | ChatMessage.Send (Delegated) | New-MgUserChatMessageReply, New-MgBetaUserChatMessageReply |

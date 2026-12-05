@@ -3,6 +3,7 @@
 > Allows the app to send mail as users in the organization.
 
 Source: https://graphpermissions.merill.net/permission/Mail.Send.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -31,7 +32,7 @@ Administrators can configure [application access policy](https://docs.microsoft.
 
 With the *Mail.Send* permission, an app can send mail and save a copy to the user's Sent Items folder, even if the app isn't granted the *Mail.ReadWrite* or *Mail.ReadWrite.Shared* permission.
 
-## APIs (17)
+## APIs (18)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -44,6 +45,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/messages/{id}/reply` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgReplyUserMessage, Invoke-MgBetaReplyUserMessage |
 | POST | `/me/messages/{id}/replyAll` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgReplyAllUserMessage, Invoke-MgBetaReplyAllUserMessage |
 | POST | `/me/messages/{id}/send` | v1.0, beta | Application, Delegated | Application, Delegated |  | Send-MgUserMessage, Send-MgBetaUserMessage |
+| POST | `/me/messages/{id}/unsubscribe` | beta | Application, Delegated | Application, Delegated |  | Invoke-MgBetaUnsubscribeUserMessage |
 | POST | `/me/sendMail` | v1.0, beta | Application, Delegated | Application, Delegated |  | Send-MgUserMail, Send-MgBetaUserMail |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/forward` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgForwardUserMailFolderMessage, Invoke-MgBetaForwardUserMailFolderMessage |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/reply` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgReplyUserMailFolderMessage, Invoke-MgBetaReplyUserMailFolderMessage |

@@ -3,6 +3,7 @@
 > Allows the application to create or delete document libraries and lists in all site collections on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Sites.Manage.All.html
+Last changed: 2026-12-05 (10 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (156)
+## APIs (166)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -184,7 +185,17 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/sites/delta` | v1.0, beta | Application |  | Sites.Read.All (Application) | Get-MgSiteDelta, Get-MgBetaSiteDelta |
 | POST | `/sites/f2d90359-865b-4b6c-8848-d2722dd630e5/lists/1d702d60-503c-4924-abfd-028c65fc89ed/permissions` | beta | Application, Delegated |  | Sites.ReadWrite.All (Application) |  |
 | POST | `/sites/id/contenttypes/id/copytodefaultcontentlocation` | beta | Application, Delegated |  | Sites.ReadWrite.All (Application) |  |
+| GET | `/users/{id}/drive/items/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| POST | `/users/{id}/drive/items/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/drive/items/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/drive/items/{id}/permissions` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
+| DELETE | `/users/{id}/drive/items/{id}/workbook/names/{id}` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
+| DELETE | `/users/{id}/drive/items/{id}/workbook/worksheets/{id}/names/{id}` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite.Selected (Delegated) |  |
+| DELETE | `/users/{id}/drive/root:/{id}:/workbook/names/{id}` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
+| DELETE | `/users/{id}/drive/root:/{id}:/workbook/worksheets/{id}/names/{id}` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite.Selected (Delegated) |  |
+| GET | `/users/{id}/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| POST | `/users/{id}/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
 
 ## Data it exposes
 

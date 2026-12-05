@@ -31,7 +31,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/me/cloudLicensing/usageRights` | beta | Application, Delegated | Application | User-UsageRight.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}` | beta | Application, Delegated | Application | User-UsageRight.Read (Delegated) |  |
-| GET | `/me/cloudLicensing/waitingMembers` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/waitingMembers` | beta | Application, Delegated | Application | User-UsageRight.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}` | beta | Application, Delegated | Application | User-UsageRight.Read (Delegated) |  |
 
 ## Data it exposes

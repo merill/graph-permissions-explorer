@@ -38,8 +38,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/subscriptions/getVapidPublicKey` | beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/users/{id}/onlineMeetings/{id}/transcripts` | v1.0, beta | Application | Application |  | Get-MgUserOnlineMeetingTranscript, Get-MgBetaUserOnlineMeetingTranscript |
 | GET | `/users/{id}/onlineMeetings/{id}/transcripts/{id}` | v1.0, beta | Application | Application |  | Get-MgUserOnlineMeetingTranscript, Get-MgBetaUserOnlineMeetingTranscript |
-| GET | `/users/{id}/onlinemeetings/{id}/transcripts/{id}/content` | v1.0, beta | Application |  |  | Get-MgUserOnlineMeetingTranscriptContent, Get-MgBetaUserOnlineMeetingTranscriptContent |
-| GET | `/users/{id}/onlinemeetings/{id}/transcripts/{id}/metadataContent` | v1.0, beta | Application |  |  | Get-MgUserOnlineMeetingTranscriptMetadataContent, Get-MgBetaUserOnlineMeetingTranscriptMetadataContent |
+| GET | `/users/{id}/onlinemeetings/{id}/transcripts/{id}/content` | v1.0, beta | Application |  | OnlineMeetingTranscript.Read.All (Application) | Get-MgUserOnlineMeetingTranscriptContent, Get-MgBetaUserOnlineMeetingTranscriptContent |
+| GET | `/users/{id}/onlinemeetings/{id}/transcripts/{id}/metadataContent` | v1.0, beta | Application |  | OnlineMeetingTranscript.Read.All (Application) | Get-MgUserOnlineMeetingTranscriptMetadataContent, Get-MgBetaUserOnlineMeetingTranscriptMetadataContent |
 
 ## Data it exposes
 

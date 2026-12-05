@@ -3,6 +3,7 @@
 > Allows the app to read online meeting artifacts on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OnlineMeetingArtifact.Read.All.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 Administrators can configure [application access policy](https://docs.microsoft.com/graph/cloud-communication-online-meeting-application-access-policy) to allow apps to access online meetings on behalf of a user.
 
-## APIs (13)
+## APIs (17)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -43,9 +44,13 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/onlinemeetings/{id}/attendeereport` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingAttendeeReport, Get-MgBetaUserOnlineMeetingAttendeeReport |
 | GET | `/me/onlinemeetings/{id}/meetingattendancereport` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/me/onlinemeetings/{id}/recording` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserOnlineMeetingRecording |
+| GET | `/users/{id}/onlinemeetings/{id}/alternativerecording` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserOnlineMeetingAlternativeRecording |
 | GET | `/users/{id}/onlineMeetings/{id}/attendanceReports` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingAttendanceReport, Get-MgBetaUserOnlineMeetingAttendanceReport |
 | GET | `/users/{id}/onlineMeetings/{id}/attendanceReports/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingAttendanceReport, Get-MgBetaUserOnlineMeetingAttendanceReport |
 | GET | `/users/{id}/onlineMeetings/{id}/attendanceReports/{id}/attendanceRecords` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingAttendanceReportAttendanceRecord, Get-MgBetaUserOnlineMeetingAttendanceReportAttendanceRecord |
+| GET | `/users/{id}/onlinemeetings/{id}/attendeereport` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingAttendeeReport, Get-MgBetaUserOnlineMeetingAttendeeReport |
+| GET | `/users/{id}/onlinemeetings/{id}/meetingattendancereport` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/onlinemeetings/{id}/recording` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserOnlineMeetingRecording |
 
 ## Data it exposes
 

@@ -3,6 +3,7 @@
 > Allows the app to read your organization's policies on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.All.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (192)
+## APIs (193)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -217,6 +218,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/trustFramework/policies/` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaTrustFrameworkPolicy |
 | GET | `/trustframework/policies/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaTrustFrameworkPolicy |
 | GET | `/trustFramework/policies/{id}/$value` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaTrustFrameworkPolicyContent |
+| GET | `/users/{id}/authentication/requirements` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserAuthenticationRequirement |
 | GET | `/users/{id}/authentication/signInPreferences` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserAuthenticationSignInPreference |
 | GET | `policies/activityBasedTimeoutPolicies` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `policies/tokenIssuancePolicies` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |

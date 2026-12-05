@@ -3,6 +3,7 @@
 > Allows the app to read the signed-in user’s tasks and task lists, including any shared with the user. Doesn't include permission to create, delete, or update anything.
 
 Source: https://graphpermissions.merill.net/permission/Tasks.Read.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (147)
+## APIs (151)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -56,8 +57,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/planner/favoritePlans` | beta | Delegated | Delegated |  | Get-MgBetaUserPlannerFavoritePlan |
 | GET | `/me/planner/myDayTasks` | beta | Delegated | Delegated |  | Get-MgBetaUserPlannerMyDayTask |
 | GET | `/me/planner/plans` | v1.0, beta | Delegated | Delegated |  | Get-MgUserPlannerPlan, Get-MgBetaUserPlannerPlan |
+| GET | `/me/planner/plans_v2` | beta | Delegated | Delegated |  |  |
 | GET | `/me/planner/recentPlans` | beta | Delegated | Delegated |  | Get-MgBetaUserPlannerRecentPlan |
 | GET | `/me/planner/tasks` | v1.0, beta | Delegated | Delegated |  | Get-MgUserPlannerTask, Get-MgBetaUserPlannerTask |
+| GET | `/me/planner/tasks_v2` | beta | Delegated | Delegated |  |  |
 | GET | `/me/planner/tasks/delta` | beta | Delegated | Delegated |  | Get-MgBetaUserPlannerTaskDelta |
 | GET | `/me/tasks/alltasks/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/me/tasks/lists` | beta | Delegated | Delegated |  |  |
@@ -81,7 +84,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/todo/lists/{id}/tasks/{id}/checklistItems/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
 | GET | `/me/todo/lists/{id}/tasks/{id}/linkedResources` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
 | GET | `/me/todo/lists/{id}/tasks/{id}/linkedResources/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
-| GET | `/me/todo/lists/{id}/tasks/delta` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |
+| GET | `/me/todo/lists/{id}/tasks/delta` | v1.0, beta | Delegated |  | Tasks.ReadWrite (Delegated) | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |
 | GET | `/planner/buckets` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerBucket, Get-MgBetaPlannerBucket |
 | GET | `/planner/buckets/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerBucket, Get-MgBetaPlannerBucket |
 | GET | `/planner/buckets/{id}/tasks` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerBucketTask, Get-MgBetaPlannerBucketTask |
@@ -154,12 +157,14 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/planner/rosterPlans` | beta | Delegated | Delegated |  | Get-MgBetaUserPlannerRosterPlan |
 | GET | `/users/{id}/planner/tasks` | v1.0, beta | Delegated | Delegated |  | Get-MgUserPlannerTask, Get-MgBetaUserPlannerTask |
 | GET | `/users/{id}/planner/tasks_v2` | beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/planner/tasks/delta` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaUserPlannerTaskDelta |
 | GET | `/users/{id}/tasks/alltasks/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/tasks` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/tasks/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistItems` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/linkedResources` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/linkedResources/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/tasks/delta` | beta | Delegated | Delegated |  |  |
@@ -175,7 +180,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistItems/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources` | v1.0 | Delegated | Delegated |  | Get-MgUserTodoTaskLinkedResource |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
-| GET | `/users/{id}/todo/lists/{id}/tasks/delta` | v1.0, beta | Delegated |  | Tasks.ReadWrite (Delegated) | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |
+| GET | `/users/{id}/todo/lists/{id}/tasks/delta` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |
 
 ## Data it exposes
 

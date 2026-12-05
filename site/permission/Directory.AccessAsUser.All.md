@@ -3,6 +3,7 @@
 > Allows the app to have the same access to information in the directory as the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Directory.AccessAsUser.All.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 >
 > Directory permissions might be deprecated in the future.
 
-## APIs (90)
+## APIs (91)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -90,6 +91,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/sites/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/sites/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}` | v1.0, beta | Delegated |  |  | Remove-MgUser, Remove-MgBetaUser |
+| PATCH | `/users/{id}/authentication/qrcodepinmethod/pin/updatepin` | beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/contacts` | v1.0, beta | Delegated | Delegated |  | New-MgUserContact, New-MgBetaUserContact |
 | PATCH | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserContactExtension, Update-MgBetaUserContactExtension |
 | DELETE | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserContactExtension, Remove-MgBetaUserContactExtension |

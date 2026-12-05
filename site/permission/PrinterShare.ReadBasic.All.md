@@ -3,6 +3,7 @@
 > Allows the application to read basic information about printer shares on behalf of the signed-in user. Does not allow reading access control information.
 
 Source: https://graphpermissions.merill.net/permission/PrinterShare.ReadBasic.All.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (11)
+## APIs (12)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -33,6 +34,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/print/shares` | v1.0, beta | Delegated | Delegated |  | Get-MgPrintShare, Get-MgBetaPrintShare |
 | GET | `/print/shares/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgPrintShare, Get-MgBetaPrintShare |
 | GET | `/print/shares/{id}/pullPrintPrinter` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/print/recentprintershares` | v1.0, beta | Delegated | Delegated |  |  |
 
 ## Data it exposes
 

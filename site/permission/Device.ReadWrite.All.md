@@ -3,6 +3,7 @@
 > Allows the app to read and write all device properties without a signed in user.  Does not allow device creation, device deletion or update of device alternative security identifiers.
 
 Source: https://graphpermissions.merill.net/permission/Device.ReadWrite.All.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -29,7 +30,7 @@ Before December 3rd, 2020, when the application permission *Device.ReadWrite.All
 
 A service update disabling this behavior began rolling out on December 3rd, 2020. Deployment to all customers completed on January 11th, 2021. Directory roles are no longer automatically assigned when application permissions are granted.
 
-## APIs (125)
+## APIs (129)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -125,6 +126,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/sites/{id}/extensions/{id}` | beta | Application |  | Files.Read.All (Application) |  |
 | PATCH | `/sites/{id}/extensions/{id}` | beta | Application |  | Files.ReadWrite.All (Application) |  |
 | DELETE | `/sites/{id}/extensions/{id}` | beta | Application |  | Files.ReadWrite.All (Application) |  |
+| POST | `/users/{id}/checkmembergroups` | v1.0, beta | Application |  | Application.Read.All (Application) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
+| POST | `/users/{id}/checkmemberobjects` | v1.0, beta | Application |  | Application.Read.All (Application) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
 | POST | `/users/{id}/contacts` | v1.0, beta | Application |  | Contacts.ReadWrite (Application) | New-MgUserContact, New-MgBetaUserContact |
 | GET | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.Read (Application) | Get-MgUserContactExtension, Get-MgBetaUserContactExtension |
 | PATCH | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | Update-MgUserContactExtension, Update-MgBetaUserContactExtension |
@@ -136,6 +139,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.Read (Application) | Get-MgUserExtension, Get-MgBetaUserExtension |
 | PATCH | `/users/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | Update-MgUserExtension, Update-MgBetaUserExtension |
 | DELETE | `/users/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | Remove-MgUserExtension, Remove-MgBetaUserExtension |
+| POST | `/users/{id}/getmembergroups` | v1.0, beta | Application |  | Application.Read.All (Application) | Get-MgUserMemberGroup, Get-MgBetaUserMemberGroup |
+| POST | `/users/{id}/getmemberobjects` | v1.0, beta | Application |  | Application.Read.All (Application) | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
 | POST | `/users/{id}/messages` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | New-MgUserMessage, New-MgBetaUserMessage |
 | GET | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.Read (Application) | Get-MgUserMessageExtension, Get-MgBetaUserMessageExtension |
 | PATCH | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | Update-MgUserMessageExtension, Update-MgBetaUserMessageExtension |

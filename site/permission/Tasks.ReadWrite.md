@@ -3,6 +3,7 @@
 > Allows the app to create, read, update, and delete the signed-in user's tasks and task lists, including any shared with the user.
 
 Source: https://graphpermissions.merill.net/permission/Tasks.ReadWrite.html
+Last changed: 2026-12-05 (12 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (327)
+## APIs (339)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -74,6 +75,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/outlook/taskFolders` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolder |
 | PATCH | `/me/outlook/taskFolders/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserOutlookTaskFolder |
 | DELETE | `/me/outlook/taskFolders/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserOutlookTaskFolder |
+| POST | `/me/outlook/taskfolders/{id}/permanentDelete` | beta | Delegated | Delegated |  | Remove-MgBetaUserOutlookTaskFolderPermanent |
 | POST | `/me/outlook/taskFolders/{id}/tasks` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolderTask |
 | POST | `/me/outlook/taskGroups` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroup |
 | PATCH | `/me/outlook/taskGroups/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserOutlookTaskGroup |
@@ -81,20 +83,25 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/outlook/taskGroups/{id}/taskFolders` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroupTaskFolder |
 | PATCH | `/me/outlook/taskGroups/{id}/taskFolders/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserOutlookTaskGroupTaskFolder |
 | DELETE | `/me/outlook/taskGroups/{id}/taskFolders/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserOutlookTaskGroupTaskFolder |
+| POST | `/me/outlook/taskgroups/{id}/taskfolders/{id}/permanentDelete` | beta | Delegated | Delegated |  | Remove-MgBetaUserOutlookTaskGroupTaskFolderPermanent |
 | POST | `/me/outlook/taskGroups/{id}/taskFolders/{id}/tasks` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroupTaskFolderTask |
+| POST | `/me/outlook/taskgroups/{id}/taskfolders/{id}/tasks/{id}/permanentDelete` | beta | Delegated | Delegated |  | Remove-MgBetaUserOutlookTaskGroupTaskFolderTaskPermanent |
 | POST | `/me/outlook/tasks` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTask |
 | PATCH | `/me/outlook/tasks/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserOutlookTask |
 | DELETE | `/me/outlook/tasks/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserOutlookTask |
 | POST | `/me/outlook/tasks/{id}/attachments` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskAttachment |
 | POST | `/me/outlook/tasks/{id}/complete` | beta | Delegated | Delegated |  | Complete-MgBetaUserOutlookTask |
+| POST | `/me/outlook/tasks/{id}/permanentDelete` | beta | Delegated | Delegated |  | Remove-MgBetaUserOutlookTaskPermanent |
 | GET | `/me/planner` | beta | Delegated | Delegated |  | Get-MgBetaUserPlanner |
 | PATCH | `/me/planner` | beta | Delegated | Delegated |  | Update-MgBetaUserPlanner |
 | GET | `/me/planner/all/delta` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlannerAllDelta |
 | GET | `/me/planner/favoritePlans` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlannerFavoritePlan |
 | GET | `/me/planner/myDayTasks` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlannerMyDayTask |
 | GET | `/me/planner/plans` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserPlannerPlan, Get-MgBetaUserPlannerPlan |
+| GET | `/me/planner/plans_v2` | beta | Delegated |  | Tasks.Read (Delegated) |  |
 | GET | `/me/planner/recentPlans` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlannerRecentPlan |
 | GET | `/me/planner/tasks` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserPlannerTask, Get-MgBetaUserPlannerTask |
+| GET | `/me/planner/tasks_v2` | beta | Delegated |  | Tasks.Read (Delegated) |  |
 | GET | `/me/tasks/alltasks/{id}` | beta | Delegated | Delegated |  |  |
 | PATCH | `/me/tasks/alltasks/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/me/tasks/alltasks/{id}` | beta | Delegated | Delegated |  |  |
@@ -283,7 +290,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/outlook/tasks/{id}/attachments` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskAttachment |
 | POST | `/users/{id}/outlook/tasks/{id}/complete` | beta | Delegated | Delegated |  | Complete-MgBetaUserOutlookTask |
 | POST | `/users/{id}/outlook/tasks/{id}/permanentDelete` | beta | Delegated | Delegated |  | Remove-MgBetaUserOutlookTaskPermanent |
-| GET | `/users/{id}/planner` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlanner |
+| GET | `/users/{id}/planner` | beta | Delegated | Delegated |  | Get-MgBetaUserPlanner |
+| PATCH | `/users/{id}/planner` | v1.0, beta | Delegated | Delegated |  | Update-MgUserPlanner, Update-MgBetaUserPlanner |
 | GET | `/users/{id}/planner/all/delta` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlannerAllDelta |
 | GET | `/users/{id}/planner/favoritePlans` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlannerFavoritePlan |
 | GET | `/users/{id}/planner/myDayTasks` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlannerMyDayTask |
@@ -293,65 +301,70 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/planner/rosterPlans` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlannerRosterPlan |
 | GET | `/users/{id}/planner/tasks` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserPlannerTask, Get-MgBetaUserPlannerTask |
 | GET | `/users/{id}/planner/tasks_v2` | beta | Delegated |  | Tasks.Read (Delegated) |  |
-| GET | `/users/{id}/tasks/alltasks/{id}` | beta | Delegated |  | Tasks.Read (Delegated) |  |
+| GET | `/users/{id}/tasks/alltasks/{id}` | beta | Delegated | Delegated |  |  |
 | PATCH | `/users/{id}/tasks/alltasks/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/tasks/alltasks/{id}` | beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/tasks/alltasks/{id}/move` | beta | Delegated | Delegated |  |  |
-| GET | `/users/{id}/tasks/lists` | beta | Delegated |  | Tasks.Read (Delegated) |  |
+| GET | `/users/{id}/tasks/lists` | beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/tasks/lists` | beta | Delegated | Delegated |  |  |
 | PATCH | `/users/{id}/tasks/lists/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/tasks/lists/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | PATCH | `/users/{id}/tasks/lists/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/tasks/lists/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
-| GET | `/users/{id}/tasks/lists/{id}/tasks` | beta | Delegated |  | Tasks.Read (Delegated) |  |
+| GET | `/users/{id}/tasks/lists/{id}/tasks` | beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/tasks/lists/{id}/tasks` | beta | Delegated | Delegated |  |  |
-| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}` | beta | Delegated |  | Tasks.Read (Delegated) |  |
+| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}` | beta | Delegated | Delegated |  |  |
 | PATCH | `/users/{id}/tasks/lists/{id}/tasks/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/tasks/lists/{id}/tasks/{id}` | beta | Delegated | Delegated |  |  |
-| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistItems` | beta | Application, Delegated |  | Tasks.Read (Application) |  |
+| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistItems` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistItems` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| PATCH | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | PATCH | `/users/{id}/tasks/lists/{id}/tasks/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/tasks/lists/{id}/tasks/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
-| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/linkedResources` | beta | Application, Delegated |  | Tasks.Read (Application) |  |
+| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/linkedResources` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/tasks/lists/{id}/tasks/{id}/linkedResources` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/linkedResources/{id}` | beta | Application, Delegated |  | Tasks.Read (Application) |  |
+| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/linkedResources/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | PATCH | `/users/{id}/tasks/lists/{id}/tasks/{id}/linkedResources/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/users/{id}/tasks/lists/{id}/tasks/{id}/linkedResources/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/tasks/lists/{id}/tasks/{id}/move` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/tasks/delta` | beta | Delegated |  | Tasks.Read (Delegated) |  |
 | GET | `/users/{id}/tasks/lists/delta` | beta | Delegated |  | Tasks.Read (Delegated) |  |
-| GET | `/users/{id}/todo/lists` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoList, Get-MgBetaUserTodoList |
+| GET | `/users/{id}/todo/lists` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoList, Get-MgBetaUserTodoList |
 | POST | `/users/{id}/todo/lists` | v1.0, beta | Delegated | Delegated |  | New-MgUserTodoList, New-MgBetaUserTodoList |
 | POST | `/users/{id}/todo/lists?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | beta | Delegated | Delegated |  | New-MgBetaUserTodoList |
-| GET | `/users/{id}/todo/lists/{id}` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoList, Get-MgBetaUserTodoList |
-| DELETE | `/users/{id}/todo/lists/{id}` | v1.0 | Delegated |  | Tasks.Read (Delegated) | Remove-MgUserTodoList |
+| GET | `/users/{id}/todo/lists/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoList, Get-MgBetaUserTodoList |
+| PATCH | `/users/{id}/todo/lists/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserTodoList, Update-MgBetaUserTodoList |
+| DELETE | `/users/{id}/todo/lists/{id}` | v1.0 | Delegated | Delegated |  | Remove-MgUserTodoList |
 | GET | `/users/{id}/todo/lists/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoListExtension, Get-MgBetaUserTodoListExtension |
 | PATCH | `/users/{id}/todo/lists/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserTodoListExtension, Update-MgBetaUserTodoListExtension |
 | DELETE | `/users/{id}/todo/lists/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserTodoListExtension, Remove-MgBetaUserTodoListExtension |
-| GET | `/users/{id}/todo/lists/{id}/tasks` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoTask, Get-MgBetaUserTodoTask |
+| GET | `/users/{id}/todo/lists/{id}/tasks` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTask, Get-MgBetaUserTodoTask |
 | POST | `/users/{id}/todo/lists/{id}/tasks` | v1.0, beta | Delegated | Delegated |  | New-MgUserTodoListTask, New-MgBetaUserTodoListTask |
 | PATCH | `/users/{id}/todo/lists/{id}/tasks` | v1.0 | Delegated | Delegated |  |  |
 | POST | `/users/{id}/todo/lists/{id}/tasks?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | beta | Delegated | Delegated |  | New-MgBetaUserTodoListTask |
-| GET | `/users/{id}/todo/lists/{id}/tasks/{id}` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoTask, Get-MgBetaUserTodoTask |
+| GET | `/users/{id}/todo/lists/{id}/tasks/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTask, Get-MgBetaUserTodoTask |
+| PATCH | `/users/{id}/todo/lists/{id}/tasks/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserTodoListTask, Update-MgBetaUserTodoListTask |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}` | v1.0 | Delegated | Delegated |  | Remove-MgUserTodoListTask |
-| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoTaskAttachment, Get-MgBetaUserTodoTaskAttachment |
+| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskAttachment, Get-MgBetaUserTodoTaskAttachment |
 | POST | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments` | v1.0, beta | Delegated | Delegated |  | New-MgUserTodoListTaskAttachment, New-MgBetaUserTodoListTaskAttachment |
-| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments/{id}` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoTaskAttachment, Get-MgBetaUserTodoTaskAttachment |
+| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskAttachment, Get-MgBetaUserTodoTaskAttachment |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserTodoListTaskAttachment, Remove-MgBetaUserTodoListTaskAttachment |
 | POST | `/users/{id}/todo/lists/{id}/tasks/{id}/attachments/createUploadSession` | v1.0, beta | Delegated | Delegated |  | New-MgUserTodoListTaskAttachmentUploadSession, New-MgBetaUserTodoListTaskAttachmentUploadSession |
-| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistItems` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
+| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistItems` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
 | POST | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistItems` | v1.0 | Delegated | Delegated |  | New-MgUserTodoListTaskChecklistItem |
-| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistItems/{id}` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
+| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistItems/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
 | PATCH | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistItems/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserTodoListTaskChecklistItem, Update-MgBetaUserTodoListTaskChecklistItem |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistItems/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserTodoListTaskChecklistItem, Remove-MgBetaUserTodoListTaskChecklistItem |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskExtension, Get-MgBetaUserTodoTaskExtension |
 | PATCH | `/users/{id}/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserTodoListTaskExtension, Update-MgBetaUserTodoListTaskExtension |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserTodoListTaskExtension, Remove-MgBetaUserTodoListTaskExtension |
-| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources` | v1.0 | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoTaskLinkedResource |
+| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources` | v1.0 | Delegated | Delegated |  | Get-MgUserTodoTaskLinkedResource |
 | POST | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources` | v1.0 | Delegated | Delegated |  | New-MgUserTodoListTaskLinkedResource |
-| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources/{id}` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
+| GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
 | PATCH | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserTodoListTaskLinkedResource, Update-MgBetaUserTodoListTaskLinkedResource |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserTodoListTaskLinkedResource, Remove-MgBetaUserTodoListTaskLinkedResource |
 | GET | `/users/{id}/todo/lists/{id}/tasks/delta` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |

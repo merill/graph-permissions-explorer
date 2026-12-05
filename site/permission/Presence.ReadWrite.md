@@ -3,6 +3,7 @@
 > Allows the app to read the presence information and write activity and availability on behalf of the signed-in user. Presence information includes activity, availability, status note, calendar out-of-office message, timezone and location.
 
 Source: https://graphpermissions.merill.net/permission/Presence.ReadWrite.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (9)
+## APIs (13)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -26,8 +27,12 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/presence/clearLocation` | v1.0, beta | Delegated | Delegated |  | Clear-MgUserPresenceLocation, Clear-MgBetaUserPresenceLocation |
 | POST | `/me/presence/setAutomaticLocation` | v1.0, beta | Delegated | Delegated |  | Set-MgUserPresenceAutomaticLocation, Set-MgBetaUserPresenceAutomaticLocation |
 | POST | `/me/presence/setManualLocation` | v1.0, beta | Delegated | Delegated |  | Set-MgUserPresenceManualLocation, Set-MgBetaUserPresenceManualLocation |
+| POST | `/users/{id}/presence/clearautomaticlocation` | v1.0, beta | Delegated | Delegated |  | Clear-MgUserPresenceAutomaticLocation, Clear-MgBetaUserPresenceAutomaticLocation |
+| POST | `/users/{id}/presence/clearlocation` | v1.0, beta | Delegated | Delegated |  | Clear-MgUserPresenceLocation, Clear-MgBetaUserPresenceLocation |
 | POST | `/users/{id}/presence/clearPresence` | v1.0, beta | Delegated | Delegated |  | Clear-MgUserPresence, Clear-MgBetaUserPresence |
 | POST | `/users/{id}/presence/clearUserPreferredPresence` | v1.0, beta | Delegated | Delegated |  | Clear-MgUserPresenceUserPreferredPresence, Clear-MgBetaUserPresenceUserPreferredPresence |
+| POST | `/users/{id}/presence/setautomaticlocation` | v1.0, beta | Delegated | Delegated |  | Set-MgUserPresenceAutomaticLocation, Set-MgBetaUserPresenceAutomaticLocation |
+| POST | `/users/{id}/presence/setmanuallocation` | v1.0, beta | Delegated | Delegated |  | Set-MgUserPresenceManualLocation, Set-MgBetaUserPresenceManualLocation |
 | POST | `/users/{id}/presence/setPresence` | v1.0, beta | Delegated | Delegated |  | Set-MgUserPresence, Set-MgBetaUserPresence |
 | POST | `/users/{id}/presence/setStatusMessage` | v1.0, beta | Delegated | Delegated |  | Set-MgUserPresenceStatusMessage, Set-MgBetaUserPresenceStatusMessage |
 | POST | `/users/{id}/presence/setUserPreferredPresence` | v1.0, beta | Delegated | Delegated |  | Set-MgUserPresenceUserPreferredPresence, Set-MgBetaUserPresenceUserPreferredPresence |

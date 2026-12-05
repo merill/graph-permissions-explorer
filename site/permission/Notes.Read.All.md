@@ -3,6 +3,7 @@
 > Allows the app to read OneNote notebooks that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/Notes.Read.All.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (66)
+## APIs (68)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -87,6 +88,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/onenote/notebooks/getRecentNotebooks(includePersonalNotebooks={id})` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Get-MgUserOnenoteNotebookRecentNotebook, Get-MgBetaUserOnenoteNotebookRecentNotebook |
 | GET | `/users/{id}/onenote/operations/{id}` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Get-MgUserOnenoteOperation, Get-MgBetaUserOnenoteOperation |
 | GET | `/users/{id}/onenote/pages` | v1.0, beta | Application, Delegated | Application | Notes.Read (Delegated) | Get-MgUserOnenotePage, Get-MgBetaUserOnenotePage |
+| GET | `/users/{id}/onenote/pages/{id}` | v1.0, beta | Application, Delegated | Application | Notes.Read (Delegated) | Get-MgUserOnenotePage, Get-MgBetaUserOnenotePage |
+| GET | `/users/{id}/onenote/pages/{id}/content` | v1.0, beta | Application, Delegated | Application | Notes.Read (Delegated) | Get-MgUserOnenotePageContent, Get-MgBetaUserOnenotePageContent |
 | GET | `/users/{id}/onenote/resources/{id}/content` | v1.0, beta | Application, Delegated | Application | Notes.Read (Delegated) | Get-MgUserOnenoteResourceContent, Get-MgBetaUserOnenoteResourceContent |
 | GET | `/users/{id}/onenote/sectionGroups` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Get-MgUserOnenoteSectionGroup, Get-MgBetaUserOnenoteSectionGroup |
 | GET | `/users/{id}/onenote/sectionGroups/{id}` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Get-MgUserOnenoteSectionGroup, Get-MgBetaUserOnenoteSectionGroup |

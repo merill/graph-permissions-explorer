@@ -3,6 +3,7 @@
 > Allows the app to create, read, update, and delete events in user calendars.
 
 Source: https://graphpermissions.merill.net/permission/Calendars.ReadWrite.html
+Last changed: 2026-12-05 (31 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 Administrators can configure [application access policy](https://docs.microsoft.com/graph/auth-limit-mailbox-access) to limit app access to specific mailboxes and not to all the mailboxes in the organization, even if the app has been granted the *Calendars.ReadWrite* application permission.
 
-## APIs (260)
+## APIs (291)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -146,16 +147,17 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/events/{id}/cancel` | v1.0, beta | Application, Delegated | Application, Delegated |  | Stop-MgUserEvent, Stop-MgBetaUserEvent |
 | POST | `/me/events/{id}/decline` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgDeclineUserEvent, Invoke-MgBetaDeclineUserEvent |
 | POST | `/me/events/{id}/dismissReminder` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgDismissUserEventReminder, Invoke-MgBetaDismissUserEventReminder |
+| POST | `/me/events/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserEventPermanent, Remove-MgBetaUserEventPermanent |
 | POST | `/me/events/{id}/snoozeReminder` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgSnoozeUserEventReminder, Invoke-MgBetaSnoozeUserEventReminder |
 | POST | `/me/events/{id}/tentativelyAccept` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgAcceptUserEventTentatively, Invoke-MgBetaAcceptUserEventTentatively |
-| GET | `/me/events/delta` | beta | Application, Delegated |  | Calendars.Read (Delegated) | Get-MgBetaUserEventDelta |
-| GET | `/me/events/delta?startDateTime={id}` | beta | Application, Delegated |  | Calendars.Read (Delegated) | Get-MgBetaUserEventDelta |
+| GET | `/me/events/delta` | beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) | Get-MgBetaUserEventDelta |
+| GET | `/me/events/delta?startDateTime={id}` | beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) | Get-MgBetaUserEventDelta |
 | DELETE | `/me/extensions/{id}` | v1.0 | Application, Delegated | Delegated |  | Remove-MgUserExtension |
 | POST | `/me/mailFolders` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMailFolder, New-MgBetaUserMailFolder |
 | POST | `/me/mailFolders/{id}/messages` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMailFolderMessage, New-MgBetaUserMailFolderMessage |
 | POST | `/me/messages` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMessage, New-MgBetaUserMessage |
 | POST | `/me/messages/{id}/attachments/createuploadsession` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMessageAttachmentUploadSession, New-MgBetaUserMessageAttachmentUploadSession |
-| POST | `/me/notes` | v1.0, beta | Application, Delegated | Delegated | ShortNotes.ReadWrite.All (Application) |  |
+| POST | `/me/notes` | v1.0, beta | Application, Delegated | Delegated |  |  |
 | POST | `/me/outlook/taskFolders` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolder |
 | POST | `/me/outlook/taskFolders/{id}/tasks` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolderTask |
 | POST | `/me/outlook/taskGroups/{id}/taskFolders` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroupTaskFolder |
@@ -193,43 +195,60 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/users/{id}/calendar/calendarPermissions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Update-MgUserCalendarPermission, Update-MgBetaUserCalendarPermission |
 | DELETE | `/users/{id}/calendar/calendarPermissions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserCalendarPermission, Remove-MgBetaUserCalendarPermission |
 | GET | `/users/{id}/calendar/calendarView?startDateTime={id}&endDateTime={id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) | Get-MgUserCalendarView, Get-MgBetaUserCalendarView |
-| GET | `/users/{id}/calendar/events` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserDefaultCalendarEvent, Get-MgBetaUserDefaultCalendarEvent |
-| POST | `/users/{id}/calendar/events` | v1.0, beta | Application, Delegated | Delegated |  | New-MgUserDefaultCalendarEvent, New-MgBetaUserDefaultCalendarEvent |
-| PATCH | `/users/{id}/calendar/events/{id}` | v1.0, beta | Application, Delegated |  |  |  |
-| DELETE | `/users/{id}/calendar/events/{id}` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/users/{id}/calendar/events` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserDefaultCalendarEvent, Get-MgBetaUserDefaultCalendarEvent |
+| POST | `/users/{id}/calendar/events` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserDefaultCalendarEvent, New-MgBetaUserDefaultCalendarEvent |
+| PATCH | `/users/{id}/calendar/events/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/users/{id}/calendar/events/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendar/events/{id}/accept` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendar/events/{id}/attachments` | v1.0 | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/users/{id}/calendar/events/{id}/attachments/{id}` | v1.0, beta | Application, Delegated | Delegated |  |  |
 | POST | `/users/{id}/calendar/events/{id}/cancel` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendar/events/{id}/decline` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendar/events/{id}/dismissReminder` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/users/{id}/calendar/events/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendar/events/{id}/snoozeReminder` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendar/events/{id}/tentativelyAccept` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/calendar/events/delta` | v1.0, beta | Application, Delegated |  | Calendars.Read (Delegated) |  |
 | POST | `/users/{id}/calendar/getSchedule` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
-| GET | `/users/{id}/calendarGroups` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) | Get-MgUserCalendarGroup, Get-MgBetaUserCalendarGroup |
+| POST | `/users/{id}/calendar/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserCalendarPermanent, Remove-MgBetaUserCalendarPermanent |
+| GET | `/users/{id}/calendarGroups` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserCalendarGroup, Get-MgBetaUserCalendarGroup |
 | POST | `/users/{id}/calendarGroups` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserCalendarGroup, New-MgBetaUserCalendarGroup |
 | PATCH | `/users/{id}/calendarGroups/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserCalendarGroup, Update-MgBetaUserCalendarGroup |
 | DELETE | `/users/{id}/calendarGroups/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserCalendarGroup, Remove-MgBetaUserCalendarGroup |
-| PATCH | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated |  |  |  |
-| DELETE | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/users/{id}/calendargroups/{id}/calendars` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserCalendarGroupCalendar, Get-MgBetaUserCalendarGroupCalendar |
+| POST | `/users/{id}/calendargroups/{id}/calendars` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserCalendarGroupCalendar, New-MgBetaUserCalendarGroupCalendar |
+| DELETE | `/users/{id}/calendargroups/{id}/calendars/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/calendargroups/{id}/calendars/{id}/calendarview` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendargroups/{id}/calendars/{id}/events` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
+| PATCH | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}/accept` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/users/{id}/calendargroups/{id}/calendars/{id}/events/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}/cancel` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}/decline` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}/dismissReminder` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/users/{id}/calendargroups/{id}/calendars/{id}/events/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}/snoozeReminder` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}/tentativelyAccept` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/users/{id}/calendars` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) | Get-MgUserCalendar, Get-MgBetaUserCalendar |
-| POST | `/users/{id}/calendars` | v1.0, beta | Application, Delegated | Delegated |  | New-MgUserCalendar, New-MgBetaUserCalendar |
+| GET | `/users/{id}/calendargroups/{id}/calendars/{id}/events/delta` | v1.0, beta | Application, Delegated |  | Calendars.Read (Delegated) |  |
+| GET | `/users/{id}/calendars` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserCalendar, Get-MgBetaUserCalendar |
+| POST | `/users/{id}/calendars` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserCalendar, New-MgBetaUserCalendar |
 | DELETE | `/users/{id}/calendars/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/users/{id}/calendars/{id}/events` | v1.0, beta | Application, Delegated |  |  | New-MgUserCalendarEvent, New-MgBetaUserCalendarEvent |
-| PATCH | `/users/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated |  |  |  |
-| DELETE | `/users/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/users/{id}/calendars/{id}/calendarview` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendars/{id}/calendarview/delta` | v1.0, beta | Application, Delegated |  | Calendars.Read (Delegated) |  |
+| GET | `/users/{id}/calendars/{id}/events` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserCalendarEvent, Get-MgBetaUserCalendarEvent |
+| POST | `/users/{id}/calendars/{id}/events` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserCalendarEvent, New-MgBetaUserCalendarEvent |
+| PATCH | `/users/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/users/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendars/{id}/events/{id}/accept` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/users/{id}/calendars/{id}/events/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendars/{id}/events/{id}/cancel` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendars/{id}/events/{id}/decline` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendars/{id}/events/{id}/dismissReminder` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/users/{id}/calendars/{id}/events/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendars/{id}/events/{id}/snoozeReminder` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendars/{id}/events/{id}/tentativelyAccept` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/calendars/{id}/events/delta` | v1.0, beta | Application, Delegated |  | Calendars.Read (Delegated) |  |
 | POST | `/users/{id}/calendars/{id}/permanentDelete` | v1.0 | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/calendars/delta` | v1.0, beta | Application, Delegated |  | Calendars.Read (Delegated) | Get-MgBetaUserCalendarDelta |
 | POST | `/users/{id}/calendars/permanentDelete` | beta | Application, Delegated | Application, Delegated |  |  |
@@ -240,9 +259,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/contacts` | v1.0, beta | Application, Delegated | Delegated | Contacts.ReadWrite (Application) | New-MgUserContact, New-MgBetaUserContact |
 | PATCH | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Update-MgUserContactExtension, Update-MgBetaUserContactExtension |
 | DELETE | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Remove-MgUserContactExtension, Remove-MgBetaUserContactExtension |
-| POST | `/users/{id}/events` | v1.0, beta | Application, Delegated | Delegated |  | New-MgUserEvent, New-MgBetaUserEvent |
-| PATCH | `/users/{id}/events/{id}` | v1.0, beta | Application, Delegated |  |  | Update-MgUserEvent, Update-MgBetaUserEvent |
-| DELETE | `/users/{id}/events/{id}` | v1.0, beta | Application, Delegated |  |  | Remove-MgUserEvent, Remove-MgBetaUserEvent |
+| GET | `/users/{id}/events` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserEvent, Get-MgBetaUserEvent |
+| POST | `/users/{id}/events` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserEvent, New-MgBetaUserEvent |
+| PATCH | `/users/{id}/events/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserEvent, Update-MgBetaUserEvent |
+| DELETE | `/users/{id}/events/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserEvent, Remove-MgBetaUserEvent |
 | POST | `/users/{id}/events/{id}/accept` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgAcceptUserEvent, Invoke-MgBetaAcceptUserEvent |
 | POST | `/users/{id}/events/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserEventAttachment, New-MgBetaUserEventAttachment |
 | DELETE | `/users/{id}/events/{id}/attachments/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Remove-MgUserEventAttachment, Remove-MgBetaUserEventAttachment |
@@ -262,6 +282,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Remove-MgUserExtension, Remove-MgBetaUserExtension |
 | POST | `/users/{id}/mailFolders` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMailFolder, New-MgBetaUserMailFolder |
 | POST | `/users/{id}/messages` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMessage, New-MgBetaUserMessage |
+| POST | `/users/{id}/messages/{id}/attachments/createuploadsession` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMessageAttachmentUploadSession, New-MgBetaUserMessageAttachmentUploadSession |
 | POST | `/users/{id}/messages/{id}/event/calendar/calendarView/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/messages/{id}/event/calendar/events/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/messages/{id}/event/exceptionOccurrences/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
@@ -278,6 +299,17 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/outlook/taskGroups/{id}/taskFolders/{id}/tasks` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroupTaskFolderTask |
 | POST | `/users/{id}/outlook/tasks` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTask |
 | GET | `/users/{id}/reminderView(startDateTime={id},endDateTime={id})` | v1.0, beta | Application, Delegated |  | Calendars.Read (Delegated) | Invoke-MgViewUserReminder, Invoke-MgBetaViewUserReminder |
+| GET | `/users/{id}/settings/workHoursAndLocations` | v1.0, beta | Delegated |  | MailboxSettings.Read (Delegated) | Get-MgUserSettingWorkHourAndLocation, Get-MgBetaUserSettingWorkHourAndLocation |
+| PATCH | `/users/{id}/settings/workHoursAndLocations` | v1.0, beta | Delegated | Delegated |  | Update-MgUserSettingWorkHourAndLocation, Update-MgBetaUserSettingWorkHourAndLocation |
+| POST | `/users/{id}/settings/workHoursAndLocations/occurrences` | v1.0, beta | Delegated | Delegated |  | New-MgUserSettingWorkHourAndLocationOccurrence, New-MgBetaUserSettingWorkHourAndLocationOccurrence |
+| PUT | `/users/{id}/settings/workHoursAndLocations/occurrences/{id}` | v1.0, beta | Delegated | Delegated |  | Set-MgUserSettingWorkHourAndLocationOccurrence, Set-MgBetaUserSettingWorkHourAndLocationOccurrence |
+| DELETE | `/users/{id}/settings/workHoursAndLocations/occurrences/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserSettingWorkHourAndLocationOccurrence, Remove-MgBetaUserSettingWorkHourAndLocationOccurrence |
+| POST | `/users/{id}/settings/workHoursAndLocations/occurrences/setCurrentLocation` | v1.0, beta | Delegated | Delegated |  | Set-MgUserSettingWorkHourAndLocationOccurrenceCurrentLocation, Set-MgBetaUserSettingWorkHourAndLocationOccurrenceCurrentLocation |
+| GET | `/users/{id}/settings/workHoursAndLocations/occurrencesView(startDateTime={id},endDateTime={id})` | v1.0, beta | Delegated |  | Calendars.Read (Delegated) | Invoke-MgViewUserSettingWorkHourAndLocationOccurrence, Invoke-MgBetaViewUserSettingWorkHourAndLocationOccurrence |
+| GET | `/users/{id}/settings/workHoursAndLocations/recurrences` | v1.0, beta | Delegated |  | Calendars.Read (Delegated) | Get-MgUserSettingWorkHourAndLocationRecurrence, Get-MgBetaUserSettingWorkHourAndLocationRecurrence |
+| POST | `/users/{id}/settings/workHoursAndLocations/recurrences` | v1.0, beta | Delegated | Delegated |  | New-MgUserSettingWorkHourAndLocationRecurrence, New-MgBetaUserSettingWorkHourAndLocationRecurrence |
+| PUT | `/users/{id}/settings/workHoursAndLocations/recurrences/{id}` | v1.0, beta | Delegated | Delegated |  | Set-MgUserSettingWorkHourAndLocationRecurrence, Set-MgBetaUserSettingWorkHourAndLocationRecurrence |
+| DELETE | `/users/{id}/settings/workHoursAndLocations/recurrences/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserSettingWorkHourAndLocationRecurrence, Remove-MgBetaUserSettingWorkHourAndLocationRecurrence |
 | POST | `/users/{id}/tasks/lists` | beta | Application, Delegated | Delegated |  |  |
 | PATCH | `/users/{id}/tasks/lists/{id}/extensions/{id}` | beta | Application, Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/tasks/lists/{id}/extensions/{id}` | beta | Application, Delegated | Delegated |  |  |

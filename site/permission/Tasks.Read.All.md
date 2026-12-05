@@ -3,6 +3,7 @@
 > Allows the app to read all users’ tasks and task lists in your organization, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Tasks.Read.All.html
+Last changed: 2026-12-05 (3 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Microsoft privilege level: 3 (High)
 
 
-## APIs (86)
+## APIs (89)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -31,6 +32,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/planner` | beta | Application | Application |  | Get-MgBetaUserPlanner |
 | GET | `/me/planner/myDayTasks` | beta | Application | Application |  | Get-MgBetaUserPlannerMyDayTask |
 | GET | `/me/planner/tasks` | v1.0, beta | Application | Application |  | Get-MgUserPlannerTask, Get-MgBetaUserPlannerTask |
+| GET | `/me/planner/tasks_v2` | beta | Application | Application |  |  |
 | GET | `/me/planner/tasks/delta` | beta | Application | Application |  | Get-MgBetaUserPlannerTaskDelta |
 | GET | `/me/tasks/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Application | Application |  |  |
 | GET | `/me/todo/lists` | v1.0, beta | Application | Application |  | Get-MgUserTodoList, Get-MgBetaUserTodoList |
@@ -43,7 +45,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/todo/lists/{id}/tasks/{id}/checklistItems/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
 | GET | `/me/todo/lists/{id}/tasks/{id}/linkedResources` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
 | GET | `/me/todo/lists/{id}/tasks/{id}/linkedResources/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
-| GET | `/me/todo/lists/{id}/tasks/delta` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |
+| GET | `/me/todo/lists/{id}/tasks/delta` | v1.0, beta | Application |  |  | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |
 | GET | `/me/todo/lists/delta` | v1.0, beta | Application | Application |  | Get-MgUserTodoListDelta, Get-MgBetaUserTodoListDelta |
 | GET | `/planner/buckets` | v1.0, beta | Application | Application |  | Get-MgPlannerBucket, Get-MgBetaPlannerBucket |
 | GET | `/planner/buckets/{id}` | v1.0, beta | Application | Application |  | Get-MgPlannerBucket, Get-MgBetaPlannerBucket |
@@ -96,6 +98,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/planner/rosterPlans` | beta | Application | Application |  | Get-MgBetaUserPlannerRosterPlan |
 | GET | `/users/{id}/planner/tasks` | v1.0, beta | Application | Application |  | Get-MgUserPlannerTask, Get-MgBetaUserPlannerTask |
 | GET | `/users/{id}/planner/tasks_v2` | beta | Application | Application |  |  |
+| GET | `/users/{id}/planner/tasks/delta` | v1.0, beta | Application | Application |  | Get-MgBetaUserPlannerTaskDelta |
+| GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/checklistitems/{id}` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/todo/lists` | v1.0, beta | Application | Application |  | Get-MgUserTodoList, Get-MgBetaUserTodoList |
 | GET | `/users/{id}/todo/lists/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoList, Get-MgBetaUserTodoList |
 | GET | `/users/{id}/todo/lists/{id}/tasks` | v1.0, beta | Application | Application |  | Get-MgUserTodoTask, Get-MgBetaUserTodoTask |
@@ -106,7 +110,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/checklistItems/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskChecklistItem, Get-MgBetaUserTodoTaskChecklistItem |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources` | v1.0 | Application | Application |  | Get-MgUserTodoTaskLinkedResource |
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/linkedResources/{id}` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskLinkedResource, Get-MgBetaUserTodoTaskLinkedResource |
-| GET | `/users/{id}/todo/lists/{id}/tasks/delta` | v1.0, beta | Application |  |  | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |
+| GET | `/users/{id}/todo/lists/{id}/tasks/delta` | v1.0, beta | Application | Application |  | Get-MgUserTodoTaskDelta, Get-MgBetaUserTodoTaskDelta |
 | GET | `/users/{id}/todo/lists/delta` | v1.0, beta | Application | Application |  | Get-MgUserTodoListDelta, Get-MgBetaUserTodoListDelta |
 
 ## Data it exposes

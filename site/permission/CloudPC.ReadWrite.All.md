@@ -3,6 +3,7 @@
 > Allows the app to read and write the properties of Cloud PCs on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CloudPC.ReadWrite.All.html
+Last changed: 2026-12-05 (3 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (261)
+## APIs (264)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -281,6 +282,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/tenantRelationships/managedTenants/cloudPcDevices/{id}` | beta | Delegated |  | CloudPC.Read.All (Delegated) | Get-MgBetaTenantRelationshipManagedTenantCloudPcDevice |
 | GET | `/tenantRelationships/managedTenants/cloudPcsOverview` | beta | Delegated |  | CloudPC.Read.All (Delegated) | Get-MgBetaTenantRelationshipManagedTenantCloudPcOverview |
 | GET | `/tenantRelationships/managedTenants/cloudPcsOverview/{id}` | beta | Delegated |  | CloudPC.Read.All (Delegated) | Get-MgBetaTenantRelationshipManagedTenantCloudPcOverview |
+| GET | `/users/{id}/cloudpcpools` | beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudpcpools/{id}` | beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudpcs` | v1.0, beta | Delegated |  | CloudPC.Read.All (Delegated) |  |
 | GET | `/users/{id}/cloudPCs/{id}` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | GET | `/users/{id}/cloudPCs/{id}/getCloudPcLaunchInfo` | beta | Delegated |  | CloudPC.Read.All (Delegated) |  |
 | POST | `/users/{id}/cloudPCs/{id}/reboot` | beta | Application, Delegated | Application, Delegated |  |  |

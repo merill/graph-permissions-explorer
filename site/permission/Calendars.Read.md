@@ -3,6 +3,7 @@
 > Allows the app to read events in user calendars.
 
 Source: https://graphpermissions.merill.net/permission/Calendars.Read.html
+Last changed: 2026-12-05 (19 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 Administrators can configure [application access policy](https://docs.microsoft.com/graph/auth-limit-mailbox-access) to limit app access to *specific* mailboxes and not to all the mailboxes in the organization, even if the app has been granted the *Calendars.Read* application permission.
 
-## APIs (117)
+## APIs (136)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -90,7 +91,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/events/{id}/attachments/{id}/$value` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) |  |
 | POST | `/me/events/{id}/forward` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgForwardUserEvent, Invoke-MgBetaForwardUserEvent |
 | GET | `/me/events/{id}/instances?startDateTime={id}&endDateTime={id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) | Get-MgUserEventInstance, Get-MgBetaUserEventInstance |
-| GET | `/me/events/delta` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserEventDelta |
+| GET | `/me/events/delta` | beta | Application, Delegated | Application | Calendars.ReadBasic (Delegated) | Get-MgBetaUserEventDelta |
 | GET | `/me/events/delta?startDateTime={id}` | beta | Application, Delegated | Application | Calendars.ReadBasic (Delegated) | Get-MgBetaUserEventDelta |
 | GET | `/me/mailFolders/{id}/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
 | GET | `/me/mailFolders/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
@@ -116,28 +117,44 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/calendar/calendarPermissions/{id}` | v1.0, beta | Application, Delegated | Delegated | Calendars.ReadWrite (Application) | Get-MgUserCalendarPermission, Get-MgBetaUserCalendarPermission |
 | GET | `/users/{id}/calendar/calendarView?startDateTime={id}&endDateTime={id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) | Get-MgUserCalendarView, Get-MgBetaUserCalendarView |
 | GET | `/users/{id}/calendar/events` | v1.0, beta | Application, Delegated | Delegated | Calendars.ReadWrite (Application) | Get-MgUserDefaultCalendarEvent, Get-MgBetaUserDefaultCalendarEvent |
+| GET | `/users/{id}/calendar/events/{id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
 | GET | `/users/{id}/calendar/events/{id}/attachments` | v1.0 | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendar/events/{id}/forward` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/calendar/events/{id}/instances?startDateTime={id}&endDateTime={id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendar/events/delta` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendar/getSchedule` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) |  |
 | GET | `/users/{id}/calendarGroups` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) | Get-MgUserCalendarGroup, Get-MgBetaUserCalendarGroup |
 | GET | `/users/{id}/calendarGroups/{id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) | Get-MgUserCalendarGroup, Get-MgBetaUserCalendarGroup |
+| GET | `/users/{id}/calendargroups/{id}/calendars` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) | Get-MgUserCalendarGroupCalendar, Get-MgBetaUserCalendarGroupCalendar |
+| GET | `/users/{id}/calendargroups/{id}/calendars/{id}/calendarview` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendargroups/{id}/calendars/{id}/events` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendargroups/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendargroups/{id}/calendars/{id}/events/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}/forward` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/calendarGroups/{id}/calendars/{id}/events/{id}/instances?startDateTime={id}&endDateTime={id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendargroups/{id}/calendars/{id}/events/delta` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/calendars` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) | Get-MgUserCalendar, Get-MgBetaUserCalendar |
+| GET | `/users/{id}/calendars/{id}/calendarview` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendars/{id}/calendarview/delta` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/calendars/{id}/events` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) | Get-MgUserCalendarEvent, Get-MgBetaUserCalendarEvent |
+| GET | `/users/{id}/calendars/{id}/events/{id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendars/{id}/events/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/calendars/{id}/events/{id}/forward` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/calendars/{id}/events/{id}/instances?startDateTime={id}&endDateTime={id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) |  |
+| GET | `/users/{id}/calendars/{id}/events/delta` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/calendars/delta` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserCalendarDelta |
 | GET | `/users/{id}/calendarView?startDateTime={id}&endDateTime={id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) |  |
 | GET | `/users/{id}/calendarView/delta?startDateTime={id}&endDateTime={id}` | v1.0 | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserContactExtension, Get-MgBetaUserContactExtension |
+| GET | `/users/{id}/events` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application), Calendars.ReadBasic (Delegated) | Get-MgUserEvent, Get-MgBetaUserEvent |
+| GET | `/users/{id}/events/{id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) | Get-MgUserEvent, Get-MgBetaUserEvent |
 | GET | `/users/{id}/events/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserEventAttachment, Get-MgBetaUserEventAttachment |
 | GET | `/users/{id}/events/{id}/attachments/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserEventAttachment, Get-MgBetaUserEventAttachment |
 | GET | `/users/{id}/events/{id}/attachments/{id}/$value` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) |  |
 | GET | `/users/{id}/events/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgBetaUserEventExtension, Get-MgUserEventExtension |
 | POST | `/users/{id}/events/{id}/forward` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgForwardUserEvent, Invoke-MgBetaForwardUserEvent |
 | GET | `/users/{id}/events/{id}/instances?startDateTime={id}&endDateTime={id}` | v1.0, beta | Application, Delegated |  | Calendars.ReadBasic (Delegated) | Get-MgUserEventInstance, Get-MgBetaUserEventInstance |
-| GET | `/users/{id}/events/delta` | beta | Application, Delegated | Application | Calendars.ReadBasic (Delegated) | Get-MgBetaUserEventDelta |
+| GET | `/users/{id}/events/delta` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserEventDelta |
 | GET | `/users/{id}/events/delta?startDateTime={id}` | beta | Application, Delegated | Application | Calendars.ReadBasic (Delegated) | Get-MgBetaUserEventDelta |
 | GET | `/users/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserExtension, Get-MgBetaUserExtension |
 | GET | `/users/{id}/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserMessage, Get-MgBetaUserMessage |
@@ -145,6 +162,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserMessageExtension, Get-MgBetaUserMessageExtension |
 | GET | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) |  |
 | GET | `/users/{id}/reminderView(startDateTime={id},endDateTime={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgViewUserReminder, Invoke-MgBetaViewUserReminder |
+| GET | `/users/{id}/settings/workHoursAndLocations` | v1.0, beta | Delegated |  | MailboxSettings.Read (Delegated) | Get-MgUserSettingWorkHourAndLocation, Get-MgBetaUserSettingWorkHourAndLocation |
+| GET | `/users/{id}/settings/workHoursAndLocations/occurrencesView(startDateTime={id},endDateTime={id})` | v1.0, beta | Delegated | Delegated |  | Invoke-MgViewUserSettingWorkHourAndLocationOccurrence, Invoke-MgBetaViewUserSettingWorkHourAndLocationOccurrence |
+| GET | `/users/{id}/settings/workHoursAndLocations/recurrences` | v1.0, beta | Delegated | Delegated |  | Get-MgUserSettingWorkHourAndLocationRecurrence, Get-MgBetaUserSettingWorkHourAndLocationRecurrence |
 | GET | `/users/{id}/tasks/lists/{id}/extensions/{id}` | beta | Application, Delegated | Delegated | Mail.Read (Application) |  |
 | GET | `/users/{id}/tasks/lists/{id}/tasks/{id}/extensions/{id}` | beta | Application, Delegated | Delegated | Mail.Read (Application) |  |
 | GET | `/users/{id}/todo/lists/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserTodoListExtension, Get-MgBetaUserTodoListExtension |

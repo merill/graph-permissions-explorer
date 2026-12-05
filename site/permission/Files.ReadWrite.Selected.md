@@ -3,6 +3,7 @@
 > (Preview) Allows the app to read and write files that the user selects. The app has access for several hours after the user selects a file.
 
 Source: https://graphpermissions.merill.net/permission/Files.ReadWrite.Selected.html
+Last changed: 2026-12-05 (10 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -20,7 +21,7 @@ Data checked: 2026-12-05
 
 The *Files.ReadWrite.Selected* delegated permission is only valid on work or school accounts and is only exposed for working with [Office 365 file handlers (v1.0)](https://docs.microsoft.com/previous-versions/office/office-365-api/). It should not be used for directly calling Microsoft Graph APIs.
 
-## APIs (28)
+## APIs (38)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -54,6 +55,16 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/sites/{id}/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
 | POST | `/sites/{id}/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
 | DELETE | `/sites/{id}/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| POST | `/users/{id}/drive/items/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/drive/items/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/drive/items/{id}/workbook/names/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/drive/items/{id}/workbook/worksheets/{id}/names/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/drive/root:/{id}:/workbook/names/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/drive/root:/{id}:/workbook/worksheets/{id}/names/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| POST | `/users/{id}/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
 
 ## Data it exposes
 

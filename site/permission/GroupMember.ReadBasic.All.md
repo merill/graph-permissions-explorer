@@ -3,6 +3,7 @@
 > Allows the app to read basic group memberships that you have access to in the organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/GroupMember.ReadBasic.All.html
+Last changed: 2026-12-05 (6 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (30)
+## APIs (36)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -49,6 +50,12 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/groups/{id}/members` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgGroupMember, Get-MgBetaGroupMember |
 | GET | `/groups/{id}/transitiveMemberOf` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgGroupTransitiveMemberOf, Get-MgBetaGroupTransitiveMemberOf |
 | GET | `/groups/{id}/transitiveMembers` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgGroupTransitiveMember, Get-MgBetaGroupTransitiveMember |
+| POST | `/me/checkmembergroups` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
+| POST | `/me/checkmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
+| POST | `/me/getmembergroups` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Get-MgUserMemberGroup, Get-MgBetaUserMemberGroup |
+| POST | `/me/getmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
+| GET | `/me/memberof` | v1.0, beta | Delegated |  | User.Read (Delegated) | Get-MgUserMemberOf, Get-MgBetaUserMemberOf |
+| GET | `/me/transitivememberof` | v1.0, beta | Delegated |  | User.Read (Delegated) | Get-MgUserTransitiveMemberOf, Get-MgBetaUserTransitiveMemberOf |
 | POST | `/serviceprincipals/{id}/checkmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgServicePrincipalMemberGroup, Confirm-MgBetaServicePrincipalMemberGroup |
 | POST | `/serviceprincipals/{id}/checkmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgServicePrincipalMemberObject, Confirm-MgBetaServicePrincipalMemberObject |
 | POST | `/serviceprincipals/{id}/getmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgServicePrincipalMemberGroup, Get-MgBetaServicePrincipalMemberGroup |

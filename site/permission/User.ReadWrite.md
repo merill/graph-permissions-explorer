@@ -3,6 +3,7 @@
 > Allows the app to read your profile. It also allows the app to update your profile information on your behalf.
 
 Source: https://graphpermissions.merill.net/permission/User.ReadWrite.html
+Last changed: 2026-12-05 (26 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -39,7 +40,7 @@ The *User.ReadWrite* delegated permission allow the app to update the following 
 - schools
 - skills
 
-## APIs (314)
+## APIs (340)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -216,7 +217,23 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/sites/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgTeamPhotoContent, Get-MgBetaTeamPhotoContent |
 | GET | `/users/{id}` | v1.0 | Delegated |  | User.Read (Delegated) | Get-MgUser |
+| PATCH | `/users/{id}` | v1.0, beta | Delegated |  |  | Update-MgUser, Update-MgBetaUser |
+| GET | `/users/{id}/cloudLicensing/assignmentErrors` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/assignmentErrors/{id}` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/assignments` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| POST | `/users/{id}/cloudLicensing/assignments` | v1.0, beta | Delegated |  |  |  |
+| PATCH | `/users/{id}/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  |  |  |
+| DELETE | `/users/{id}/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/assignments/{id}/allotment` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| PUT | `/users/{id}/cloudLicensing/assignments/{id}/allotment/$ref` | v1.0, beta | Delegated |  |  |  |
+| PUT | `/users/{id}/cloudLicensing/assignments/{id}/assignedTo/$ref` | v1.0, beta | Delegated |  |  |  |
+| POST | `/users/{id}/cloudLicensing/assignments/reprocessAssignments` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/usageRights` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/usageRights/{id}/assignments` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers/{id}` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers/{id}/allotment` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserContactFolderContactPhotoContent, Get-MgBetaUserContactFolderContactPhotoContent |
 | PUT | `/users/{id}/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.ReadWrite (Delegated) | Set-MgUserContactFolderContactPhotoContent, Set-MgBetaUserContactFolderContactPhotoContent |
 | PATCH | `/users/{id}/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.ReadWrite (Delegated) |  |
@@ -239,109 +256,118 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/notes` | v1.0, beta | Delegated | Delegated |  |  |
 | PATCH | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| PUT | `/users/{id}/photo` | v1.0, beta | Delegated | Delegated |  |  |
+| PATCH | `/users/{id}/photo` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/photo` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserPhoto, Remove-MgBetaUserPhoto |
 | GET | `/users/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserPhotoContent, Get-MgBetaUserPhotoContent |
 | DELETE | `/users/{id}/photo/$value` | v1.0, beta | Delegated |  | ProfilePhoto.ReadWrite.All (Delegated) | Remove-MgUserPhotoContent, Remove-MgBetaUserPhotoContent |
-| GET | `/users/{id}/profile` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfile |
+| GET | `/users/{id}/profile` | beta | Delegated | Delegated |  | Get-MgBetaUserProfile |
 | DELETE | `/users/{id}/profile` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfile |
-| GET | `/users/{id}/profile/account` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAccount |
+| GET | `/users/{id}/profile/account` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAccount |
 | POST | `/users/{id}/profile/account` | beta | Delegated | Delegated |  | New-MgBetaUserProfileAccount |
-| GET | `/users/{id}/profile/account/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAccount |
+| GET | `/users/{id}/profile/account/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAccount |
 | PATCH | `/users/{id}/profile/account/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileAccount |
 | DELETE | `/users/{id}/profile/account/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileAccount |
-| GET | `/users/{id}/profile/addresses` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAddress |
+| GET | `/users/{id}/profile/addresses` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAddress |
 | POST | `/users/{id}/profile/addresses` | beta | Delegated | Delegated |  | New-MgBetaUserProfileAddress |
-| GET | `/users/{id}/profile/addresses/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAddress |
+| GET | `/users/{id}/profile/addresses/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAddress |
 | PATCH | `/users/{id}/profile/addresses/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileAddress |
 | DELETE | `/users/{id}/profile/addresses/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileAddress |
-| GET | `/users/{id}/profile/anniversaries` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAnniversary |
+| GET | `/users/{id}/profile/anniversaries` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAnniversary |
 | POST | `/users/{id}/profile/anniversaries` | beta | Delegated | Delegated |  | New-MgBetaUserProfileAnniversary |
-| GET | `/users/{id}/profile/anniversaries/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAnniversary |
+| GET | `/users/{id}/profile/anniversaries/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAnniversary |
 | PATCH | `/users/{id}/profile/anniversaries/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileAnniversary |
 | DELETE | `/users/{id}/profile/anniversaries/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileAnniversary |
-| GET | `/users/{id}/profile/awards` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAward |
+| GET | `/users/{id}/profile/awards` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAward |
 | POST | `/users/{id}/profile/awards` | beta | Delegated | Delegated |  | New-MgBetaUserProfileAward |
-| GET | `/users/{id}/profile/awards/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAward |
+| GET | `/users/{id}/profile/awards/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAward |
 | PATCH | `/users/{id}/profile/awards/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileAward |
 | DELETE | `/users/{id}/profile/awards/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileAward |
-| GET | `/users/{id}/profile/certifications` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileCertification |
+| GET | `/users/{id}/profile/certifications` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileCertification |
 | POST | `/users/{id}/profile/certifications` | beta | Delegated | Delegated |  | New-MgBetaUserProfileCertification |
-| GET | `/users/{id}/profile/certifications/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileCertification |
+| GET | `/users/{id}/profile/certifications/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileCertification |
 | PATCH | `/users/{id}/profile/certifications/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileCertification |
 | DELETE | `/users/{id}/profile/certifications/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileCertification |
-| GET | `/users/{id}/profile/educationalActivities` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEducationalActivity |
+| GET | `/users/{id}/profile/educationalActivities` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileEducationalActivity |
 | POST | `/users/{id}/profile/educationalActivities` | beta | Delegated | Delegated |  | New-MgBetaUserProfileEducationalActivity |
-| GET | `/users/{id}/profile/emails` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEmail |
+| GET | `/users/{id}/profile/educationalactivities/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileEducationalActivity |
+| PATCH | `/users/{id}/profile/educationalactivities/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileEducationalActivity |
+| DELETE | `/users/{id}/profile/educationalactivities/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileEducationalActivity |
+| GET | `/users/{id}/profile/emails` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileEmail |
 | POST | `/users/{id}/profile/emails` | beta | Delegated | Delegated |  | New-MgBetaUserProfileEmail |
-| GET | `/users/{id}/profile/emails/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEmail |
+| GET | `/users/{id}/profile/emails/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileEmail |
 | PATCH | `/users/{id}/profile/emails/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileEmail |
 | DELETE | `/users/{id}/profile/emails/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileEmail |
-| GET | `/users/{id}/profile/interests` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileInterest |
+| GET | `/users/{id}/profile/interests` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileInterest |
 | POST | `/users/{id}/profile/interests` | beta | Delegated | Delegated |  | New-MgBetaUserProfileInterest |
-| GET | `/users/{id}/profile/interests/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileInterest |
+| GET | `/users/{id}/profile/interests/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileInterest |
 | PATCH | `/users/{id}/profile/interests/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileInterest |
 | DELETE | `/users/{id}/profile/interests/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileInterest |
-| GET | `/users/{id}/profile/languages` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileLanguage |
+| GET | `/users/{id}/profile/languages` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileLanguage |
 | POST | `/users/{id}/profile/languages` | beta | Delegated | Delegated |  | New-MgBetaUserProfileLanguage |
-| GET | `/users/{id}/profile/languages/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileLanguage |
+| GET | `/users/{id}/profile/languages/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileLanguage |
 | PATCH | `/users/{id}/profile/languages/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileLanguage |
 | DELETE | `/users/{id}/profile/languages/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileLanguage |
 | GET | `/users/{id}/profile/names` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileName |
 | POST | `/users/{id}/profile/names` | beta | Delegated |  | User.Read (Delegated) | New-MgBetaUserProfileName |
-| GET | `/users/{id}/profile/names/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileName |
+| GET | `/users/{id}/profile/names/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileName |
 | PATCH | `/users/{id}/profile/names/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileName |
 | DELETE | `/users/{id}/profile/names/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileName |
-| GET | `/users/{id}/profile/notes` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileNote |
+| GET | `/users/{id}/profile/notes` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileNote |
 | POST | `/users/{id}/profile/notes` | beta | Delegated | Delegated |  | New-MgBetaUserProfileNote |
 | GET | `/users/{id}/profile/notes/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileNote |
 | PATCH | `/users/{id}/profile/notes/{id}` | beta | Delegated |  | User.Read (Delegated) | Update-MgBetaUserProfileNote |
 | DELETE | `/users/{id}/profile/notes/{id}` | beta | Delegated |  | User.Read (Delegated) | Remove-MgBetaUserProfileNote |
-| GET | `/users/{id}/profile/patents` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfilePatent |
+| GET | `/users/{id}/profile/patents` | beta | Delegated | Delegated |  | Get-MgBetaUserProfilePatent |
 | POST | `/users/{id}/profile/patents` | beta | Delegated | Delegated |  | New-MgBetaUserProfilePatent |
-| GET | `/users/{id}/profile/patents/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfilePatent |
+| GET | `/users/{id}/profile/patents/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfilePatent |
 | PATCH | `/users/{id}/profile/patents/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfilePatent |
 | DELETE | `/users/{id}/profile/patents/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfilePatent |
-| GET | `/users/{id}/profile/phones` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfilePhone |
+| GET | `/users/{id}/profile/phones` | beta | Delegated | Delegated |  | Get-MgBetaUserProfilePhone |
 | POST | `/users/{id}/profile/phones` | beta | Delegated | Delegated |  | New-MgBetaUserProfilePhone |
-| GET | `/users/{id}/profile/phones/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfilePhone |
+| GET | `/users/{id}/profile/phones/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfilePhone |
 | PATCH | `/users/{id}/profile/phones/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfilePhone |
 | DELETE | `/users/{id}/profile/phones/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfilePhone |
-| GET | `/users/{id}/profile/positions` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfilePosition |
+| GET | `/users/{id}/profile/positions` | beta | Delegated | Delegated |  | Get-MgBetaUserProfilePosition |
 | POST | `/users/{id}/profile/positions` | beta | Delegated | Delegated |  | New-MgBetaUserProfilePosition |
-| GET | `/users/{id}/profile/positions/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfilePosition |
+| GET | `/users/{id}/profile/positions/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfilePosition |
 | PATCH | `/users/{id}/profile/positions/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfilePosition |
 | DELETE | `/users/{id}/profile/positions/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfilePosition |
-| GET | `/users/{id}/profile/projects` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileProject |
+| GET | `/users/{id}/profile/projects` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileProject |
 | POST | `/users/{id}/profile/projects` | beta | Delegated | Delegated |  | New-MgBetaUserProfileProject |
-| GET | `/users/{id}/profile/projects/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileProject |
+| GET | `/users/{id}/profile/projects/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileProject |
 | PATCH | `/users/{id}/profile/projects/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileProject |
 | DELETE | `/users/{id}/profile/projects/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileProject |
-| GET | `/users/{id}/profile/publications` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfilePublication |
+| GET | `/users/{id}/profile/publications` | beta | Delegated | Delegated |  | Get-MgBetaUserProfilePublication |
 | POST | `/users/{id}/profile/publications` | beta | Delegated | Delegated |  | New-MgBetaUserProfilePublication |
-| GET | `/users/{id}/profile/publications/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfilePublication |
+| GET | `/users/{id}/profile/publications/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfilePublication |
 | PATCH | `/users/{id}/profile/publications/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfilePublication |
 | DELETE | `/users/{id}/profile/publications/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfilePublication |
-| GET | `/users/{id}/profile/skills` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileSkill |
+| GET | `/users/{id}/profile/skills` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileSkill |
 | POST | `/users/{id}/profile/skills` | beta | Delegated | Delegated |  | New-MgBetaUserProfileSkill |
-| GET | `/users/{id}/profile/skills/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileSkill |
+| GET | `/users/{id}/profile/skills/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileSkill |
 | PATCH | `/users/{id}/profile/skills/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileSkill |
 | DELETE | `/users/{id}/profile/skills/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileSkill |
-| GET | `/users/{id}/profile/webAccounts` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileWebAccount |
+| GET | `/users/{id}/profile/webAccounts` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileWebAccount |
 | POST | `/users/{id}/profile/webAccounts` | beta | Delegated | Delegated |  | New-MgBetaUserProfileWebAccount |
-| GET | `/users/{id}/profile/webAccounts/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileWebAccount |
+| GET | `/users/{id}/profile/webAccounts/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileWebAccount |
 | PATCH | `/users/{id}/profile/webAccounts/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileWebAccount |
 | DELETE | `/users/{id}/profile/webAccounts/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileWebAccount |
-| GET | `/users/{id}/profile/websites` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileWebsite |
+| GET | `/users/{id}/profile/websites` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileWebsite |
 | POST | `/users/{id}/profile/websites` | beta | Delegated | Delegated |  | New-MgBetaUserProfileWebsite |
-| GET | `/users/{id}/profile/websites/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileWebsite |
+| GET | `/users/{id}/profile/websites/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileWebsite |
 | PATCH | `/users/{id}/profile/websites/{id}` | beta | Delegated | Delegated |  | Update-MgBetaUserProfileWebsite |
 | DELETE | `/users/{id}/profile/websites/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaUserProfileWebsite |
-| GET | `/users/{id}/responsibilities` | beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/responsibilities` | beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/responsibilities` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/responsibilities/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
 | PATCH | `/users/{id}/responsibilities/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
 | DELETE | `/users/{id}/responsibilities/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
 | POST | `/users/{id}/retryServiceProvisioning` | v1.0, beta | Delegated | Delegated |  | Invoke-MgRetryUserServiceProvisioning, Invoke-MgBetaRetryUserServiceProvisioning |
-| GET | `/users/{id}/settings/itemInsights` | v1.0, beta | Delegated |  | User.Read (Delegated) | Get-MgUserSettingItemInsight, Get-MgBetaUserSettingItemInsight |
+| PATCH | `/users/{id}/settings` | v1.0, beta | Delegated | Delegated |  | Update-MgUserSetting, Update-MgBetaUserSetting |
+| GET | `/users/{id}/settings/contactmergesuggestions` | beta | Delegated | Delegated |  | Get-MgBetaUserSettingContactMergeSuggestion |
+| PATCH | `/users/{id}/settings/contactmergesuggestions` | beta | Delegated | Delegated |  | Update-MgBetaUserSettingContactMergeSuggestion |
+| GET | `/users/{id}/settings/itemInsights` | v1.0, beta | Delegated | Delegated |  | Get-MgUserSettingItemInsight, Get-MgBetaUserSettingItemInsight |
 | PATCH | `/users/{id}/settings/itemInsights` | v1.0, beta | Delegated | Delegated |  | Update-MgUserSettingItemInsight, Update-MgBetaUserSettingItemInsight |
 | PUT | `/users/{id}/settings/regionalAndLanguageSettings` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/tasks/lists` | beta | Delegated | Delegated |  |  |
@@ -356,6 +382,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/todo/lists/{id}/tasks` | v1.0, beta | Delegated | Delegated |  | New-MgUserTodoListTask, New-MgBetaUserTodoListTask |
 | PATCH | `/users/{id}/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserTodoListTaskExtension, Update-MgBetaUserTodoListTaskExtension |
 | DELETE | `/users/{id}/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserTodoListTaskExtension, Remove-MgBetaUserTodoListTaskExtension |
+| POST | `/users/{id}/translateexchangeids` | v1.0, beta | Delegated |  | User.ReadBasic.All (Delegated) | Invoke-MgTranslateUserExchangeId, Invoke-MgBetaTranslateUserExchangeId |
 | GET | `/users/{id}/usageRights` | beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/microsoft.graph.AgentUser` | v1.0, beta | Delegated |  | User.ReadBasic.All (Delegated) |  |
 | POST | `/users/validatePassword` | beta | Delegated | Delegated |  | Test-MgBetaUserPassword |

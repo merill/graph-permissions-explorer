@@ -3,6 +3,7 @@
 > Allows the app to read and write all profile photos of users and groups, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ProfilePhoto.ReadWrite.All.html
+Last changed: 2026-12-05 (6 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (31)
+## APIs (37)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -58,8 +59,14 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PUT | `/users/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  | Set-MgUserContactPhotoContent, Set-MgBetaUserContactPhotoContent |
 | PATCH | `/users/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/joinedGroups/{id}/photos` | v1.0, beta | Application, Delegated |  | ProfilePhoto.Read.All (Application) |  |
+| GET | `/users/{id}/photo` | v1.0, beta | Application, Delegated |  | ProfilePhoto.Read.All (Application), User.Read (Delegated) | Get-MgUserPhoto, Get-MgBetaUserPhoto |
+| PUT | `/users/{id}/photo` | v1.0, beta | Application, Delegated | Application | User.ReadWrite (Delegated) |  |
+| PATCH | `/users/{id}/photo` | v1.0, beta | Application, Delegated | Application | User.ReadWrite (Delegated) |  |
+| DELETE | `/users/{id}/photo` | v1.0, beta | Application, Delegated | Application | User.ReadWrite (Delegated) | Remove-MgUserPhoto, Remove-MgBetaUserPhoto |
 | GET | `/users/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserPhotoContent, Get-MgBetaUserPhotoContent |
 | DELETE | `/users/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserPhotoContent, Remove-MgBetaUserPhotoContent |
+| GET | `/users/{id}/photos` | v1.0, beta | Application, Delegated |  | ProfilePhoto.Read.All (Application), User.Read (Delegated) | Get-MgUserPhoto, Get-MgBetaUserPhoto |
+| GET | `/users/{id}/photos/{id}` | v1.0, beta | Application, Delegated |  | ProfilePhoto.Read.All (Application), User.Read (Delegated) |  |
 
 ## Data it exposes
 

@@ -3,6 +3,7 @@
 > Allows the app to list groups, and to read their properties and all group memberships on behalf of the signed-in user.  Also allows the app to read calendar, conversations, files, and other group content for all groups the signed-in user can access.
 
 Source: https://graphpermissions.merill.net/permission/Group.Read.All.html
+Last changed: 2026-12-05 (6 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -33,7 +34,7 @@ In some cases, an app might need extra permissions to read some group properties
 
 *Group.** permissions are also used to control access to [Microsoft Planner](https://docs.microsoft.com/graph/api/resources/planner-overview) resources and APIs. Only delegated permissions are supported for Microsoft Planner APIs; application permissions are not supported. Personal Microsoft accounts are not supported.
 
-## APIs (259)
+## APIs (265)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -164,14 +165,20 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/groupSettings/{id}` | v1.0 | Application, Delegated |  | GroupSettings.Read.All (Application) |  |
 | GET | `/me/calendar` | v1.0, beta | Delegated | Delegated |  | Get-MgUserDefaultCalendar, Get-MgBetaUserDefaultCalendar |
 | GET | `/me/calendar/events` | v1.0, beta | Delegated | Delegated |  | Get-MgUserDefaultCalendarEvent, Get-MgBetaUserDefaultCalendarEvent |
+| GET | `/me/chats/{id}/messages/{id}` | v1.0, beta | Delegated |  | Chat.Read (Delegated) | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
+| POST | `/me/checkmembergroups` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
+| POST | `/me/checkmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
 | GET | `/me/cloudLicensing/usageRights/{id}` | beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}/assignments` | beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactFolderContactPhotoContent, Get-MgBetaUserContactFolderContactPhotoContent |
 | GET | `/me/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserContactPhotoContent, Get-MgBetaUserContactPhotoContent |
 | GET | `/me/drive/items/{id}` | v1.0, beta | Application, Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drive/root` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | GET | `/me/drive/root:/{id}` | v1.0, beta | Application, Delegated |  | Files.Read (Delegated) |  |
 | GET | `/me/events/{id}/attachments/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserEventAttachment, Get-MgBetaUserEventAttachment |
 | GET | `/me/events/{id}/attachments/{id}/$value` | v1.0, beta | Delegated | Delegated |  |  |
+| POST | `/me/getmembergroups` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Get-MgUserMemberGroup, Get-MgBetaUserMemberGroup |
+| POST | `/me/getmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
 | GET | `/me/mailFolders/{id}/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
 | GET | `/me/mailFolders/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
 | GET | `/me/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated | Mail.Read (Application) | Get-MgUserMessage, Get-MgBetaUserMessage |

@@ -3,6 +3,7 @@
 > Allows the app to enable hard deletion protection settings on users, applications, groups, and service principals on behalf of the signed-in user. Requires Global Administrator or Backup Administrator role.
 
 Source: https://graphpermissions.merill.net/permission/HardDeletionSetting.ReadWrite.Enable.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (6)
+## APIs (7)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -35,6 +36,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/me` | beta | Application, Delegated |  | User-Mail.ReadWrite.All (Application), User.ReadWrite (Delegated) | Update-MgBetaUser |
 | PATCH | `/servicePrincipals(appId='{id}')` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application) | Update-MgServicePrincipalByAppId, Update-MgBetaServicePrincipalByAppId |
 | PATCH | `/servicePrincipals/{id}` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application) | Update-MgServicePrincipal, Update-MgBetaServicePrincipal |
+| PATCH | `/users/{id}` | v1.0, beta | Application, Delegated |  |  | Update-MgUser, Update-MgBetaUser |
 
 ## Data it exposes
 

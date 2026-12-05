@@ -3,6 +3,7 @@
 > Allows the app to read delegation settings of you
 
 Source: https://graphpermissions.merill.net/permission/CallDelegation.Read.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (7)
+## APIs (8)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -27,6 +28,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/communications/callSettings/delegators` | beta | Delegated | Delegated |  |  |
 | GET | `/me/communications/callSettings/delegators/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/communications/callSettings/delegates` | beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/communications/callSettings/delegates/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/communications/callSettings/delegators` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/communications/callSettings/delegators/{id}` | beta | Delegated | Delegated |  |  |
 

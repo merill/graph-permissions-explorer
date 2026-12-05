@@ -3,6 +3,7 @@
 > Allows the app to read and write data in your organization's directory, such as users, and groups.  It does not allow the app to delete users or groups, or reset user passwords.
 
 Source: https://graphpermissions.merill.net/permission/Directory.ReadWrite.All.html
+Last changed: 2026-12-05 (19 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -34,7 +35,7 @@ Before December 3rd, 2020, when the application permission *Directory.ReadWrite.
 
 A service update disabling this behavior began rolling out on December 3rd, 2020. Deployment to all customers completed on January 11, 2021. Directory roles are no longer automatically assigned when application permissions are granted.
 
-## APIs (496)
+## APIs (515)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -272,14 +273,21 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/checkmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
 | GET | `/me/cloudLicensing/assignmentErrors` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/assignmentErrors/{id}` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/assignments` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | POST | `/me/cloudLicensing/assignments` | beta | Application, Delegated |  | AgentIdUser.ReadWrite.All (Application), User.ReadWrite (Delegated) |  |
+| GET | `/me/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| PATCH | `/me/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  | User.ReadWrite (Delegated) |  |
+| DELETE | `/me/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  | User.ReadWrite (Delegated) |  |
+| GET | `/me/cloudLicensing/assignments/{id}/allotment` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | PUT | `/me/cloudLicensing/assignments/{id}/allotment/$ref` | v1.0, beta | Delegated |  | User.ReadWrite (Delegated) |  |
 | PUT | `/me/cloudLicensing/assignments/{id}/assignedTo/$ref` | v1.0, beta | Delegated |  | User.ReadWrite (Delegated) |  |
+| POST | `/me/cloudLicensing/assignments/reprocessAssignments` | v1.0, beta | Delegated |  | User.ReadWrite (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}/assignments` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/waitingMembers` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/waitingMembers/{id}` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/waitingMembers/{id}/allotment` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/createdObjects` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUserCreatedObject, Get-MgBetaUserCreatedObject |
 | GET | `/me/directReports` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUserDirectReport, Get-MgBetaUserDirectReport |
 | POST | `/me/getmembergroups` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Get-MgUserMemberGroup, Get-MgBetaUserMemberGroup |
@@ -433,15 +441,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/servicePrincipals/{id}/memberOf` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgServicePrincipalMemberOf, Get-MgBetaServicePrincipalMemberOf |
 | GET | `/servicePrincipals/{id}/microsoft.graph.agentIdentityBlueprintPrincipal/ownedObjects` | v1.0 | Application, Delegated |  | Application.Read.All (Application) |  |
 | GET | `/servicePrincipals/{id}/oauth2PermissionGrants` | v1.0, beta | Application, Delegated |  | Directory.Read.All (Application) | Get-MgServicePrincipalOauth2PermissionGrant, Get-MgBetaServicePrincipalOauth2PermissionGrant |
-| GET | `/servicePrincipals/{id}/ownedObjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgServicePrincipalOwnedObject, Get-MgBetaServicePrincipalOwnedObject |
-| POST | `/serviceprincipals/{id}/owners` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application), Application.ReadWrite.All (Delegated) |  |
-| GET | `/servicePrincipals/{id}/owners` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgServicePrincipalOwner, Get-MgBetaServicePrincipalOwner |
-| DELETE | `/serviceprincipals/{id}/owners/{id}` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application), Application.ReadWrite.All (Delegated) |  |
-| DELETE | `/serviceprincipals/{id}/owners/{id}/$ref` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application), Application.ReadWrite.All (Delegated) | Remove-MgServicePrincipalOwnerDirectoryObjectByRef, Remove-MgBetaServicePrincipalOwnerDirectoryObjectByRef |
-| POST | `/servicePrincipals/{id}/owners/$ref` | v1.0, beta | Application, Delegated |  | Directory.Read.All (Application) | New-MgServicePrincipalOwnerByRef, New-MgBetaServicePrincipalOwnerByRef |
-| DELETE | `/serviceprincipals/{id}/remotedesktopsecurityconfiguration` | v1.0, beta | Application, Delegated |  | Application-RemoteDesktopConfig.ReadWrite.All (Application) | Remove-MgServicePrincipalRemoteDesktopSecurityConfiguration, Remove-MgBetaServicePrincipalRemoteDesktopSecurityConfiguration |
 
-96 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
+115 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
 
 ## Data it exposes
 

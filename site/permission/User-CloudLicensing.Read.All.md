@@ -42,7 +42,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/cloudLicensing/usageRights` | beta | Application, Delegated |  | User-UsageRight.Read.All (Application), User-UsageRight.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}` | beta | Application, Delegated |  | User-UsageRight.Read.All (Application), User-UsageRight.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}/assignments` | beta | Application, Delegated | Application | User-CloudLicensing.Read (Delegated) |  |
-| GET | `/me/cloudLicensing/waitingMembers` | beta | Application, Delegated |  | CloudLicensing.Read.All (Application), CloudLicensing.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/waitingMembers` | beta | Application, Delegated |  | User-UsageRight.Read.All (Application), User-UsageRight.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/waitingMembers/{id}` | beta | Application, Delegated |  | CloudLicensing.Read.All (Application), CloudLicensing.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}` | beta | Application, Delegated |  | User-UsageRight.Read.All (Application), User-UsageRight.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}/assignments` | beta | Application, Delegated | Application | User-CloudLicensing.Read (Delegated) |  |

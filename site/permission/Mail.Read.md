@@ -3,6 +3,7 @@
 > Allows the app to read the signed-in user's mailbox.
 
 Source: https://graphpermissions.merill.net/permission/Mail.Read.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -29,7 +30,7 @@ Administrators can configure [application access policy](https://docs.microsoft.
 
 *Mail.Read* is valid valid for both Microsoft accounts and work or school accounts.
 
-## APIs (66)
+## APIs (68)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -83,9 +84,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/mailFolders` | v1.0, beta | Application, Delegated |  | Mail.ReadWrite (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolder, Get-MgBetaUserMailFolder |
 | GET | `/users/{id}/mailFolders/{id}` | v1.0, beta | Application, Delegated |  | Mail.ReadWrite (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolder, Get-MgBetaUserMailFolder |
 | GET | `/users/{id}/mailFolders/{id}/childFolders` | v1.0, beta | Application, Delegated |  | Mail.ReadWrite (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderChildFolder, Get-MgBetaUserMailFolderChildFolder |
+| GET | `/users/{id}/mailfolders/{id}/childfolders/{id}/.../messages/{id}/attachments/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/mailfolders/{id}/childfolders/{id}/messages/{id}/attachments/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolderChildFolderMessageAttachment, Get-MgBetaUserMailFolderChildFolderMessageAttachment |
 | GET | `/users/{id}/mailFolders/{id}/messages` | v1.0, beta | Application, Delegated |  | Mail.ReadWrite (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
-| GET | `/users/{id}/mailFolders/{id}/messages/{id}` | v1.0, beta | Application, Delegated |  | Contacts.Read (Delegated) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
+| GET | `/users/{id}/mailFolders/{id}/messages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
+| GET | `/users/{id}/mailfolders/{id}/messages/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolderMessageAttachment, Get-MgBetaUserMailFolderMessageAttachment |
 | GET | `/users/{id}/mailFolders/{id}/messages/delta` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderMessageDelta, Get-MgBetaUserMailFolderMessageDelta |
 | GET | `/users/{id}/mailFolders/{id}/operations` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserMailFolderOperation |
 | GET | `/users/{id}/mailFolders/{id}/operations/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserMailFolderOperation |
@@ -93,7 +96,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/messages` | v1.0, beta | Application, Delegated |  | Mail.ReadWrite (Application), Mail.ReadBasic (Delegated) | Get-MgUserMessage, Get-MgBetaUserMessage |
 | GET | `/users/{id}/messages/{id}` | v1.0, beta | Application, Delegated |  | Contacts.Read (Delegated) | Get-MgUserMessage, Get-MgBetaUserMessage |
 | GET | `/users/{id}/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
-| GET | `/users/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
+| GET | `/users/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
 | GET | `/users/{id}/messages/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMessageAttachment, Get-MgBetaUserMessageAttachment |
 | GET | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMessageExtension, Get-MgBetaUserMessageExtension |
 | GET | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  |  |

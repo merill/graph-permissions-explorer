@@ -3,6 +3,7 @@
 > Allows the app to read and write the signed-in user's QR authentication methods. This does not allow the app to see secret information like passwords, or to sign-in or otherwise use the authentication methods.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-QR.ReadWrite.html
+Last changed: 2026-12-05 (11 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (15)
+## APIs (26)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -35,8 +36,19 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/authentication/qrCodePinMethod/temporaryQRCode` | v1.0, beta | Delegated |  | UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
 | PATCH | `/me/authentication/qrCodePinMethod/temporaryQRCode` | v1.0, beta | Delegated | Delegated |  | Update-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
 | DELETE | `/me/authentication/qrCodePinMethod/temporaryQRCode` | v1.0, beta | Delegated | Delegated |  | Remove-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
+| PUT | `/users/{id}/authentication/qrcodepinmethod` | beta | Delegated | Delegated |  |  |
+| PATCH | `/users/{id}/authentication/qrcodepinmethod` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/authentication/qrCodePinMethod` | v1.0 | Delegated |  | UserAuthMethod-QR.Read (Delegated) |  |
 | DELETE | `/users/{id}/authentication/qrCodePinMethod` | v1.0 | Delegated | Delegated |  |  |
+| GET | `/users/{id}/authentication/qrcodepinmethod/pin` | beta | Delegated |  | UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodPin |
+| PATCH | `/users/{id}/authentication/qrcodepinmethod/pin` | beta | Delegated | Delegated |  | Update-MgBetaUserAuthenticationQrCodePinMethodPin |
+| DELETE | `/users/{id}/authentication/qrcodepinmethod/pin` | beta | Delegated | Delegated |  | Remove-MgBetaUserAuthenticationQrCodePinMethodPin |
+| GET | `/users/{id}/authentication/qrcodepinmethod/standardqrcode` | beta | Delegated |  | UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodStandardQrCode |
+| PATCH | `/users/{id}/authentication/qrcodepinmethod/standardqrcode` | beta | Delegated | Delegated |  | Update-MgBetaUserAuthenticationQrCodePinMethodStandardQrCode |
+| DELETE | `/users/{id}/authentication/qrcodepinmethod/standardqrcode` | beta | Delegated | Delegated |  | Remove-MgBetaUserAuthenticationQrCodePinMethodStandardQrCode |
+| GET | `/users/{id}/authentication/qrcodepinmethod/temporaryqrcode` | beta | Delegated |  | UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
+| PATCH | `/users/{id}/authentication/qrcodepinmethod/temporaryqrcode` | beta | Delegated | Delegated |  | Update-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
+| DELETE | `/users/{id}/authentication/qrcodepinmethod/temporaryqrcode` | beta | Delegated | Delegated |  | Remove-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
 
 ## Data it exposes
 

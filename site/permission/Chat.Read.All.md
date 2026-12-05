@@ -3,6 +3,7 @@
 > Allows the app to read all 1-to-1 or group chat messages in Microsoft Teams.
 
 Source: https://graphpermissions.merill.net/permission/Chat.Read.All.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Microsoft privilege level: 4 (Critical)
 
 
-## APIs (43)
+## APIs (44)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -60,6 +61,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/chats/{id}/members` | v1.0, beta | Application |  | ChatMember.Read.All (Application) | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 | GET | `/users/{id}/chats/{id}/members/{id}` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 | GET | `/users/{id}/chats/{id}/messages` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
+| GET | `/users/{id}/chats/{id}/messages/{id}` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents/{id}` | v1.0, beta | Application |  | ChatMessage.Read.Chat (Application) | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
 | GET | `/users/{id}/chats/getAllMessages` | v1.0, beta | Application | Application |  |  |

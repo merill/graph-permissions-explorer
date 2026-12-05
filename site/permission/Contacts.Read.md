@@ -3,6 +3,7 @@
 > Allows the app to read user contacts.  
 
 Source: https://graphpermissions.merill.net/permission/Contacts.Read.html
+Last changed: 2026-12-05 (5 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 Administrators can configure [application access policy](https://docs.microsoft.com/graph/auth-limit-mailbox-access) to limit app access to *specific* mailboxes and not to all the mailboxes in the organization, even if the app has been granted the *Contacts.Read* application permission.
 
-## APIs (65)
+## APIs (70)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -75,15 +76,20 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/contactFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolder, Get-MgBetaUserContactFolder |
 | GET | `/users/{id}/contactFolders/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolder, Get-MgBetaUserContactFolder |
 | GET | `/users/{id}/contactFolders/{id}/childFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderChildFolder, Get-MgBetaUserContactFolderChildFolder |
+| GET | `/users/{id}/contactfolders/{id}/childfolders/{id}/.../contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/contactfolders/{id}/childfolders/{id}/.../contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/contactfolders/{id}/childfolders/{id}/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderChildFolderContact, Get-MgBetaUserContactFolderChildFolderContact |
 | GET | `/users/{id}/contactfolders/{id}/childfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderChildFolderContact, Get-MgBetaUserContactFolderChildFolderContact |
 | GET | `/users/{id}/contactFolders/{id}/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderContact, Get-MgBetaUserContactFolderContact |
+| GET | `/users/{id}/contactfolders/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderContact, Get-MgBetaUserContactFolderContact |
+| GET | `/users/{id}/contactfolders/{id}/contacts/{id}/photo` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderContactPhoto, Get-MgBetaUserContactFolderContactPhoto |
 | GET | `/users/{id}/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderContactPhotoContent, Get-MgBetaUserContactFolderContactPhotoContent |
 | GET | `/users/{id}/contactFolders/{id}/contacts/delta` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderContactDelta, Get-MgBetaUserContactFolderContactDelta |
 | GET | `/users/{id}/contactFolders/delta` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactFolderDelta, Get-MgBetaUserContactFolderDelta |
 | GET | `/users/{id}/contacts` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContact, Get-MgBetaUserContact |
 | GET | `/users/{id}/contacts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContact, Get-MgBetaUserContact |
 | GET | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserContactExtension, Get-MgBetaUserContactExtension |
+| GET | `/users/{id}/contacts/{id}/photo` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactPhoto, Get-MgBetaUserContactPhoto |
 | GET | `/users/{id}/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserContactPhotoContent, Get-MgBetaUserContactPhotoContent |
 | GET | `/users/{id}/distributionLists` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/distributionLists/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |

@@ -3,6 +3,7 @@
 > Allows the app to read all recordings of calls, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CallRecordings.Read.All.html
+Last changed: 2026-12-05 (3 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (7)
+## APIs (10)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -33,6 +34,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/adhocCalls/{id}/recordings/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/adhocCalls/{id}/recordings/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/onlineMeetings/{id}/recordings/{id}` | v1.0, beta | Application | Application |  | Get-MgUserOnlineMeetingRecording |
+| GET | `/users/{id}/adhocCalls/{id}/recordings` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/adhocCalls/{id}/recordings/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/adhocCalls/{id}/recordings/{id}/content` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/adhocCalls/getAllRecordings` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/adhocCalls/getAllRecordings(userId={id},startDateTime={id},endDateTime={id})` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/onlineMeetings/{id}/recordings/{id}` | v1.0, beta | Application | Application |  | Get-MgUserOnlineMeetingRecording |

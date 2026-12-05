@@ -3,6 +3,7 @@
 > Allows the app to read all AI Insights for online meetings, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OnlineMeetingAiInsight.Read.All.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (10)
+## APIs (12)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -39,6 +40,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/subscriptions/{id}` | beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Invoke-MgBetaReauthorizeSubscription |
+| GET | `/users/{id}/onlinemeetings/{id}/aiInsights` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingAiInsight |
+| GET | `/users/{id}/onlinemeetings/{id}/aiInsights/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingAiInsight |
 
 ## Data it exposes
 

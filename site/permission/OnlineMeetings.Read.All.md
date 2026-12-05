@@ -3,6 +3,7 @@
 > Allows the app to read online meeting details in your organization, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OnlineMeetings.Read.All.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Microsoft privilege level: 3 (High)
 
 
-## APIs (18)
+## APIs (20)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -35,6 +36,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
 | GET | `/subscriptions/getVapidPublicKey` | beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/users/{id}/communications/meetingTemplates` | beta | Application | Application |  |  |
+| GET | `/users/{id}/onlinemeetings` | v1.0, beta | Application | Application |  | Get-MgUserOnlineMeeting, Get-MgBetaUserOnlineMeeting |
+| GET | `/users/{id}/onlinemeetings/{id}` | v1.0, beta | Application | Application |  | Get-MgUserOnlineMeeting, Get-MgBetaUserOnlineMeeting |
 | GET | `/users/{id}/onlinemeetings/{id}/alternativerecording` | beta | Application |  | OnlineMeetingArtifact.Read.All (Application) | Get-MgBetaUserOnlineMeetingAlternativeRecording |
 | GET | `/users/{id}/onlinemeetings/{id}/recording` | beta | Application |  | OnlineMeetingArtifact.Read.All (Application) | Get-MgBetaUserOnlineMeetingRecording |
 | GET | `/users/{id}/onlinemeetings/{id}/registration` | beta | Application | Application |  | Get-MgBetaUserOnlineMeetingRegistration |

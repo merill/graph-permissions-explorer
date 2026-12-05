@@ -34,7 +34,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/me/mailFolders/{id}/userConfigurations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/me/mailFolders/{id}/userConfigurations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/mailFolders/{id}/userConfigurations` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/users/{id}/mailFolders/{id}/userConfigurations/{id}` | beta | Application, Delegated |  | MailboxConfigItem.Read (Application) | Get-MgBetaUserMailFolderUserConfiguration |
+| GET | `/users/{id}/mailFolders/{id}/userConfigurations/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserMailFolderUserConfiguration |
 | PATCH | `/users/{id}/mailFolders/{id}/userConfigurations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/users/{id}/mailFolders/{id}/userConfigurations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 

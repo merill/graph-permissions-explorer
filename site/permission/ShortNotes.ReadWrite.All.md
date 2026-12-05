@@ -53,7 +53,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/mailFolders` | v1.0 | Application |  | Mail.ReadWrite (Application) | New-MgUserMailFolder |
 | POST | `/me/mailFolders/{id}/messages` | v1.0 | Application |  | Mail.ReadWrite (Application) | New-MgUserMailFolderMessage |
 | POST | `/me/messages` | v1.0 | Application |  | Mail.ReadWrite (Application) | New-MgUserMessage |
-| POST | `/me/notes` | v1.0 | Application | Application |  |  |
+| POST | `/me/notes` | v1.0 | Application |  |  |  |
 | POST | `/me/todo/lists` | v1.0 | Application |  |  | New-MgUserTodoList |
 | DELETE | `/me/todo/lists/{id}/extensions/{id}` | v1.0 | Application |  |  | Remove-MgUserTodoListExtension |
 | POST | `/me/todo/lists/{id}/tasks` | v1.0 | Application |  |  | New-MgUserTodoListTask |
@@ -79,7 +79,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application |  |  | Update-MgUserMessageExtension, Update-MgBetaUserMessageExtension |
 | DELETE | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application |  |  | Remove-MgUserMessageExtension, Remove-MgBetaUserMessageExtension |
 | GET | `/users/{id}/notes` | v1.0 | Application |  | ShortNotes.Read.All (Application) |  |
-| POST | `/users/{id}/notes` | v1.0, beta | Application |  |  |  |
+| POST | `/users/{id}/notes` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/notes/{id}` | v1.0 | Application |  | ShortNotes.Read.All (Application) |  |
 | PATCH | `/users/{id}/notes/{id}` | v1.0 | Application | Application |  |  |
 | DELETE | `/users/{id}/notes/{id}` | v1.0 | Application | Application |  |  |

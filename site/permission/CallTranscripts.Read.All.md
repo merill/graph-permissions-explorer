@@ -3,6 +3,7 @@
 > Allows the app to read all transcripts of calls, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CallTranscripts.Read.All.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (8)
+## APIs (12)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -34,6 +35,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/adhocCalls/{id}/transcripts/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/adhocCalls/{id}/transcripts/{id}/metadataContent` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/onlineMeetings/{id}/transcripts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingTranscript, Get-MgBetaUserOnlineMeetingTranscript |
+| GET | `/users/{id}/adhocCalls/{id}/transcripts` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/adhocCalls/{id}/transcripts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/adhocCalls/{id}/transcripts/{id}/content` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/adhocCalls/{id}/transcripts/{id}/metadataContent` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/adhocCalls/getAllTranscripts` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/adhocCalls/getAllTranscripts(userId={id},startDateTime={id},endDateTime={id})` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/onlineMeetings/{id}/transcripts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingTranscript, Get-MgBetaUserOnlineMeetingTranscript |

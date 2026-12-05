@@ -3,6 +3,7 @@
 > Allows the app to read and write delegation settings of you
 
 Source: https://graphpermissions.merill.net/permission/CallDelegation.ReadWrite.html
+Last changed: 2026-12-05 (4 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (10)
+## APIs (14)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -30,6 +31,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/communications/callSettings/delegators` | beta | Delegated |  |  |  |
 | GET | `/me/communications/callSettings/delegators/{id}` | beta | Delegated |  |  |  |
 | GET | `/users/{id}/communications/callSettings/delegates` | beta | Delegated |  |  |  |
+| POST | `/users/{id}/communications/callSettings/delegates` | beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/communications/callSettings/delegates/{id}` | beta | Delegated |  |  |  |
+| PATCH | `/users/{id}/communications/callSettings/delegates/{id}` | beta | Delegated | Delegated |  |  |
+| DELETE | `/users/{id}/communications/callSettings/delegates/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/communications/callSettings/delegators` | beta | Delegated |  |  |  |
 | GET | `/users/{id}/communications/callSettings/delegators/{id}` | beta | Delegated |  |  |  |
 

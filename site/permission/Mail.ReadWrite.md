@@ -3,6 +3,7 @@
 > Allows the app to create, read, update, and delete email in user mailboxes. Does not include permission to send mail.
 
 Source: https://graphpermissions.merill.net/permission/Mail.ReadWrite.html
+Last changed: 2026-12-05 (6 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 Administrators can configure [application access policy](https://docs.microsoft.com/graph/auth-limit-mailbox-access) to limit app access to *specific* mailboxes and not to all the mailboxes in the organization, even if the app has been granted the *Mail.ReadWrite* application permission.
 
-## APIs (176)
+## APIs (182)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -111,7 +112,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/messages/{id}/move` | v1.0, beta | Application, Delegated | Application, Delegated |  | Move-MgUserMessage, Move-MgBetaUserMessage |
 | POST | `/me/messages/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserMessagePermanent, Remove-MgBetaUserMessagePermanent |
 | POST | `/me/messages/{id}/reportMessage` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/me/notes` | v1.0, beta | Application, Delegated | Delegated | ShortNotes.ReadWrite.All (Application) |  |
+| POST | `/me/notes` | v1.0, beta | Application, Delegated | Delegated |  |  |
 | POST | `/me/outlook/taskFolders` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolder |
 | POST | `/me/outlook/taskFolders/{id}/tasks` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolderTask |
 | POST | `/me/outlook/taskGroups/{id}/taskFolders` | beta | Application, Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroupTaskFolder |
@@ -143,39 +144,44 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/inferenceClassification/overrides` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserInferenceClassificationOverride, New-MgBetaUserInferenceClassificationOverride |
 | PATCH | `/users/{id}/inferenceClassification/overrides/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserInferenceClassificationOverride, Update-MgBetaUserInferenceClassificationOverride |
 | DELETE | `/users/{id}/inferenceClassification/overrides/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserInferenceClassificationOverride, Remove-MgBetaUserInferenceClassificationOverride |
-| GET | `/users/{id}/mailFolders` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolder, Get-MgBetaUserMailFolder |
-| POST | `/users/{id}/mailFolders` | v1.0, beta | Application, Delegated | Delegated |  | New-MgUserMailFolder, New-MgBetaUserMailFolder |
-| GET | `/users/{id}/mailFolders/{id}` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolder, Get-MgBetaUserMailFolder |
-| PATCH | `/users/{id}/mailFolders/{id}` | v1.0, beta | Application, Delegated |  |  | Update-MgUserMailFolder, Update-MgBetaUserMailFolder |
+| GET | `/users/{id}/mailFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolder, Get-MgBetaUserMailFolder |
+| POST | `/users/{id}/mailFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMailFolder, New-MgBetaUserMailFolder |
+| GET | `/users/{id}/mailFolders/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolder, Get-MgBetaUserMailFolder |
+| PATCH | `/users/{id}/mailFolders/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserMailFolder, Update-MgBetaUserMailFolder |
 | DELETE | `/users/{id}/mailFolders/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserMailFolder, Remove-MgBetaUserMailFolder |
-| GET | `/users/{id}/mailFolders/{id}/childFolders` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderChildFolder, Get-MgBetaUserMailFolderChildFolder |
+| GET | `/users/{id}/mailFolders/{id}/childFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolderChildFolder, Get-MgBetaUserMailFolderChildFolder |
 | POST | `/users/{id}/mailFolders/{id}/childFolders` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMailFolderChildFolder, New-MgBetaUserMailFolderChildFolder |
+| POST | `/users/{id}/mailfolders/{id}/childfolders/{id}/.../messages/{id}/attachments/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/mailfolders/{id}/childfolders/{id}/messages/{id}/attachments/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/mailFolders/{id}/childFolders/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserMailFolderChildFolderPermanent, Remove-MgBetaUserMailFolderChildFolderPermanent |
 | POST | `/users/{id}/mailFolders/{id}/copy` | v1.0, beta | Application, Delegated | Application, Delegated |  | Copy-MgUserMailFolder, Copy-MgBetaUserMailFolder |
-| GET | `/users/{id}/mailFolders/{id}/messages` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
-| POST | `/users/{id}/mailFolders/{id}/messages` | v1.0, beta | Application, Delegated |  | Contacts.ReadWrite (Delegated) | New-MgUserMailFolderMessage, New-MgBetaUserMailFolderMessage |
-| PATCH | `/users/{id}/mailFolders/{id}/messages/{id}` | v1.0, beta | Application, Delegated |  |  | Update-MgUserMailFolderMessage, Update-MgBetaUserMailFolderMessage |
+| GET | `/users/{id}/mailFolders/{id}/messages` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
+| POST | `/users/{id}/mailFolders/{id}/messages` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMailFolderMessage, New-MgBetaUserMailFolderMessage |
+| PATCH | `/users/{id}/mailFolders/{id}/messages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserMailFolderMessage, Update-MgBetaUserMailFolderMessage |
 | DELETE | `/users/{id}/mailFolders/{id}/messages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserMailFolderMessage, Remove-MgBetaUserMailFolderMessage |
+| POST | `/users/{id}/mailfolders/{id}/messages/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMailFolderMessageAttachment, New-MgBetaUserMailFolderMessageAttachment |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/copy` | v1.0, beta | Application, Delegated | Application, Delegated |  | Copy-MgUserMailFolderMessage, Copy-MgBetaUserMailFolderMessage |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/createForward` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMailFolderMessageForward, New-MgBetaUserMailFolderMessageForward |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/createReply` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMailFolderMessageReply, New-MgBetaUserMailFolderMessageReply |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/createReplyAll` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMailFolderMessageReplyAll, New-MgBetaUserMailFolderMessageReplyAll |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/markAsJunk` | beta | Application, Delegated | Application, Delegated |  | Invoke-MgBetaMarkUserMailFolderMessageAsJunk |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/markAsNotJunk` | beta | Application, Delegated | Application, Delegated |  | Invoke-MgBetaMarkUserMailFolderMessageAsNotJunk |
+| DELETE | `/users/{id}/mailfolders/{id}/messages/{id}/mentions/{id}` | beta | Application, Delegated | Application, Delegated |  | Remove-MgBetaUserMailFolderMessageMention |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/move` | v1.0, beta | Application, Delegated | Application, Delegated |  | Move-MgUserMailFolderMessage, Move-MgBetaUserMailFolderMessage |
 | POST | `/users/{id}/mailFolders/{id}/messages/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserMailFolderMessagePermanent, Remove-MgBetaUserMailFolderMessagePermanent |
 | GET | `/users/{id}/mailFolders/{id}/messages/delta` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderMessageDelta, Get-MgBetaUserMailFolderMessageDelta |
 | POST | `/users/{id}/mailFolders/{id}/move` | v1.0, beta | Application, Delegated | Application, Delegated |  | Move-MgUserMailFolder, Move-MgBetaUserMailFolder |
 | POST | `/users/{id}/mailFolders/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserMailFolderPermanent, Remove-MgBetaUserMailFolderPermanent |
+| POST | `/users/{id}/mailfolders/{id}/reportMessage` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/mailFolders/{id}/updateAllMessagesReadState` | beta | Application, Delegated | Application, Delegated |  | Update-MgBetaUserMailFolderMessageReadState |
 | GET | `/users/{id}/mailFolders/delta` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderDelta, Get-MgBetaUserMailFolderDelta |
 | POST | `/users/{id}/mailFolders/sentitems/messages/{id}/recall` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/users/{id}/messages` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMessage, Get-MgBetaUserMessage |
-| POST | `/users/{id}/messages` | v1.0, beta | Application, Delegated | Delegated |  | New-MgUserMessage, New-MgBetaUserMessage |
-| PATCH | `/users/{id}/messages/{id}` | v1.0, beta | Application, Delegated |  |  | Update-MgUserMessage, Update-MgBetaUserMessage |
+| GET | `/users/{id}/messages` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
+| POST | `/users/{id}/messages` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMessage, New-MgBetaUserMessage |
+| PATCH | `/users/{id}/messages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserMessage, Update-MgBetaUserMessage |
 | DELETE | `/users/{id}/messages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserMessage, Remove-MgBetaUserMessage |
 | POST | `/users/{id}/messages/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMessageAttachment, New-MgBetaUserMessageAttachment |
+| POST | `/users/{id}/messages/{id}/attachments/createuploadsession` | v1.0, beta | Application, Delegated |  | Calendars.ReadWrite (Application) | New-MgUserMessageAttachmentUploadSession, New-MgBetaUserMessageAttachmentUploadSession |
 | POST | `/users/{id}/messages/{id}/copy` | v1.0, beta | Application, Delegated | Application, Delegated |  | Copy-MgUserMessage, Copy-MgBetaUserMessage |
 | POST | `/users/{id}/messages/{id}/createForward` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMessageForward, New-MgBetaUserMessageForward |
 | POST | `/users/{id}/messages/{id}/createReply` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserMessageReply, New-MgBetaUserMessageReply |
@@ -184,6 +190,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Remove-MgUserMessageExtension, Remove-MgBetaUserMessageExtension |
 | POST | `/users/{id}/messages/{id}/markAsJunk` | beta | Application, Delegated | Application, Delegated |  | Invoke-MgBetaMarkUserMessageAsJunk |
 | POST | `/users/{id}/messages/{id}/markAsNotJunk` | beta | Application, Delegated | Application, Delegated |  | Invoke-MgBetaMarkUserMessageAsNotJunk |
+| DELETE | `/users/{id}/messages/{id}/mentions/{id}` | beta | Application, Delegated | Application, Delegated |  | Remove-MgBetaUserMessageMention |
 | POST | `/users/{id}/messages/{id}/move` | v1.0, beta | Application, Delegated | Application, Delegated |  | Move-MgUserMessage, Move-MgBetaUserMessage |
 | POST | `/users/{id}/messages/{id}/permanentDelete` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserMessagePermanent, Remove-MgBetaUserMessagePermanent |
 | POST | `/users/{id}/messages/{id}/reportMessage` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |

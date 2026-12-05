@@ -3,6 +3,7 @@
 > Allows the app to read data in your organization's directory, such as users, groups and apps.
 
 Source: https://graphpermissions.merill.net/permission/Directory.Read.All.html
+Last changed: 2026-12-05 (12 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -34,7 +35,7 @@ Before December 3rd, 2020, when the application permission *Directory.Read.All* 
 
 A service update disabling this behavior began rolling out on December 3rd, 2020. Deployment to all customers completed on January 11th, 2021. Directory roles are no longer automatically assigned when application permissions are granted.
 
-## APIs (357)
+## APIs (369)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -223,15 +224,23 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUser, Get-MgBetaUser |
 | GET | `/me/appRoleAssignedResources` | beta | Delegated | Delegated |  | Get-MgBetaUserAppRoleAssignedResource |
 | GET | `/me/appRoleAssignments` | v1.0, beta | Application, Delegated | Application | AppRoleAssignment.ReadWrite.All (Delegated) | Get-MgUserAppRoleAssignment, Get-MgBetaUserAppRoleAssignment |
+| POST | `/me/checkmembergroups` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
+| POST | `/me/checkmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
 | GET | `/me/cloudLicensing/assignmentErrors` | beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/assignmentErrors/{id}` | beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/assignments` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/assignments/{id}/allotment` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights` | beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}` | beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}/assignments` | beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/waitingMembers` | beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/waitingMembers/{id}` | beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/waitingMembers/{id}/allotment` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/createdObjects` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUserCreatedObject, Get-MgBetaUserCreatedObject |
 | GET | `/me/directReports` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUserDirectReport, Get-MgBetaUserDirectReport |
+| POST | `/me/getmembergroups` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Get-MgUserMemberGroup, Get-MgBetaUserMemberGroup |
+| POST | `/me/getmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
 | GET | `/me/inheritedoauth2permissiongrants` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/joinedTeams` | v1.0, beta | Delegated |  | Team.ReadBasic.All (Delegated) | Get-MgUserJoinedTeam, Get-MgBetaUserJoinedTeam |
 | GET | `/me/licenseDetails` | v1.0, beta | Delegated |  | LicenseAssignment.Read.All (Delegated) | Get-MgUserLicenseDetail, Get-MgBetaUserLicenseDetail |
@@ -362,12 +371,16 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/appRoleAssignments` | v1.0, beta | Application, Delegated | Application | AppRoleAssignment.ReadWrite.All (Delegated) | Get-MgUserAppRoleAssignment, Get-MgBetaUserAppRoleAssignment |
 | POST | `/users/{id}/checkmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
 | POST | `/users/{id}/checkmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
+| GET | `/users/{id}/cloudLicensing/assignmentErrors` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/assignmentErrors/{id}` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/assignments` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/assignments/{id}` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/assignments/{id}/allotment` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/usageRights` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}` | beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}/assignments` | beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/waitingMembers` | beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers/{id}` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/waitingMembers/{id}/allotment` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserContactExtension, Get-MgBetaUserContactExtension |
 | GET | `/users/{id}/createdObjects` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUserCreatedObject, Get-MgBetaUserCreatedObject |

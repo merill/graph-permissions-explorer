@@ -3,6 +3,7 @@
 > Allows the application to read and update printer shares on behalf of the signed-in user. 
 
 Source: https://graphpermissions.merill.net/permission/PrinterShare.ReadWrite.All.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (29)
+## APIs (30)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -51,6 +52,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/print/shares/{id}/allowedUsers/{id}/$ref` | v1.0 | Delegated | Delegated |  |  |
 | POST | `/print/shares/{id}/allowedUsers/$ref` | v1.0, beta | Delegated | Delegated |  | New-MgBetaPrintShareAllowedUserByRef, New-MgPrintShareAllowedUserByRef |
 | GET | `/print/shares/{id}/pullPrintPrinter` | v1.0, beta | Delegated |  | PrinterShare.ReadBasic.All (Delegated) |  |
+| GET | `/users/{id}/print/recentprintershares` | v1.0, beta | Delegated |  | PrinterShare.ReadBasic.All (Delegated) |  |
 
 ## Data it exposes
 

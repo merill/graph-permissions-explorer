@@ -3,6 +3,7 @@
 > Allows the app to process and evaluate content for data security, governance and compliance outcomes at tenant scope.
 
 Source: https://graphpermissions.merill.net/permission/Content.Process.All.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (4)
+## APIs (6)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -33,6 +34,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/dataSecurityAndGovernance/processContent` | v1.0, beta | Application, Delegated |  | Content.Process.User (Application) |  |
 | POST | `/security/dataSecurityAndGovernance/processContent` | beta | Application, Delegated | Application, Delegated |  | Invoke-MgBetaProcessSecurityDataSecurityAndGovernanceContent |
 | POST | `/security/dataSecurityAndGovernance/processContentAsync` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgProcessSecurityDataSecurityAndGovernanceContentAsync, Invoke-MgBetaProcessSecurityDataSecurityAndGovernanceContentAsync |
+| POST | `/users/{id}/dataSecurityAndGovernance/contentUploadSession` | v1.0, beta | Application, Delegated |  | Content.Process.User (Application) |  |
+| POST | `/users/{id}/dataSecurityAndGovernance/processContent` | v1.0, beta | Application, Delegated |  | Content.Process.User (Application) |  |
 
 ## Data it exposes
 

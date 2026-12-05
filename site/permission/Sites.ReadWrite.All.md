@@ -3,6 +3,7 @@
 > Allows the application to edit or delete documents and list items in all site collections on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Sites.ReadWrite.All.html
+Last changed: 2026-12-05 (54 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (619)
+## APIs (673)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -266,19 +267,29 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/drive/items/{id}/permissions/{id}/revokeGrants` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
 | POST | `/me/drive/items/{id}/preview` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
 | DELETE | `/me/drive/items/{id}/retentionLabel` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application) |  |
+| GET | `/me/drive/items/{id}/streams` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drive/items/{id}/streams/{id}` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | POST | `/me/drive/items/{id}/streams/{id}` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application) |  |
 | POST | `/me/drive/items/{id}/streams/{id}/appendContent` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application) |  |
+| GET | `/me/drive/items/{id}/streams/{id}/content` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | GET | `/me/drive/items/{id}/thumbnails` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
+| GET | `/me/drive/items/{id}/thumbnails/{id}/{id}` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drive/items/{id}/thumbnails/{id}/{id}/content` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | POST | `/me/drive/items/{id}/unfollow` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
 | GET | `/me/drive/items/{id}/versions` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
 | GET | `/me/drive/items/{id}/versions/{id}` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
 | GET | `/me/drive/items/{id}/versions/{id}/content` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
 | POST | `/me/drive/items/{id}/versions/{id}/restoreVersion` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
+| GET | `/me/drive/items/{id}/versions/{id}/streams` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drive/items/{id}/versions/{id}/streams/{id}` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | POST | `/me/drive/items/{id}/versions/{id}/streams/{id}` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application) |  |
 | POST | `/me/drive/items/{id}/versions/{id}/streams/{id}/appendContent` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application) |  |
+| GET | `/me/drive/items/{id}/versions/{id}/streams/{id}/content` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drive/items/{id}/versions/current` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | DELETE | `/me/drive/items/{id}/workbook/names/{id}` | beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
 | DELETE | `/me/drive/items/{id}/workbook/worksheets/{id}/names/{id}` | beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite.Selected (Delegated) |  |
 | GET | `/me/drive/recent` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drive/root` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | GET | `/me/drive/root:/{id}` | v1.0, beta | Application, Delegated | Application | Files.Read (Delegated) |  |
 | PUT | `/me/drive/root:/{id}` | v1.0, beta | Application, Delegated | Application | Files.ReadWrite (Delegated) |  |
 | POST | `/me/drive/root:/{id}:/assignSensitivityLabel` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application) |  |
@@ -288,6 +299,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/drive/root:/{id}:/createuploadsession` | v1.0, beta | Application, Delegated | Application | Files.ReadWrite (Delegated) |  |
 | POST | `/me/drive/root:/{id}:/extractSensitivityLabels` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application) |  |
 | GET | `/me/drive/root:/{id}:/permissions` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
+| GET | `/me/drive/root:/{id}:/streams` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drive/root:/{id}:/streams/{id}` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drive/root:/{id}:/streams/{id}/content` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | DELETE | `/me/drive/root:/{id}:/workbook/names/{id}` | beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
 | DELETE | `/me/drive/root:/{id}:/workbook/worksheets/{id}/names/{id}` | beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite.Selected (Delegated) |  |
 | POST | `/me/drive/root:/{id}/assignsensitivitylabel` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application) |  |
@@ -297,7 +311,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/me/drive/root:/{id}/media/reactions` | v1.0, beta | Delegated | Delegated |  |  |
 | PUT | `/me/drive/root:/foldera/fileb.txt:/content` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
 | PUT | `/me/drive/root:/foldera/fileb.txt:/contentStream` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
-| GET | `/me/drive/root/children` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
+| GET | `/me/drive/root/children` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.Read (Delegated) |  |
 | POST | `/me/drive/root/children` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) |  |
 | GET | `/me/drive/root/delta` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
 | GET | `/me/drive/root/search(q='{id}')` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
@@ -305,10 +319,13 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/drive/sharedWithMe` | v1.0, beta | Delegated |  | Files.Read.All (Delegated) |  |
 | GET | `/me/drive/special/{id}` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | GET | `/me/drive/special/{id}/children` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drives` | v1.0, beta | Delegated |  | Files.Read (Delegated) | Get-MgUserDrive, Get-MgBetaUserDrive |
 | GET | `/me/followedSites` | v1.0, beta | Delegated |  | Sites.Read.All (Delegated) | Get-MgUserFollowedSite, Get-MgBetaUserFollowedSite |
 | GET | `/me/insights/shared` | v1.0, beta | Delegated |  | Sites.Read.All (Delegated) | Get-MgUserInsightShared, Get-MgBetaUserInsightShared |
 | GET | `/me/insights/trending` | v1.0, beta | Delegated |  | Sites.Read.All (Delegated) | Get-MgUserInsightTrending, Get-MgBetaUserInsightTrending |
+| GET | `/me/insights/trending/{id}/resource` | v1.0, beta | Delegated |  | Sites.Read.All (Delegated) | Get-MgUserInsightTrendingResource, Get-MgBetaUserInsightTrendingResource |
 | GET | `/me/insights/used` | v1.0, beta | Delegated |  | Sites.Read.All (Delegated) | Get-MgUserInsightUsed, Get-MgBetaUserInsightUsed |
+| GET | `/me/insights/used/{id}/resource` | v1.0, beta | Delegated |  | Sites.Read.All (Delegated) | Get-MgUserInsightUsedResource, Get-MgBetaUserInsightUsedResource |
 | PATCH | `/organization/{id}/extensions/{id}` | beta | Delegated | Delegated |  | Update-MgBetaOrganizationExtension |
 | DELETE | `/organization/{id}/extensions/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaOrganizationExtension |
 | GET | `/shares/{id}` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) | Get-MgShareSharedDriveItemSharedDriveItem, Get-MgBetaShareSharedDriveItemSharedDriveItem |
@@ -413,24 +430,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/sites/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/sites/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/sites/{id}/getActivitiesByInterval(startDateTime={id},endDateTime={id},interval={id})` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgBetaSiteActivityByInterval |
-| GET | `/sites/{id}/getApplicableContentTypesForList` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) |  |
-| GET | `/sites/{id}/items/{id}/versions` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) |  |
-| GET | `/sites/{id}/items/{id}/versions/{id}` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) |  |
-| POST | `/sites/{id}/items/{id}/versions/{id}/restoreVersion` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/sites/{id}/lists` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) | Get-MgSiteList, Get-MgBetaSiteList |
-| POST | `/sites/{id}/lists` | v1.0, beta | Application |  | Sites.Manage.All (Application) | New-MgSiteList, New-MgBetaSiteList |
-| GET | `/sites/{id}/lists/{id}` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) | Get-MgSiteList, Get-MgBetaSiteList |
-| GET | `/sites/{id}/lists/{id}?expand=columns,items(expand=fields)` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) | Get-MgSiteList, Get-MgBetaSiteList |
-| GET | `/sites/{id}/lists/{id}/activities` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgBetaSiteListActivity |
-| GET | `/sites/{id}/lists/{id}/columns` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) | Get-MgSiteListColumn, Get-MgBetaSiteListColumn |
-| GET | `/sites/{id}/lists/{id}/columns/{id}` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) | Get-MgSiteListColumn, Get-MgBetaSiteListColumn |
-| GET | `/sites/{id}/lists/{id}/contentTypes` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) | Get-MgSiteListContentType, Get-MgBetaSiteListContentType |
-| GET | `/sites/{id}/lists/{id}/contentTypes/{id}` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) | Get-MgSiteListContentType, Get-MgBetaSiteListContentType |
-| GET | `/sites/{id}/lists/{id}/contentTypes/{id}/columns` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) | Get-MgSiteListContentTypeColumn, Get-MgBetaSiteListContentTypeColumn |
-| GET | `/sites/{id}/lists/{id}/contentTypes/{id}/columns/{id}` | v1.0, beta | Application, Delegated |  | Sites.Read.All (Application) | Get-MgSiteListContentTypeColumn, Get-MgBetaSiteListContentTypeColumn |
-| GET | `/sites/{id}/lists/{id}/drive/root/subscriptions/socketIo` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 
-219 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
+273 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
 
 ## Data it exposes
 

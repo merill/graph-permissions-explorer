@@ -3,6 +3,7 @@
 > Allows users to sign-in to the app, and allows the app to read the profile of signed-in users. It also allows the app to read basic company information of signed-in users.
 
 Source: https://graphpermissions.merill.net/permission/User.Read.html
+Last changed: 2026-12-05 (21 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 The *User.Read* permission also allows an app to read the basic company information of the signed-in user for a work or school account through the [organization resource](https://docs.microsoft.com/graph/api/resources/organization). Information in the following properties is available: **id**, **displayName**, and **verifiedDomains**.
 
-## APIs (217)
+## APIs (238)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -147,6 +148,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/settings/itemInsights` | v1.0, beta | Delegated | Delegated |  | Get-MgUserSettingItemInsight, Get-MgBetaUserSettingItemInsight |
 | GET | `/me/settings/regionalAndLanguageSettings` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserSettingRegionalAndLanguageSetting |
 | GET | `/me/sponsorOf` | v1.0, beta | Delegated | Delegated |  | Get-MgUserSponsorOf, Get-MgBetaUserSponsorOf |
+| GET | `/me/sponsors` | v1.0, beta | Delegated | Delegated |  | Get-MgUserSponsor, Get-MgBetaUserSponsor |
 | GET | `/me/transitiveMemberOf` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTransitiveMemberOf, Get-MgBetaUserTransitiveMemberOf |
 | POST | `/me/translateExchangeIds` | v1.0, beta | Delegated |  | User.ReadBasic.All (Delegated) | Invoke-MgTranslateUserExchangeId, Invoke-MgBetaTranslateUserExchangeId |
 | GET | `/networkaccess/tls/trustedCertificateAuthorities` | beta | Delegated | Delegated |  |  |
@@ -170,7 +172,19 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/sites/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgTeamPhotoContent, Get-MgBetaTeamPhotoContent |
 | GET | `/users/{id}` | v1.0 | Delegated | Delegated |  | Get-MgUser |
+| GET | `/users/{id}/analytics/settings` | beta | Delegated | Delegated |  |  |
+| POST | `/users/{id}/checkmemberobjects` | v1.0, beta | Delegated |  |  | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
+| GET | `/users/{id}/cloudLicensing/assignmentErrors` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/assignmentErrors/{id}` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/assignments` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/assignments/{id}/allotment` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/usageRights` | v1.0, beta | Delegated |  |  |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}` | beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/usageRights/{id}/assignments` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers/{id}` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers/{id}/allotment` | v1.0, beta | Delegated |  |  |  |
 | GET | `/users/{id}/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserContactFolderContactPhotoContent, Get-MgBetaUserContactFolderContactPhotoContent |
 | GET | `/users/{id}/contacts/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserContactExtension, Get-MgBetaUserContactExtension |
 | GET | `/users/{id}/contacts/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserContactPhotoContent, Get-MgBetaUserContactPhotoContent |
@@ -181,9 +195,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserExtension, Get-MgBetaUserExtension |
 | GET | `/users/{id}/findRoomLists` | beta | Delegated | Delegated |  | Find-MgBetaUserRoomList |
 | GET | `/users/{id}/findRooms` | beta | Delegated | Delegated |  | Find-MgBetaUserRoom |
+| POST | `/users/{id}/getmemberobjects` | v1.0, beta | Delegated |  |  | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
 | GET | `/users/{id}/licenseDetails` | v1.0, beta | Delegated |  |  | Get-MgUserLicenseDetail, Get-MgBetaUserLicenseDetail |
 | GET | `/users/{id}/licenseDetails/getTeamsLicensingDetails` | v1.0, beta | Delegated | Delegated |  | Get-MgUserLicenseDetailTeamLicensingDetail, Get-MgBetaUserLicenseDetailTeamLicensingDetail |
 | GET | `/users/{id}/memberOf` | v1.0, beta | Delegated | Delegated |  | Get-MgUserMemberOf, Get-MgBetaUserMemberOf |
+| GET | `/users/{id}/memberof/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserMemberOf, Get-MgBetaUserMemberOf |
 | GET | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserMessageExtension, Get-MgBetaUserMessageExtension |
 | GET | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/outlook/supportedLanguages` | v1.0, beta | Delegated | Delegated |  | Invoke-MgSupportedUserOutlookLanguage, Invoke-MgBetaSupportedUserOutlookLanguage |
@@ -191,7 +207,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/outlook/supportedTimeZones(TimeZoneStandard=microsoft.graph.timeZoneStandard'{id}')` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/ownedDevices` | v1.0, beta | Delegated | Delegated |  | Get-MgUserOwnedDevice, Get-MgBetaUserOwnedDevice |
 | GET | `/users/{id}/ownedObjects` | v1.0, beta | Delegated | Delegated |  | Get-MgUserOwnedObject, Get-MgBetaUserOwnedObject |
+| GET | `/users/{id}/photo` | v1.0, beta | Delegated | Delegated |  | Get-MgUserPhoto, Get-MgBetaUserPhoto |
 | GET | `/users/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserPhotoContent, Get-MgBetaUserPhotoContent |
+| GET | `/users/{id}/photos` | v1.0, beta | Delegated | Delegated |  | Get-MgUserPhoto, Get-MgBetaUserPhoto |
+| GET | `/users/{id}/photos/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/profile` | beta | Delegated | Delegated |  | Get-MgBetaUserProfile |
 | GET | `/users/{id}/profile/account` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAccount |
 | GET | `/users/{id}/profile/account/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileAccount |
@@ -204,6 +223,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/profile/certifications` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileCertification |
 | GET | `/users/{id}/profile/certifications/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileCertification |
 | GET | `/users/{id}/profile/educationalActivities` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileEducationalActivity |
+| GET | `/users/{id}/profile/educationalactivities/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileEducationalActivity |
 | GET | `/users/{id}/profile/emails` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileEmail |
 | GET | `/users/{id}/profile/emails/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileEmail |
 | GET | `/users/{id}/profile/interests` | beta | Delegated | Delegated |  | Get-MgBetaUserProfileInterest |
@@ -238,6 +258,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/responsibilities/{id}` | beta | Delegated | Delegated |  |  |
 | PATCH | `/users/{id}/responsibilities/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/responsibilities/{id}` | beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/settings/contactmergesuggestions` | beta | Delegated | Delegated |  | Get-MgBetaUserSettingContactMergeSuggestion |
 | GET | `/users/{id}/settings/itemInsights` | v1.0, beta | Delegated | Delegated |  | Get-MgUserSettingItemInsight, Get-MgBetaUserSettingItemInsight |
 | GET | `/users/{id}/settings/regionalAndLanguageSettings` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserSettingRegionalAndLanguageSetting |
 | GET | `/users/{id}/sponsorOf` | v1.0, beta | Delegated | Delegated |  | Get-MgUserSponsorOf, Get-MgBetaUserSponsorOf |
@@ -248,6 +269,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/todo/lists/{id}/tasks/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTodoTaskExtension, Get-MgBetaUserTodoTaskExtension |
 | GET | `/users/{id}/transitiveMemberOf` | v1.0, beta | Delegated | Delegated |  | Get-MgUserTransitiveMemberOf, Get-MgBetaUserTransitiveMemberOf |
 | GET | `/users/{id}/transitiveReports/$count` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserTransitiveReportCount |
+| POST | `/users/{id}/translateexchangeids` | v1.0, beta | Delegated |  | User.ReadBasic.All (Delegated) | Invoke-MgTranslateUserExchangeId, Invoke-MgBetaTranslateUserExchangeId |
 | GET | `/users/{id}/usageRights` | beta | Delegated | Delegated |  |  |
 | GET | `/users/microsoft.graph.AgentUser` | v1.0, beta | Delegated |  | User.ReadBasic.All (Delegated) |  |
 

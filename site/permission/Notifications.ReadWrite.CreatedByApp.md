@@ -3,6 +3,7 @@
 > Allows the app to deliver its notifications on behalf of signed-in users. Also allows the app to read, update, and delete the user's notification items for this app.
 
 Source: https://graphpermissions.merill.net/permission/Notifications.ReadWrite.CreatedByApp.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,13 +17,14 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (1)
+## APIs (2)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | POST | `/me/notifications/` | beta | Delegated | Delegated |  | New-MgBetaUserNotification |
+| POST | `/users/{id}/notifications` | beta | Delegated | Delegated |  | New-MgBetaUserNotification |
 
 ## Data it exposes
 

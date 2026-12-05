@@ -3,6 +3,7 @@
 > Allows the app to create agent users, read and write the full set of profile properties, reports, and managers of agent ID users, delete and restore agent users in your organization, and read basic company properties, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdUser.ReadWrite.All.html
+Last changed: 2026-12-05 (29 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (319)
+## APIs (348)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -61,12 +62,19 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/groups/{id}/cloudLicensing/usageRights/{id}/assignments` | v1.0, beta | Application, Delegated |  |  |  |
 | POST | `/groups/{id}/getmemberobjects` | v1.0, beta | Application, Delegated |  | GroupMember.ReadBasic.All (Application) | Get-MgGroupMemberObject, Get-MgBetaGroupMemberObject |
 | GET | `/me` | v1.0, beta | Delegated |  | User.Read (Delegated) | Get-MgUser, Get-MgBetaUser |
+| POST | `/me/checkmembergroups` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
+| POST | `/me/checkmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
 | GET | `/me/cloudLicensing/assignmentErrors` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/assignmentErrors/{id}` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/assignments` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | POST | `/me/cloudLicensing/assignments` | beta | Application, Delegated |  |  |  |
+| GET | `/me/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| PATCH | `/me/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  |  |  |
+| DELETE | `/me/cloudLicensing/assignments/{id}` | v1.0, beta | Delegated |  |  |  |
 | GET | `/me/cloudLicensing/assignments/{id}/allotment` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | PUT | `/me/cloudLicensing/assignments/{id}/allotment/$ref` | v1.0, beta | Delegated |  |  |  |
 | PUT | `/me/cloudLicensing/assignments/{id}/assignedTo/$ref` | v1.0, beta | Delegated |  |  |  |
+| POST | `/me/cloudLicensing/assignments/reprocessAssignments` | v1.0, beta | Delegated |  |  |  |
 | GET | `/me/cloudLicensing/usageRights` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/usageRights/{id}/assignments` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
@@ -74,6 +82,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/cloudLicensing/waitingMembers/{id}` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/cloudLicensing/waitingMembers/{id}/allotment` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
 | GET | `/me/createdObjects` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUserCreatedObject, Get-MgBetaUserCreatedObject |
+| GET | `/me/directreports` | v1.0, beta | Delegated |  | User.Read (Delegated) | Get-MgUserDirectReport, Get-MgBetaUserDirectReport |
+| POST | `/me/getmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
 | GET | `/me/joinedTeams` | v1.0, beta | Delegated |  | Team.ReadBasic.All (Delegated) | Get-MgUserJoinedTeam, Get-MgBetaUserJoinedTeam |
 | GET | `/me/licenseDetails` | v1.0, beta | Delegated |  | LicenseAssignment.Read.All (Delegated) | Get-MgUserLicenseDetail, Get-MgBetaUserLicenseDetail |
 | GET | `/me/manager` | v1.0, beta | Delegated |  | User.Read.All (Delegated) | Get-MgUserManager, Get-MgBetaUserManager |
@@ -183,6 +193,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/revokeSignInSessions` | v1.0, beta | Delegated |  | User.RevokeSessions.All (Delegated) | Revoke-MgUserSignInSession, Revoke-MgBetaUserSignInSession |
 | PATCH | `/me/settings` | v1.0, beta | Delegated |  | User.ReadWrite (Delegated) | Update-MgUserSetting, Update-MgBetaUserSetting |
 | GET | `/me/settings/` | v1.0, beta | Delegated |  | User.Read (Delegated) | Get-MgUserSetting, Get-MgBetaUserSetting |
+| GET | `/me/sponsors` | v1.0, beta | Delegated |  | User.Read (Delegated) | Get-MgUserSponsor, Get-MgBetaUserSponsor |
 | POST | `/me/translateExchangeIds` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.ReadBasic.All (Delegated) | Invoke-MgTranslateUserExchangeId, Invoke-MgBetaTranslateUserExchangeId |
 | PATCH | `/organization/{id}/settings/contactInsights` | beta | Delegated |  | Organization.ReadWrite.All (Delegated) | Update-MgBetaOrganizationSettingContactInsight |
 | PATCH | `/organization/{id}/settings/iteminsights` | beta | Delegated |  | Organization.ReadWrite.All (Delegated) | Update-MgBetaOrganizationSettingItemInsight |
@@ -199,16 +210,29 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/settings/regionalandlanguagesettings` | beta | Application, Delegated |  | User.ReadWrite (Delegated) |  |
 | GET | `/users` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.ReadBasic.All (Delegated) | Get-MgUser, Get-MgBetaUser |
 | POST | `/users` | v1.0, beta | Application, Delegated |  |  | New-MgUser, New-MgBetaUser |
-| PATCH | `/users/{id}` | v1.0, beta | Application, Delegated |  | User-Mail.ReadWrite.All (Application), User.ReadWrite (Delegated) | Update-MgUser, Update-MgBetaUser |
+| GET | `/users/{id}` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUser, Get-MgBetaUser |
+| PATCH | `/users/{id}` | v1.0, beta | Application, Delegated |  |  | Update-MgUser, Update-MgBetaUser |
 | DELETE | `/users/{id}` | v1.0, beta | Application, Delegated |  |  | Remove-MgUser, Remove-MgBetaUser |
 | POST | `/users/{id}/assignLicense` | v1.0, beta | Application, Delegated |  | LicenseAssignment.ReadWrite.All (Delegated) | Set-MgUserLicense, Set-MgBetaUserLicense |
 | POST | `/users/{id}/checkmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
 | POST | `/users/{id}/checkmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
+| GET | `/users/{id}/cloudLicensing/assignmentErrors` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/assignmentErrors/{id}` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/assignments` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| POST | `/users/{id}/cloudLicensing/assignments` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/users/{id}/cloudLicensing/assignments/{id}` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
 | PATCH | `/users/{id}/cloudLicensing/assignments/{id}` | v1.0, beta | Application, Delegated |  |  |  |
 | DELETE | `/users/{id}/cloudLicensing/assignments/{id}` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/assignments/{id}/allotment` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| PUT | `/users/{id}/cloudLicensing/assignments/{id}/allotment/$ref` | v1.0, beta | Application, Delegated |  |  |  |
+| PUT | `/users/{id}/cloudLicensing/assignments/{id}/assignedTo/$ref` | v1.0, beta | Application, Delegated |  |  |  |
 | POST | `/users/{id}/cloudLicensing/assignments/reprocessAssignments` | beta | Application, Delegated |  |  |  |
+| GET | `/users/{id}/cloudLicensing/usageRights` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/usageRights/{id}` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/usageRights/{id}/assignments` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers/{id}` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers/{id}/allotment` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |
 | GET | `/users/{id}/createdObjects` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUserCreatedObject, Get-MgBetaUserCreatedObject |
 | GET | `/users/{id}/directReports` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUserDirectReport, Get-MgBetaUserDirectReport |
 | POST | `/users/{id}/getmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
@@ -228,9 +252,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/manager/$ref` | v1.0, beta | Application, Delegated |  |  | Remove-MgUserManagerByRef, Remove-MgBetaUserManagerByRef |
 | GET | `/users/{id}/microsoft.graph.agentUser?$select=id,managerApplications` | v1.0 | Application, Delegated |  | User.ReadBasic.All (Application) |  |
 | GET | `/users/{id}/ownedObjects` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUserOwnedObject, Get-MgBetaUserOwnedObject |
-| PUT | `/users/{id}/photo` | v1.0, beta | Application |  |  |  |
-| PATCH | `/users/{id}/photo` | v1.0, beta | Application |  |  |  |
-| DELETE | `/users/{id}/photo` | v1.0, beta | Application |  |  | Remove-MgUserPhoto, Remove-MgBetaUserPhoto |
+| PUT | `/users/{id}/photo` | v1.0, beta | Application |  | ProfilePhoto.ReadWrite.All (Application) |  |
+| PATCH | `/users/{id}/photo` | v1.0, beta | Application |  | ProfilePhoto.ReadWrite.All (Application) |  |
+| DELETE | `/users/{id}/photo` | v1.0, beta | Application |  | ProfilePhoto.ReadWrite.All (Application) | Remove-MgUserPhoto, Remove-MgBetaUserPhoto |
 | GET | `/users/{id}/profile` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfile |
 | DELETE | `/users/{id}/profile` | beta | Delegated |  | User.ReadWrite (Delegated) | Remove-MgBetaUserProfile |
 | GET | `/users/{id}/profile/account` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAccount |
@@ -260,6 +284,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/profile/certifications/{id}` | beta | Delegated |  | User.ReadWrite (Delegated) | Remove-MgBetaUserProfileCertification |
 | GET | `/users/{id}/profile/educationalActivities` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEducationalActivity |
 | POST | `/users/{id}/profile/educationalActivities` | beta | Delegated |  | User.ReadWrite (Delegated) | New-MgBetaUserProfileEducationalActivity |
+| GET | `/users/{id}/profile/educationalactivities/{id}` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgBetaUserProfileEducationalActivity |
+| PATCH | `/users/{id}/profile/educationalactivities/{id}` | beta | Application, Delegated |  | User.ReadWrite (Delegated) | Update-MgBetaUserProfileEducationalActivity |
+| DELETE | `/users/{id}/profile/educationalactivities/{id}` | beta | Application, Delegated |  | User.ReadWrite (Delegated) | Remove-MgBetaUserProfileEducationalActivity |
 | GET | `/users/{id}/profile/emails` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEmail |
 | POST | `/users/{id}/profile/emails` | beta | Delegated |  | User.ReadWrite (Delegated) | New-MgBetaUserProfileEmail |
 | GET | `/users/{id}/profile/emails/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEmail |
@@ -332,6 +359,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/users/{id}/responsibilities/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
 | DELETE | `/users/{id}/responsibilities/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
 | POST | `/users/{id}/revokeSignInSessions` | v1.0, beta | Delegated |  | User.RevokeSessions.All (Delegated) | Revoke-MgUserSignInSession, Revoke-MgBetaUserSignInSession |
+| GET | `/users/{id}/settings` | v1.0, beta | Application, Delegated |  | User.Read.All (Application) | Get-MgUserSetting, Get-MgBetaUserSetting |
+| PATCH | `/users/{id}/settings` | v1.0, beta | Application, Delegated |  | User.ReadWrite (Delegated) | Update-MgUserSetting, Update-MgBetaUserSetting |
 | GET | `/users/{id}/settings/shiftPreferences` | v1.0, beta | Delegated |  | User.Read.All (Delegated) | Get-MgUserSettingShiftPreference, Get-MgBetaUserSettingShiftPreference |
 | PUT | `/users/{id}/settings/shiftPreferences` | beta | Delegated |  |  |  |
 | PATCH | `/users/{id}/settings/shiftPreferences` | v1.0 | Delegated |  |  | Update-MgUserSettingShiftPreference |
@@ -341,6 +370,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/sponsors/{id}/$ref` | v1.0, beta | Application, Delegated |  |  | Remove-MgUserSponsorDirectoryObjectByRef, Remove-MgBetaUserSponsorDirectoryObjectByRef |
 | POST | `/users/{id}/sponsors/$ref` | v1.0, beta | Application, Delegated |  |  | New-MgUserSponsorByRef, New-MgBetaUserSponsorByRef |
 | GET | `/users/{id}/transitiveReports/$count` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgBetaUserTransitiveReportCount |
+| POST | `/users/{id}/translateexchangeids` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.ReadBasic.All (Delegated) | Invoke-MgTranslateUserExchangeId, Invoke-MgBetaTranslateUserExchangeId |
 | GET | `/users/{id}/usageRights` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
 | GET | `/users/delta` | v1.0, beta | Application, Delegated |  | User.Read.All (Application) | Get-MgUserDelta, Get-MgBetaUserDelta |
 | POST | `/users/microsoft.graph.agentUser` | v1.0, beta | Application, Delegated |  | AgentIdUser.ReadWrite.IdentityParentedBy (Application) |  |

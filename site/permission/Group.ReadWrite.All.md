@@ -3,6 +3,7 @@
 > Allows the app to create groups and read all group properties and memberships on behalf of the signed-in user.  Additionally allows group owners to manage their groups and allows group members to update group content.
 
 Source: https://graphpermissions.merill.net/permission/Group.ReadWrite.All.html
+Last changed: 2026-12-05 (7 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -33,7 +34,7 @@ In some cases, an app may need extra properties to update some group properties 
 
 *Group.** permissions are also used to control access to [Microsoft Planner](https://docs.microsoft.com/graph/api/resources/planner-overview) resources and APIs. Only delegated permissions are supported for Microsoft Planner APIs; application permissions are not supported. Personal Microsoft accounts are not supported.
 
-## APIs (415)
+## APIs (422)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -212,6 +213,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/calendar/events` | v1.0, beta | Delegated | Delegated |  | New-MgUserDefaultCalendarEvent, New-MgBetaUserDefaultCalendarEvent |
 | DELETE | `/me/calendar/events/{id}/attachments/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | POST | `/me/calendars` | v1.0, beta | Delegated | Delegated |  | New-MgUserCalendar, New-MgBetaUserCalendar |
+| GET | `/me/chats/{id}/messages/{id}` | v1.0, beta | Delegated |  | Chat.Read (Delegated) | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
 | POST | `/me/checkmembergroups` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
 | POST | `/me/checkmemberobjects` | v1.0, beta | Delegated |  | Application.Read.All (Delegated) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
 | GET | `/me/cloudLicensing/usageRights/{id}` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
@@ -225,6 +227,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PUT | `/me/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.ReadWrite (Application) | Set-MgUserContactPhotoContent, Set-MgBetaUserContactPhotoContent |
 | PATCH | `/me/contacts/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.ReadWrite (Application) |  |
 | GET | `/me/drive/items/{id}` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
+| GET | `/me/drive/root` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | GET | `/me/drive/root:/{id}` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
 | POST | `/me/events` | v1.0, beta | Delegated | Delegated |  | New-MgUserEvent, New-MgBetaUserEvent |
 | DELETE | `/me/events/{id}/attachments/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserEventAttachment, Remove-MgBetaUserEventAttachment |
@@ -401,6 +404,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/chats/{id}/messages/{id}` | v1.0, beta | Application, Delegated |  | ChatMessage.Read.Chat (Application), Chat.Read (Delegated) | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents` | v1.0, beta | Application, Delegated |  | ChatMessage.Read.Chat (Application), Chat.Read (Delegated) | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents/{id}` | v1.0, beta | Application, Delegated |  | ChatMessage.Read.Chat (Application), Chat.Read (Delegated) | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
+| POST | `/users/{id}/checkmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
+| POST | `/users/{id}/checkmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
 | POST | `/users/{id}/cloudLicensing/assignments/reprocessAssignments` | beta | Application, Delegated |  | AgentIdUser.ReadWrite.All (Application), User.ReadWrite (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
 | GET | `/users/{id}/cloudLicensing/usageRights/{id}/assignments` | beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) |  |
@@ -423,6 +428,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/events/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | Remove-MgUserEventExtension, Remove-MgBetaUserEventExtension |
 | PATCH | `/users/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | Update-MgUserExtension, Update-MgBetaUserExtension |
 | DELETE | `/users/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | Remove-MgUserExtension, Remove-MgBetaUserExtension |
+| POST | `/users/{id}/getmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgUserMemberGroup, Get-MgBetaUserMemberGroup |
+| POST | `/users/{id}/getmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
 | POST | `/users/{id}/mailFolders` | v1.0, beta | Delegated | Delegated |  | New-MgUserMailFolder, New-MgBetaUserMailFolder |
 | POST | `/users/{id}/messages` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMessage, New-MgBetaUserMessage |
 | PATCH | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | Update-MgUserMessageExtension, Update-MgBetaUserMessageExtension |
@@ -433,14 +440,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/outlook/taskFolders` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolder |
 | POST | `/users/{id}/outlook/taskFolders/{id}/tasks` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolderTask |
 | POST | `/users/{id}/outlook/taskGroups/{id}/taskFolders` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroupTaskFolder |
-| POST | `/users/{id}/outlook/taskGroups/{id}/taskFolders/{id}/tasks` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroupTaskFolderTask |
-| POST | `/users/{id}/outlook/tasks` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTask |
-| GET | `/users/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgUserPhotoContent, Get-MgBetaUserPhotoContent |
-| DELETE | `/users/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | ProfilePhoto.ReadWrite.All (Application) | Remove-MgUserPhotoContent, Remove-MgBetaUserPhotoContent |
-| GET | `/users/{id}/planner/all/delta` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaUserPlannerAllDelta |
-| GET | `/users/{id}/planner/plans` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgUserPlannerPlan, Get-MgBetaUserPlannerPlan |
 
-15 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
+22 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
 
 ## Data it exposes
 

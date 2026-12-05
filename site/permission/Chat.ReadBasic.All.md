@@ -3,6 +3,7 @@
 > Read names and members of all one-to-one and group chats in Microsoft Teams, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Chat.ReadBasic.All.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Microsoft privilege level: 3 (High)
 
 
-## APIs (18)
+## APIs (19)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -37,6 +38,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Remove-MgSubscription, Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
 | GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/users/{id}/chats` | v1.0, beta | Application | Application |  | Get-MgUserChat, Get-MgBetaUserChat |
 | GET | `/users/{id}/chats/{id}` | v1.0, beta | Application |  | Chat.ReadBasic.WhereInstalled (Application) | Get-MgUserChat, Get-MgBetaUserChat |
 | GET | `/users/{id}/chats/{id}/members` | v1.0, beta | Application |  | ChatMember.Read.All (Application) | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 | GET | `/users/{id}/chats/{id}/members/{id}` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgUserChatMember, Get-MgBetaUserChatMember |

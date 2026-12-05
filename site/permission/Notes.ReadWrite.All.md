@@ -3,6 +3,7 @@
 > Allows the app to read, share, and modify OneNote notebooks that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/Notes.ReadWrite.All.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (121)
+## APIs (123)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -121,34 +122,36 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/sites/{id}/onenote/sections/{id}/copyToSectionGroup` | beta | Application, Delegated | Application | Notes.Create (Delegated) | Copy-MgBetaSiteOnenoteSectionToSectionGroup |
 | GET | `/sites/{id}/onenote/sections/{id}/pages` | v1.0, beta | Application, Delegated | Application | Notes.Read (Delegated) | Get-MgSiteOnenoteSectionPage, Get-MgBetaSiteOnenoteSectionPage |
 | POST | `/sites/{id}/onenote/sections/{id}/pages` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | New-MgSiteOnenoteSectionPage, New-MgBetaSiteOnenoteSectionPage |
-| GET | `/users/{id}/onenote/notebooks` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteNotebook, Get-MgBetaUserOnenoteNotebook |
+| GET | `/users/{id}/onenote/notebooks` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Get-MgUserOnenoteNotebook, Get-MgBetaUserOnenoteNotebook |
 | POST | `/users/{id}/onenote/notebooks` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | New-MgUserOnenoteNotebook, New-MgBetaUserOnenoteNotebook |
 | GET | `/users/{id}/onenote/notebooks/{id}` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteNotebook, Get-MgBetaUserOnenoteNotebook |
 | POST | `/users/{id}/onenote/notebooks/{id}/copyNotebook` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Copy-MgUserOnenoteNotebook, Copy-MgBetaUserOnenoteNotebook |
-| GET | `/users/{id}/onenote/notebooks/{id}/sectionGroups` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteNotebookSectionGroup, Get-MgBetaUserOnenoteNotebookSectionGroup |
+| GET | `/users/{id}/onenote/notebooks/{id}/sectionGroups` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Get-MgUserOnenoteNotebookSectionGroup, Get-MgBetaUserOnenoteNotebookSectionGroup |
 | POST | `/users/{id}/onenote/notebooks/{id}/sectionGroups` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | New-MgUserOnenoteNotebookSectionGroup, New-MgBetaUserOnenoteNotebookSectionGroup |
-| GET | `/users/{id}/onenote/notebooks/{id}/sections` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteNotebookSection, Get-MgBetaUserOnenoteNotebookSection |
+| GET | `/users/{id}/onenote/notebooks/{id}/sections` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Get-MgUserOnenoteNotebookSection, Get-MgBetaUserOnenoteNotebookSection |
 | POST | `/users/{id}/onenote/notebooks/{id}/sections` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | New-MgUserOnenoteNotebookSection, New-MgBetaUserOnenoteNotebookSection |
 | POST | `/users/{id}/onenote/notebooks/GetNotebookFromWebUrl` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteNotebookFromWebUrl, Get-MgBetaUserOnenoteNotebookFromWebUrl |
 | GET | `/users/{id}/onenote/notebooks/getRecentNotebooks(includePersonalNotebooks={id})` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteNotebookRecentNotebook, Get-MgBetaUserOnenoteNotebookRecentNotebook |
 | GET | `/users/{id}/onenote/operations/{id}` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteOperation, Get-MgBetaUserOnenoteOperation |
-| GET | `/users/{id}/onenote/pages` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Read (Delegated) | Get-MgUserOnenotePage, Get-MgBetaUserOnenotePage |
+| GET | `/users/{id}/onenote/pages` | v1.0, beta | Application, Delegated | Application | Notes.Read (Delegated) | Get-MgUserOnenotePage, Get-MgBetaUserOnenotePage |
 | POST | `/users/{id}/onenote/pages` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | New-MgUserOnenotePage, New-MgBetaUserOnenotePage |
+| GET | `/users/{id}/onenote/pages/{id}` | v1.0, beta | Application, Delegated | Application | Notes.Read (Delegated) | Get-MgUserOnenotePage, Get-MgBetaUserOnenotePage |
 | DELETE | `/users/{id}/onenote/pages/{id}` | v1.0, beta | Application, Delegated | Application | Notes.ReadWrite (Delegated) | Remove-MgUserOnenotePage, Remove-MgBetaUserOnenotePage |
+| GET | `/users/{id}/onenote/pages/{id}/content` | v1.0, beta | Application, Delegated | Application | Notes.Read (Delegated) | Get-MgUserOnenotePageContent, Get-MgBetaUserOnenotePageContent |
 | PATCH | `/users/{id}/onenote/pages/{id}/content` | v1.0, beta | Application, Delegated | Application | Notes.ReadWrite (Delegated) |  |
 | POST | `/users/{id}/onenote/pages/{id}/copyToSection` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Copy-MgUserOnenotePageToSection, Copy-MgBetaUserOnenotePageToSection |
 | GET | `/users/{id}/onenote/resources/{id}/content` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Read (Delegated) | Get-MgUserOnenoteResourceContent, Get-MgBetaUserOnenoteResourceContent |
 | GET | `/users/{id}/onenote/sectionGroups` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteSectionGroup, Get-MgBetaUserOnenoteSectionGroup |
 | GET | `/users/{id}/onenote/sectionGroups/{id}` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteSectionGroup, Get-MgBetaUserOnenoteSectionGroup |
-| GET | `/users/{id}/onenote/sectionGroups/{id}/sectionGroups` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) |  |
+| GET | `/users/{id}/onenote/sectionGroups/{id}/sectionGroups` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) |  |
 | POST | `/users/{id}/onenote/sectionGroups/{id}/sectionGroups` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) |  |
-| GET | `/users/{id}/onenote/sectionGroups/{id}/sections` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteSectionGroupSection, Get-MgBetaUserOnenoteSectionGroupSection |
+| GET | `/users/{id}/onenote/sectionGroups/{id}/sections` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Get-MgUserOnenoteSectionGroupSection, Get-MgBetaUserOnenoteSectionGroupSection |
 | POST | `/users/{id}/onenote/sectionGroups/{id}/sections` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | New-MgUserOnenoteSectionGroupSection, New-MgBetaUserOnenoteSectionGroupSection |
 | GET | `/users/{id}/onenote/sections` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteSection, Get-MgBetaUserOnenoteSection |
 | GET | `/users/{id}/onenote/sections/{id}` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Create (Delegated) | Get-MgUserOnenoteSection, Get-MgBetaUserOnenoteSection |
 | POST | `/users/{id}/onenote/sections/{id}/copyToNotebook` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Copy-MgUserOnenoteSectionToNotebook, Copy-MgBetaUserOnenoteSectionToNotebook |
 | POST | `/users/{id}/onenote/sections/{id}/copyToSectionGroup` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | Copy-MgUserOnenoteSectionToSectionGroup, Copy-MgBetaUserOnenoteSectionToSectionGroup |
-| GET | `/users/{id}/onenote/sections/{id}/pages` | v1.0, beta | Application, Delegated |  | Notes.Read.All (Application), Notes.Read (Delegated) | Get-MgUserOnenoteSectionPage, Get-MgBetaUserOnenoteSectionPage |
+| GET | `/users/{id}/onenote/sections/{id}/pages` | v1.0, beta | Application, Delegated | Application | Notes.Read (Delegated) | Get-MgUserOnenoteSectionPage, Get-MgBetaUserOnenoteSectionPage |
 | POST | `/users/{id}/onenote/sections/{id}/pages` | v1.0, beta | Application, Delegated | Application | Notes.Create (Delegated) | New-MgUserOnenoteSectionPage, New-MgBetaUserOnenoteSectionPage |
 
 ## Data it exposes

@@ -3,6 +3,7 @@
 > Allows the app to read a basic set of profile properties of other users in your organization on behalf of the signed-in user. This includes display name, first and last name, email address and photo.
 
 Source: https://graphpermissions.merill.net/permission/User.ReadBasic.All.html
+Last changed: 2026-12-05 (6 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -36,7 +37,7 @@ The *User.ReadBasic.All* permission constrains app access to reading a limited s
 - surname
 - userPrincipalName
 
-## APIs (137)
+## APIs (143)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -57,13 +58,13 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/directoryObjects/{id}/checkMemberObjects` | v1.0, beta | Application, Delegated | Application, Delegated |  | Confirm-MgDirectoryObjectMemberObject, Confirm-MgBetaDirectoryObjectMemberObject |
 | POST | `/directoryObjects/{id}/getMemberObjects` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgDirectoryObjectMemberObject, Get-MgBetaDirectoryObjectMemberObject |
 | GET | `/groups/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgGroupPhotoContent, Get-MgBetaGroupPhotoContent |
-| GET | `/me` | v1.0, beta | Delegated | Delegated |  | Get-MgUser, Get-MgBetaUser |
+| GET | `/me` | v1.0, beta | Delegated |  | User.Read (Delegated) | Get-MgUser, Get-MgBetaUser |
 | GET | `/me/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserContactFolderContactPhotoContent, Get-MgBetaUserContactFolderContactPhotoContent |
 | GET | `/me/contacts/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserContactPhotoContent, Get-MgBetaUserContactPhotoContent |
 | GET | `/me/deleteddatetime` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/directReports` | v1.0, beta | Delegated | Delegated |  | Get-MgUserDirectReport, Get-MgBetaUserDirectReport |
-| GET | `/me/findRoomLists` | beta | Delegated | Delegated |  | Find-MgBetaUserRoomList |
-| GET | `/me/findRooms` | beta | Delegated | Delegated |  | Find-MgBetaUserRoom |
+| GET | `/me/findRoomLists` | beta | Delegated |  | User.Read (Delegated) | Find-MgBetaUserRoomList |
+| GET | `/me/findRooms` | beta | Delegated |  | User.Read (Delegated) | Find-MgBetaUserRoom |
 | GET | `/me/findrooms(roomlist={id})` | beta | Delegated | Delegated |  |  |
 | GET | `/me/outlook/supportedLanguages` | v1.0, beta | Delegated |  | User.Read (Delegated) | Invoke-MgSupportedUserOutlookLanguage, Invoke-MgBetaSupportedUserOutlookLanguage |
 | GET | `/me/outlook/supportedTimeZones` | v1.0, beta | Delegated |  | User.Read (Delegated) | Invoke-MgTimeUserOutlook, Invoke-MgBetaTimeUserOutlook |
@@ -121,17 +122,21 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/translateExchangeIds` | v1.0, beta | Delegated | Delegated |  | Invoke-MgTranslateUserExchangeId, Invoke-MgBetaTranslateUserExchangeId |
 | GET | `/teams/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgTeamPhotoContent, Get-MgBetaTeamPhotoContent |
 | GET | `/users` | v1.0, beta | Delegated | Delegated |  | Get-MgUser, Get-MgBetaUser |
-| GET | `/users/{id}` | v1.0 | Delegated |  | User.Read (Delegated) | Get-MgUser |
+| GET | `/users/{id}` | v1.0 | Delegated | Delegated |  | Get-MgUser |
 | GET | `/users/{id}/contactfolders/{id}/contacts/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserContactFolderContactPhotoContent, Get-MgBetaUserContactFolderContactPhotoContent |
 | GET | `/users/{id}/contacts/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserContactPhotoContent, Get-MgBetaUserContactPhotoContent |
 | GET | `/users/{id}/directReports` | v1.0, beta | Delegated | Delegated |  | Get-MgUserDirectReport, Get-MgBetaUserDirectReport |
-| GET | `/users/{id}/findRoomLists` | beta | Delegated |  | User.Read (Delegated) | Find-MgBetaUserRoomList |
-| GET | `/users/{id}/findRooms` | beta | Delegated |  | User.Read (Delegated) | Find-MgBetaUserRoom |
+| GET | `/users/{id}/findRoomLists` | beta | Delegated | Delegated |  | Find-MgBetaUserRoomList |
+| GET | `/users/{id}/findRooms` | beta | Delegated | Delegated |  | Find-MgBetaUserRoom |
+| GET | `/users/{id}/findrooms(roomlist={id})` | beta | Application, Delegated | Delegated | User.Read.All (Application) |  |
 | GET | `/users/{id}/microsoft.graph.agentUser?$select=id,managerApplications` | v1.0 | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/outlook/supportedLanguages` | v1.0, beta | Delegated |  | User.Read (Delegated) | Invoke-MgSupportedUserOutlookLanguage, Invoke-MgBetaSupportedUserOutlookLanguage |
 | GET | `/users/{id}/outlook/supportedTimeZones` | v1.0, beta | Delegated |  | User.Read (Delegated) | Invoke-MgTimeUserOutlook, Invoke-MgBetaTimeUserOutlook |
 | GET | `/users/{id}/outlook/supportedTimeZones(TimeZoneStandard=microsoft.graph.timeZoneStandard'{id}')` | v1.0, beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/photo` | v1.0, beta | Application, Delegated |  | ProfilePhoto.Read.All (Application), User.Read (Delegated) | Get-MgUserPhoto, Get-MgBetaUserPhoto |
 | GET | `/users/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgUserPhotoContent, Get-MgBetaUserPhotoContent |
+| GET | `/users/{id}/photos` | v1.0, beta | Application, Delegated |  | ProfilePhoto.Read.All (Application), User.Read (Delegated) | Get-MgUserPhoto, Get-MgBetaUserPhoto |
+| GET | `/users/{id}/photos/{id}` | v1.0, beta | Application, Delegated |  | ProfilePhoto.Read.All (Application), User.Read (Delegated) |  |
 | GET | `/users/{id}/profile` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfile |
 | GET | `/users/{id}/profile/account` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAccount |
 | GET | `/users/{id}/profile/account/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileAccount |
@@ -144,6 +149,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/profile/certifications` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileCertification |
 | GET | `/users/{id}/profile/certifications/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileCertification |
 | GET | `/users/{id}/profile/educationalActivities` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEducationalActivity |
+| GET | `/users/{id}/profile/educationalactivities/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEducationalActivity |
 | GET | `/users/{id}/profile/emails` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEmail |
 | GET | `/users/{id}/profile/emails/{id}` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileEmail |
 | GET | `/users/{id}/profile/interests` | beta | Delegated |  | User.Read (Delegated) | Get-MgBetaUserProfileInterest |
@@ -177,6 +183,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/responsibilities/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
 | PATCH | `/users/{id}/responsibilities/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
 | DELETE | `/users/{id}/responsibilities/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
+| POST | `/users/{id}/translateexchangeids` | v1.0, beta | Delegated | Delegated |  | Invoke-MgTranslateUserExchangeId, Invoke-MgBetaTranslateUserExchangeId |
 | GET | `/users/microsoft.graph.AgentUser` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/microsoft.graph.agentUser/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 

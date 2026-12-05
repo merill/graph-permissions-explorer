@@ -3,6 +3,7 @@
 > Allows the app to read all transcripts of online meetings, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OnlineMeetingTranscript.Read.All.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -27,7 +28,7 @@ Data checked: 2026-12-05
 
 Administrators can configure [application access policy](https://docs.microsoft.com/graph/cloud-communication-online-meeting-application-access-policy) to allow apps to access online meetings on behalf of a user.
 
-## APIs (16)
+## APIs (18)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -46,6 +47,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/users/{id}/onlineMeetings/{id}/transcripts` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingTranscript, Get-MgBetaUserOnlineMeetingTranscript |
 | GET | `/users/{id}/onlineMeetings/{id}/transcripts/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingTranscript, Get-MgBetaUserOnlineMeetingTranscript |
+| GET | `/users/{id}/onlinemeetings/{id}/transcripts/{id}/content` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingTranscriptContent, Get-MgBetaUserOnlineMeetingTranscriptContent |
+| GET | `/users/{id}/onlinemeetings/{id}/transcripts/{id}/metadataContent` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserOnlineMeetingTranscriptMetadataContent, Get-MgBetaUserOnlineMeetingTranscriptMetadataContent |
 | GET | `/users/{id}/onlinemeetings/getAllTranscripts` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/onlineMeetings/getAllTranscripts(meetingOrganizerUserId='{id}',startDateTime={id},endDateTime={id})` | v1.0, beta | Application | Application |  |  |
 | GET | `/users/{id}/onlineMeetings/getAllTranscripts(meetingOrganizerUserId='{id}',startDateTime={id})/delta` | v1.0, beta | Application | Application |  |  |

@@ -3,6 +3,7 @@
 > Allows the app to read and write password profiles and reset passwords for all users, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/User-PasswordProfile.ReadWrite.All.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
-## APIs (6)
+## APIs (7)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -34,6 +35,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/changePassword` | v1.0, beta | Delegated | Delegated |  | Update-MgUserPassword, Update-MgBetaUserPassword |
 | GET | `/users` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUser, Get-MgBetaUser |
 | GET | `/users/{id}` | v1.0 | Application, Delegated | Application, Delegated |  | Get-MgUser |
+| PATCH | `/users/{id}` | v1.0, beta | Application, Delegated |  | User.ReadWrite.All (Application) | Update-MgUser, Update-MgBetaUser |
 | PATCH | `/users/microsoft.graph.agentUser/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 
 ## Data it exposes

@@ -3,6 +3,7 @@
 > Allows the app to read online meeting details on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OnlineMeetings.Read.html
+Last changed: 2026-12-05 (8 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -20,7 +21,7 @@ Data checked: 2026-12-05
 
 Administrators can configure [application access policy](https://docs.microsoft.com/graph/cloud-communication-online-meeting-application-access-policy) to allow apps to access online meetings on behalf of a user.
 
-## APIs (20)
+## APIs (28)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -42,10 +43,18 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/onlineMeetings/{id}/registration/registrants` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingRegistrationRegistrant |
 | GET | `/me/onlineMeetings/{id}/virtualAppointment` | beta | Delegated | Delegated |  |  |
 | GET | `/me/onlinemeetings/getActiveMeetingDetails(callConversationId={id})` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/communications/meetingTemplates` | beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/onlinemeetings` | v1.0, beta | Delegated | Delegated |  | Get-MgUserOnlineMeeting, Get-MgBetaUserOnlineMeeting |
+| GET | `/users/{id}/onlinemeetings/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserOnlineMeeting, Get-MgBetaUserOnlineMeeting |
+| GET | `/users/{id}/onlinemeetings/{id}/alternativerecording` | beta | Delegated |  | OnlineMeetingArtifact.Read.All (Delegated) | Get-MgBetaUserOnlineMeetingAlternativeRecording |
 | GET | `/users/{id}/onlineMeetings/{id}/getVirtualAppointmentJoinWebUrl` | v1.0, beta | Delegated |  | VirtualAppointment.Read (Delegated) | Get-MgUserOnlineMeetingVirtualAppointmentJoinWebUrl, Get-MgBetaUserOnlineMeetingVirtualAppointmentJoinWebUrl |
+| GET | `/users/{id}/onlinemeetings/{id}/recording` | beta | Delegated |  | OnlineMeetingArtifact.Read.All (Delegated) | Get-MgBetaUserOnlineMeetingRecording |
 | GET | `/users/{id}/onlineMeetings/{id}/registration` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingRegistration |
+| GET | `/users/{id}/onlinemeetings/{id}/registration/customquestions/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingRegistrationCustomQuestion |
+| GET | `/users/{id}/onlinemeetings/{id}/registration/microsoft.graph.meetingregistration/customquestions` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/onlineMeetings/{id}/registration/registrants` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingRegistrationRegistrant |
 | GET | `/users/{id}/onlineMeetings/{id}/virtualAppointment` | beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/onlinemeetings/getActiveMeetingDetails(callConversationId={id})` | v1.0, beta | Delegated | Delegated |  |  |
 
 ## Data it exposes
 

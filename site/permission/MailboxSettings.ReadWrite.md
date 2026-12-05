@@ -3,6 +3,7 @@
 > Allows the app to create, read, update, and delete user's mailbox settings. Does not include permission to send mail.
 
 Source: https://graphpermissions.merill.net/permission/MailboxSettings.ReadWrite.html
+Last changed: 2026-12-05 (10 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -29,7 +30,7 @@ Administrators can configure [application access policy](https://docs.microsoft.
 
 *MailboxSettings.ReadWrite* is valid valid for both Microsoft accounts and work or school accounts.
 
-## APIs (26)
+## APIs (36)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -53,14 +54,24 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/me/outlook/masterCategories/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserOutlookMasterCategory, Remove-MgBetaUserOutlookMasterCategory |
 | GET | `/me/settings/workHoursAndLocations` | v1.0, beta | Delegated |  | MailboxSettings.Read (Delegated) | Get-MgUserSettingWorkHourAndLocation, Get-MgBetaUserSettingWorkHourAndLocation |
 | PATCH | `/me/settings/workHoursAndLocations` | v1.0, beta | Delegated | Delegated |  | Update-MgUserSettingWorkHourAndLocation, Update-MgBetaUserSettingWorkHourAndLocation |
-| GET | `/users/{id}/mailboxSettings` | v1.0, beta | Application, Delegated |  | MailboxSettings.Read (Application) | Get-MgUserMailboxSetting, Get-MgBetaUserMailboxSetting |
+| GET | `/users/{id}/mailboxSettings` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailboxSetting, Get-MgBetaUserMailboxSetting |
 | PATCH | `/users/{id}/mailboxSettings` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserMailboxSetting, Update-MgBetaUserMailboxSetting |
+| GET | `/users/{id}/mailboxsettings/automaticrepliessetting` | v1.0, beta | Application, Delegated |  | MailboxSettings.Read (Application) |  |
+| GET | `/users/{id}/mailboxsettings/dateformat` | v1.0, beta | Application, Delegated |  | MailboxSettings.Read (Application) |  |
+| GET | `/users/{id}/mailboxsettings/delegatemeetingmessagedeliveryoptions` | v1.0, beta | Application, Delegated |  | MailboxSettings.Read (Application) |  |
+| GET | `/users/{id}/mailboxsettings/language` | v1.0, beta | Application, Delegated |  | MailboxSettings.Read (Application) |  |
+| GET | `/users/{id}/mailboxsettings/timeformat` | v1.0, beta | Application, Delegated |  | MailboxSettings.Read (Application) |  |
+| GET | `/users/{id}/mailboxsettings/timezone` | v1.0, beta | Application, Delegated |  | MailboxSettings.Read (Application) |  |
+| GET | `/users/{id}/mailboxsettings/userpurpose` | v1.0, beta | Application, Delegated |  | MailboxSettings.Read (Application) |  |
+| GET | `/users/{id}/mailboxsettings/workinghours` | v1.0, beta | Application, Delegated |  | MailboxSettings.Read (Application) |  |
 | POST | `/users/{id}/mailFolders/inbox/messageRules` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | PATCH | `/users/{id}/mailFolders/inbox/messageRules/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/users/{id}/mailFolders/inbox/messageRules/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/outlook/masterCategories` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserOutlookMasterCategory, New-MgBetaUserOutlookMasterCategory |
 | PATCH | `/users/{id}/outlook/masterCategories/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserOutlookMasterCategory, Update-MgBetaUserOutlookMasterCategory |
 | DELETE | `/users/{id}/outlook/masterCategories/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserOutlookMasterCategory, Remove-MgBetaUserOutlookMasterCategory |
+| GET | `/users/{id}/settings/workHoursAndLocations` | v1.0, beta | Delegated |  | MailboxSettings.Read (Delegated) | Get-MgUserSettingWorkHourAndLocation, Get-MgBetaUserSettingWorkHourAndLocation |
+| PATCH | `/users/{id}/settings/workHoursAndLocations` | v1.0, beta | Delegated | Delegated |  | Update-MgUserSettingWorkHourAndLocation, Update-MgBetaUserSettingWorkHourAndLocation |
 
 ## Data it exposes
 

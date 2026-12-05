@@ -3,6 +3,7 @@
 > Allows the app to read, create, update and delete the signed-in user's files.
 
 Source: https://graphpermissions.merill.net/permission/Files.ReadWrite.html
+Last changed: 2026-12-05 (634 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -20,7 +21,7 @@ Data checked: 2026-12-05
 
 For personal accounts, *Files.ReadWrite* also grant access to files shared with the signed-in user.
 
-## APIs (1034)
+## APIs (1668)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -427,7 +428,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/me/drive/items/{id}/workbook/worksheets/{id}/charts/{id}/axes/valueAxis/majorGridlines` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/drive/items/{id}/workbook/worksheets/{id}/charts/{id}/axes/valueAxis/minorGridlines` | v1.0, beta | Delegated | Delegated |  |  |
 
-634 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
+1268 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
 
 ## Data it exposes
 

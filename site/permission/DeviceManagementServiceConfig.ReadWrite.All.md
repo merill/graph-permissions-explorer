@@ -347,7 +347,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.ReadBasic.All (Delegated) | Get-MgUser, Get-MgBetaUser |
 | POST | `/users` | v1.0, beta | Application, Delegated |  |  | New-MgUser, New-MgBetaUser |
 | GET | `/users/{id}` | v1.0, beta | Application, Delegated |  | User.Read.All (Application), User.Read (Delegated) | Get-MgUser, Get-MgBetaUser |
-| PATCH | `/users/{id}` | v1.0, beta | Application, Delegated |  | User-Mail.ReadWrite.All (Application), User.ReadWrite (Delegated) | Update-MgUser, Update-MgBetaUser |
+| PATCH | `/users/{id}` | v1.0, beta | Application, Delegated |  |  | Update-MgUser, Update-MgBetaUser |
 | DELETE | `/users/{id}` | v1.0, beta | Application, Delegated |  |  | Remove-MgUser, Remove-MgBetaUser |
 | GET | `/users/{id}/exportDeviceAndAppManagementData` | v1.0, beta | Application, Delegated |  | DeviceManagementServiceConfig.Read.All (Application) | Export-MgUserDeviceAndAppManagementData, Export-MgBetaUserDeviceAndAppManagementData |
 | GET | `/users/{id}/getEffectiveDeviceEnrollmentConfigurations` | beta | Application, Delegated |  |  | Get-MgBetaUserEffectiveDeviceEnrollmentConfiguration |

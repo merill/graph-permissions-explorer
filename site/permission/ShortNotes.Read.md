@@ -3,6 +3,7 @@
 > Allows the app to read all the short notes a sign-in user has access to.
 
 Source: https://graphpermissions.merill.net/permission/ShortNotes.Read.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: No
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (33)
+## APIs (35)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -56,6 +57,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/notes` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/notes/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/notes/{id}/attachments` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/notes/{id}/attachments/{id}` | v1.0 | Delegated | Delegated |  |  |
+| GET | `/users/{id}/notes/{id}/attachments/{id}/$value` | v1.0 | Delegated | Delegated |  |  |
 | GET | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/notes/delta` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/tasks/lists/{id}/extensions/{id}` | beta | Delegated | Delegated |  |  |

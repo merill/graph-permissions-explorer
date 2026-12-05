@@ -3,6 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/ChatMessage.Read.Chat.html
+Last changed: 2026-12-05 (1 API added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-05
 - Microsoft privilege level: 2 (Medium)
 
 
-## APIs (22)
+## APIs (23)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -42,6 +43,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/teams/{id}/channels/{id}/messages/{id}/replies/{id}/hostedContents` | beta | Application | Application |  | Get-MgBetaTeamChannelMessageReplyHostedContent |
 | GET | `/teams/{id}/channels/{id}/messages/{id}/replies/{id}/hostedContents/{id}` | beta | Application | Application |  | Get-MgBetaTeamChannelMessageReplyHostedContent |
 | GET | `/users/{id}/chats/{id}/messages` | v1.0, beta | Application | Application |  | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
+| GET | `/users/{id}/chats/{id}/messages/{id}` | v1.0, beta | Application | Application |  | Get-MgAllUserChatMessage, Get-MgBetaAllUserChatMessage |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents` | v1.0, beta | Application | Application |  | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
 | GET | `/users/{id}/chats/{id}/messages/{id}/hostedcontents/{id}` | v1.0, beta | Application | Application |  | Get-MgUserChatMessageHostedContent, Get-MgBetaUserChatMessageHostedContent |
 

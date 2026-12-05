@@ -3,6 +3,7 @@
 > Allows the app to read the signed-in user's files.
 
 Source: https://graphpermissions.merill.net/permission/Files.Read.html
+Last changed: 2026-12-05 (28 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -20,7 +21,7 @@ Data checked: 2026-12-05
 
 For personal accounts, *Files.Read* also grant access to files shared with the signed-in user.
 
-## APIs (207)
+## APIs (235)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -208,6 +209,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/sites/{id}/recycleBin/items` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/channels/{id}/filesFolder` | v1.0, beta | Delegated | Delegated |  | Get-MgTeamChannelFileFolder, Get-MgBetaTeamChannelFileFolder |
 | GET | `/users/{id}/contacts/{id}/extensions/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserContactExtension |
+| GET | `/users/{id}/drive` | v1.0, beta | Delegated | Delegated |  | Get-MgUserDefaultDrive, Get-MgBetaUserDefaultDrive |
+| GET | `/users/{id}/drive/following` | v1.0, beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/drive/following/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/items/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/items/{id}/children` | v1.0, beta | Delegated | Delegated |  |  |
@@ -217,14 +220,40 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/drive/items/{id}/permissions` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/items/{id}/permissions/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/drive/items/{id}/preview` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/streams` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/streams/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/streams/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/items/{id}/thumbnails` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/thumbnails/{id}/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/thumbnails/{id}/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/drive/items/{id}/unfollow` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/items/{id}/versions` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/items/{id}/versions/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/items/{id}/versions/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/versions/{id}/streams` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/versions/{id}/streams/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/versions/{id}/streams/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/versions/current` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/workbook/tables` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/items/{id}/workbook/worksheets/{id}/names` | v1.0, beta | Delegated |  | Files.ReadWrite (Delegated) |  |
+| GET | `/users/{id}/drive/recent` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/root:/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root:/{id}:/content` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root:/{id}:/contentStream` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root:/{id}:/permissions` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root:/{id}:/streams` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root:/{id}:/streams/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root:/{id}:/streams/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root:/{id}:/workbook/tables` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root:/{id}:/workbook/worksheets/{id}/names` | v1.0, beta | Delegated |  | Files.ReadWrite (Delegated) |  |
+| GET | `/users/{id}/drive/root/children` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/root/delta` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/drive/root/search(q='{id}')` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/root/subscriptions/socketio` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/special/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drive/special/{id}/children` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/users/{id}/drives` | v1.0, beta | Delegated | Delegated |  | Get-MgUserDrive, Get-MgBetaUserDrive |
 | GET | `/users/{id}/events/{id}/extensions/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserEventExtension |
 | GET | `/users/{id}/extensions/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserExtension |
 | GET | `/users/{id}/messages/{id}/extensions/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserMessageExtension |

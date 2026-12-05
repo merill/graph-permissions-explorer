@@ -3,6 +3,7 @@
 > Allows the app to read and write the authentication method policies, on behalf of the signed-in user. 
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.AuthenticationMethod.html
+Last changed: 2026-12-05 (2 APIs added)
 Data checked: 2026-12-05
 
 ## Permission types
@@ -23,7 +24,7 @@ Data checked: 2026-12-05
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (75)
+## APIs (77)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -102,6 +103,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/policies/authenticationStrengthPolicies/{id}/usage` | v1.0, beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) | Invoke-MgUsagePolicyAuthenticationStrengthPolicy, Invoke-MgBetaUsagePolicyAuthenticationStrengthPolicy |
 | GET | `/policies/authenticationStrengthPolicies/findByMethodMode(authenticationMethodModes={id})` | beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) | Find-MgBetaPolicyAuthenticationStrengthPolicyByMethodMode |
 | PATCH | `/policies/b2cAuthenticationMethodsPolicy` | beta | Application, Delegated | Application, Delegated |  | Update-MgBetaPolicyB2CAuthenticationMethodPolicy |
+| GET | `/users/{id}/authentication/requirements` | beta | Application, Delegated |  | Policy.Read.All (Application) | Get-MgBetaUserAuthenticationRequirement |
+| PATCH | `/users/{id}/authentication/requirements` | beta | Application, Delegated | Application, Delegated |  | Update-MgBetaUserAuthenticationRequirement |
 | GET | `/users/{id}/authentication/signInPreferences` | beta | Application, Delegated |  | Policy.Read.All (Application), UserAuthenticationMethod.Read (Delegated) | Get-MgBetaUserAuthenticationSignInPreference |
 | PATCH | `/users/{id}/authentication/signInPreferences` | beta | Application, Delegated | Application, Delegated |  | Update-MgBetaUserAuthenticationSignInPreference |
 

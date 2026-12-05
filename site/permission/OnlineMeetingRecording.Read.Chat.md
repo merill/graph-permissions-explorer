@@ -33,7 +33,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/subscriptions/getVapidPublicKey` | beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/users/{id}/onlineMeetings/{id}/recordings` | v1.0, beta | Application | Application |  | Get-MgUserOnlineMeetingRecording, Get-MgBetaUserOnlineMeetingRecording |
 | GET | `/users/{id}/onlineMeetings/{id}/recordings/{id}` | v1.0, beta | Application | Application |  | Get-MgUserOnlineMeetingRecording |
-| GET | `/users/{id}/onlinemeetings/{id}/recordings/{id}/content` | v1.0, beta | Application |  |  | Get-MgUserOnlineMeetingRecordingContent, Get-MgBetaUserOnlineMeetingRecordingContent |
+| GET | `/users/{id}/onlinemeetings/{id}/recordings/{id}/content` | v1.0, beta | Application |  | OnlineMeetingRecording.Read.All (Application) | Get-MgUserOnlineMeetingRecordingContent, Get-MgBetaUserOnlineMeetingRecordingContent |
 
 ## Data it exposes
 
