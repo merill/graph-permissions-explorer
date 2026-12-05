@@ -1,0 +1,66 @@
+# LifecyclePolicies-Guests.ReadWrite.All
+
+> Allows the app to create, update, and delete identity lifecycle policies for external guests on behalf of the signed-in user.
+
+Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-Guests.ReadWrite.All.html
+Data checked: 2026-12-05
+
+## Permission types
+
+### Application
+
+- Display name: 
+- Description: 
+- ID: n/a
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
+
+### Delegated
+
+- Display name: Read and write identity lifecycle policies for external guests
+- Description: Allows the app to create, update, and delete identity lifecycle policies for external guests on behalf of the signed-in user.
+- ID: d9ec82ed-63db-4905-b1b3-859b74d2bbf5
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
+
+## APIs (19)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+| GET | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}` | v1.0 | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
+| DELETE | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| POST | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}/microsoft.graph.identityGovernance.restore` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| POST | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}/restore` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| POST | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| DELETE | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/versions` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| GET | `/users/{id}/lifecycle` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
+| POST | `/users/{id}/microsoft.graph.identityGovernance.attest` | v1.0, beta | Delegated | Delegated |  |  |
+
+## Data it exposes
+
+- [agentIdentityLifecyclePolicy](https://learn.microsoft.com/graph/api/resources/identitygovernance-agentidentitylifecyclepolicy?view=graph-rest-1.0)
+- [identitygovernance-deleteditemcontainer](https://learn.microsoft.com/graph/api/resources/identitygovernance-deleteditemcontainer?view=graph-rest-1.0)
+- [lifecyclePolicy](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicy?view=graph-rest-1.0)
+- [lifecyclePolicyEnforcementAction](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicyenforcementaction?view=graph-rest-1.0)
+- [lifecyclePolicyImpactSummary](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicyimpactsummary?view=graph-rest-1.0)
+- [lifecyclePolicyNotificationSettings](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicynotificationsettings?view=graph-rest-1.0)
+- [lifecyclePolicyPriorityConfiguration](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicypriorityconfiguration?view=graph-rest-1.0)
+- [lifecyclePolicyReport](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicyreport?view=graph-rest-1.0)
+- [lifecyclePolicyRule](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicyrule?view=graph-rest-1.0)
+- [lifecyclePolicySubjectReport](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicysubjectreport?view=graph-rest-1.0)
+- [lifecycleWorkflowsContainer](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecycleworkflowscontainer?view=graph-rest-1.0)
+- [subjectSet](https://learn.microsoft.com/graph/api/resources/subjectset?view=graph-rest-1.0)
+- [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)

@@ -1,605 +1,174 @@
-﻿<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-      <title>TermStore.Read.All | Graph Permissions </title>
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="title" content="TermStore.Read.All | Graph Permissions ">
-      
-      <meta name="description" content="View all the Graph APIs and data exposed when granting TermStore.Read.All to an application.">
-      <link rel="icon" href="../favicon.ico">
-      <link rel="stylesheet" href="../public/docfx.min.css">
-      <link rel="stylesheet" href="../public/main.css">
-      <meta name="docfx:navrel" content="../toc.html">
-      <meta name="docfx:tocrel" content="toc.html">
-      
-      
-      
-      
-      
-      <meta name="loc:inThisArticle" content="In this article">
-      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
-      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
-      <meta name="loc:tocFilter" content="Filter by title">
-      <meta name="loc:nextArticle" content="Next">
-      <meta name="loc:prevArticle" content="Previous">
-      <meta name="loc:themeLight" content="Light">
-      <meta name="loc:themeDark" content="Dark">
-      <meta name="loc:themeAuto" content="Auto">
-      <meta name="loc:changeTheme" content="Change theme">
-      <meta name="loc:copy" content="Copy">
-      <meta name="loc:downloadPdf" content="Download PDF">
-
-      <script type="module" src="./../public/docfx.min.js"></script>
-
-      <script>
-        const theme = localStorage.getItem('theme') || 'auto'
-        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
-      </script>
-
-      <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-X45QH3T4D7"></script>
-      <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-X45QH3T4D7');
-      </script>
-  </head>
-
-  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
-    <header class="bg-body border-bottom">
-      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
-        <div class="container-xxl flex-nowrap">
-          <a class="navbar-brand" href="../index.html">
-            <img id="logo" class="svg" src="../images/logo.svg" alt="">
-            
-          </a>
-          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="bi bi-three-dots"></i>
-          </button>
-          <div class="collapse navbar-collapse" id="navpanel">
-            <div id="navbar">
-            </div>
-          </div>
-        </div>
-      </nav>
-    </header>
-
-    <main class="container-xxl">
-      <div class="toc-offcanvas">
-        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
-          <div class="offcanvas-header">
-            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
-          </div>
-          <div class="offcanvas-body">
-            <nav class="toc" id="toc"></nav>
-          </div>
-        </div>
-      </div>
-
-      <div class="content">
-        <div class="actionbar">
-          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
-            <i class="bi bi-list"></i>
-          </button>
-
-          <nav id="breadcrumb"></nav>
-        </div>
-
-        <article data-uid="">
-<h1 id="termstorereadall">TermStore.Read.All</h1>
-
-<blockquote>
-<p>Allows the app to read the term store data that the signed-in user has access to. This includes all sets, groups and terms in the term store.</p>
-</blockquote>
-<blockquote>
-<p><strong>Merill's Note</strong></p>
-<p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>TermStore.Read.All</code> permission.</p>
-<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
-</blockquote>
-<div class="TIP">
-<h5>Tip</h5>
-<p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
-<p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
-</div>
-<table>
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TermStore.Read.All permission: APIs, data and least privilege | Graph Permissions Explorer</title><meta name="description" content="TermStore.Read.All: Read term store data. 23 Graph APIs, least privileged for 23, 16 PowerShell cmdlets. See exactly what an app can access."><link rel="canonical" href="https://graphpermissions.merill.net/permission/TermStore.Read.All.html"><link rel="alternate" type="text/markdown" href="/permission/TermStore.Read.All.md"><link rel="icon" href="/favicon.ico"><meta property="og:type" content="article"><meta property="og:site_name" content="Graph Permissions Explorer"><meta property="og:title" content="TermStore.Read.All permission: APIs, data and least privilege | Graph Permissions Explorer"><meta property="og:description" content="TermStore.Read.All: Read term store data. 23 Graph APIs, least privileged for 23, 16 PowerShell cmdlets. See exactly what an app can access."><meta property="og:url" content="https://graphpermissions.merill.net/permission/TermStore.Read.All.html"><meta property="og:image" content="https://graphpermissions.merill.net/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@merill"><link rel="alternate" type="application/rss+xml" title="Graph permission changes" href="/changes/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Permissions","item":"https://graphpermissions.merill.net/permission/"},{"@type":"ListItem","position":2,"name":"TermStore","item":"https://graphpermissions.merill.net/permission/#TermStore"},{"@type":"ListItem","position":3,"name":"TermStore.Read.All","item":"https://graphpermissions.merill.net/permission/TermStore.Read.All.html"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"TermStore.Read.All Microsoft Graph permission","description":"TermStore.Read.All: Read term store data. 23 Graph APIs, least privileged for 23, 16 PowerShell cmdlets. See exactly what an app can access.","dateModified":"2026-12-05T03:39:59Z","author":{"@type":"Person","name":"Merill Fernando","url":"https://merill.net"},"mainEntityOfPage":"https://graphpermissions.merill.net/permission/TermStore.Read.All.html"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What can an app do with TermStore.Read.All?","acceptedAnswer":{"@type":"Answer","text":"Allows the app to read the term store data that the signed-in user has access to. This includes all sets, groups and terms in the term store. It grants access to 23 Microsoft Graph APIs and is the least privileged permission for 23 of them."}},{"@type":"Question","name":"Does TermStore.Read.All need admin consent?","acceptedAnswer":{"@type":"Answer","text":"As an application permission it always needs admin consent. As a delegated permission it needs admin consent."}}]}</script><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script><script async src="https://www.googletagmanager.com/gtag/js?id=G-X45QH3T4D7"></script><script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X45QH3T4D7');
+  </script><link rel="stylesheet" href="/assets/Base.MELEb37f.css"><style>.tab[data-astro-cid-x3yhueda]{color:var(--muted);cursor:pointer;background:0 0;border:0;border-bottom:2px solid #0000;margin-bottom:-1px;padding:10px 14px;font-size:14px}.tab[data-astro-cid-x3yhueda][aria-selected=true]{color:var(--fg);border-bottom-color:var(--fg);font-weight:500}
+</style></head> <body> <a class="sr-only" href="#main">Skip to content</a> <header class="site-header"> <div class="container wide bar"> <a href="/" class="brand" aria-label="Graph Permissions Explorer home"> <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><circle cx="5" cy="18" r="2.5"></circle><circle cx="19" cy="18" r="2.5"></circle><path d="M12 7.5v4M12 11.5 6.5 16M12 11.5l5.5 4.5"></path></svg></span>
+Graph Permissions
+</a> <nav class="nav" aria-label="Main"> <a href="/permission/" aria-current="page">Permissions</a><a href="/finder.html">Least-privilege finder</a><a href="/compare.html">Compare</a><a href="/changes.html">What changed</a><a href="/developers.html">API and AI</a> </nav> <div class="spacer"></div> <button type="button" class="search-trigger" data-open-search> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+Search
+<span class="kbd">⌘K</span> </button> <div class="header-links"> <a class="hide-sm" href="https://lokka.dev">Lokka</a> <a class="hide-sm" href="https://graph.pm">graph.pm</a> <a class="btn btn-sm" href="https://maester.dev">Maester</a> <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg> </button> </div> </div> </header><script type="module">document.querySelector(`[data-theme-toggle]`)?.addEventListener(`click`,()=>{let e=document.documentElement.classList.toggle(`dark`);try{localStorage.setItem(`theme`,e?`dark`:`light`)}catch{}});</script> <main id="main">  <div class="container wide" style="padding-top:28px;padding-bottom:24px" data-astro-cid-x3yhueda> <nav class="row gap-6 xs subtle" aria-label="Breadcrumb" data-astro-cid-x3yhueda><a href="/permission/" data-astro-cid-x3yhueda>Permissions</a><span data-astro-cid-x3yhueda>/</span><a href="/permission/#TermStore" data-astro-cid-x3yhueda>TermStore</a><span data-astro-cid-x3yhueda>/</span><span style="color:var(--fg)" data-astro-cid-x3yhueda>TermStore.Read.All</span></nav> </div> <div class="container wide" style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start" data-astro-cid-x3yhueda> <article style="flex:999 1 640px;min-width:0" class="stack gap-24" data-astro-cid-x3yhueda> <header class="stack gap-12" data-astro-cid-x3yhueda> <div class="row wrap gap-6" data-astro-cid-x3yhueda> <span class="pill" data-astro-cid-x3yhueda>Application</span> <span class="pill" data-astro-cid-x3yhueda>Delegated</span> <span class="pill pill-warn" data-astro-cid-x3yhueda>Admin consent required</span>  <span class="xs muted row gap-6" style="margin-left:auto" data-astro-cid-x3yhueda> <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><circle cx="12" cy="12" r="8" data-astro-cid-x3yhueda></circle><path d="M12 8v4l3 2" data-astro-cid-x3yhueda></path></svg> <span data-astro-cid-x3yhueda>Data checked <time datetime="2026-12-05T03:39:59Z" style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>5 Dec 2026</time></span> </span> </div> <h1 class="mono" style="font-size:clamp(28px,4vw,40px);font-weight:500;letter-spacing:-0.03em;overflow-wrap:anywhere" data-astro-cid-x3yhueda> TermStore<span style="color:var(--faint)" data-astro-cid-x3yhueda>.</span>Read<span style="color:var(--faint)" data-astro-cid-x3yhueda>.</span>All </h1> <dl class="row wrap gap-24 xs subtle" style="margin:0" data-astro-cid-x3yhueda> <div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Resource</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>TermStore</strong> what it applies to</dd></div><div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Access</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>Read</strong> read only, no changes</dd></div><div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Scope</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>All</strong> every item in the tenant, not just the signed-in user&#39;s</dd></div> </dl> <p style="font-size:16px;line-height:1.6;color:var(--muted);max-width:780px" data-astro-cid-x3yhueda>Allows the app to read the term store data that the signed-in user has access to. This includes all sets, groups and terms in the term store.</p> <p class="small muted" style="max-width:780px" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>As an application permission:</strong> Allows the app to read all term store data, without a signed-in user. This includes all sets, groups and terms in the term store.</p>  </header> <div class="row wrap gap-4" role="tablist" style="border-bottom:1px solid var(--border)" data-tabs data-astro-cid-x3yhueda> <button role="tab" type="button" data-tab="apis" aria-selected="true" class="tab" data-astro-cid-x3yhueda>APIs <span class="subtle" data-astro-cid-x3yhueda>23</span></button> <button role="tab" type="button" data-tab="powershell" aria-selected="false" class="tab" data-astro-cid-x3yhueda>PowerShell <span class="subtle" data-astro-cid-x3yhueda>16</span></button> <button role="tab" type="button" data-tab="data" aria-selected="false" class="tab" data-astro-cid-x3yhueda>Data it exposes <span class="subtle" data-astro-cid-x3yhueda>5</span></button> <button role="tab" type="button" data-tab="related" aria-selected="false" class="tab" data-astro-cid-x3yhueda>Related permissions</button> </div> <section data-panel="apis" class="stack gap-12" aria-label="APIs" data-astro-cid-x3yhueda>  <div class="row wrap gap-8" data-filters data-astro-cid-x3yhueda> <label class="input" style="flex:1 1 220px;max-width:320px" data-astro-cid-x3yhueda> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="color:var(--subtle)" data-astro-cid-x3yhueda><circle cx="11" cy="11" r="7" data-astro-cid-x3yhueda></circle><path d="m20 20-3.5-3.5" data-astro-cid-x3yhueda></path></svg> <span class="sr-only" data-astro-cid-x3yhueda>Filter APIs</span> <input data-filter-text placeholder="Filter paths or cmdlets" data-astro-cid-x3yhueda> </label>  <div class="seg" role="group" aria-label="Permission type" data-astro-cid-x3yhueda> <button type="button" data-filter-scheme="" aria-pressed="true" data-astro-cid-x3yhueda>All</button> <button type="button" data-filter-scheme="app" aria-pressed="false" data-astro-cid-x3yhueda>Application</button> <button type="button" data-filter-scheme="del" aria-pressed="false" data-astro-cid-x3yhueda>Delegated</button> </div> <button type="button" class="toggle" data-filter-least aria-pressed="false" data-astro-cid-x3yhueda><span class="track" data-astro-cid-x3yhueda></span>Only where least privileged</button> <div class="seg" role="group" aria-label="API version" style="margin-left:auto" data-astro-cid-x3yhueda> <button type="button" data-filter-version="all" aria-pressed="false" data-astro-cid-x3yhueda>All</button> <button type="button" data-filter-version="v1" aria-pressed="true" data-astro-cid-x3yhueda>v1.0</button> <button type="button" data-filter-version="beta" aria-pressed="false" data-astro-cid-x3yhueda>beta</button> </div> </div> <div class="table-wrap" data-astro-cid-x3yhueda><div class="table-scroll" data-astro-cid-x3yhueda> <table class="data" data-api-table style="table-layout:fixed;min-width:820px" data-astro-cid-x3yhueda> <thead data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><th style="width:72px" data-astro-cid-x3yhueda>Method</th><th data-astro-cid-x3yhueda>API path</th><th style="width:76px" data-astro-cid-x3yhueda>Works as</th><th style="width:190px" title="A lower privileged permission that also works for this API" data-astro-cid-x3yhueda>Smaller option</th><th style="width:190px" data-astro-cid-x3yhueda>Cmdlet</th></tr></thead> <tbody data-astro-cid-x3yhueda>  <tr class="group" data-group="/sites" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/sites</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>11</span></td></tr> <tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /sites/{id}/termstore get-mgsitetermstore get-mgbetasitetermstore" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-store-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstore" title="Get-MgSiteTermStore" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStore</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-text="get /sites/{id}/termstore/groups get-mgsitetermstoregroup" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-list-groups?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>groups</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroup" title="Get-MgSiteTermStoreGroup" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreGroup</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /sites/{id}/termstore/groups/{id} get-mgsitetermstoregroup get-mgbetasitetermstoregroup" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-group-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>groups/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroup" title="Get-MgSiteTermStoreGroup" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreGroup</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /sites/{id}/termstore/groups/{id}/sets get-mgsitetermstoregroupset get-mgbetasitetermstoregroupset" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <span class="path" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termstore/<wbr>groups/<wbr><span class="param">{id}</span>/<wbr>sets</span> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroupset" title="Get-MgSiteTermStoreGroupSet" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreGroupSet</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /sites/{id}/termstore/groups/{id}/sets/{id}/terms/{id} get-mgsitetermstoregroupsetterm get-mgbetasitetermstoregroupsetterm" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>groups/<wbr><span class="param">{id}</span>/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>terms/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroupsetterm" title="Get-MgSiteTermStoreGroupSetTerm" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreGroupSetTerm</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /sites/{id}/termstore/sets/{id} get-mgsitetermstoreset get-mgbetasitetermstoreset" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-set-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoreset" title="Get-MgSiteTermStoreSet" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSet</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-text="get /sites/{id}/termstore/sets/{id}/children get-mgsitetermstoresetchild" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-list-children?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>children</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresetchild" title="Get-MgSiteTermStoreSetChild" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetChild</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-text="get /sites/{id}/termstore/sets/{id}/relations get-mgsitetermstoresetrelation" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-list-relations?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>relations</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresetrelation" title="Get-MgSiteTermStoreSetRelation" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetRelation</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /sites/{id}/termstore/sets/{id}/terms/{id} get-mgsitetermstoresetterm get-mgbetasitetermstoresetterm" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>terms/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresetterm" title="Get-MgSiteTermStoreSetTerm" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetTerm</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-text="get /sites/{id}/termstore/sets/{id}/terms/{id}/children get-mgsitetermstoresettermchild" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-list-children?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>terms/<wbr><span class="param">{id}</span>/<wbr>children</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresettermchild" title="Get-MgSiteTermStoreSetTermChild" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetTermChild</a></div></td> </tr><tr data-row data-group-of="/sites" data-m="GET" data-del="1" data-least="1" data-v1="1" data-text="get /sites/{id}/termstore/sets/{id}/terms/{id}/relations get-mgsitetermstoresettermrelation" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-list-relations?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>terms/<wbr><span class="param">{id}</span>/<wbr>relations</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresettermrelation" title="Get-MgSiteTermStoreSetTermRelation" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetTermRelation</a></div></td> </tr>  <tr class="group" data-group="/termStore" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/termStore</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>11</span></td></tr> <tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-store-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/groups " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-list-groups?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>groups</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/groups/{id} " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-group-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>groups/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/groups/{id}/sets " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-group-list-sets?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>groups/<wbr><span class="param">{id}</span>/<wbr>sets</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/groups/{id}/sets/{id}/terms/{id} " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>groups/<wbr><span class="param">{id}</span>/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>terms/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/sets/{id} " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-set-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/sets/{id}/children " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-list-children?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>children</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/sets/{id}/relations " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-list-relations?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>relations</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/sets/{id}/terms/{id} " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>terms/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/sets/{id}/terms/{id}/children " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-list-children?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>terms/<wbr><span class="param">{id}</span>/<wbr>children</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/termStore" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /termstore/sets/{id}/terms/{id}/relations " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-term-list-relations?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>termStore/<wbr>sets/<wbr><span class="param">{id}</span>/<wbr>terms/<wbr><span class="param">{id}</span>/<wbr>relations</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr>  <tr class="group" data-group="/{id}" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/{id}</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>1</span></td></tr> <tr data-row data-group-of="/{id}" data-m="GET" data-del="1" data-least="1" data-v1="1" data-text="get sites/{id}/termstore/groups/{id}/sets " data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/termstore-group-list-sets?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>sites/<wbr><span class="param">{id}</span>/<wbr>termStore/<wbr>groups/<wbr><span class="param">{id}</span>/<wbr>sets</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr>  <tr data-empty hidden data-astro-cid-x3yhueda><td colspan="5" style="text-align:center;padding:28px" class="muted" data-astro-cid-x3yhueda>No APIs match these filters.</td></tr> </tbody> </table> </div></div> <p class="xs subtle" data-astro-cid-x3yhueda>A = application, D = delegated. Path parameters are shortened to <span class="param mono" data-astro-cid-x3yhueda>{id}</span> and duplicate paths are merged. Least privileged flags come from Microsoft's docs and permissions reference. <span data-shown data-astro-cid-x3yhueda></span></p>  </section> <section data-panel="powershell" hidden class="stack gap-12" aria-label="PowerShell cmdlets" data-astro-cid-x3yhueda> <p class="small muted" data-astro-cid-x3yhueda>Microsoft Graph PowerShell cmdlets that call the APIs above. Connect with <code data-astro-cid-x3yhueda>Connect-MgGraph -Scopes TermStore.Read.All</code>.</p> <div class="table-wrap" data-astro-cid-x3yhueda><div class="table-scroll" data-astro-cid-x3yhueda><table class="data" data-astro-cid-x3yhueda> <thead data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><th data-astro-cid-x3yhueda>Cmdlet</th><th data-astro-cid-x3yhueda>Module</th><th data-astro-cid-x3yhueda>Calls</th></tr></thead> <tbody data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstore" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStore</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroup" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreGroup</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/groups, GET /sites/{id}/termStore/groups/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroupset" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreGroupSet</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termstore/groups/{id}/sets</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroupsetterm" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreGroupSetTerm</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/groups/{id}/sets/{id}/terms/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoreset" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSet</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/sets/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresetchild" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetChild</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/sets/{id}/children</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresetrelation" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetRelation</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/sets/{id}/relations</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresetterm" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetTerm</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/sets/{id}/terms/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresettermchild" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetTermChild</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/sets/{id}/terms/{id}/children</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresettermrelation" rel="nofollow" data-astro-cid-x3yhueda>Get-MgSiteTermStoreSetTermRelation</a></td><td class="xs muted" data-astro-cid-x3yhueda>Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/sets/{id}/terms/{id}/relations</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstore" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaSiteTermStore</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstoregroup" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaSiteTermStoreGroup</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/groups/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstoregroupset" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaSiteTermStoreGroupSet</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termstore/groups/{id}/sets</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstoregroupsetterm" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaSiteTermStoreGroupSetTerm</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/groups/{id}/sets/{id}/terms/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstoreset" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaSiteTermStoreSet</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/sets/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstoresetterm" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaSiteTermStoreSetTerm</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.Sites</td><td class="path xs" data-astro-cid-x3yhueda>GET /sites/{id}/termStore/sets/{id}/terms/{id}</td></tr></tbody> </table></div></div> </section> <section data-panel="data" hidden class="stack gap-12" aria-label="Data it exposes" data-astro-cid-x3yhueda> <p class="small muted" data-astro-cid-x3yhueda>Granting TermStore.Read.All lets an app read these Microsoft Graph resources in your tenant.</p> <div class="stack gap-8" data-astro-cid-x3yhueda> <details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>Group</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/termstore-group?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th>Category</th>
-<th>Application</th>
-<th>Delegated</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>Identifier</td>
-<td>ea047cc2-df29-4f3e-83a3-205de61501ca</td>
-<td>297f747b-0005-475b-8fef-c890f5152b38</td>
+<tbody><tr>
+<td align="left">createdDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">Date and time of the group creation. Read-only.</td>
 </tr>
 <tr>
-<td>DisplayText</td>
-<td>Read all term store data</td>
-<td>Read term store data</td>
+<td align="left">description</td>
+<td align="left">string</td>
+<td align="left">Description that gives details on the term usage.</td>
 </tr>
 <tr>
-<td>Description</td>
-<td>Allows the app to read all term store data, without a signed-in user. This includes all sets, groups and terms in the term store.</td>
-<td>Allows the app to read the term store data that the signed-in user has access to. This includes all sets, groups and terms in the term store.</td>
+<td align="left">displayName</td>
+<td align="left">string</td>
+<td align="left">Name of the group.</td>
 </tr>
 <tr>
-<td>AdminConsentRequired</td>
-<td>Yes</td>
-<td>Yes</td>
+<td align="left">id</td>
+<td align="left">string</td>
+<td align="left">Unique identifier of the group. Read-Only.</td>
 </tr>
-</tbody>
-</table>
-<h2 id="graph-methods">Graph Methods</h2>
-<div class="tabGroup" id="tabgroup_1">
-<ul role="tablist">
-<li role="presentation">
-<a href="#tabpanel_1_apiv1" role="tab" aria-controls="tabpanel_1_apiv1" data-tab="apiv1" tabindex="0" aria-selected="true"><span><i class='bi bi-braces'></i></span> API [v1.0]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_apibeta" role="tab" aria-controls="tabpanel_1_apibeta" data-tab="apibeta" tabindex="-1"><span><i class='bi bi-braces'></i></span> API [beta]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_psv1" role="tab" aria-controls="tabpanel_1_psv1" data-tab="psv1" tabindex="-1"><span><i class='bi bi-terminal-fill'></i></span> PowerShell [v1.0]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_psbeta" role="tab" aria-controls="tabpanel_1_psbeta" data-tab="psbeta" tabindex="-1"><span><i class='bi bi-terminal-fill'></i></span> PowerShell [beta]</a>
-</li>
-</ul>
-<section id="tabpanel_1_apiv1" role="tabpanel" data-tab="apiv1">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
-<table>
+<tr>
+<td align="left">parentSiteId</td>
+<td align="left">string</td>
+<td align="left">ID of the parent site of this group.</td>
+</tr>
+<tr>
+<td align="left">scope</td>
+<td align="left">string</td>
+<td align="left">Returns the type of the group. The possible values are: <code>global</code>, <code>system</code>, and <code>siteCollection</code>.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>relation</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/termstore-relation?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Methods</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'>GET /sites/{id}/termstore/groups/{id}/sets <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<tbody><tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The ID of the relation.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-store-get?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore</a></div></td>
+<td align="left">relationship</td>
+<td align="left">microsoft.graph.termStore.relationType</td>
+<td align="left">The type of relation. The possible values are: <code>pin</code>, <code>reuse</code>.</td>
 </tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-list-groups?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore/groups</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-group-get?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore/groups/{group-id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-get?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore/groups/{group-id}/sets/{set-id}/terms/{term-id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-set-get?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore/sets/{set-id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-list-children?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore/sets/{set-id}/children</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-list-relations?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore/sets/{set-id}/relations</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-get?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore/sets/{set-id}/terms/{term-id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-list-children?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore/sets/{set-id}/terms/{term-id}/children</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-list-relations?view=graph-rest-1.0&amp;tabs=http">GET /sites/{site-id}/termStore/sets/{set-id}/terms/{term-id}/relations</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-group-list-sets?view=graph-rest-1.0&amp;tabs=http">GET sites/{site-id}/termStore/groups/{group-id}/sets</a></div></td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_apibeta" role="tabpanel" data-tab="apibeta" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>set</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/termstore-set?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Methods</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'>GET /sites/{id}/termstore/groups/{id}/sets <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<tbody><tr>
+<td align="left">createdDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">Date and time of set creation. Read-only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-store-get?view=graph-rest-beta&amp;tabs=http">GET /sites/{site-id}/termStore</a></div></td>
+<td align="left">description</td>
+<td align="left">String</td>
+<td align="left">Description that gives details on the term usage.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-group-get?view=graph-rest-beta&amp;tabs=http">GET /sites/{site-id}/termStore/groups/{group-id}</a></div></td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Unique identifier. Read-only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-get?view=graph-rest-beta&amp;tabs=http">GET /sites/{site-id}/termStore/groups/{group-id}/sets/{set-id}/terms/{term-id}</a></div></td>
+<td align="left">localizedNames</td>
+<td align="left">microsoft.graph.termStore.localizedName collection</td>
+<td align="left">Name of the set for each languageTag.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-set-get?view=graph-rest-beta&amp;tabs=http">GET /sites/{site-id}/termStore/sets/{set-id}</a></div></td>
+<td align="left">properties</td>
+<td align="left">microsoft.graph.keyValue collection</td>
+<td align="left">Custom properties for the set.</td>
 </tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-get?view=graph-rest-beta&amp;tabs=http">GET /sites/{site-id}/termStore/sets/{set-id}/terms/{term-id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-store-get?view=graph-rest-beta&amp;tabs=http">GET /termStore</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-list-groups?view=graph-rest-beta&amp;tabs=http">GET /termStore/groups</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-group-get?view=graph-rest-beta&amp;tabs=http">GET /termStore/groups/{group-id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-get?view=graph-rest-beta&amp;tabs=http">GET /termStore/groups/{group-id}/sets/{set-id}/terms/{term-id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-group-list-sets?view=graph-rest-beta&amp;tabs=http">GET /termStore/groups/{groupId}/sets</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-set-get?view=graph-rest-beta&amp;tabs=http">GET /termStore/sets/{set-id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-get?view=graph-rest-beta&amp;tabs=http">GET /termStore/sets/{set-id}/terms/{term-id}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-list-children?view=graph-rest-beta&amp;tabs=http">GET /termStore/sets/{setId}/children</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-list-relations?view=graph-rest-beta&amp;tabs=http">GET /termStore/sets/{setId}/relations</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-list-children?view=graph-rest-beta&amp;tabs=http">GET /termStore/sets/{setId}/terms/{termId}/children</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/termstore-term-list-relations?view=graph-rest-beta&amp;tabs=http">GET /termStore/sets/{setId}/terms/{termId}/relations</a></div></td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_psv1" role="tabpanel" data-tab="psv1" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">Command supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">Command supports app-only access (access without a user)</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>store</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/termstore-store?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Commands</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstore">Get-MgSiteTermStore</a></div></td>
+<tbody><tr>
+<td align="left">defaultLanguageTag</td>
+<td align="left">String</td>
+<td align="left">Default language of the term store.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroup">Get-MgSiteTermStoreGroup</a></div></td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Unique identifier of the term store. Read-only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroupset">Get-MgSiteTermStoreGroupSet</a></div></td>
+<td align="left">languageTags</td>
+<td align="left">String collection</td>
+<td align="left">List of languages for the term store.</td>
 </tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoregroupsetterm">Get-MgSiteTermStoreGroupSetTerm</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoreset">Get-MgSiteTermStoreSet</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresetchild">Get-MgSiteTermStoreSetChild</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitetermstoresetrelation">Get-MgSiteTermStoreSetRelation</a></div></td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_psbeta" role="tabpanel" data-tab="psbeta" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">Command supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">Command supports app-only access (access without a user)</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>term</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/termstore-term?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Commands</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstore">Get-MgBetaSiteTermStore</a></div></td>
+<tbody><tr>
+<td align="left">createdDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">Date and time of term creation. Read-only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstoregroup">Get-MgBetaSiteTermStoreGroup</a></div></td>
+<td align="left">descriptions</td>
+<td align="left">microsoft.graph.termStore.localizedDescription collection</td>
+<td align="left">Description about term that is dependent on the languageTag.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstoregroupsetterm">Get-MgBetaSiteTermStoreGroupSetTerm</a></div></td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Unique identifier of term. Read-Only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitetermstoreset">Get-MgBetaSiteTermStoreSet</a></div></td>
-</tr>
-</tbody>
-</table>
-</section>
-</div>
-<h2 id="resources">Resources</h2>
-<p>Granting this permission allows the calling application to access (and/or update) the following information in your tenant.</p>
-<div class="tabGroup" id="tabgroup_2">
-<ul role="tablist">
-<li role="presentation">
-<a href="#tabpanel_2_Group1" role="tab" aria-controls="tabpanel_2_Group1" data-tab="Group1" tabindex="0" aria-selected="true">Group</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_relation2" role="tab" aria-controls="tabpanel_2_relation2" data-tab="relation2" tabindex="-1">relation</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_set3" role="tab" aria-controls="tabpanel_2_set3" data-tab="set3" tabindex="-1">set</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_store4" role="tab" aria-controls="tabpanel_2_store4" data-tab="store4" tabindex="-1">store</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_term5" role="tab" aria-controls="tabpanel_2_term5" data-tab="term5" tabindex="-1">term</a>
-</li>
-</ul>
-<section id="tabpanel_2_Group1" role="tabpanel" data-tab="Group1">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/termstore-group?view=graph-rest-1.0&amp;tabs=http">Group</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">createdDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Date and time of the group creation. Read-only.</td>
+<td align="left">labels</td>
+<td align="left">microsoft.graph.termStore.localizedLabel collection</td>
+<td align="left">Label metadata for a term.</td>
 </tr>
 <tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">string</td>
-<td style="text-align: left;">Description that gives details on the term usage.</td>
+<td align="left">lastModifiedDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">Last date and time of term modification. Read-only.</td>
 </tr>
 <tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">string</td>
-<td style="text-align: left;">Name of the group.</td>
+<td align="left">properties</td>
+<td align="left">microsoft.graph.keyValue collection</td>
+<td align="left">Collection of properties on the term.</td>
 </tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">string</td>
-<td style="text-align: left;">Unique identifier of the group. Read-Only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">parentSiteId</td>
-<td style="text-align: left;">string</td>
-<td style="text-align: left;">ID of the parent site of this group.</td>
-</tr>
-<tr>
-<td style="text-align: left;">scope</td>
-<td style="text-align: left;">string</td>
-<td style="text-align: left;">Returns the type of the group. The possible values are: <code>global</code>, <code>system</code>, and <code>siteCollection</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_relation2" role="tabpanel" data-tab="relation2" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/termstore-relation?view=graph-rest-1.0&amp;tabs=http">relation</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The ID of the relation.</td>
-</tr>
-<tr>
-<td style="text-align: left;">relationship</td>
-<td style="text-align: left;">microsoft.graph.termStore.relationType</td>
-<td style="text-align: left;">The type of relation. The possible values are: <code>pin</code>, <code>reuse</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_set3" role="tabpanel" data-tab="set3" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/termstore-set?view=graph-rest-1.0&amp;tabs=http">set</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">createdDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Date and time of set creation. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Description that gives details on the term usage.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Unique identifier. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">localizedNames</td>
-<td style="text-align: left;">microsoft.graph.termStore.localizedName collection</td>
-<td style="text-align: left;">Name of the set for each languageTag.</td>
-</tr>
-<tr>
-<td style="text-align: left;">properties</td>
-<td style="text-align: left;">microsoft.graph.keyValue collection</td>
-<td style="text-align: left;">Custom properties for the set.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_store4" role="tabpanel" data-tab="store4" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/termstore-store?view=graph-rest-1.0&amp;tabs=http">store</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">defaultLanguageTag</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Default language of the term store.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Unique identifier of the term store. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">languageTags</td>
-<td style="text-align: left;">String collection</td>
-<td style="text-align: left;">List of languages for the term store.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_term5" role="tabpanel" data-tab="term5" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/termstore-term?view=graph-rest-1.0&amp;tabs=http">term</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">createdDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Date and time of term creation. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">descriptions</td>
-<td style="text-align: left;">microsoft.graph.termStore.localizedDescription collection</td>
-<td style="text-align: left;">Description about term that is dependent on the languageTag.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Unique identifier of term. Read-Only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">labels</td>
-<td style="text-align: left;">microsoft.graph.termStore.localizedLabel collection</td>
-<td style="text-align: left;">Label metadata for a term.</td>
-</tr>
-<tr>
-<td style="text-align: left;">lastModifiedDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Last date and time of term modification. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">properties</td>
-<td style="text-align: left;">microsoft.graph.keyValue collection</td>
-<td style="text-align: left;">Collection of properties on the term.</td>
-</tr>
-</tbody>
-</table>
-</section>
-</div>
-
-</article>
-
-        <div class="contribution d-print-none">
-        </div>
-
-        <div class="next-article d-print-none border-top" id="nextArticle"></div>
-
-      </div>
-
-    </main>
-
-
-    <footer class="border-top text-secondary">
-      <div class="container-xxl">
-        <div class="flex-fill">
-          <span>Created by <strong><a href='https://merill.net'>merill</a></strong></span> | <span>Sign up to my weekly <a href='https://entra.news'>Entra newsletter</a></span> | <span><a href='https://github.com/merill/graphpermissions.github.io/issues'>Submit feedback</a></span>
-        </div>
-      </div>
-    </footer>
-  </body>
-</html>
+</tbody></table>
+</div> </details> </div> </section> <section data-panel="related" hidden class="stack gap-16" aria-label="Related permissions" data-astro-cid-x3yhueda>  <div class="stack gap-8" data-astro-cid-x3yhueda> <h2 style="font-size:16px" data-astro-cid-x3yhueda>Other TermStore permissions</h2> <div class="row wrap gap-8" data-astro-cid-x3yhueda><a class="pill mono" href="/permission/TermStore.ReadWrite.All.html" data-astro-cid-x3yhueda>TermStore.ReadWrite.All</a></div> </div> </section> </article> <aside style="flex:1 1 300px;max-width:380px" class="stack gap-16" data-astro-cid-x3yhueda> <div class="card stack gap-12" data-astro-cid-x3yhueda> <div class="stack gap-6" data-astro-cid-x3yhueda> <span class="xs subtle" data-astro-cid-x3yhueda>Microsoft privilege level</span> <span class="reach l3" role="img" aria-label="Privilege level 3 of 4: High" title="Microsoft privilege level 3 of 4"><span></span><span></span><span></span><span></span></span> <span class="xs muted" data-astro-cid-x3yhueda> High (3 of 4).
+ Least privileged for 23 of its 23 APIs, 12 in v1.0. </span> </div> <div style="height:1px;background:var(--hover)" data-astro-cid-x3yhueda></div> <div class="stack gap-4" data-astro-cid-x3yhueda><span class="xs subtle" data-astro-cid-x3yhueda>Application permission ID</span><span class="mono xs row gap-8" style="justify-content:space-between" data-astro-cid-x3yhueda>ea047cc2-df29-4f3e-83a3-205de61501ca<button type="button" class="icon-btn" style="width:26px;height:26px" data-copy="ea047cc2-df29-4f3e-83a3-205de61501ca" aria-label="Copy application permission ID" data-astro-cid-x3yhueda><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><rect x="8" y="8" width="12" height="12" rx="2" data-astro-cid-x3yhueda></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" data-astro-cid-x3yhueda></path></svg></button></span></div> <div class="stack gap-4" data-astro-cid-x3yhueda><span class="xs subtle" data-astro-cid-x3yhueda>Delegated permission ID</span><span class="mono xs row gap-8" style="justify-content:space-between" data-astro-cid-x3yhueda>297f747b-0005-475b-8fef-c890f5152b38<button type="button" class="icon-btn" style="width:26px;height:26px" data-copy="297f747b-0005-475b-8fef-c890f5152b38" aria-label="Copy delegated permission ID" data-astro-cid-x3yhueda><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><rect x="8" y="8" width="12" height="12" rx="2" data-astro-cid-x3yhueda></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" data-astro-cid-x3yhueda></path></svg></button></span></div> <a class="btn" href="/compare.html?a=TermStore.Read.All&amp;b=TermStore.ReadWrite.All" data-astro-cid-x3yhueda>Compare with TermStore.ReadWrite.All</a> </div> <div class="card stack gap-8" style="background:var(--accent-bg);border-color:var(--accent-border)" data-astro-cid-x3yhueda> <span class="eyebrow" style="color:var(--accent-fg)" data-astro-cid-x3yhueda>For Purview and SharePoint admins</span> <strong data-astro-cid-x3yhueda>Purview News, every week</strong> <p class="small muted" data-astro-cid-x3yhueda>The weekly roundup for Microsoft Purview, data security and compliance. Edited by Ewelina Paczkowska. Free.</p> <a class="btn btn-primary" style="align-self:flex-start;background:var(--accent-fg);border-color:var(--accent-fg);color:#fff" href="https://purview.admin.news/subscribe" data-astro-cid-x3yhueda>Subscribe to Purview News</a> </div> <div class="card-dark stack gap-10" data-astro-cid-x3yhueda> <strong style="font-size:15px" data-astro-cid-x3yhueda>Who has TermStore.Read.All in your tenant?</strong> <p class="small" data-astro-cid-x3yhueda>Run the free, open-source Maester tests <a href="https://maester.dev/docs/tests/MT.1050" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1050</a>, <a href="https://maester.dev/docs/tests/MT.1051" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1051</a>, <a href="https://maester.dev/docs/tests/MT.1077" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1077</a> and <a href="https://maester.dev/docs/tests/MT.1079" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1079</a> to find apps with risky permissions. Maester Cloud runs them on a schedule and alerts you on new consents.</p> <a class="btn btn-primary" href="https://maester.cloud" data-astro-cid-x3yhueda>Monitor with Maester Cloud</a> <a href="https://maester.dev" class="small" style="text-align:center" data-astro-cid-x3yhueda>See the Maester tests</a> </div> <div class="card stack gap-10" data-astro-cid-x3yhueda> <strong class="small" data-astro-cid-x3yhueda>Ask AI about this permission</strong> <div class="row wrap gap-6" data-astro-cid-x3yhueda> <a class="btn btn-sm" href="https://claude.ai/new?q=I'm%20reviewing%20the%20Microsoft%20Graph%20permission%20TermStore.Read.All.%20Using%20https%3A%2F%2Fgraphpermissions.merill.net%2Fpermission%2FTermStore.Read.All.md%2C%20explain%20what%20an%20app%20with%20this%20permission%20can%20access%2C%20the%20risks%2C%20and%20whether%20a%20less%20privileged%20permission%20would%20work%20for%20my%20scenario%3A%20" target="_blank" rel="noopener" data-astro-cid-x3yhueda>Open in Claude</a> <a class="btn btn-sm" href="https://chatgpt.com/?q=I'm%20reviewing%20the%20Microsoft%20Graph%20permission%20TermStore.Read.All.%20Using%20https%3A%2F%2Fgraphpermissions.merill.net%2Fpermission%2FTermStore.Read.All.md%2C%20explain%20what%20an%20app%20with%20this%20permission%20can%20access%2C%20the%20risks%2C%20and%20whether%20a%20less%20privileged%20permission%20would%20work%20for%20my%20scenario%3A%20" target="_blank" rel="noopener" data-astro-cid-x3yhueda>Open in ChatGPT</a> <button type="button" class="btn btn-sm" data-copy-url="/permission/TermStore.Read.All.md" data-astro-cid-x3yhueda>Copy as Markdown</button> </div> <div style="height:1px;background:var(--hover)" data-astro-cid-x3yhueda></div> <strong class="small" data-astro-cid-x3yhueda>Use it from your AI assistant</strong> <p class="small muted" data-astro-cid-x3yhueda><a class="link" href="https://lokka.dev" data-astro-cid-x3yhueda>Lokka</a> lets Claude, Copilot and other agents call these APIs with the permissions you grant it. Give your agent current Graph knowledge with <a class="link" href="https://graph.pm" data-astro-cid-x3yhueda>graph.pm</a>, or connect it to this site's <a class="link" href="/developers.html#mcp" data-astro-cid-x3yhueda>MCP server</a>.</p> </div> </aside> </div>  </main> <footer class="site-footer"> <div class="container"> <div class="cols"> <div class="stack gap-12" style="flex: 1 1 360px"> <div class="row gap-8"> <span class="eyebrow">Featured project</span> <span class="row gap-4" role="group" aria-label="Choose featured project"> <button type="button" data-feature-dot="maester" aria-label="Show Maester Cloud" style="width:8px;height:8px;padding:0;border:0;border-radius:999px;cursor:pointer;background:var(--border-strong)"></button> <button type="button" data-feature-dot="adminnews" aria-label="Show Admin.News" style="width:8px;height:8px;padding:0;border:0;border-radius:999px;cursor:pointer;background:var(--border-strong)"></button> </span> </div> <div data-feature="maester" class="card-dark stack gap-10"> <strong style="font-size:19px">Maester Cloud</strong> <p class="small">Maester Cloud turns your daily Maester results into a continuous security record for Microsoft Entra and Microsoft 365, with history, drift detection and alerts when risky app permissions appear.</p> <a class="btn btn-primary" style="align-self:flex-start" href="https://maester.cloud">Explore Maester Cloud</a> </div> <div data-feature="adminnews" class="card stack gap-10" hidden> <strong style="font-size:19px">Admin.News</strong> <p class="small muted">Weekly Microsoft security and admin newsletters for Entra, Intune, Defender, Active Directory, Purview and Microsoft AI, curated by practitioners who run these products every day.</p> <a class="btn btn-primary" style="align-self:flex-start" href="https://admin.news">Pick your newsletters</a> </div> <p class="small muted">Found this useful? <a class="link" href="https://github.com/sponsors/merill">Sponsor Merill on GitHub</a> to keep these community tools free.</p> </div> <nav aria-label="Newsletters"> <span class="eyebrow">Weekly newsletters</span> <a href="https://entra.news">Entra News</a><a href="https://intune.admin.news">Intune News</a><a href="https://defender.admin.news">Defender News</a><a href="https://ad.admin.news">AD News</a><a href="https://purview.admin.news">Purview News</a><a href="https://msai.ms">Microsoft AI News</a><a href="https://maester.news">Maester News</a> <a href="https://entra.chat">Entra.Chat podcast</a> </nav> <nav aria-label="Community projects"> <span class="eyebrow">Community projects</span> <a href="https://maester.dev">Maester</a><a href="https://lokka.dev">Lokka</a><a href="https://graph.pm">graph.pm</a><a href="https://cmd.ms">cmd.ms</a><a href="https://mc.merill.net">M365 Message Center Archive</a><a href="https://graphxray.merill.net">Graph X-Ray</a><a href="https://idpowertoys.merill.net">idPowerToys</a> </nav> <nav aria-label="Developers and AI"> <span class="eyebrow">Developers and AI</span> <a href="/developers.html">JSON API</a> <a href="/developers.html#mcp">MCP server</a> <a href="/llms.txt">llms.txt</a> <a href="/changes/rss.xml">What changed (RSS)</a> <a href="https://github.com/merill/GraphPermission">Source on GitHub</a> </nav> </div> <div class="bottom"> <span>Data refreshed 5 Dec 2026 · rebuilt twice a day from the Microsoft Graph docs and Microsoft's permissions reference</span> <span class="spacer"></span> <a href="/about.html">About</a> <a href="https://github.com/merill/GraphPermission/issues">Report an issue</a> <a href="https://merill.net">merill.net</a> </div> </div> </footer><script type="module">var e=[`maester`,`adminnews`];function t(e){document.querySelectorAll(`[data-feature]`).forEach(t=>{t.hidden=t.dataset.feature!==e}),document.querySelectorAll(`[data-feature-dot]`).forEach(t=>{t.style.background=t.dataset.featureDot===e?`var(--fg)`:`var(--border-strong)`,t.setAttribute(`aria-pressed`,String(t.dataset.featureDot===e))})}t(e[Math.floor(Math.random()*e.length)]),document.querySelectorAll(`[data-feature-dot]`).forEach(e=>e.addEventListener(`click`,()=>t(e.dataset.featureDot)));</script> <dialog class="search" id="search-dialog" aria-label="Search"> <div class="search-input"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="color:var(--subtle)"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg> <label for="search-q" class="sr-only">Search permissions, API paths and cmdlets</label> <input id="search-q" type="search" autocomplete="off" spellcheck="false" placeholder="User.Read.All, GET /users/{id}/memberOf, Get-MgUser…"> <span class="kbd">Esc</span> </div> <div class="search-results" id="search-results" role="listbox"> <p class="small muted" style="padding:12px 10px">Type a permission name, paste an API path or URL, or a PowerShell cmdlet.</p> </div> </dialog><script type="module" src="/assets/SearchDialog.astro_astro_type_script_index_0_lang.CkNvbupA.js"></script> </body> </html><script type="module" src="/assets/_name_.astro_astro_type_script_index_0_lang.B6pU5jLi.js"></script>

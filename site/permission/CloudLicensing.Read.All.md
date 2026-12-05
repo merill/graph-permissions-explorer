@@ -1,0 +1,55 @@
+# CloudLicensing.Read.All
+
+> 
+
+Source: https://graphpermissions.merill.net/permission/CloudLicensing.Read.All.html
+Data checked: 2026-12-05
+
+## Permission types
+
+### Application
+
+- Display name: 
+- Description: 
+- ID: n/a
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+### Delegated
+
+- Display name: 
+- Description: 
+- ID: n/a
+- Admin consent required: No
+- Microsoft privilege level: unknown
+
+## APIs (15)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+| GET | `/admin/cloudLicensing/allotments` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/allotments/{id}` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/allotments/{id}/assignments` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/allotments/{id}/assignments/{id}` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/allotments/{id}/waitingMembers` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/assignmentErrors/{id}/assignedTo` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/assignmentErrors/{id}/usageRight` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/assignments` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/assignments/{id}` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/assignments/{id}/allotment` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/assignments/{id}/assignedTo` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/assignmentErrors` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/assignmentErrors/{id}` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/waitingMembers/{id}` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/waitingMembers` | beta | Application, Delegated | Application | CloudLicensing.Read (Delegated) |  |
+
+## Data it exposes
+
+- [allotment](https://learn.microsoft.com/graph/api/resources/cloudlicensing-allotment?view=graph-rest-1.0)
+- [assignment](https://learn.microsoft.com/graph/api/resources/cloudlicensing-assignment?view=graph-rest-1.0)
+- [assignmentError](https://learn.microsoft.com/graph/api/resources/cloudlicensing-assignmenterror?view=graph-rest-1.0)
+- [cloudLicensing usageRight](https://learn.microsoft.com/graph/api/resources/cloudlicensing-usageright?view=graph-rest-1.0)
+- [waitingMember](https://learn.microsoft.com/graph/api/resources/cloudlicensing-waitingmember?view=graph-rest-1.0)
+- [directoryObject](https://learn.microsoft.com/graph/api/resources/directoryobject?view=graph-rest-1.0)

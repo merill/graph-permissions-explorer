@@ -1,0 +1,25 @@
+# TeamsAppInstallation.ReadSelectedForChat.All
+
+> Allows the app to read the selected Teams apps that are installed in any chat, without a signed-in user. Does not give the ability to read application-specific settings.
+
+Source: https://graphpermissions.merill.net/permission/TeamsAppInstallation.ReadSelectedForChat.All.html
+Data checked: 2026-12-05
+
+## Permission types
+
+### Application
+
+- Display name: Read selected installed Teams apps in all chats
+- Description: Allows the app to read the selected Teams apps that are installed in any chat, without a signed-in user. Does not give the ability to read application-specific settings.
+- ID: 53d40ddb-9b27-4c97-b800-985be6041990
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
+
+
+## APIs (1)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+| GET | `/appcatalogs/teamsapps/{id}/appdefinitions/{id}/installations` | v1.0, beta | Application |  | TeamsAppInstallation.ManageSelectedForTeam.All (Application) |  |

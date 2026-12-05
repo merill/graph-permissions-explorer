@@ -1,1414 +1,845 @@
-﻿<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-      <title>NetworkAccessPolicy.Read.All | Graph Permissions </title>
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="title" content="NetworkAccessPolicy.Read.All | Graph Permissions ">
-      
-      <meta name="description" content="View all the Graph APIs and data exposed when granting NetworkAccessPolicy.Read.All to an application.">
-      <link rel="icon" href="../favicon.ico">
-      <link rel="stylesheet" href="../public/docfx.min.css">
-      <link rel="stylesheet" href="../public/main.css">
-      <meta name="docfx:navrel" content="../toc.html">
-      <meta name="docfx:tocrel" content="toc.html">
-      
-      
-      
-      
-      
-      <meta name="loc:inThisArticle" content="In this article">
-      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
-      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
-      <meta name="loc:tocFilter" content="Filter by title">
-      <meta name="loc:nextArticle" content="Next">
-      <meta name="loc:prevArticle" content="Previous">
-      <meta name="loc:themeLight" content="Light">
-      <meta name="loc:themeDark" content="Dark">
-      <meta name="loc:themeAuto" content="Auto">
-      <meta name="loc:changeTheme" content="Change theme">
-      <meta name="loc:copy" content="Copy">
-      <meta name="loc:downloadPdf" content="Download PDF">
-
-      <script type="module" src="./../public/docfx.min.js"></script>
-
-      <script>
-        const theme = localStorage.getItem('theme') || 'auto'
-        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
-      </script>
-
-      <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-X45QH3T4D7"></script>
-      <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-X45QH3T4D7');
-      </script>
-  </head>
-
-  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
-    <header class="bg-body border-bottom">
-      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
-        <div class="container-xxl flex-nowrap">
-          <a class="navbar-brand" href="../index.html">
-            <img id="logo" class="svg" src="../images/logo.svg" alt="">
-            
-          </a>
-          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="bi bi-three-dots"></i>
-          </button>
-          <div class="collapse navbar-collapse" id="navpanel">
-            <div id="navbar">
-            </div>
-          </div>
-        </div>
-      </nav>
-    </header>
-
-    <main class="container-xxl">
-      <div class="toc-offcanvas">
-        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
-          <div class="offcanvas-header">
-            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
-          </div>
-          <div class="offcanvas-body">
-            <nav class="toc" id="toc"></nav>
-          </div>
-        </div>
-      </div>
-
-      <div class="content">
-        <div class="actionbar">
-          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
-            <i class="bi bi-list"></i>
-          </button>
-
-          <nav id="breadcrumb"></nav>
-        </div>
-
-        <article data-uid="">
-<h1 id="networkaccesspolicyreadall">NetworkAccessPolicy.Read.All</h1>
-
-<blockquote>
-<p>Allows the app to read your organization's security and routing network access policies on behalf of the signed-in user.</p>
-</blockquote>
-<blockquote>
-<p><strong>Merill's Note</strong></p>
-<p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>NetworkAccessPolicy.Read.All</code> permission.</p>
-<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
-</blockquote>
-<div class="TIP">
-<h5>Tip</h5>
-<p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
-<p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
-</div>
-<table>
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NetworkAccessPolicy.Read.All permission: APIs, data and least privilege | Graph Permissions Explorer</title><meta name="description" content="NetworkAccessPolicy.Read.All: Read security and routing policies for network access. 19 Graph APIs, least privileged for 19, 11 PowerShell cmdlets. See exactly what an app can access."><link rel="canonical" href="https://graphpermissions.merill.net/permission/NetworkAccessPolicy.Read.All.html"><link rel="alternate" type="text/markdown" href="/permission/NetworkAccessPolicy.Read.All.md"><link rel="icon" href="/favicon.ico"><meta property="og:type" content="article"><meta property="og:site_name" content="Graph Permissions Explorer"><meta property="og:title" content="NetworkAccessPolicy.Read.All permission: APIs, data and least privilege | Graph Permissions Explorer"><meta property="og:description" content="NetworkAccessPolicy.Read.All: Read security and routing policies for network access. 19 Graph APIs, least privileged for 19, 11 PowerShell cmdlets. See exactly what an app can access."><meta property="og:url" content="https://graphpermissions.merill.net/permission/NetworkAccessPolicy.Read.All.html"><meta property="og:image" content="https://graphpermissions.merill.net/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@merill"><link rel="alternate" type="application/rss+xml" title="Graph permission changes" href="/changes/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Permissions","item":"https://graphpermissions.merill.net/permission/"},{"@type":"ListItem","position":2,"name":"NetworkAccessPolicy","item":"https://graphpermissions.merill.net/permission/#NetworkAccessPolicy"},{"@type":"ListItem","position":3,"name":"NetworkAccessPolicy.Read.All","item":"https://graphpermissions.merill.net/permission/NetworkAccessPolicy.Read.All.html"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"NetworkAccessPolicy.Read.All Microsoft Graph permission","description":"NetworkAccessPolicy.Read.All: Read security and routing policies for network access. 19 Graph APIs, least privileged for 19, 11 PowerShell cmdlets. See exactly what an app can access.","dateModified":"2026-12-05T03:39:59Z","author":{"@type":"Person","name":"Merill Fernando","url":"https://merill.net"},"mainEntityOfPage":"https://graphpermissions.merill.net/permission/NetworkAccessPolicy.Read.All.html"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What can an app do with NetworkAccessPolicy.Read.All?","acceptedAnswer":{"@type":"Answer","text":"Allows the app to read your organization's security and routing network access policies on behalf of the signed-in user. It grants access to 19 Microsoft Graph APIs and is the least privileged permission for 19 of them."}},{"@type":"Question","name":"Does NetworkAccessPolicy.Read.All need admin consent?","acceptedAnswer":{"@type":"Answer","text":"As an application permission it always needs admin consent. As a delegated permission users can consent to it themselves unless the tenant restricts user consent."}}]}</script><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script><script async src="https://www.googletagmanager.com/gtag/js?id=G-X45QH3T4D7"></script><script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X45QH3T4D7');
+  </script><link rel="stylesheet" href="/assets/Base.MELEb37f.css"><style>.tab[data-astro-cid-x3yhueda]{color:var(--muted);cursor:pointer;background:0 0;border:0;border-bottom:2px solid #0000;margin-bottom:-1px;padding:10px 14px;font-size:14px}.tab[data-astro-cid-x3yhueda][aria-selected=true]{color:var(--fg);border-bottom-color:var(--fg);font-weight:500}
+</style></head> <body> <a class="sr-only" href="#main">Skip to content</a> <header class="site-header"> <div class="container wide bar"> <a href="/" class="brand" aria-label="Graph Permissions Explorer home"> <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><circle cx="5" cy="18" r="2.5"></circle><circle cx="19" cy="18" r="2.5"></circle><path d="M12 7.5v4M12 11.5 6.5 16M12 11.5l5.5 4.5"></path></svg></span>
+Graph Permissions
+</a> <nav class="nav" aria-label="Main"> <a href="/permission/" aria-current="page">Permissions</a><a href="/finder.html">Least-privilege finder</a><a href="/compare.html">Compare</a><a href="/changes.html">What changed</a><a href="/developers.html">API and AI</a> </nav> <div class="spacer"></div> <button type="button" class="search-trigger" data-open-search> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+Search
+<span class="kbd">⌘K</span> </button> <div class="header-links"> <a class="hide-sm" href="https://lokka.dev">Lokka</a> <a class="hide-sm" href="https://graph.pm">graph.pm</a> <a class="btn btn-sm" href="https://maester.dev">Maester</a> <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg> </button> </div> </div> </header><script type="module">document.querySelector(`[data-theme-toggle]`)?.addEventListener(`click`,()=>{let e=document.documentElement.classList.toggle(`dark`);try{localStorage.setItem(`theme`,e?`dark`:`light`)}catch{}});</script> <main id="main">  <div class="container wide" style="padding-top:28px;padding-bottom:24px" data-astro-cid-x3yhueda> <nav class="row gap-6 xs subtle" aria-label="Breadcrumb" data-astro-cid-x3yhueda><a href="/permission/" data-astro-cid-x3yhueda>Permissions</a><span data-astro-cid-x3yhueda>/</span><a href="/permission/#NetworkAccessPolicy" data-astro-cid-x3yhueda>NetworkAccessPolicy</a><span data-astro-cid-x3yhueda>/</span><span style="color:var(--fg)" data-astro-cid-x3yhueda>NetworkAccessPolicy.Read.All</span></nav> </div> <div class="container wide" style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start" data-astro-cid-x3yhueda> <article style="flex:999 1 640px;min-width:0" class="stack gap-24" data-astro-cid-x3yhueda> <header class="stack gap-12" data-astro-cid-x3yhueda> <div class="row wrap gap-6" data-astro-cid-x3yhueda> <span class="pill" data-astro-cid-x3yhueda>Application</span> <span class="pill" data-astro-cid-x3yhueda>Delegated</span> <span class="pill pill-warn" data-astro-cid-x3yhueda>Admin consent required</span>  <span class="xs muted row gap-6" style="margin-left:auto" data-astro-cid-x3yhueda> <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><circle cx="12" cy="12" r="8" data-astro-cid-x3yhueda></circle><path d="M12 8v4l3 2" data-astro-cid-x3yhueda></path></svg> <span data-astro-cid-x3yhueda>Data checked <time datetime="2026-12-05T03:39:59Z" style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>5 Dec 2026</time></span> </span> </div> <h1 class="mono" style="font-size:clamp(28px,4vw,40px);font-weight:500;letter-spacing:-0.03em;overflow-wrap:anywhere" data-astro-cid-x3yhueda> NetworkAccessPolicy<span style="color:var(--faint)" data-astro-cid-x3yhueda>.</span>Read<span style="color:var(--faint)" data-astro-cid-x3yhueda>.</span>All </h1> <dl class="row wrap gap-24 xs subtle" style="margin:0" data-astro-cid-x3yhueda> <div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Resource</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>NetworkAccessPolicy</strong> what it applies to</dd></div><div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Access</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>Read</strong> read only, no changes</dd></div><div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Scope</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>All</strong> every item in the tenant, not just the signed-in user&#39;s</dd></div> </dl> <p style="font-size:16px;line-height:1.6;color:var(--muted);max-width:780px" data-astro-cid-x3yhueda>Allows the app to read your organization&#39;s security and routing network access policies on behalf of the signed-in user.</p> <p class="small muted" style="max-width:780px" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>As an application permission:</strong> Allows the app to read your organization&#39;s network access policies, without a signed-in user.</p>  </header> <div class="row wrap gap-4" role="tablist" style="border-bottom:1px solid var(--border)" data-tabs data-astro-cid-x3yhueda> <button role="tab" type="button" data-tab="apis" aria-selected="true" class="tab" data-astro-cid-x3yhueda>APIs <span class="subtle" data-astro-cid-x3yhueda>19</span></button> <button role="tab" type="button" data-tab="powershell" aria-selected="false" class="tab" data-astro-cid-x3yhueda>PowerShell <span class="subtle" data-astro-cid-x3yhueda>11</span></button> <button role="tab" type="button" data-tab="data" aria-selected="false" class="tab" data-astro-cid-x3yhueda>Data it exposes <span class="subtle" data-astro-cid-x3yhueda>25</span></button> <button role="tab" type="button" data-tab="related" aria-selected="false" class="tab" data-astro-cid-x3yhueda>Related permissions</button> </div> <section data-panel="apis" class="stack gap-12" aria-label="APIs" data-astro-cid-x3yhueda>  <div class="row wrap gap-8" data-filters data-astro-cid-x3yhueda> <label class="input" style="flex:1 1 220px;max-width:320px" data-astro-cid-x3yhueda> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="color:var(--subtle)" data-astro-cid-x3yhueda><circle cx="11" cy="11" r="7" data-astro-cid-x3yhueda></circle><path d="m20 20-3.5-3.5" data-astro-cid-x3yhueda></path></svg> <span class="sr-only" data-astro-cid-x3yhueda>Filter APIs</span> <input data-filter-text placeholder="Filter paths or cmdlets" data-astro-cid-x3yhueda> </label>  <div class="seg" role="group" aria-label="Permission type" data-astro-cid-x3yhueda> <button type="button" data-filter-scheme="" aria-pressed="true" data-astro-cid-x3yhueda>All</button> <button type="button" data-filter-scheme="app" aria-pressed="false" data-astro-cid-x3yhueda>Application</button> <button type="button" data-filter-scheme="del" aria-pressed="false" data-astro-cid-x3yhueda>Delegated</button> </div> <button type="button" class="toggle" data-filter-least aria-pressed="false" data-astro-cid-x3yhueda><span class="track" data-astro-cid-x3yhueda></span>Only where least privileged</button> <div class="seg" role="group" aria-label="API version" style="margin-left:auto" data-astro-cid-x3yhueda> <button type="button" data-filter-version="all" aria-pressed="true" data-astro-cid-x3yhueda>All</button> <button type="button" data-filter-version="v1" aria-pressed="false" data-astro-cid-x3yhueda>v1.0</button> <button type="button" data-filter-version="beta" aria-pressed="false" data-astro-cid-x3yhueda>beta</button> </div> </div> <div class="table-wrap" data-astro-cid-x3yhueda><div class="table-scroll" data-astro-cid-x3yhueda> <table class="data" data-api-table style="table-layout:fixed;min-width:820px" data-astro-cid-x3yhueda> <thead data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><th style="width:72px" data-astro-cid-x3yhueda>Method</th><th data-astro-cid-x3yhueda>API path</th><th style="width:76px" data-astro-cid-x3yhueda>Works as</th><th style="width:190px" title="A lower privileged permission that also works for this API" data-astro-cid-x3yhueda>Smaller option</th><th style="width:190px" data-astro-cid-x3yhueda>Cmdlet</th></tr></thead> <tbody data-astro-cid-x3yhueda>  <tr class="group" data-group="/filteringProfiles" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/filteringProfiles</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>1</span></td></tr> <tr data-row data-group-of="/filteringProfiles" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /filteringprofiles/{id}/policies " data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-filteringpolicylink-list?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>filteringProfiles/<wbr><span class="param">{id}</span>/<wbr>policies</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr>  <tr class="group" data-group="/networkAccess" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/networkAccess</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>11</span></td></tr> <tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/connectivity/branches/{id}/forwardingprofiles get-mgbetanetworkaccessconnectivitybranchforwardingprofile" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-branchsite-list-forwardingprofiles?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>connectivity/<wbr>branches/<wbr><span class="param">{id}</span>/<wbr>forwardingProfiles</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessconnectivitybranchforwardingprofile" title="Get-MgBetaNetworkAccessConnectivityBranchForwardingProfile" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessConnectivityBranchForwardingProfile</a></div></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/filteringprofiles/{id}/policies/{id}/policy " data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-policylink-list-policy?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>filteringProfiles/<wbr><span class="param">{id}</span>/<wbr>policies/<wbr><span class="param">{id}</span>/<wbr>policy</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/forwardingprofiles/{id}/policies/ get-mgbetanetworkaccessforwardingprofilepolicy" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-forwardingprofile-list-policies?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>forwardingProfiles/<wbr><span class="param">{id}</span>/<wbr>policies/<wbr></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessforwardingprofilepolicy" title="Get-MgBetaNetworkAccessForwardingProfilePolicy" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessForwardingProfilePolicy</a></div></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/reports/entitiessummaries(startdatetime={id},enddatetime={id}) invoke-mgbetaentitynetworkaccessreportsummary" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-entitiessummaries?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>reports/<wbr>entitiesSummaries(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/invoke-mgbetaentitynetworkaccessreportsummary" title="Invoke-MgBetaEntityNetworkAccessReportSummary" rel="nofollow" data-astro-cid-x3yhueda>Invoke-MgBetaEntityNetworkAccessReportSummary</a></div></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/reports/getcloudapplicationreport(startdatetime={id},enddatetime={id}) get-mgbetanetworkaccessreportcloudapplicationreport" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-getcloudapplicationreport?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>reports/<wbr>getCloudApplicationReport(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportcloudapplicationreport" title="Get-MgBetaNetworkAccessReportCloudApplicationReport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessReportCloudApplicationReport</a></div></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/reports/getcrosstenantsummary(startdatetime={id},enddatetime={id},discoverypivotdatetime={id}) get-mgbetanetworkaccessreportcrosstenantsummary" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-getcrosstenantsummary?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>reports/<wbr>getCrossTenantSummary(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>,discoveryPivotDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportcrosstenantsummary" title="Get-MgBetaNetworkAccessReportCrossTenantSummary" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessReportCrossTenantSummary</a></div></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/reports/getdestinationsummaries(startdatetime={id},enddatetime={id},aggregatedby={id}) get-mgbetanetworkaccessreportdestinationsummary" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-getdestinationsummaries?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>reports/<wbr>getDestinationSummaries(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>,aggregatedBy=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportdestinationsummary" title="Get-MgBetaNetworkAccessReportDestinationSummary" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessReportDestinationSummary</a></div></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/reports/getdeviceusagesummary(startdatetime={id},enddatetime={id},activitypivotdatetime={id}) get-mgbetanetworkaccessreportdeviceusagesummary" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-getdeviceusagesummary?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>reports/<wbr>getDeviceUsageSummary(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>,activityPivotDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportdeviceusagesummary" title="Get-MgBetaNetworkAccessReportDeviceUsageSummary" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessReportDeviceUsageSummary</a></div></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-app="1" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/reports/transactionsummaries(startdatetime={id},enddatetime={id}) invoke-mgbetatransactionnetworkaccessreportsummary" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-transactionsummaries?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>reports/<wbr>transactionSummaries(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/invoke-mgbetatransactionnetworkaccessreportsummary" title="Invoke-MgBetaTransactionNetworkAccessReportSummary" rel="nofollow" data-astro-cid-x3yhueda>Invoke-MgBetaTransactionNetworkAccessReportSummary</a></div></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/settings/forwardingoptions get-mgbetanetworkaccesssettingforwardingoption" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-forwardingoptions-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>settings/<wbr>forwardingOptions</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccesssettingforwardingoption" title="Get-MgBetaNetworkAccessSettingForwardingOption" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessSettingForwardingOption</a></div></td> </tr><tr data-row data-group-of="/networkAccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/tenantstatus get-mgbetanetworkaccesstenantstatus" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-tenantstatus-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccess/<wbr>tenantStatus</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccesstenantstatus" title="Get-MgBetaNetworkAccessTenantStatus" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessTenantStatus</a></div></td> </tr>  <tr class="group" data-group="/networkaccess" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/networkaccess</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>2</span></td></tr> <tr data-row data-group-of="/networkaccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/filteringpolicies/{id} get-mgbetanetworkaccessfilteringpolicy" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-filteringpolicylink-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkaccess/<wbr>filteringPolicies/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessfilteringpolicy" title="Get-MgBetaNetworkAccessFilteringPolicy" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessFilteringPolicy</a></div></td> </tr><tr data-row data-group-of="/networkaccess" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccess/filteringpolicies/{id}?$expand=policyrules get-mgbetanetworkaccessfilteringpolicy" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-filteringrule-list?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkaccess/<wbr>filteringPolicies/<wbr><span class="param">{id}</span>?$expand=policyRules</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessfilteringpolicy" title="Get-MgBetaNetworkAccessFilteringPolicy" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessFilteringPolicy</a></div></td> </tr>  <tr class="group" data-group="/networkAccessRoot" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/networkAccessRoot</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>5</span></td></tr> <tr data-row data-group-of="/networkAccessRoot" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccessroot/reports/crosstenantaccessreport(startdatetime={id},enddatetime={id}) " data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-crosstenantaccessreport?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccessRoot/<wbr>reports/<wbr>crossTenantAccessReport(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/networkAccessRoot" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccessroot/reports/destinationreport(startdatetime={id},enddatetime={id}) " data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-destinationreport?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccessRoot/<wbr>reports/<wbr>destinationReport(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/networkAccessRoot" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccessroot/reports/devicereport(startdatetime={id},enddatetime={id}) " data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-devicereport?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccessRoot/<wbr>reports/<wbr>deviceReport(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/networkAccessRoot" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccessroot/reports/userreport(startdatetime={id},enddatetime={id}) " data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-userreport?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccessRoot/<wbr>reports/<wbr>userReport(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/networkAccessRoot" data-m="GET" data-del="1" data-least="1" data-beta="1" data-text="get /networkaccessroot/reports/webcategoryreport(startdatetime={id},enddatetime={id}) " data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/networkaccess-reports-webcategoryreport?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>networkAccessRoot/<wbr>reports/<wbr>webCategoryReport(startDateTime=<span class="param">{id}</span>,endDateTime=<span class="param">{id}</span>)</a> <span class="pill-ok pill" title="Least privileged for delegated" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr>  <tr data-empty hidden data-astro-cid-x3yhueda><td colspan="5" style="text-align:center;padding:28px" class="muted" data-astro-cid-x3yhueda>No APIs match these filters.</td></tr> </tbody> </table> </div></div> <p class="xs subtle" data-astro-cid-x3yhueda>A = application, D = delegated. Path parameters are shortened to <span class="param mono" data-astro-cid-x3yhueda>{id}</span> and duplicate paths are merged. Least privileged flags come from Microsoft's docs and permissions reference. <span data-shown data-astro-cid-x3yhueda></span></p>  </section> <section data-panel="powershell" hidden class="stack gap-12" aria-label="PowerShell cmdlets" data-astro-cid-x3yhueda> <p class="small muted" data-astro-cid-x3yhueda>Microsoft Graph PowerShell cmdlets that call the APIs above. Connect with <code data-astro-cid-x3yhueda>Connect-MgGraph -Scopes NetworkAccessPolicy.Read.All</code>.</p> <div class="table-wrap" data-astro-cid-x3yhueda><div class="table-scroll" data-astro-cid-x3yhueda><table class="data" data-astro-cid-x3yhueda> <thead data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><th data-astro-cid-x3yhueda>Cmdlet</th><th data-astro-cid-x3yhueda>Module</th><th data-astro-cid-x3yhueda>Calls</th></tr></thead> <tbody data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessconnectivitybranchforwardingprofile" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessConnectivityBranchForwardingProfile</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/connectivity/branches/{id}/forwardingProfiles</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessfilteringpolicy" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessFilteringPolicy</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkaccess/filteringPolicies/{id}, GET /networkaccess/filteringPolicies/{id}?$expand=policyRules</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessforwardingprofilepolicy" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessForwardingProfilePolicy</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/forwardingProfiles/{id}/policies/</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportcloudapplicationreport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessReportCloudApplicationReport</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/reports/getCloudApplicationReport(startDateTime={id},endDateTime={id})</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportcrosstenantsummary" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessReportCrossTenantSummary</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/reports/getCrossTenantSummary(startDateTime={id},endDateTime={id},discoveryPivotDateTime={id})</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportdestinationsummary" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessReportDestinationSummary</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/reports/getDestinationSummaries(startDateTime={id},endDateTime={id},aggregatedBy={id})</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportdeviceusagesummary" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessReportDeviceUsageSummary</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/reports/getDeviceUsageSummary(startDateTime={id},endDateTime={id},activityPivotDateTime={id})</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccesssettingforwardingoption" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessSettingForwardingOption</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/settings/forwardingOptions</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccesstenantstatus" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaNetworkAccessTenantStatus</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/tenantStatus</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/invoke-mgbetaentitynetworkaccessreportsummary" rel="nofollow" data-astro-cid-x3yhueda>Invoke-MgBetaEntityNetworkAccessReportSummary</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/reports/entitiesSummaries(startDateTime={id},endDateTime={id})</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/invoke-mgbetatransactionnetworkaccessreportsummary" rel="nofollow" data-astro-cid-x3yhueda>Invoke-MgBetaTransactionNetworkAccessReportSummary</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.NetworkAccess</td><td class="path xs" data-astro-cid-x3yhueda>GET /networkAccess/reports/transactionSummaries(startDateTime={id},endDateTime={id})</td></tr></tbody> </table></div></div> </section> <section data-panel="data" hidden class="stack gap-12" aria-label="Data it exposes" data-astro-cid-x3yhueda> <p class="small muted" data-astro-cid-x3yhueda>Granting NetworkAccessPolicy.Read.All lets an app read these Microsoft Graph resources in your tenant.</p> <div class="stack gap-8" data-astro-cid-x3yhueda> <details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>cloudApplicationReport</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-cloudapplicationreport?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th>Category</th>
-<th>Application</th>
-<th>Delegated</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>Identifier</td>
-<td>8a3d36bf-cb46-4bcc-bec9-8d92829dab84</td>
-<td>ba22922b-752c-446f-89d7-a2d92398fceb</td>
+<tbody><tr>
+<td align="left">categories</td>
+<td align="left">String collection</td>
+<td align="left">The list of categories for the application. Supported values are: <code>Collaboration</code>, <code>Business Management</code>, <code>Consumer</code>, <code>Content management</code>, <code>CRM</code>, <code>Data services</code>, <code>Developer services</code>, <code>E-commerce</code>, <code>Education</code>, <code>ERP</code>, <code>Finance</code>, <code>Health</code>, <code>Human resources</code>, <code>IT infrastructure</code>, <code>Mail</code>, <code>Management</code>, <code>Marketing</code>, <code>Media</code>, <code>Productivity</code>, <code>Project management</code>, <code>Telecommunications</code>, <code>Tools</code>, <code>Travel</code>, and <code>Web design &amp; hosting</code>.</td>
 </tr>
 <tr>
-<td>DisplayText</td>
-<td>Read all security and routing policies for network access</td>
-<td>Read security and routing policies for network access</td>
+<td align="left">cloudApplicationCatalogId</td>
+<td align="left">String</td>
+<td align="left">The ID of the application in the SaaS application catalog.</td>
 </tr>
 <tr>
-<td>Description</td>
-<td>Allows the app to read your organization's network access policies, without a signed-in user.</td>
-<td>Allows the app to read your organization's security and routing network access policies on behalf of the signed-in user.</td>
+<td align="left">complianceScore</td>
+<td align="left">Int32</td>
+<td align="left">The compliance score of the application.</td>
 </tr>
 <tr>
-<td>AdminConsentRequired</td>
-<td>Yes</td>
-<td>No</td>
+<td align="left">deviceCount</td>
+<td align="left">Int32</td>
+<td align="left">Number of devices under this application.</td>
 </tr>
-</tbody>
-</table>
-<h2 id="graph-methods">Graph Methods</h2>
-<div class="tabGroup" id="tabgroup_1">
-<ul role="tablist">
-<li role="presentation">
-<a href="#tabpanel_1_apiv1" role="tab" aria-controls="tabpanel_1_apiv1" data-tab="apiv1" tabindex="0" aria-selected="true"><span><i class='bi bi-braces'></i></span> API [v1.0]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_apibeta" role="tab" aria-controls="tabpanel_1_apibeta" data-tab="apibeta" tabindex="-1"><span><i class='bi bi-braces'></i></span> API [beta]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_psv1" role="tab" aria-controls="tabpanel_1_psv1" data-tab="psv1" tabindex="-1"><span><i class='bi bi-terminal-fill'></i></span> PowerShell [v1.0]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_psbeta" role="tab" aria-controls="tabpanel_1_psbeta" data-tab="psbeta" tabindex="-1"><span><i class='bi bi-terminal-fill'></i></span> PowerShell [beta]</a>
-</li>
-</ul>
-<section id="tabpanel_1_apiv1" role="tabpanel" data-tab="apiv1">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
-<table>
+<tr>
+<td align="left">firstAccessDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">Timestamp of the first access to the application.</td>
+</tr>
+<tr>
+<td align="left">generalScore</td>
+<td align="left">Int32</td>
+<td align="left">The general score of the application.</td>
+</tr>
+<tr>
+<td align="left">lastAccessDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">Timestamp of the last access to the application.</td>
+</tr>
+<tr>
+<td align="left">legalScore</td>
+<td align="left">Int32</td>
+<td align="left">The legal score of the application.</td>
+</tr>
+<tr>
+<td align="left">name</td>
+<td align="left">String</td>
+<td align="left">The name of the application (e.g., ChatGPT, Salesforce, Bing).</td>
+</tr>
+<tr>
+<td align="left">riskScore</td>
+<td align="left">Int32</td>
+<td align="left">The risk score of the application.</td>
+</tr>
+<tr>
+<td align="left">securityScore</td>
+<td align="left">Int32</td>
+<td align="left">The security score of the application.</td>
+</tr>
+<tr>
+<td align="left">totalBytesReceived</td>
+<td align="left">Int64</td>
+<td align="left">Total bytes received from the application.</td>
+</tr>
+<tr>
+<td align="left">totalBytesSent</td>
+<td align="left">Int64</td>
+<td align="left">Total bytes sent to the application.</td>
+</tr>
+<tr>
+<td align="left">trafficType</td>
+<td align="left">microsoft.graph.networkaccess.trafficType</td>
+<td align="left">The type of traffic. The possible values are: <code>internet</code>, <code>private</code>, <code>microsoft365</code>, <code>all</code>, <code>unknownFutureValue</code>.</td>
+</tr>
+<tr>
+<td align="left">transactionCount</td>
+<td align="left">Int32</td>
+<td align="left">Number of transactions under this application.</td>
+</tr>
+<tr>
+<td align="left">userCount</td>
+<td align="left">Int32</td>
+<td align="left">Number of users under this application.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>cloudFirewallPolicyLink</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-cloudfirewallpolicylink?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Methods</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-</table>
-</section>
-<section id="tabpanel_1_apibeta" role="tabpanel" data-tab="apibeta" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
-<table>
+<tbody><tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier for the cloud firewall policy link. Inherited from microsoft.graph.networkaccess.policyLink. Key. Not nullable. Read-only.</td>
+</tr>
+<tr>
+<td align="left">state</td>
+<td align="left">microsoft.graph.networkaccess.status</td>
+<td align="left">The operational state of the policy link that determines whether the cloud firewall policy is actively applied to network traffic. Inherited from microsoft.graph.networkaccess.policyLink. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Supports <code>$filter</code> (<code>eq</code>).</td>
+</tr>
+<tr>
+<td align="left">version</td>
+<td align="left">String</td>
+<td align="left">The version of the policy link, used for tracking changes. Inherited from microsoft.graph.networkaccess.policyLink.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>conditionalAccessSettings</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-conditionalaccesssettings?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Methods</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-filteringpolicylink-list?view=graph-rest-beta&amp;tabs=http">GET /filteringProfiles/{filteringProfileId}/policies</a></div></td>
+<tbody><tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Identifier. Inherited from microsoft.graph.entity.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-branchsite-list-forwardingprofiles?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/connectivity/branches/{branchSiteId}/forwardingProfiles</a></div></td>
+<td align="left">signalingStatus</td>
+<td align="left">microsoft.graph.networkaccess.status</td>
+<td align="left">When SignalingStatus is enabled, the Conditional Access policy includes zero trust network access information. The possible values are: <code>enabled</code>, <code>disabled</code>.</td>
 </tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-filteringpolicylink-get?view=graph-rest-beta&amp;tabs=http">GET /networkaccess/filteringPolicies/{filteringPoliciesId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-filteringpolicy-get?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/filteringPolicies/{filteringPolicyId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-filteringrule-list?view=graph-rest-beta&amp;tabs=http">GET /networkaccess/filteringPolicies/{filteringPolicyId}?$expand=policyRules</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-policylink-list-policy?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/filteringProfiles/{filteringProfileId}/policies/{policyLinkId}/policy</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-forwardingprofile-list-policies?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/forwardingProfiles/{forwardingProfileId}/policies/ </a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-entitiessummaries?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/reports/entitiesSummaries(startDateTime={startDateTime},endDateTime={endDateTime})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-getcloudapplicationreport?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/reports/getCloudApplicationReport(startDateTime={startDateTime},endDateTime={endDateTime})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-getcrosstenantsummary?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/reports/getCrossTenantSummary(startDateTime={startDateTime},endDateTime={endDateTime},discoveryPivotDateTime={discoveryPivotDateTime})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-getdestinationsummaries?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/reports/getDestinationSummaries(startDateTime={startDateTime},endDateTime={endDateTime},aggregatedBy={aggregatedBy})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-getdeviceusagesummary?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/reports/getDeviceUsageSummary(startDateTime={startDateTime},endDateTime={endDateTime},activityPivotDateTime={activityPivotDateTime})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-transactionsummaries?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/reports/transactionSummaries(startDateTime={startDateTime},endDateTime={endDateTime})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-forwardingoptions-get?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/settings/forwardingOptions</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-tenantstatus-get?view=graph-rest-beta&amp;tabs=http">GET /networkAccess/tenantStatus</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-crosstenantaccessreport?view=graph-rest-beta&amp;tabs=http">GET /networkAccessRoot/reports/crossTenantAccessReport(startDateTime={startDateTime}, endDateTime={endDateTime})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-destinationreport?view=graph-rest-beta&amp;tabs=http">GET /networkAccessRoot/reports/destinationReport(startDateTime={startDateTime}, endDateTime={endDateTime})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-devicereport?view=graph-rest-beta&amp;tabs=http">GET /networkAccessRoot/reports/deviceReport(startDateTime={startDateTime}, endDateTime={endDateTime})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-userreport?view=graph-rest-beta&amp;tabs=http">GET /networkAccessRoot/reports/userReport(startDateTime={startDateTime},endDateTime={endDateTime})</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/networkaccess-reports-webcategoryreport?view=graph-rest-beta&amp;tabs=http">GET /networkAccessRoot/reports/webCategoryReport(startDateTime={startDateTime},endDateTime={endDateTime})</a></div></td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_psv1" role="tabpanel" data-tab="psv1" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">Command supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">Command supports app-only access (access without a user)</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>crossTenantAccess</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-crosstenantaccess?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Commands</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-</table>
-</section>
-<section id="tabpanel_1_psbeta" role="tabpanel" data-tab="psbeta" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">Command supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">Command supports app-only access (access without a user)</a></p>
-<table>
+<tbody><tr>
+<td align="left">deviceCount</td>
+<td align="left">Int64</td>
+<td align="left">The number of devices that accessed the external tenant.</td>
+</tr>
+<tr>
+<td align="left">lastAccessDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The timestamp of the most recent access to the external tenant.</td>
+</tr>
+<tr>
+<td align="left">resourceTenantId</td>
+<td align="left">String</td>
+<td align="left">The tenant ID of the external tenant.</td>
+</tr>
+<tr>
+<td align="left">resourceTenantName</td>
+<td align="left">String</td>
+<td align="left">The name of the external tenant.</td>
+</tr>
+<tr>
+<td align="left">resourceTenantPrimaryDomain</td>
+<td align="left">String</td>
+<td align="left">The domain of the external tenant.</td>
+</tr>
+<tr>
+<td align="left">usageStatus</td>
+<td align="left">microsoft.graph.networkaccess.usageStatus</td>
+<td align="left">The usage status of cross-tenant access. The possible values are <code>frequentlyUsed</code>, <code>rarelyUsed</code>, and <code>unknownFutureValue</code>.</td>
+</tr>
+<tr>
+<td align="left">userCount</td>
+<td align="left">Int64</td>
+<td align="left">The number of users that accessed the external tenant.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>crossTenantSummary</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-crosstenantsummary?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Commands</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessconnectivitybranchforwardingprofile">Get-MgBetaNetworkAccessConnectivityBranchForwardingProfile</a></div></td>
+<tbody><tr>
+<td align="left">authTransactionCount</td>
+<td align="left">Int32</td>
+<td align="left">The total number of authentication sessions between startDateTime and endDateTime.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessfilteringpolicy">Get-MgBetaNetworkAccessFilteringPolicy</a></div></td>
+<td align="left">deviceCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of unique devices that performed cross-tenant access.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessfilteringprofilepolicy">Get-MgBetaNetworkAccessFilteringProfilePolicy</a></div></td>
+<td align="left">newTenantCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of unique tenants that were accessed between endDateTime and discoveryPivotDateTime, but weren&#39;t accessed between discoveryPivotDateTime and startDateTime.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessforwardingprofilepolicy">Get-MgBetaNetworkAccessForwardingProfilePolicy</a></div></td>
+<td align="left">rarelyUsedTenantCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of tenants that are rarely used.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportcloudapplicationreport">Get-MgBetaNetworkAccessReportCloudApplicationReport</a></div></td>
+<td align="left">tenantCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of unique tenants that were accessed, not including the device&#39;s tenant.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportcrosstenantsummary">Get-MgBetaNetworkAccessReportCrossTenantSummary</a></div></td>
+<td align="left">userCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of unique users that performed cross-tenant access.</td>
 </tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportdeviceusagesummary">Get-MgBetaNetworkAccessReportDeviceUsageSummary</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccesssettingforwardingoption">Get-MgBetaNetworkAccessSettingForwardingOption</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccesstenantstatus">Get-MgBetaNetworkAccessTenantStatus</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/invoke-mgbetaentitynetworkaccessreportsummary">Invoke-MgBetaEntityNetworkAccessReportSummary</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/invoke-mgbetatransactionnetworkaccessreportsummary">Invoke-MgBetaTransactionNetworkAccessReportSummary</a></div></td>
-</tr>
-</tbody>
-</table>
-</section>
-</div>
-<h2 id="resources">Resources</h2>
-<p>Granting this permission allows the calling application to access (and/or update) the following information in your tenant.</p>
-<div class="tabGroup" id="tabgroup_2">
-<ul role="tablist">
-<li role="presentation">
-<a href="#tabpanel_2_cloudApplicationReport1" role="tab" aria-controls="tabpanel_2_cloudApplicationReport1" data-tab="cloudApplicationReport1" tabindex="0" aria-selected="true">cloudApplicationReport</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_cloudFirewallPolicyLink2" role="tab" aria-controls="tabpanel_2_cloudFirewallPolicyLink2" data-tab="cloudFirewallPolicyLink2" tabindex="-1">cloudFirewallPolicyLink</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_conditionalAccessSettings3" role="tab" aria-controls="tabpanel_2_conditionalAccessSettings3" data-tab="conditionalAccessSettings3" tabindex="-1">conditionalAccessSettings</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_crossTenantAccess4" role="tab" aria-controls="tabpanel_2_crossTenantAccess4" data-tab="crossTenantAccess4" tabindex="-1">crossTenantAccess</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_crossTenantSummary5" role="tab" aria-controls="tabpanel_2_crossTenantSummary5" data-tab="crossTenantSummary5" tabindex="-1">crossTenantSummary</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_destination6" role="tab" aria-controls="tabpanel_2_destination6" data-tab="destination6" tabindex="-1">destination</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_destinationSummary7" role="tab" aria-controls="tabpanel_2_destinationSummary7" data-tab="destinationSummary7" tabindex="-1">destinationSummary</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_device8" role="tab" aria-controls="tabpanel_2_device8" data-tab="device8" tabindex="-1">device</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_deviceUsageSummary9" role="tab" aria-controls="tabpanel_2_deviceUsageSummary9" data-tab="deviceUsageSummary9" tabindex="-1">deviceUsageSummary</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_entitiesSummary10" role="tab" aria-controls="tabpanel_2_entitiesSummary10" data-tab="entitiesSummary10" tabindex="-1">entitiesSummary</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_filteringPolicy11" role="tab" aria-controls="tabpanel_2_filteringPolicy11" data-tab="filteringPolicy11" tabindex="-1">filteringPolicy</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_filteringPolicyLink12" role="tab" aria-controls="tabpanel_2_filteringPolicyLink12" data-tab="filteringPolicyLink12" tabindex="-1">filteringPolicyLink</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_filteringRule13" role="tab" aria-controls="tabpanel_2_filteringRule13" data-tab="filteringRule13" tabindex="-1">filteringRule</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_forwardingPolicyLink14" role="tab" aria-controls="tabpanel_2_forwardingPolicyLink14" data-tab="forwardingPolicyLink14" tabindex="-1">forwardingPolicyLink</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_forwardingProfile15" role="tab" aria-controls="tabpanel_2_forwardingProfile15" data-tab="forwardingProfile15" tabindex="-1">forwardingProfile</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_fqdnFilteringRule16" role="tab" aria-controls="tabpanel_2_fqdnFilteringRule16" data-tab="fqdnFilteringRule16" tabindex="-1">fqdnFilteringRule</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_networkaccess-global-secure-access-api-overview17" role="tab" aria-controls="tabpanel_2_networkaccess-global-secure-access-api-overview17" data-tab="networkaccess-global-secure-access-api-overview17" tabindex="-1">networkaccess-global-secure-access-api-overview</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_remoteNetwork18" role="tab" aria-controls="tabpanel_2_remoteNetwork18" data-tab="remoteNetwork18" tabindex="-1">remoteNetwork</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_tenantStatus19" role="tab" aria-controls="tabpanel_2_tenantStatus19" data-tab="tenantStatus19" tabindex="-1">tenantStatus</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_threatIntelligencePolicyLink20" role="tab" aria-controls="tabpanel_2_threatIntelligencePolicyLink20" data-tab="threatIntelligencePolicyLink20" tabindex="-1">threatIntelligencePolicyLink</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_tlsInspectionPolicyLink21" role="tab" aria-controls="tabpanel_2_tlsInspectionPolicyLink21" data-tab="tlsInspectionPolicyLink21" tabindex="-1">tlsInspectionPolicyLink</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_transactionSummary22" role="tab" aria-controls="tabpanel_2_transactionSummary22" data-tab="transactionSummary22" tabindex="-1">transactionSummary</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_networkaccess-user23" role="tab" aria-controls="tabpanel_2_networkaccess-user23" data-tab="networkaccess-user23" tabindex="-1">networkaccess-user</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_webCategoriesSummary24" role="tab" aria-controls="tabpanel_2_webCategoriesSummary24" data-tab="webCategoriesSummary24" tabindex="-1">webCategoriesSummary</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_webCategoryFilteringRule25" role="tab" aria-controls="tabpanel_2_webCategoryFilteringRule25" data-tab="webCategoryFilteringRule25" tabindex="-1">webCategoryFilteringRule</a>
-</li>
-</ul>
-<section id="tabpanel_2_cloudApplicationReport1" role="tabpanel" data-tab="cloudApplicationReport1">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-cloudapplicationreport?view=graph-rest-1.0&amp;tabs=http">cloudApplicationReport</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>destination</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-destination?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">categories</td>
-<td style="text-align: left;">String collection</td>
-<td style="text-align: left;">The list of categories for the application. Supported values are: <code>Collaboration</code>, <code>Business Management</code>, <code>Consumer</code>, <code>Content management</code>, <code>CRM</code>, <code>Data services</code>, <code>Developer services</code>, <code>E-commerce</code>, <code>Education</code>, <code>ERP</code>, <code>Finance</code>, <code>Health</code>, <code>Human resources</code>, <code>IT infrastructure</code>, <code>Mail</code>, <code>Management</code>, <code>Marketing</code>, <code>Media</code>, <code>Productivity</code>, <code>Project management</code>, <code>Telecommunications</code>, <code>Tools</code>, <code>Travel</code>, and <code>Web design &amp; hosting</code>.</td>
+<tbody><tr>
+<td align="left">deviceCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of unique devices that were seen.</td>
 </tr>
 <tr>
-<td style="text-align: left;">cloudApplicationCatalogId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The ID of the application in the SaaS application catalog.</td>
+<td align="left">fqdn</td>
+<td align="left">String</td>
+<td align="left">The fully qualified domain name (FQDN) of the destination.</td>
 </tr>
 <tr>
-<td style="text-align: left;">complianceScore</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The compliance score of the application.</td>
+<td align="left">ip</td>
+<td align="left">String</td>
+<td align="left">The internet protocol (IP) used to access the destination.</td>
 </tr>
 <tr>
-<td style="text-align: left;">deviceCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">Number of devices under this application.</td>
+<td align="left">lastAccessDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The most recent access DateTime.</td>
 </tr>
 <tr>
-<td style="text-align: left;">firstAccessDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Timestamp of the first access to the application.</td>
+<td align="left">networkingProtocol</td>
+<td align="left">microsoft.graph.networkaccess.networkingProtocol</td>
+<td align="left">The set of communication rules and conventions that govern data transmission between devices in a network. The possible values are: <code>ip</code>, <code>icmp</code>, <code>igmp</code>, <code>ggp</code>, <code>ipv4</code>, <code>tcp</code>, <code>pup</code>, <code>udp</code>, <code>idp</code>, <code>ipv6</code>, <code>ipv6RoutingHeader</code>, <code>ipv6FragmentHeader</code>, <code>ipSecEncapsulatingSecurityPayload</code>, <code>ipSecAuthenticationHeader</code>, <code>icmpV6</code>, <code>ipv6NoNextHeader</code>, <code>ipv6DestinationOptions</code>, <code>nd</code>, <code>raw</code>, <code>ipx</code>, <code>spx</code>, and <code>spxII</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">generalScore</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The general score of the application.</td>
+<td align="left">port</td>
+<td align="left">Int32</td>
+<td align="left">The numeric identifier that is associated with a specific endpoint in a network.</td>
 </tr>
 <tr>
-<td style="text-align: left;">lastAccessDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Timestamp of the last access to the application.</td>
+<td align="left">trafficType</td>
+<td align="left">microsoft.graph.networkaccess.trafficType</td>
+<td align="left">The traffic classification. The possible values are <code>internet</code>, <code>private</code>, <code>microsoft365</code>, and <code>all</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">legalScore</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The legal score of the application.</td>
+<td align="left">transactionCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of transactions.</td>
 </tr>
 <tr>
-<td style="text-align: left;">name</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The name of the application (e.g., ChatGPT, Salesforce, Bing).</td>
+<td align="left">userCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of unique Microsoft Entra ID users that were seen.</td>
 </tr>
-<tr>
-<td style="text-align: left;">riskScore</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The risk score of the application.</td>
-</tr>
-<tr>
-<td style="text-align: left;">securityScore</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The security score of the application.</td>
-</tr>
-<tr>
-<td style="text-align: left;">totalBytesReceived</td>
-<td style="text-align: left;">Int64</td>
-<td style="text-align: left;">Total bytes received from the application.</td>
-</tr>
-<tr>
-<td style="text-align: left;">totalBytesSent</td>
-<td style="text-align: left;">Int64</td>
-<td style="text-align: left;">Total bytes sent to the application.</td>
-</tr>
-<tr>
-<td style="text-align: left;">trafficType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.trafficType</td>
-<td style="text-align: left;">The type of traffic. The possible values are: <code>internet</code>, <code>private</code>, <code>microsoft365</code>, <code>all</code>, <code>unknownFutureValue</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">transactionCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">Number of transactions under this application.</td>
-</tr>
-<tr>
-<td style="text-align: left;">userCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">Number of users under this application.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_cloudFirewallPolicyLink2" role="tabpanel" data-tab="cloudFirewallPolicyLink2" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-cloudfirewallpolicylink?view=graph-rest-1.0&amp;tabs=http">cloudFirewallPolicyLink</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>destinationSummary</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-destinationsummary?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier for the cloud firewall policy link. Inherited from microsoft.graph.networkaccess.policyLink. Key. Not nullable. Read-only.</td>
+<tbody><tr>
+<td align="left">count</td>
+<td align="left">Int32</td>
+<td align="left">The number of the destinationSummary objects, aggregated by Global Secure Access service.</td>
 </tr>
 <tr>
-<td style="text-align: left;">state</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.status</td>
-<td style="text-align: left;">The operational state of the policy link that determines whether the cloud firewall policy is actively applied to network traffic. Inherited from microsoft.graph.networkaccess.policyLink. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Supports <code>$filter</code> (<code>eq</code>).</td>
+<td align="left">destination</td>
+<td align="left">String</td>
+<td align="left">The IP address or FQDN of the destination.</td>
 </tr>
 <tr>
-<td style="text-align: left;">version</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The version of the policy link, used for tracking changes. Inherited from microsoft.graph.networkaccess.policyLink.</td>
+<td align="left">trafficType</td>
+<td align="left">microsoft.graph.networkaccess.trafficType</td>
+<td align="left">The traffic classification. The allowed values are <code>internet</code>, <code>private</code>, <code>microsoft365</code>, <code>all</code>, and <code>unknownFutureValue</code>.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_conditionalAccessSettings3" role="tabpanel" data-tab="conditionalAccessSettings3" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-conditionalaccesssettings?view=graph-rest-1.0&amp;tabs=http">conditionalAccessSettings</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>device</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-device?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Identifier. Inherited from microsoft.graph.entity.</td>
+<tbody><tr>
+<td align="left">deviceId</td>
+<td align="left">String</td>
+<td align="left">A unique device ID.</td>
 </tr>
 <tr>
-<td style="text-align: left;">signalingStatus</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.status</td>
-<td style="text-align: left;">When SignalingStatus is enabled, the Conditional Access policy includes zero trust network access information. The possible values are: <code>enabled</code>, <code>disabled</code>.</td>
+<td align="left">displayName</td>
+<td align="left">String</td>
+<td align="left">The display name for the device.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_crossTenantAccess4" role="tabpanel" data-tab="crossTenantAccess4" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-crosstenantaccess?view=graph-rest-1.0&amp;tabs=http">crossTenantAccess</a></p>
-<table>
+<tr>
+<td align="left">isCompliant</td>
+<td align="left">Boolean</td>
+<td align="left">A value that indicates whether or not the device is compliant.</td>
+</tr>
+<tr>
+<td align="left">lastAccessDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The most recent access time for the device.</td>
+</tr>
+<tr>
+<td align="left">operatingSystem</td>
+<td align="left">String</td>
+<td align="left">The operating system on the device.</td>
+</tr>
+<tr>
+<td align="left">trafficType</td>
+<td align="left">microsoft.graph.networkaccess.trafficType</td>
+<td align="left">The traffic classification. The possible values are: <code>internet</code>, <code>private</code>, <code>microsoft365</code>, or <code>all</code>.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>deviceUsageSummary</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-deviceusagesummary?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">deviceCount</td>
-<td style="text-align: left;">Int64</td>
-<td style="text-align: left;">The number of devices that accessed the external tenant.</td>
+<tbody><tr>
+<td align="left">activeDeviceCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of distinct device IDs between the discovery pivot time and the end of the reporting period.</td>
 </tr>
 <tr>
-<td style="text-align: left;">lastAccessDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The timestamp of the most recent access to the external tenant.</td>
+<td align="left">inactiveDeviceCount</td>
+<td align="left">Int32</td>
+<td align="left">The discovery pivot time and the end of the reporting period, but were seen between the start of the reporting period and the discovery pivot time.</td>
 </tr>
 <tr>
-<td style="text-align: left;">resourceTenantId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The tenant ID of the external tenant.</td>
+<td align="left">totalDeviceCount</td>
+<td align="left">Int32</td>
+<td align="left">The total number of distinct device IDs that were seen during the reporting period.</td>
 </tr>
-<tr>
-<td style="text-align: left;">resourceTenantName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The name of the external tenant.</td>
-</tr>
-<tr>
-<td style="text-align: left;">resourceTenantPrimaryDomain</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The domain of the external tenant.</td>
-</tr>
-<tr>
-<td style="text-align: left;">usageStatus</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.usageStatus</td>
-<td style="text-align: left;">The usage status of cross-tenant access. The possible values are <code>frequentlyUsed</code>, <code>rarelyUsed</code>, and <code>unknownFutureValue</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">userCount</td>
-<td style="text-align: left;">Int64</td>
-<td style="text-align: left;">The number of users that accessed the external tenant.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_crossTenantSummary5" role="tabpanel" data-tab="crossTenantSummary5" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-crosstenantsummary?view=graph-rest-1.0&amp;tabs=http">crossTenantSummary</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>entitiesSummary</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-entitiessummary?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">authTransactionCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The total number of authentication sessions between startDateTime and endDateTime.</td>
+<tbody><tr>
+<td align="left">deviceCount</td>
+<td align="left">Int64</td>
+<td align="left">The number of devices in the summary. Required.</td>
 </tr>
 <tr>
-<td style="text-align: left;">deviceCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of unique devices that performed cross-tenant access.</td>
+<td align="left">trafficType</td>
+<td align="left">microsoft.graph.networkaccess.trafficType</td>
+<td align="left">The type of network traffic summarized. Required. The possible values are: <code>internet</code>, <code>private</code>, <code>microsoft365</code>, <code>all</code>, <code>unknownFutureValue</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">newTenantCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of unique tenants that were accessed between endDateTime and discoveryPivotDateTime, but weren't accessed between discoveryPivotDateTime and startDateTime.</td>
+<td align="left">userCount</td>
+<td align="left">Int64</td>
+<td align="left">The number of users in the summary. Required.</td>
 </tr>
 <tr>
-<td style="text-align: left;">rarelyUsedTenantCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of tenants that are rarely used.</td>
+<td align="left">workloadCount</td>
+<td align="left">Int64</td>
+<td align="left">The number of workloads in the summary. Required.</td>
 </tr>
-<tr>
-<td style="text-align: left;">tenantCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of unique tenants that were accessed, not including the device's tenant.</td>
-</tr>
-<tr>
-<td style="text-align: left;">userCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of unique users that performed cross-tenant access.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_destination6" role="tabpanel" data-tab="destination6" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-destination?view=graph-rest-1.0&amp;tabs=http">destination</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>filteringPolicy</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-filteringpolicy?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">deviceCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of unique devices that were seen.</td>
+<tbody><tr>
+<td align="left">createdDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The date and time when the filtering Policy was originally created.</td>
 </tr>
 <tr>
-<td style="text-align: left;">fqdn</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The fully qualified domain name (FQDN) of the destination.</td>
+<td align="left">description</td>
+<td align="left">String</td>
+<td align="left">A description of the filtering policy. Inherited from microsoft.graph.networkaccess.policy.</td>
 </tr>
 <tr>
-<td style="text-align: left;">ip</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The internet protocol (IP) used to access the destination.</td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The identifier for the filtering policy. Inherited from microsoft.graph.entity.</td>
 </tr>
 <tr>
-<td style="text-align: left;">lastAccessDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The most recent access DateTime.</td>
+<td align="left">lastModifiedDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The date and time when a particular profile was last modified or updated.</td>
 </tr>
 <tr>
-<td style="text-align: left;">networkingProtocol</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.networkingProtocol</td>
-<td style="text-align: left;">The set of communication rules and conventions that govern data transmission between devices in a network. The possible values are: <code>ip</code>, <code>icmp</code>, <code>igmp</code>, <code>ggp</code>, <code>ipv4</code>, <code>tcp</code>, <code>pup</code>, <code>udp</code>, <code>idp</code>, <code>ipv6</code>, <code>ipv6RoutingHeader</code>, <code>ipv6FragmentHeader</code>, <code>ipSecEncapsulatingSecurityPayload</code>, <code>ipSecAuthenticationHeader</code>, <code>icmpV6</code>, <code>ipv6NoNextHeader</code>, <code>ipv6DestinationOptions</code>, <code>nd</code>, <code>raw</code>, <code>ipx</code>, <code>spx</code>, and <code>spxII</code>.</td>
+<td align="left">name</td>
+<td align="left">String</td>
+<td align="left">The display name for the filtering policy. Inherited from microsoft.graph.networkaccess.policy.</td>
 </tr>
-<tr>
-<td style="text-align: left;">port</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The numeric identifier that is associated with a specific endpoint in a network.</td>
-</tr>
-<tr>
-<td style="text-align: left;">trafficType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.trafficType</td>
-<td style="text-align: left;">The traffic classification. The possible values are <code>internet</code>, <code>private</code>, <code>microsoft365</code>, and <code>all</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">transactionCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of transactions.</td>
-</tr>
-<tr>
-<td style="text-align: left;">userCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of unique Microsoft Entra ID users that were seen.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_destinationSummary7" role="tabpanel" data-tab="destinationSummary7" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-destinationsummary?view=graph-rest-1.0&amp;tabs=http">destinationSummary</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>filteringPolicyLink</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-filteringpolicylink?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">count</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of the destinationSummary objects, aggregated by Global Secure Access service.</td>
+<tbody><tr>
+<td align="left">action</td>
+<td align="left">microsoft.graph.networkaccess.filteringPolicyAction</td>
+<td align="left">The actions for filtering policies, offering &quot;block&quot; and &quot;allow&quot; options to specify whether to block or allow access based on the policy. The possible values are: <code>block</code>, <code>allow</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">destination</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The IP address or FQDN of the destination.</td>
+<td align="left">createdDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The date and time when the filtering Policy link was created.</td>
 </tr>
 <tr>
-<td style="text-align: left;">trafficType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.trafficType</td>
-<td style="text-align: left;">The traffic classification. The allowed values are <code>internet</code>, <code>private</code>, <code>microsoft365</code>, <code>all</code>, and <code>unknownFutureValue</code>.</td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Unique identifier. Inherited from microsoft.graph.entity.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_device8" role="tabpanel" data-tab="device8" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-device?view=graph-rest-1.0&amp;tabs=http">device</a></p>
-<table>
+<tr>
+<td align="left">lastModifiedDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The date and time when the policy was most recently modified.</td>
+</tr>
+<tr>
+<td align="left">loggingState</td>
+<td align="left">microsoft.graph.networkaccess.status</td>
+<td align="left">A value that tells whether the link is enabled or disabled. Inherited from microsoft.graph.networkaccess.policyLink. The allowed values are <code>enabled</code> and <code>disabled</code>.</td>
+</tr>
+<tr>
+<td align="left">priority</td>
+<td align="left">Int64</td>
+<td align="left">Provides an integer priority level for each instance of a URL filtering policy linked to a profile. Required.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>filteringRule</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-filteringrule?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">deviceId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">A unique device ID.</td>
+<tbody><tr>
+<td align="left">destinations</td>
+<td align="left">microsoft.graph.networkaccess.ruleDestination collection</td>
+<td align="left">Possible destinations and types of destinations accessed by the user in accordance with the network filtering policy, such as IP addresses and FQDNs/URLs.</td>
 </tr>
 <tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The display name for the device.</td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">A unique ID for the rule. Inherited from microsoft.graph.networkaccess.policyRule.</td>
 </tr>
 <tr>
-<td style="text-align: left;">isCompliant</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">A value that indicates whether or not the device is compliant.</td>
+<td align="left">name</td>
+<td align="left">String</td>
+<td align="left">The display name of the rule. Inherited from microsoft.graph.networkaccess.policyRule.</td>
 </tr>
 <tr>
-<td style="text-align: left;">lastAccessDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The most recent access time for the device.</td>
+<td align="left">ruleType</td>
+<td align="left">microsoft.graph.networkaccess.networkDestinationType</td>
+<td align="left">The rule types that specify the basis for filtering. The possible values are: <code>url</code>, <code>fqdn</code>, <code>ipAddress</code>, <code>ipRange</code>, <code>ipSubnet</code>, and <code>webCategory</code>.</td>
 </tr>
-<tr>
-<td style="text-align: left;">operatingSystem</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The operating system on the device.</td>
-</tr>
-<tr>
-<td style="text-align: left;">trafficType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.trafficType</td>
-<td style="text-align: left;">The traffic classification. The possible values are: <code>internet</code>, <code>private</code>, <code>microsoft365</code>, or <code>all</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_deviceUsageSummary9" role="tabpanel" data-tab="deviceUsageSummary9" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-deviceusagesummary?view=graph-rest-1.0&amp;tabs=http">deviceUsageSummary</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>forwardingPolicyLink</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-forwardingpolicylink?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">activeDeviceCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of distinct device IDs between the discovery pivot time and the end of the reporting period.</td>
+<tbody><tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Unique identifier. Inherited from microsoft.graph.entity.</td>
 </tr>
 <tr>
-<td style="text-align: left;">inactiveDeviceCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The discovery pivot time and the end of the reporting period, but were seen between the start of the reporting period and the discovery pivot time.</td>
+<td align="left">state</td>
+<td align="left">microsoft.graph.networkaccess.status</td>
+<td align="left">Link Status. Inherited from microsoft.graph.networkaccess.policyLink. The possible values are: <code>enabled</code>, <code>disabled</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">totalDeviceCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The total number of distinct device IDs that were seen during the reporting period.</td>
+<td align="left">version</td>
+<td align="left">String</td>
+<td align="left">Version number. Inherited from microsoft.graph.networkaccess.policyLink.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_entitiesSummary10" role="tabpanel" data-tab="entitiesSummary10" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-entitiessummary?view=graph-rest-1.0&amp;tabs=http">entitiesSummary</a></p>
-<table>
+<tr>
+<td align="left">priority</td>
+<td align="left">Int32</td>
+<td align="left">Priority of the policy within the forwarding profile.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>forwardingProfile</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-forwardingprofile?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">deviceCount</td>
-<td style="text-align: left;">Int64</td>
-<td style="text-align: left;">The number of devices in the summary. Required.</td>
+<tbody><tr>
+<td align="left">associations</td>
+<td align="left">microsoft.graph.networkaccess.association collection</td>
+<td align="left">Specifies the users, groups, devices, and remote networks whose traffic is associated with the given traffic forwarding profile.</td>
 </tr>
 <tr>
-<td style="text-align: left;">trafficType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.trafficType</td>
-<td style="text-align: left;">The type of network traffic summarized. Required. The possible values are: <code>internet</code>, <code>private</code>, <code>microsoft365</code>, <code>all</code>, <code>unknownFutureValue</code>.</td>
+<td align="left">description</td>
+<td align="left">String</td>
+<td align="left">Profile description. Inherited from microsoft.graph.networkaccess.profile.</td>
 </tr>
 <tr>
-<td style="text-align: left;">userCount</td>
-<td style="text-align: left;">Int64</td>
-<td style="text-align: left;">The number of users in the summary. Required.</td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Identifier for the profile. Inherited from microsoft.graph.entity.</td>
 </tr>
 <tr>
-<td style="text-align: left;">workloadCount</td>
-<td style="text-align: left;">Int64</td>
-<td style="text-align: left;">The number of workloads in the summary. Required.</td>
+<td align="left">lastModifiedDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">Profile last modified time. Inherited from microsoft.graph.networkaccess.profile.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_filteringPolicy11" role="tabpanel" data-tab="filteringPolicy11" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-filteringpolicy?view=graph-rest-1.0&amp;tabs=http">filteringPolicy</a></p>
-<table>
+<tr>
+<td align="left">name</td>
+<td align="left">String</td>
+<td align="left">Profile name. Inherited from microsoft.graph.networkaccess.profile.</td>
+</tr>
+<tr>
+<td align="left">priority</td>
+<td align="left">Int32</td>
+<td align="left">Profile priority.</td>
+</tr>
+<tr>
+<td align="left">state</td>
+<td align="left">microsoft.graph.networkaccess.status</td>
+<td align="left">Determines whether the profile is active or inactive. Inherited from microsoft.graph.networkaccess.profile. The possible values are: <code>enabled</code>, <code>disabled</code>.</td>
+</tr>
+<tr>
+<td align="left">trafficForwardingType</td>
+<td align="left">microsoft.graph.networkaccess.trafficForwardingType</td>
+<td align="left">Profile traffic type. The possible values are: <code>m365</code>, <code>internet</code>, <code>private</code>, <code>unknownFutureValue</code>, <code>entra</code>. Use the <code>Prefer: include-unknown-enum-members</code> request header to get the following value or values in this evolvable enum: <code>entra</code>.</td>
+</tr>
+<tr>
+<td align="left">version</td>
+<td align="left">String</td>
+<td align="left">Version.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>fqdnFilteringRule</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-fqdnfilteringrule?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">createdDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The date and time when the filtering Policy was originally created.</td>
+<tbody><tr>
+<td align="left">destinations</td>
+<td align="left">microsoft.graph.networkaccess.ruleDestination collection</td>
+<td align="left">The list of potential destinations and destination types that the user may access, including fully qualified domain names (FQDNs), uniform resource locators (URLs), and web categories, within the context of a network filtering policy. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
 </tr>
 <tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">A description of the filtering policy. Inherited from microsoft.graph.networkaccess.policy.</td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier for the <strong>fqdnFilteringRule</strong>. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
 </tr>
 <tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The identifier for the filtering policy. Inherited from microsoft.graph.entity.</td>
+<td align="left">name</td>
+<td align="left">String</td>
+<td align="left">Display name. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
 </tr>
 <tr>
-<td style="text-align: left;">lastModifiedDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The date and time when a particular profile was last modified or updated.</td>
+<td align="left">ruleType</td>
+<td align="left">microsoft.graph.networkaccess.networkDestinationType</td>
+<td align="left">The network destination type used by a filtering rule. Supports a subset of the values for **n</td>
 </tr>
-<tr>
-<td style="text-align: left;">name</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The display name for the filtering policy. Inherited from microsoft.graph.networkaccess.policy.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_filteringPolicyLink12" role="tabpanel" data-tab="filteringPolicyLink12" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-filteringpolicylink?view=graph-rest-1.0&amp;tabs=http">filteringPolicyLink</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>networkaccess-global-secure-access-api-overview</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-global-secure-access-api-overview?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary>  </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>remoteNetwork</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-remotenetwork?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">action</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.filteringPolicyAction</td>
-<td style="text-align: left;">The actions for filtering policies, offering &quot;block&quot; and &quot;allow&quot; options to specify whether to block or allow access based on the policy. The possible values are: <code>block</code>, <code>allow</code>.</td>
+<tbody><tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Identifier for the remote network. Inherited from microsoft.graph.entity.</td>
 </tr>
 <tr>
-<td style="text-align: left;">createdDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The date and time when the filtering Policy link was created.</td>
+<td align="left">lastModifiedDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">last modified time.</td>
 </tr>
 <tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Unique identifier. Inherited from microsoft.graph.entity.</td>
+<td align="left">name</td>
+<td align="left">String</td>
+<td align="left">Name. Inherited from microsoft.graph.networkaccess.baseEntity.</td>
 </tr>
 <tr>
-<td style="text-align: left;">lastModifiedDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The date and time when the policy was most recently modified.</td>
+<td align="left">region</td>
+<td align="left">microsoft.graph.networkaccess.region</td>
+<td align="left">Specify the region closest to your remote network. The possible value are: <code>eastUS</code>, <code>eastUS2</code>, <code>westUS</code>, <code>westUS2</code>, <code>westUS3</code>, <code>centralUS</code>, <code>northCentralUS</code>, <code>southCentralUS</code>, <code>northEurope</code>, <code>westEurope</code>, <code>franceCentral</code>, <code>germanyWestCentral</code>, <code>switzerlandNorth</code>, <code>ukSouth</code>, <code>canadaEast</code>, <code>canadaCentral</code>, <code>southAfricaWest</code>, <code>southAfricaNorth</code>, <code>uaeNorth</code>, <code>australiaEast</code>, <code>westCentralUS</code>, <code>centralIndia</code>, <code>southEastAsia</code>, <code>swedenCentral</code>, <code>southIndia</code>, <code>australiaSouthEast</code>, <code>koreaCentral</code>, <code>koreaSouth</code>, <code>polandCentral</code>, <code>brazilSouth</code>, <code>japanEast</code>, <code>japanWest</code>, <code>koreaSouth</code>, <code>italyNorth</code>, <code>franceSouth</code>, <code>israelCentral</code>, <code>unknownFutureValue</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">loggingState</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.status</td>
-<td style="text-align: left;">A value that tells whether the link is enabled or disabled. Inherited from microsoft.graph.networkaccess.policyLink. The allowed values are <code>enabled</code> and <code>disabled</code>.</td>
+<td align="left">version</td>
+<td align="left">String</td>
+<td align="left">Remote network version.</td>
 </tr>
-<tr>
-<td style="text-align: left;">priority</td>
-<td style="text-align: left;">Int64</td>
-<td style="text-align: left;">Provides an integer priority level for each instance of a URL filtering policy linked to a profile. Required.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_filteringRule13" role="tabpanel" data-tab="filteringRule13" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-filteringrule?view=graph-rest-1.0&amp;tabs=http">filteringRule</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>tenantStatus</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-tenantstatus?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">destinations</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.ruleDestination collection</td>
-<td style="text-align: left;">Possible destinations and types of destinations accessed by the user in accordance with the network filtering policy, such as IP addresses and FQDNs/URLs.</td>
+<tbody><tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Identifier. Inherited from microsoft.graph.entity.</td>
 </tr>
 <tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">A unique ID for the rule. Inherited from microsoft.graph.networkaccess.policyRule.</td>
+<td align="left">onboardingErrorMessage</td>
+<td align="left">String</td>
+<td align="left">Reflects a message to the user if there&#39;s an error.</td>
 </tr>
 <tr>
-<td style="text-align: left;">name</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The display name of the rule. Inherited from microsoft.graph.networkaccess.policyRule.</td>
+<td align="left">onboardingStatus</td>
+<td align="left">microsoft.graph.networkaccess.onboardingStatus</td>
+<td align="left">Reflects the tenant onboarding status. The possible values are: <code>offboarded</code>, <code>offboardingInProgress</code>, <code>onboardingInProgress</code>, <code>onboarded</code>, <code>onboardingErrorOccurred</code>, <code>offboardingErrorOccurred</code>.</td>
 </tr>
-<tr>
-<td style="text-align: left;">ruleType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.networkDestinationType</td>
-<td style="text-align: left;">The rule types that specify the basis for filtering. The possible values are: <code>url</code>, <code>fqdn</code>, <code>ipAddress</code>, <code>ipRange</code>, <code>ipSubnet</code>, and <code>webCategory</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_forwardingPolicyLink14" role="tabpanel" data-tab="forwardingPolicyLink14" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-forwardingpolicylink?view=graph-rest-1.0&amp;tabs=http">forwardingPolicyLink</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>threatIntelligencePolicyLink</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-threatintelligencepolicylink?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Unique identifier. Inherited from microsoft.graph.entity.</td>
+<tbody><tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier for the threat intelligence policy link. Inherited from microsoft.graph.networkaccess.policyLink. Inherits from entity</td>
 </tr>
 <tr>
-<td style="text-align: left;">state</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.status</td>
-<td style="text-align: left;">Link Status. Inherited from microsoft.graph.networkaccess.policyLink. The possible values are: <code>enabled</code>, <code>disabled</code>.</td>
+<td align="left">state</td>
+<td align="left">microsoft.graph.networkaccess.status</td>
+<td align="left">The operational state of the policy link that determines if the threat intelligence policy is actively applied to network traffic. Inherited from microsoft.graph.networkaccess.policyLink.The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Supports <code>$filter</code> (<code>eq</code>).</td>
 </tr>
 <tr>
-<td style="text-align: left;">version</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Version number. Inherited from microsoft.graph.networkaccess.policyLink.</td>
+<td align="left">version</td>
+<td align="left">String</td>
+<td align="left">The version of the policy link, used for tracking changes. Inherited from microsoft.graph.networkaccess.policyLink.</td>
 </tr>
-<tr>
-<td style="text-align: left;">priority</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">Priority of the policy within the forwarding profile.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_forwardingProfile15" role="tabpanel" data-tab="forwardingProfile15" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-forwardingprofile?view=graph-rest-1.0&amp;tabs=http">forwardingProfile</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>tlsInspectionPolicyLink</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-tlsinspectionpolicylink?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">associations</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.association collection</td>
-<td style="text-align: left;">Specifies the users, groups, devices, and remote networks whose traffic is associated with the given traffic forwarding profile.</td>
+<tbody><tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier for the policy link. Inherited from microsoft.graph.networkaccess.policyLink. Inherits from entity.</td>
 </tr>
 <tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Profile description. Inherited from microsoft.graph.networkaccess.profile.</td>
+<td align="left">state</td>
+<td align="left">microsoft.graph.networkaccess.status</td>
+<td align="left">The state of the policy link. Inherited from microsoft.graph.networkaccess.policyLink. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Supports <code>$filter</code> (<code>eq</code>, <code>ne</code>).</td>
 </tr>
 <tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Identifier for the profile. Inherited from microsoft.graph.entity.</td>
+<td align="left">version</td>
+<td align="left">String</td>
+<td align="left">Version number of the policy link.   Inherited from microsoft.graph.networkaccess.policyLink.</td>
 </tr>
-<tr>
-<td style="text-align: left;">lastModifiedDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Profile last modified time. Inherited from microsoft.graph.networkaccess.profile.</td>
-</tr>
-<tr>
-<td style="text-align: left;">name</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Profile name. Inherited from microsoft.graph.networkaccess.profile.</td>
-</tr>
-<tr>
-<td style="text-align: left;">priority</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">Profile priority.</td>
-</tr>
-<tr>
-<td style="text-align: left;">state</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.status</td>
-<td style="text-align: left;">Determines whether the profile is active or inactive. Inherited from microsoft.graph.networkaccess.profile. The possible values are: <code>enabled</code>, <code>disabled</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">trafficForwardingType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.trafficForwardingType</td>
-<td style="text-align: left;">Profile traffic type. The possible values are: <code>m365</code>, <code>internet</code>, <code>private</code>, <code>unknownFutureValue</code>, <code>entra</code>. Use the <code>Prefer: include-unknown-enum-members</code> request header to get the following value or values in this evolvable enum: <code>entra</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">version</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Version.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_fqdnFilteringRule16" role="tabpanel" data-tab="fqdnFilteringRule16" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-fqdnfilteringrule?view=graph-rest-1.0&amp;tabs=http">fqdnFilteringRule</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>transactionSummary</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-transactionsummary?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">destinations</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.ruleDestination collection</td>
-<td style="text-align: left;">The list of potential destinations and destination types that the user may access, including fully qualified domain names (FQDNs), uniform resource locators (URLs), and web categories, within the context of a network filtering policy. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
+<tbody><tr>
+<td align="left">blockedCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of transactions that were blocked.</td>
 </tr>
 <tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier for the <strong>fqdnFilteringRule</strong>. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
+<td align="left">totalCount</td>
+<td align="left">Int32</td>
+<td align="left">The total number of transactions.</td>
 </tr>
 <tr>
-<td style="text-align: left;">name</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Display name. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
+<td align="left">trafficType</td>
+<td align="left">microsoft.graph.networkaccess.trafficType</td>
+<td align="left">The trraffic classification. The possible values are <code>internet</code>, <code>private</code>, <code>microsoft365</code>, and <code>all</code>.</td>
 </tr>
-<tr>
-<td style="text-align: left;">ruleType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.networkDestinationType</td>
-<td style="text-align: left;">The network destination type used by a filtering rule. Supports a subset of the values for **n</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_networkaccess-global-secure-access-api-overview17" role="tabpanel" data-tab="networkaccess-global-secure-access-api-overview17" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-global-secure-access-api-overview?view=graph-rest-1.0&amp;tabs=http">networkaccess-global-secure-access-api-overview</a></p>
-</section>
-<section id="tabpanel_2_remoteNetwork18" role="tabpanel" data-tab="remoteNetwork18" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-remotenetwork?view=graph-rest-1.0&amp;tabs=http">remoteNetwork</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>networkaccess-user</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-user?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Identifier for the remote network. Inherited from microsoft.graph.entity.</td>
+<tbody><tr>
+<td align="left">displayName</td>
+<td align="left">String</td>
+<td align="left">User display Name.</td>
 </tr>
 <tr>
-<td style="text-align: left;">lastModifiedDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">last modified time.</td>
+<td align="left">lastAccessDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The date and time of the most recent access.</td>
 </tr>
 <tr>
-<td style="text-align: left;">name</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Name. Inherited from microsoft.graph.networkaccess.baseEntity.</td>
+<td align="left">trafficType</td>
+<td align="left">microsoft.graph.networkaccess.trafficType</td>
+<td align="left">The traffic classification. The possible values are <code>internet</code>, <code>private</code>, <code>microsoft365</code>, and <code>all</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">region</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.region</td>
-<td style="text-align: left;">Specify the region closest to your remote network. The possible value are: <code>eastUS</code>, <code>eastUS2</code>, <code>westUS</code>, <code>westUS2</code>, <code>westUS3</code>, <code>centralUS</code>, <code>northCentralUS</code>, <code>southCentralUS</code>, <code>northEurope</code>, <code>westEurope</code>, <code>franceCentral</code>, <code>germanyWestCentral</code>, <code>switzerlandNorth</code>, <code>ukSouth</code>, <code>canadaEast</code>, <code>canadaCentral</code>, <code>southAfricaWest</code>, <code>southAfricaNorth</code>, <code>uaeNorth</code>, <code>australiaEast</code>, <code>westCentralUS</code>, <code>centralIndia</code>, <code>southEastAsia</code>, <code>swedenCentral</code>, <code>southIndia</code>, <code>australiaSouthEast</code>, <code>koreaCentral</code>, <code>koreaSouth</code>, <code>polandCentral</code>, <code>brazilSouth</code>, <code>japanEast</code>, <code>japanWest</code>, <code>koreaSouth</code>, <code>italyNorth</code>, <code>franceSouth</code>, <code>israelCentral</code>, <code>unknownFutureValue</code>.</td>
+<td align="left">userId</td>
+<td align="left">String</td>
+<td align="left">The ID for the user.</td>
 </tr>
 <tr>
-<td style="text-align: left;">version</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Remote network version.</td>
+<td align="left">userPrincipalName</td>
+<td align="left">String</td>
+<td align="left">A unique identifier that is associated with a user in a system or directory. Typically, this value is an email address that is used for user authentication and identification.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_tenantStatus19" role="tabpanel" data-tab="tenantStatus19" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-tenantstatus?view=graph-rest-1.0&amp;tabs=http">tenantStatus</a></p>
-<table>
+<tr>
+<td align="left">userType</td>
+<td align="left">microsoft.graph.networkaccess.userType</td>
+<td align="left">The user type. The possible values are <code>member</code>, <code>guest</code>, and <code>unknownFutureValue</code>.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>webCategoriesSummary</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-webcategoriessummary?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Identifier. Inherited from microsoft.graph.entity.</td>
+<tbody><tr>
+<td align="left">deviceCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of unique devices that were seen.</td>
 </tr>
 <tr>
-<td style="text-align: left;">onboardingErrorMessage</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Reflects a message to the user if there's an error.</td>
+<td align="left">transactionCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of transactions that were seen.</td>
 </tr>
 <tr>
-<td style="text-align: left;">onboardingStatus</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.onboardingStatus</td>
-<td style="text-align: left;">Reflects the tenant onboarding status. The possible values are: <code>offboarded</code>, <code>offboardingInProgress</code>, <code>onboardingInProgress</code>, <code>onboarded</code>, <code>onboardingErrorOccurred</code>, <code>offboardingErrorOccurred</code>.</td>
+<td align="left">userCount</td>
+<td align="left">Int32</td>
+<td align="left">The number of unique Microsoft Entra ID users that were seen.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_threatIntelligencePolicyLink20" role="tabpanel" data-tab="threatIntelligencePolicyLink20" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-threatintelligencepolicylink?view=graph-rest-1.0&amp;tabs=http">threatIntelligencePolicyLink</a></p>
-<table>
+<tr>
+<td align="left">webCategory</td>
+<td align="left">microsoft.graph.networkaccess.webCategory</td>
+<td align="left">The website category.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>webCategoryFilteringRule</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/networkaccess-webcategoryfilteringrule?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier for the threat intelligence policy link. Inherited from microsoft.graph.networkaccess.policyLink. Inherits from entity</td>
+<tbody><tr>
+<td align="left">destinations</td>
+<td align="left">microsoft.graph.networkaccess.ruleDestination collection</td>
+<td align="left">The list of potential destinations and destination types that the user may access, including fully qualified domain names (FQDNs), uniform resource locators (URLs), and web categories, within the context of a network filtering policy. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
 </tr>
 <tr>
-<td style="text-align: left;">state</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.status</td>
-<td style="text-align: left;">The operational state of the policy link that determines if the threat intelligence policy is actively applied to network traffic. Inherited from microsoft.graph.networkaccess.policyLink.The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Supports <code>$filter</code> (<code>eq</code>).</td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier for the <strong>webCategoryFilteringRule</strong>. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
 </tr>
 <tr>
-<td style="text-align: left;">version</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The version of the policy link, used for tracking changes. Inherited from microsoft.graph.networkaccess.policyLink.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_tlsInspectionPolicyLink21" role="tabpanel" data-tab="tlsInspectionPolicyLink21" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-tlsinspectionpolicylink?view=graph-rest-1.0&amp;tabs=http">tlsInspectionPolicyLink</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier for the policy link. Inherited from microsoft.graph.networkaccess.policyLink. Inherits from entity.</td>
+<td align="left">name</td>
+<td align="left">String</td>
+<td align="left">Display name. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
 </tr>
 <tr>
-<td style="text-align: left;">state</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.status</td>
-<td style="text-align: left;">The state of the policy link. Inherited from microsoft.graph.networkaccess.policyLink. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Supports <code>$filter</code> (<code>eq</code>, <code>ne</code>).</td>
+<td align="left">ruleType</td>
+<td align="left">microsoft.graph.networkaccess.networkDestinationType</td>
+<td align="left">The network destination type used by a filtering rule. Supports a subset of the values for **n</td>
 </tr>
-<tr>
-<td style="text-align: left;">version</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Version number of the policy link.   Inherited from microsoft.graph.networkaccess.policyLink.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_transactionSummary22" role="tabpanel" data-tab="transactionSummary22" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-transactionsummary?view=graph-rest-1.0&amp;tabs=http">transactionSummary</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">blockedCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of transactions that were blocked.</td>
-</tr>
-<tr>
-<td style="text-align: left;">totalCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The total number of transactions.</td>
-</tr>
-<tr>
-<td style="text-align: left;">trafficType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.trafficType</td>
-<td style="text-align: left;">The trraffic classification. The possible values are <code>internet</code>, <code>private</code>, <code>microsoft365</code>, and <code>all</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_networkaccess-user23" role="tabpanel" data-tab="networkaccess-user23" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-user?view=graph-rest-1.0&amp;tabs=http">networkaccess-user</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">User display Name.</td>
-</tr>
-<tr>
-<td style="text-align: left;">lastAccessDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The date and time of the most recent access.</td>
-</tr>
-<tr>
-<td style="text-align: left;">trafficType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.trafficType</td>
-<td style="text-align: left;">The traffic classification. The possible values are <code>internet</code>, <code>private</code>, <code>microsoft365</code>, and <code>all</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">userId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The ID for the user.</td>
-</tr>
-<tr>
-<td style="text-align: left;">userPrincipalName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">A unique identifier that is associated with a user in a system or directory. Typically, this value is an email address that is used for user authentication and identification.</td>
-</tr>
-<tr>
-<td style="text-align: left;">userType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.userType</td>
-<td style="text-align: left;">The user type. The possible values are <code>member</code>, <code>guest</code>, and <code>unknownFutureValue</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_webCategoriesSummary24" role="tabpanel" data-tab="webCategoriesSummary24" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-webcategoriessummary?view=graph-rest-1.0&amp;tabs=http">webCategoriesSummary</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">deviceCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of unique devices that were seen.</td>
-</tr>
-<tr>
-<td style="text-align: left;">transactionCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of transactions that were seen.</td>
-</tr>
-<tr>
-<td style="text-align: left;">userCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The number of unique Microsoft Entra ID users that were seen.</td>
-</tr>
-<tr>
-<td style="text-align: left;">webCategory</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.webCategory</td>
-<td style="text-align: left;">The website category.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_webCategoryFilteringRule25" role="tabpanel" data-tab="webCategoryFilteringRule25" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/networkaccess-webcategoryfilteringrule?view=graph-rest-1.0&amp;tabs=http">webCategoryFilteringRule</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">destinations</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.ruleDestination collection</td>
-<td style="text-align: left;">The list of potential destinations and destination types that the user may access, including fully qualified domain names (FQDNs), uniform resource locators (URLs), and web categories, within the context of a network filtering policy. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier for the <strong>webCategoryFilteringRule</strong>. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
-</tr>
-<tr>
-<td style="text-align: left;">name</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Display name. Inherited from microsoft.graph.networkaccess.filteringRule.</td>
-</tr>
-<tr>
-<td style="text-align: left;">ruleType</td>
-<td style="text-align: left;">microsoft.graph.networkaccess.networkDestinationType</td>
-<td style="text-align: left;">The network destination type used by a filtering rule. Supports a subset of the values for **n</td>
-</tr>
-</tbody>
-</table>
-</section>
-</div>
-
-</article>
-
-        <div class="contribution d-print-none">
-        </div>
-
-        <div class="next-article d-print-none border-top" id="nextArticle"></div>
-
-      </div>
-
-    </main>
-
-
-    <footer class="border-top text-secondary">
-      <div class="container-xxl">
-        <div class="flex-fill">
-          <span>Created by <strong><a href='https://merill.net'>merill</a></strong></span> | <span>Sign up to my weekly <a href='https://entra.news'>Entra newsletter</a></span> | <span><a href='https://github.com/merill/graphpermissions.github.io/issues'>Submit feedback</a></span>
-        </div>
-      </div>
-    </footer>
-  </body>
-</html>
+</tbody></table>
+</div> </details> </div> </section> <section data-panel="related" hidden class="stack gap-16" aria-label="Related permissions" data-astro-cid-x3yhueda>  <div class="stack gap-8" data-astro-cid-x3yhueda> <h2 style="font-size:16px" data-astro-cid-x3yhueda>Other NetworkAccessPolicy permissions</h2> <div class="row wrap gap-8" data-astro-cid-x3yhueda><a class="pill mono" href="/permission/NetworkAccessPolicy.ReadWrite.All.html" data-astro-cid-x3yhueda>NetworkAccessPolicy.ReadWrite.All</a></div> </div> </section> </article> <aside style="flex:1 1 300px;max-width:380px" class="stack gap-16" data-astro-cid-x3yhueda> <div class="card stack gap-12" data-astro-cid-x3yhueda> <div class="stack gap-6" data-astro-cid-x3yhueda> <span class="xs subtle" data-astro-cid-x3yhueda>Microsoft privilege level</span> <span class="reach l0" role="img" aria-label="Privilege level 0 of 4: Unknown" title="Microsoft privilege level 0 of 4"><span></span><span></span><span></span><span></span></span> <span class="xs muted" data-astro-cid-x3yhueda> Unknown.
+ Least privileged for 19 of its 19 APIs. </span> </div> <div style="height:1px;background:var(--hover)" data-astro-cid-x3yhueda></div> <div class="stack gap-4" data-astro-cid-x3yhueda><span class="xs subtle" data-astro-cid-x3yhueda>Application permission ID</span><span class="mono xs row gap-8" style="justify-content:space-between" data-astro-cid-x3yhueda>8a3d36bf-cb46-4bcc-bec9-8d92829dab84<button type="button" class="icon-btn" style="width:26px;height:26px" data-copy="8a3d36bf-cb46-4bcc-bec9-8d92829dab84" aria-label="Copy application permission ID" data-astro-cid-x3yhueda><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><rect x="8" y="8" width="12" height="12" rx="2" data-astro-cid-x3yhueda></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" data-astro-cid-x3yhueda></path></svg></button></span></div> <div class="stack gap-4" data-astro-cid-x3yhueda><span class="xs subtle" data-astro-cid-x3yhueda>Delegated permission ID</span><span class="mono xs row gap-8" style="justify-content:space-between" data-astro-cid-x3yhueda>ba22922b-752c-446f-89d7-a2d92398fceb<button type="button" class="icon-btn" style="width:26px;height:26px" data-copy="ba22922b-752c-446f-89d7-a2d92398fceb" aria-label="Copy delegated permission ID" data-astro-cid-x3yhueda><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><rect x="8" y="8" width="12" height="12" rx="2" data-astro-cid-x3yhueda></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" data-astro-cid-x3yhueda></path></svg></button></span></div> <a class="btn" href="/compare.html?a=NetworkAccessPolicy.Read.All&amp;b=NetworkAccessPolicy.ReadWrite.All" data-astro-cid-x3yhueda>Compare with NetworkAccessPolicy.ReadWrite.All</a> </div> <div class="card stack gap-8" style="background:var(--accent-bg);border-color:var(--accent-border)" data-astro-cid-x3yhueda> <span class="eyebrow" style="color:var(--accent-fg)" data-astro-cid-x3yhueda>For Microsoft Entra admins</span> <strong data-astro-cid-x3yhueda>Entra News, every week</strong> <p class="small muted" data-astro-cid-x3yhueda>The weekly roundup of what changed in Microsoft Entra. Edited by Merill Fernando. Free.</p> <a class="btn btn-primary" style="align-self:flex-start;background:var(--accent-fg);border-color:var(--accent-fg);color:#fff" href="https://entra.news/subscribe" data-astro-cid-x3yhueda>Subscribe to Entra News</a> </div> <div class="card-dark stack gap-10" data-astro-cid-x3yhueda> <strong style="font-size:15px" data-astro-cid-x3yhueda>Who has NetworkAccessPolicy.Read.All in your tenant?</strong> <p class="small" data-astro-cid-x3yhueda>Run the free, open-source Maester tests <a href="https://maester.dev/docs/tests/MT.1050" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1050</a>, <a href="https://maester.dev/docs/tests/MT.1051" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1051</a>, <a href="https://maester.dev/docs/tests/MT.1077" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1077</a> and <a href="https://maester.dev/docs/tests/MT.1079" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1079</a> to find apps with risky permissions. Maester Cloud runs them on a schedule and alerts you on new consents.</p> <a class="btn btn-primary" href="https://maester.cloud" data-astro-cid-x3yhueda>Monitor with Maester Cloud</a> <a href="https://maester.dev" class="small" style="text-align:center" data-astro-cid-x3yhueda>See the Maester tests</a> </div> <div class="card stack gap-10" data-astro-cid-x3yhueda> <strong class="small" data-astro-cid-x3yhueda>Ask AI about this permission</strong> <div class="row wrap gap-6" data-astro-cid-x3yhueda> <a class="btn btn-sm" href="https://claude.ai/new?q=I'm%20reviewing%20the%20Microsoft%20Graph%20permission%20NetworkAccessPolicy.Read.All.%20Using%20https%3A%2F%2Fgraphpermissions.merill.net%2Fpermission%2FNetworkAccessPolicy.Read.All.md%2C%20explain%20what%20an%20app%20with%20this%20permission%20can%20access%2C%20the%20risks%2C%20and%20whether%20a%20less%20privileged%20permission%20would%20work%20for%20my%20scenario%3A%20" target="_blank" rel="noopener" data-astro-cid-x3yhueda>Open in Claude</a> <a class="btn btn-sm" href="https://chatgpt.com/?q=I'm%20reviewing%20the%20Microsoft%20Graph%20permission%20NetworkAccessPolicy.Read.All.%20Using%20https%3A%2F%2Fgraphpermissions.merill.net%2Fpermission%2FNetworkAccessPolicy.Read.All.md%2C%20explain%20what%20an%20app%20with%20this%20permission%20can%20access%2C%20the%20risks%2C%20and%20whether%20a%20less%20privileged%20permission%20would%20work%20for%20my%20scenario%3A%20" target="_blank" rel="noopener" data-astro-cid-x3yhueda>Open in ChatGPT</a> <button type="button" class="btn btn-sm" data-copy-url="/permission/NetworkAccessPolicy.Read.All.md" data-astro-cid-x3yhueda>Copy as Markdown</button> </div> <div style="height:1px;background:var(--hover)" data-astro-cid-x3yhueda></div> <strong class="small" data-astro-cid-x3yhueda>Use it from your AI assistant</strong> <p class="small muted" data-astro-cid-x3yhueda><a class="link" href="https://lokka.dev" data-astro-cid-x3yhueda>Lokka</a> lets Claude, Copilot and other agents call these APIs with the permissions you grant it. Give your agent current Graph knowledge with <a class="link" href="https://graph.pm" data-astro-cid-x3yhueda>graph.pm</a>, or connect it to this site's <a class="link" href="/developers.html#mcp" data-astro-cid-x3yhueda>MCP server</a>.</p> </div> </aside> </div>  </main> <footer class="site-footer"> <div class="container"> <div class="cols"> <div class="stack gap-12" style="flex: 1 1 360px"> <div class="row gap-8"> <span class="eyebrow">Featured project</span> <span class="row gap-4" role="group" aria-label="Choose featured project"> <button type="button" data-feature-dot="maester" aria-label="Show Maester Cloud" style="width:8px;height:8px;padding:0;border:0;border-radius:999px;cursor:pointer;background:var(--border-strong)"></button> <button type="button" data-feature-dot="adminnews" aria-label="Show Admin.News" style="width:8px;height:8px;padding:0;border:0;border-radius:999px;cursor:pointer;background:var(--border-strong)"></button> </span> </div> <div data-feature="maester" class="card-dark stack gap-10"> <strong style="font-size:19px">Maester Cloud</strong> <p class="small">Maester Cloud turns your daily Maester results into a continuous security record for Microsoft Entra and Microsoft 365, with history, drift detection and alerts when risky app permissions appear.</p> <a class="btn btn-primary" style="align-self:flex-start" href="https://maester.cloud">Explore Maester Cloud</a> </div> <div data-feature="adminnews" class="card stack gap-10" hidden> <strong style="font-size:19px">Admin.News</strong> <p class="small muted">Weekly Microsoft security and admin newsletters for Entra, Intune, Defender, Active Directory, Purview and Microsoft AI, curated by practitioners who run these products every day.</p> <a class="btn btn-primary" style="align-self:flex-start" href="https://admin.news">Pick your newsletters</a> </div> <p class="small muted">Found this useful? <a class="link" href="https://github.com/sponsors/merill">Sponsor Merill on GitHub</a> to keep these community tools free.</p> </div> <nav aria-label="Newsletters"> <span class="eyebrow">Weekly newsletters</span> <a href="https://entra.news">Entra News</a><a href="https://intune.admin.news">Intune News</a><a href="https://defender.admin.news">Defender News</a><a href="https://ad.admin.news">AD News</a><a href="https://purview.admin.news">Purview News</a><a href="https://msai.ms">Microsoft AI News</a><a href="https://maester.news">Maester News</a> <a href="https://entra.chat">Entra.Chat podcast</a> </nav> <nav aria-label="Community projects"> <span class="eyebrow">Community projects</span> <a href="https://maester.dev">Maester</a><a href="https://lokka.dev">Lokka</a><a href="https://graph.pm">graph.pm</a><a href="https://cmd.ms">cmd.ms</a><a href="https://mc.merill.net">M365 Message Center Archive</a><a href="https://graphxray.merill.net">Graph X-Ray</a><a href="https://idpowertoys.merill.net">idPowerToys</a> </nav> <nav aria-label="Developers and AI"> <span class="eyebrow">Developers and AI</span> <a href="/developers.html">JSON API</a> <a href="/developers.html#mcp">MCP server</a> <a href="/llms.txt">llms.txt</a> <a href="/changes/rss.xml">What changed (RSS)</a> <a href="https://github.com/merill/GraphPermission">Source on GitHub</a> </nav> </div> <div class="bottom"> <span>Data refreshed 5 Dec 2026 · rebuilt twice a day from the Microsoft Graph docs and Microsoft's permissions reference</span> <span class="spacer"></span> <a href="/about.html">About</a> <a href="https://github.com/merill/GraphPermission/issues">Report an issue</a> <a href="https://merill.net">merill.net</a> </div> </div> </footer><script type="module">var e=[`maester`,`adminnews`];function t(e){document.querySelectorAll(`[data-feature]`).forEach(t=>{t.hidden=t.dataset.feature!==e}),document.querySelectorAll(`[data-feature-dot]`).forEach(t=>{t.style.background=t.dataset.featureDot===e?`var(--fg)`:`var(--border-strong)`,t.setAttribute(`aria-pressed`,String(t.dataset.featureDot===e))})}t(e[Math.floor(Math.random()*e.length)]),document.querySelectorAll(`[data-feature-dot]`).forEach(e=>e.addEventListener(`click`,()=>t(e.dataset.featureDot)));</script> <dialog class="search" id="search-dialog" aria-label="Search"> <div class="search-input"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="color:var(--subtle)"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg> <label for="search-q" class="sr-only">Search permissions, API paths and cmdlets</label> <input id="search-q" type="search" autocomplete="off" spellcheck="false" placeholder="User.Read.All, GET /users/{id}/memberOf, Get-MgUser…"> <span class="kbd">Esc</span> </div> <div class="search-results" id="search-results" role="listbox"> <p class="small muted" style="padding:12px 10px">Type a permission name, paste an API path or URL, or a PowerShell cmdlet.</p> </div> </dialog><script type="module" src="/assets/SearchDialog.astro_astro_type_script_index_0_lang.CkNvbupA.js"></script> </body> </html><script type="module" src="/assets/_name_.astro_astro_type_script_index_0_lang.B6pU5jLi.js"></script>

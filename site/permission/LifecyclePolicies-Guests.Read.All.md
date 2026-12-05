@@ -1,0 +1,53 @@
+# LifecyclePolicies-Guests.Read.All
+
+> Allows the app to read identity lifecycle policies for external guests on behalf of the signed-in user.
+
+Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-Guests.Read.All.html
+Data checked: 2026-12-05
+
+## Permission types
+
+### Application
+
+- Display name: 
+- Description: 
+- ID: n/a
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
+
+### Delegated
+
+- Display name: Read identity lifecycle policies for external guests
+- Description: Allows the app to read identity lifecycle policies for external guests on behalf of the signed-in user.
+- ID: 1bbb7916-b98a-449f-8ee4-c68bfcba5724
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
+
+## APIs (11)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+| GET | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}` | v1.0 | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/versions` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/users/{id}/lifecycle` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+
+## Data it exposes
+
+- [identitygovernance-deleteditemcontainer](https://learn.microsoft.com/graph/api/resources/identitygovernance-deleteditemcontainer?view=graph-rest-1.0)
+- [lifecyclePolicy](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicy?view=graph-rest-1.0)
+- [lifecyclePolicyImpactSummary](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicyimpactsummary?view=graph-rest-1.0)
+- [lifecyclePolicyPriorityConfiguration](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicypriorityconfiguration?view=graph-rest-1.0)
+- [lifecyclePolicyReport](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicyreport?view=graph-rest-1.0)
+- [lifecyclePolicyRule](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicyrule?view=graph-rest-1.0)
+- [lifecyclePolicySubjectReport](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecyclepolicysubjectreport?view=graph-rest-1.0)
+- [lifecycleWorkflowsContainer](https://learn.microsoft.com/graph/api/resources/identitygovernance-lifecycleworkflowscontainer?view=graph-rest-1.0)

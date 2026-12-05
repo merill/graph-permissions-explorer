@@ -1,0 +1,30 @@
+# UserAuthMethod-Passkey.Read
+
+> Allows the app to read the signed-in user's passkey authentication methods. This does not allow the app to see secret information like passwords, or to sign-in or otherwise use the authentication methods.
+
+Source: https://graphpermissions.merill.net/permission/UserAuthMethod-Passkey.Read.html
+Data checked: 2026-12-05
+
+## Permission types
+
+
+### Delegated
+
+- Display name: Read the signed-in user's passkey authentication methods
+- Description: Allows the app to read the signed-in user's passkey authentication methods. This does not allow the app to see secret information like passwords, or to sign-in or otherwise use the authentication methods.
+- ID: 828fcbda-0d26-431d-8bfb-83f217224621
+- Admin consent required: Yes
+- Microsoft privilege level: 2 (Medium)
+
+## APIs (2)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+| GET | `/me/authentication/fido2Methods` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationFido2Method, Get-MgBetaUserAuthenticationFido2Method |
+| GET | `/me/authentication/fido2Methods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationFido2Method, Get-MgBetaUserAuthenticationFido2Method |
+
+## Data it exposes
+
+- [fido2AuthenticationMethod](https://learn.microsoft.com/graph/api/resources/fido2authenticationmethod?view=graph-rest-1.0)

@@ -1,1063 +1,681 @@
-﻿<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-      <title>OnlineMeetingArtifact.Read.All | Graph Permissions </title>
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="title" content="OnlineMeetingArtifact.Read.All | Graph Permissions ">
-      
-      <meta name="description" content="View all the Graph APIs and data exposed when granting OnlineMeetingArtifact.Read.All to an application.">
-      <link rel="icon" href="../favicon.ico">
-      <link rel="stylesheet" href="../public/docfx.min.css">
-      <link rel="stylesheet" href="../public/main.css">
-      <meta name="docfx:navrel" content="../toc.html">
-      <meta name="docfx:tocrel" content="toc.html">
-      
-      
-      
-      
-      
-      <meta name="loc:inThisArticle" content="In this article">
-      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
-      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
-      <meta name="loc:tocFilter" content="Filter by title">
-      <meta name="loc:nextArticle" content="Next">
-      <meta name="loc:prevArticle" content="Previous">
-      <meta name="loc:themeLight" content="Light">
-      <meta name="loc:themeDark" content="Dark">
-      <meta name="loc:themeAuto" content="Auto">
-      <meta name="loc:changeTheme" content="Change theme">
-      <meta name="loc:copy" content="Copy">
-      <meta name="loc:downloadPdf" content="Download PDF">
-
-      <script type="module" src="./../public/docfx.min.js"></script>
-
-      <script>
-        const theme = localStorage.getItem('theme') || 'auto'
-        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
-      </script>
-
-      <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-X45QH3T4D7"></script>
-      <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-X45QH3T4D7');
-      </script>
-  </head>
-
-  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
-    <header class="bg-body border-bottom">
-      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
-        <div class="container-xxl flex-nowrap">
-          <a class="navbar-brand" href="../index.html">
-            <img id="logo" class="svg" src="../images/logo.svg" alt="">
-            
-          </a>
-          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="bi bi-three-dots"></i>
-          </button>
-          <div class="collapse navbar-collapse" id="navpanel">
-            <div id="navbar">
-            </div>
-          </div>
-        </div>
-      </nav>
-    </header>
-
-    <main class="container-xxl">
-      <div class="toc-offcanvas">
-        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
-          <div class="offcanvas-header">
-            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
-          </div>
-          <div class="offcanvas-body">
-            <nav class="toc" id="toc"></nav>
-          </div>
-        </div>
-      </div>
-
-      <div class="content">
-        <div class="actionbar">
-          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
-            <i class="bi bi-list"></i>
-          </button>
-
-          <nav id="breadcrumb"></nav>
-        </div>
-
-        <article data-uid="">
-<h1 id="onlinemeetingartifactreadall">OnlineMeetingArtifact.Read.All</h1>
-
-<blockquote>
-<p>Allows the app to read online meeting artifacts on behalf of the signed-in user.</p>
-</blockquote>
-<!-- markdownlint-disable MD002 MD041 -->
-<p>Administrators can configure <a href="https://docs.microsoft.com/graph/cloud-communication-online-meeting-application-access-policy">application access policy</a> to allow apps to access online meetings on behalf of a user.</p>
-<blockquote>
-<p><strong>Merill's Note</strong></p>
-<p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>OnlineMeetingArtifact.Read.All</code> permission.</p>
-<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
-</blockquote>
-<div class="TIP">
-<h5>Tip</h5>
-<p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
-<p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
-</div>
-<table>
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OnlineMeetingArtifact.Read.All permission: APIs, data and least privilege | Graph Permissions Explorer</title><meta name="description" content="OnlineMeetingArtifact.Read.All: Read user's online meeting artifacts. 13 Graph APIs, least privileged for 13, 10 PowerShell cmdlets. See exactly what an app can access."><link rel="canonical" href="https://graphpermissions.merill.net/permission/OnlineMeetingArtifact.Read.All.html"><link rel="alternate" type="text/markdown" href="/permission/OnlineMeetingArtifact.Read.All.md"><link rel="icon" href="/favicon.ico"><meta property="og:type" content="article"><meta property="og:site_name" content="Graph Permissions Explorer"><meta property="og:title" content="OnlineMeetingArtifact.Read.All permission: APIs, data and least privilege | Graph Permissions Explorer"><meta property="og:description" content="OnlineMeetingArtifact.Read.All: Read user's online meeting artifacts. 13 Graph APIs, least privileged for 13, 10 PowerShell cmdlets. See exactly what an app can access."><meta property="og:url" content="https://graphpermissions.merill.net/permission/OnlineMeetingArtifact.Read.All.html"><meta property="og:image" content="https://graphpermissions.merill.net/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@merill"><link rel="alternate" type="application/rss+xml" title="Graph permission changes" href="/changes/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Permissions","item":"https://graphpermissions.merill.net/permission/"},{"@type":"ListItem","position":2,"name":"OnlineMeetingArtifact","item":"https://graphpermissions.merill.net/permission/#OnlineMeetingArtifact"},{"@type":"ListItem","position":3,"name":"OnlineMeetingArtifact.Read.All","item":"https://graphpermissions.merill.net/permission/OnlineMeetingArtifact.Read.All.html"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"OnlineMeetingArtifact.Read.All Microsoft Graph permission","description":"OnlineMeetingArtifact.Read.All: Read user's online meeting artifacts. 13 Graph APIs, least privileged for 13, 10 PowerShell cmdlets. See exactly what an app can access.","dateModified":"2026-12-05T03:39:59Z","author":{"@type":"Person","name":"Merill Fernando","url":"https://merill.net"},"mainEntityOfPage":"https://graphpermissions.merill.net/permission/OnlineMeetingArtifact.Read.All.html"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What can an app do with OnlineMeetingArtifact.Read.All?","acceptedAnswer":{"@type":"Answer","text":"Allows the app to read online meeting artifacts on behalf of the signed-in user. It grants access to 13 Microsoft Graph APIs and is the least privileged permission for 13 of them."}},{"@type":"Question","name":"Does OnlineMeetingArtifact.Read.All need admin consent?","acceptedAnswer":{"@type":"Answer","text":"As an application permission it always needs admin consent. As a delegated permission users can consent to it themselves unless the tenant restricts user consent."}}]}</script><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script><script async src="https://www.googletagmanager.com/gtag/js?id=G-X45QH3T4D7"></script><script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X45QH3T4D7');
+  </script><link rel="stylesheet" href="/assets/Base.MELEb37f.css"><style>.tab[data-astro-cid-x3yhueda]{color:var(--muted);cursor:pointer;background:0 0;border:0;border-bottom:2px solid #0000;margin-bottom:-1px;padding:10px 14px;font-size:14px}.tab[data-astro-cid-x3yhueda][aria-selected=true]{color:var(--fg);border-bottom-color:var(--fg);font-weight:500}
+</style></head> <body> <a class="sr-only" href="#main">Skip to content</a> <header class="site-header"> <div class="container wide bar"> <a href="/" class="brand" aria-label="Graph Permissions Explorer home"> <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><circle cx="5" cy="18" r="2.5"></circle><circle cx="19" cy="18" r="2.5"></circle><path d="M12 7.5v4M12 11.5 6.5 16M12 11.5l5.5 4.5"></path></svg></span>
+Graph Permissions
+</a> <nav class="nav" aria-label="Main"> <a href="/permission/" aria-current="page">Permissions</a><a href="/finder.html">Least-privilege finder</a><a href="/compare.html">Compare</a><a href="/changes.html">What changed</a><a href="/developers.html">API and AI</a> </nav> <div class="spacer"></div> <button type="button" class="search-trigger" data-open-search> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+Search
+<span class="kbd">⌘K</span> </button> <div class="header-links"> <a class="hide-sm" href="https://lokka.dev">Lokka</a> <a class="hide-sm" href="https://graph.pm">graph.pm</a> <a class="btn btn-sm" href="https://maester.dev">Maester</a> <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg> </button> </div> </div> </header><script type="module">document.querySelector(`[data-theme-toggle]`)?.addEventListener(`click`,()=>{let e=document.documentElement.classList.toggle(`dark`);try{localStorage.setItem(`theme`,e?`dark`:`light`)}catch{}});</script> <main id="main">  <div class="container wide" style="padding-top:28px;padding-bottom:24px" data-astro-cid-x3yhueda> <nav class="row gap-6 xs subtle" aria-label="Breadcrumb" data-astro-cid-x3yhueda><a href="/permission/" data-astro-cid-x3yhueda>Permissions</a><span data-astro-cid-x3yhueda>/</span><a href="/permission/#OnlineMeetingArtifact" data-astro-cid-x3yhueda>OnlineMeetingArtifact</a><span data-astro-cid-x3yhueda>/</span><span style="color:var(--fg)" data-astro-cid-x3yhueda>OnlineMeetingArtifact.Read.All</span></nav> </div> <div class="container wide" style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start" data-astro-cid-x3yhueda> <article style="flex:999 1 640px;min-width:0" class="stack gap-24" data-astro-cid-x3yhueda> <header class="stack gap-12" data-astro-cid-x3yhueda> <div class="row wrap gap-6" data-astro-cid-x3yhueda> <span class="pill" data-astro-cid-x3yhueda>Application</span> <span class="pill" data-astro-cid-x3yhueda>Delegated</span> <span class="pill pill-warn" data-astro-cid-x3yhueda>Admin consent required</span>  <span class="xs muted row gap-6" style="margin-left:auto" data-astro-cid-x3yhueda> <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><circle cx="12" cy="12" r="8" data-astro-cid-x3yhueda></circle><path d="M12 8v4l3 2" data-astro-cid-x3yhueda></path></svg> <span data-astro-cid-x3yhueda>Data checked <time datetime="2026-12-05T03:39:59Z" style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>5 Dec 2026</time></span> </span> </div> <h1 class="mono" style="font-size:clamp(28px,4vw,40px);font-weight:500;letter-spacing:-0.03em;overflow-wrap:anywhere" data-astro-cid-x3yhueda> OnlineMeetingArtifact<span style="color:var(--faint)" data-astro-cid-x3yhueda>.</span>Read<span style="color:var(--faint)" data-astro-cid-x3yhueda>.</span>All </h1> <dl class="row wrap gap-24 xs subtle" style="margin:0" data-astro-cid-x3yhueda> <div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Resource</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>OnlineMeetingArtifact</strong> what it applies to</dd></div><div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Access</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>Read</strong> read only, no changes</dd></div><div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Scope</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>All</strong> every item in the tenant, not just the signed-in user&#39;s</dd></div> </dl> <p style="font-size:16px;line-height:1.6;color:var(--muted);max-width:780px" data-astro-cid-x3yhueda>Allows the app to read online meeting artifacts on behalf of the signed-in user.</p> <p class="small muted" style="max-width:780px" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>As an application permission:</strong> Allows the app to read online meeting artifacts in your organization, without a signed-in user.</p> <div class="prose card" data-astro-cid-x3yhueda><!-- markdownlint-disable MD002 MD041 --><p>Administrators can configure <a href="https://docs.microsoft.com/graph/cloud-communication-online-meeting-application-access-policy">application access policy</a> to allow apps to access online meetings on behalf of a user.</p>
+</div> </header> <div class="row wrap gap-4" role="tablist" style="border-bottom:1px solid var(--border)" data-tabs data-astro-cid-x3yhueda> <button role="tab" type="button" data-tab="apis" aria-selected="true" class="tab" data-astro-cid-x3yhueda>APIs <span class="subtle" data-astro-cid-x3yhueda>13</span></button> <button role="tab" type="button" data-tab="powershell" aria-selected="false" class="tab" data-astro-cid-x3yhueda>PowerShell <span class="subtle" data-astro-cid-x3yhueda>10</span></button> <button role="tab" type="button" data-tab="data" aria-selected="false" class="tab" data-astro-cid-x3yhueda>Data it exposes <span class="subtle" data-astro-cid-x3yhueda>7</span></button> <button role="tab" type="button" data-tab="related" aria-selected="false" class="tab" data-astro-cid-x3yhueda>Related permissions</button> </div> <section data-panel="apis" class="stack gap-12" aria-label="APIs" data-astro-cid-x3yhueda>  <div class="row wrap gap-8" data-filters data-astro-cid-x3yhueda> <label class="input" style="flex:1 1 220px;max-width:320px" data-astro-cid-x3yhueda> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="color:var(--subtle)" data-astro-cid-x3yhueda><circle cx="11" cy="11" r="7" data-astro-cid-x3yhueda></circle><path d="m20 20-3.5-3.5" data-astro-cid-x3yhueda></path></svg> <span class="sr-only" data-astro-cid-x3yhueda>Filter APIs</span> <input data-filter-text placeholder="Filter paths or cmdlets" data-astro-cid-x3yhueda> </label>  <div class="seg" role="group" aria-label="Permission type" data-astro-cid-x3yhueda> <button type="button" data-filter-scheme="" aria-pressed="true" data-astro-cid-x3yhueda>All</button> <button type="button" data-filter-scheme="app" aria-pressed="false" data-astro-cid-x3yhueda>Application</button> <button type="button" data-filter-scheme="del" aria-pressed="false" data-astro-cid-x3yhueda>Delegated</button> </div> <button type="button" class="toggle" data-filter-least aria-pressed="false" data-astro-cid-x3yhueda><span class="track" data-astro-cid-x3yhueda></span>Only where least privileged</button> <div class="seg" role="group" aria-label="API version" style="margin-left:auto" data-astro-cid-x3yhueda> <button type="button" data-filter-version="all" aria-pressed="false" data-astro-cid-x3yhueda>All</button> <button type="button" data-filter-version="v1" aria-pressed="true" data-astro-cid-x3yhueda>v1.0</button> <button type="button" data-filter-version="beta" aria-pressed="false" data-astro-cid-x3yhueda>beta</button> </div> </div> <div class="table-wrap" data-astro-cid-x3yhueda><div class="table-scroll" data-astro-cid-x3yhueda> <table class="data" data-api-table style="table-layout:fixed;min-width:820px" data-astro-cid-x3yhueda> <thead data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><th style="width:72px" data-astro-cid-x3yhueda>Method</th><th data-astro-cid-x3yhueda>API path</th><th style="width:76px" data-astro-cid-x3yhueda>Works as</th><th style="width:190px" title="A lower privileged permission that also works for this API" data-astro-cid-x3yhueda>Smaller option</th><th style="width:190px" data-astro-cid-x3yhueda>Cmdlet</th></tr></thead> <tbody data-astro-cid-x3yhueda>  <tr class="group" data-group="/me" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/me</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>10</span></td></tr> <tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /me/onlinemeetings?$filter=joinmeetingidsettings/joinmeetingid%20eq%20'{id}' get-mguseronlinemeeting get-mgbetauseronlinemeeting" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/onlinemeeting-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlineMeetings?$filter=joinMeetingIdSettings/<wbr>joinMeetingId%20eq%20'<span class="param">{id}</span>'</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeeting" title="Get-MgUserOnlineMeeting" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeeting</a></div></td> </tr><tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /me/onlinemeetings?$filter=joinweburl%20eq%20'{id}' get-mguseronlinemeeting get-mgbetauseronlinemeeting" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/onlinemeeting-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlineMeetings?$filter=JoinWebUrl%20eq%20'<span class="param">{id}</span>'</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeeting" title="Get-MgUserOnlineMeeting" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeeting</a></div></td> </tr><tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /me/onlinemeetings/{id} get-mguseronlinemeeting get-mgbetauseronlinemeeting" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/onlinemeeting-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlineMeetings/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeeting" title="Get-MgUserOnlineMeeting" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeeting</a></div></td> </tr><tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-beta="1" data-text="get /me/onlinemeetings/{id}/alternativerecording get-mgbetauseronlinemeetingalternativerecording" hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <span class="path" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlinemeetings/<wbr><span class="param">{id}</span>/<wbr>alternativerecording</span> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeetingalternativerecording" title="Get-MgBetaUserOnlineMeetingAlternativeRecording" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaUserOnlineMeetingAlternativeRecording</a></div></td> </tr><tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /me/onlinemeetings/{id}/attendancereports get-mguseronlinemeetingattendancereport get-mgbetauseronlinemeetingattendancereport" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/meetingattendancereport-list?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlineMeetings/<wbr><span class="param">{id}</span>/<wbr>attendanceReports</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendancereport" title="Get-MgUserOnlineMeetingAttendanceReport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendanceReport</a></div></td> </tr><tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /me/onlinemeetings/{id}/attendancereports/{id} get-mguseronlinemeetingattendancereport get-mgbetauseronlinemeetingattendancereport" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/meetingattendancereport-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlineMeetings/<wbr><span class="param">{id}</span>/<wbr>attendanceReports/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendancereport" title="Get-MgUserOnlineMeetingAttendanceReport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendanceReport</a></div></td> </tr><tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /me/onlinemeetings/{id}/attendancereports/{id}/attendancerecords get-mguseronlinemeetingattendancereportattendancerecord get-mgbetauseronlinemeetingattendancereportattendancerecord" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/attendancerecord-list?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlineMeetings/<wbr><span class="param">{id}</span>/<wbr>attendanceReports/<wbr><span class="param">{id}</span>/<wbr>attendanceRecords</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendancereportattendancerecord" title="Get-MgUserOnlineMeetingAttendanceReportAttendanceRecord" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendanceReportAttendanceRecord</a></div></td> </tr><tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /me/onlinemeetings/{id}/attendeereport get-mguseronlinemeetingattendeereport get-mgbetauseronlinemeetingattendeereport" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <span class="path" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlinemeetings/<wbr><span class="param">{id}</span>/<wbr>attendeereport</span> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendeereport" title="Get-MgUserOnlineMeetingAttendeeReport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendeeReport</a></div></td> </tr><tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-beta="1" data-text="get /me/onlinemeetings/{id}/meetingattendancereport " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <span class="path" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlinemeetings/<wbr><span class="param">{id}</span>/<wbr>meetingattendancereport</span> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/me" data-m="GET" data-app="1" data-del="1" data-least="1" data-beta="1" data-text="get /me/onlinemeetings/{id}/recording get-mgbetauseronlinemeetingrecording" hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <span class="path" data-astro-cid-x3yhueda>/<wbr>me/<wbr>onlinemeetings/<wbr><span class="param">{id}</span>/<wbr>recording</span> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeetingrecording" title="Get-MgBetaUserOnlineMeetingRecording" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaUserOnlineMeetingRecording</a></div></td> </tr>  <tr class="group" data-group="/users" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/users</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>3</span></td></tr> <tr data-row data-group-of="/users" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /users/{id}/onlinemeetings/{id}/attendancereports get-mguseronlinemeetingattendancereport get-mgbetauseronlinemeetingattendancereport" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/meetingattendancereport-list?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>users/<wbr><span class="param">{id}</span>/<wbr>onlineMeetings/<wbr><span class="param">{id}</span>/<wbr>attendanceReports</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendancereport" title="Get-MgUserOnlineMeetingAttendanceReport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendanceReport</a></div></td> </tr><tr data-row data-group-of="/users" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /users/{id}/onlinemeetings/{id}/attendancereports/{id} get-mguseronlinemeetingattendancereport get-mgbetauseronlinemeetingattendancereport" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/meetingattendancereport-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>users/<wbr><span class="param">{id}</span>/<wbr>onlineMeetings/<wbr><span class="param">{id}</span>/<wbr>attendanceReports/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendancereport" title="Get-MgUserOnlineMeetingAttendanceReport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendanceReport</a></div></td> </tr><tr data-row data-group-of="/users" data-m="GET" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="get /users/{id}/onlinemeetings/{id}/attendancereports/{id}/attendancerecords get-mguseronlinemeetingattendancereportattendancerecord get-mgbetauseronlinemeetingattendancereportattendancerecord" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/attendancerecord-list?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>users/<wbr><span class="param">{id}</span>/<wbr>onlineMeetings/<wbr><span class="param">{id}</span>/<wbr>attendanceReports/<wbr><span class="param">{id}</span>/<wbr>attendanceRecords</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendancereportattendancerecord" title="Get-MgUserOnlineMeetingAttendanceReportAttendanceRecord" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendanceReportAttendanceRecord</a></div></td> </tr>  <tr data-empty hidden data-astro-cid-x3yhueda><td colspan="5" style="text-align:center;padding:28px" class="muted" data-astro-cid-x3yhueda>No APIs match these filters.</td></tr> </tbody> </table> </div></div> <p class="xs subtle" data-astro-cid-x3yhueda>A = application, D = delegated. Path parameters are shortened to <span class="param mono" data-astro-cid-x3yhueda>{id}</span> and duplicate paths are merged. Least privileged flags come from Microsoft's docs and permissions reference. <span data-shown data-astro-cid-x3yhueda></span></p>  </section> <section data-panel="powershell" hidden class="stack gap-12" aria-label="PowerShell cmdlets" data-astro-cid-x3yhueda> <p class="small muted" data-astro-cid-x3yhueda>Microsoft Graph PowerShell cmdlets that call the APIs above. Connect with <code data-astro-cid-x3yhueda>Connect-MgGraph -Scopes OnlineMeetingArtifact.Read.All</code>.</p> <div class="table-wrap" data-astro-cid-x3yhueda><div class="table-scroll" data-astro-cid-x3yhueda><table class="data" data-astro-cid-x3yhueda> <thead data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><th data-astro-cid-x3yhueda>Cmdlet</th><th data-astro-cid-x3yhueda>Module</th><th data-astro-cid-x3yhueda>Calls</th></tr></thead> <tbody data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeeting" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeeting</a></td><td class="xs muted" data-astro-cid-x3yhueda>CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlineMeetings?$filter=joinMeetingIdSettings/joinMeetingId%20eq%20&#39;{id}&#39;, GET /me/onlineMeetings?$filter=JoinWebUrl%20eq%20&#39;{id}&#39;, GET /me/onlineMeetings/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendancereport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendanceReport</a></td><td class="xs muted" data-astro-cid-x3yhueda>CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlineMeetings/{id}/attendanceReports, GET /me/onlineMeetings/{id}/attendanceReports/{id}, GET /users/{id}/onlineMeetings/{id}/attendanceReports +1 more</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendancereportattendancerecord" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendanceReportAttendanceRecord</a></td><td class="xs muted" data-astro-cid-x3yhueda>CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlineMeetings/{id}/attendanceReports/{id}/attendanceRecords, GET /users/{id}/onlineMeetings/{id}/attendanceReports/{id}/attendanceRecords</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendeereport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgUserOnlineMeetingAttendeeReport</a></td><td class="xs muted" data-astro-cid-x3yhueda>CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlinemeetings/{id}/attendeereport</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeeting" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaUserOnlineMeeting</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlineMeetings?$filter=joinMeetingIdSettings/joinMeetingId%20eq%20&#39;{id}&#39;, GET /me/onlineMeetings?$filter=JoinWebUrl%20eq%20&#39;{id}&#39;, GET /me/onlineMeetings/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeetingalternativerecording" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaUserOnlineMeetingAlternativeRecording</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlinemeetings/{id}/alternativerecording</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeetingattendancereport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaUserOnlineMeetingAttendanceReport</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlineMeetings/{id}/attendanceReports, GET /me/onlineMeetings/{id}/attendanceReports/{id}, GET /users/{id}/onlineMeetings/{id}/attendanceReports +1 more</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeetingattendancereportattendancerecord" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaUserOnlineMeetingAttendanceReportAttendanceRecord</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlineMeetings/{id}/attendanceReports/{id}/attendanceRecords, GET /users/{id}/onlineMeetings/{id}/attendanceReports/{id}/attendanceRecords</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeetingattendeereport" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaUserOnlineMeetingAttendeeReport</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlinemeetings/{id}/attendeereport</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeetingrecording" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaUserOnlineMeetingRecording</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.CloudCommunications</td><td class="path xs" data-astro-cid-x3yhueda>GET /me/onlinemeetings/{id}/recording</td></tr></tbody> </table></div></div> </section> <section data-panel="data" hidden class="stack gap-12" aria-label="Data it exposes" data-astro-cid-x3yhueda> <p class="small muted" data-astro-cid-x3yhueda>Granting OnlineMeetingArtifact.Read.All lets an app read these Microsoft Graph resources in your tenant.</p> <div class="stack gap-8" data-astro-cid-x3yhueda> <details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>attendanceRecord</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/attendancerecord?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th>Category</th>
-<th>Application</th>
-<th>Delegated</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>Identifier</td>
-<td>df01ed3b-eb61-4eca-9965-6b3d789751b2</td>
-<td>110e5abb-a10c-4b59-8b55-9b4daa4ef743</td>
+<tbody><tr>
+<td align="left">attendanceIntervals</td>
+<td align="left">attendanceInterval collection</td>
+<td align="left">List of time periods between joining and leaving a meeting.</td>
 </tr>
 <tr>
-<td>DisplayText</td>
-<td>Read online meeting artifacts</td>
-<td>Read user's online meeting artifacts</td>
+<td align="left">emailAddress</td>
+<td align="left">String</td>
+<td align="left">Email address of the user associated with this attendance record.</td>
 </tr>
 <tr>
-<td>Description</td>
-<td>Allows the app to read online meeting artifacts in your organization, without a signed-in user.</td>
-<td>Allows the app to read online meeting artifacts on behalf of the signed-in user.</td>
+<td align="left">engagements</td>
+<td align="left">meetingEngagement collection</td>
+<td align="left">The list of real-time participant interaction behaviors during a meeting.</td>
 </tr>
 <tr>
-<td>AdminConsentRequired</td>
-<td>Yes</td>
-<td>No</td>
+<td align="left">externalRegistrationInformation</td>
+<td align="left">virtualEventExternalRegistrationInformation</td>
+<td align="left">The external information for a virtualEventRegistration.</td>
 </tr>
-</tbody>
-</table>
-<h2 id="graph-methods">Graph Methods</h2>
-<div class="tabGroup" id="tabgroup_1">
-<ul role="tablist">
-<li role="presentation">
-<a href="#tabpanel_1_apiv1" role="tab" aria-controls="tabpanel_1_apiv1" data-tab="apiv1" tabindex="0" aria-selected="true"><span><i class='bi bi-braces'></i></span> API [v1.0]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_apibeta" role="tab" aria-controls="tabpanel_1_apibeta" data-tab="apibeta" tabindex="-1"><span><i class='bi bi-braces'></i></span> API [beta]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_psv1" role="tab" aria-controls="tabpanel_1_psv1" data-tab="psv1" tabindex="-1"><span><i class='bi bi-terminal-fill'></i></span> PowerShell [v1.0]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_psbeta" role="tab" aria-controls="tabpanel_1_psbeta" data-tab="psbeta" tabindex="-1"><span><i class='bi bi-terminal-fill'></i></span> PowerShell [beta]</a>
-</li>
-</ul>
-<section id="tabpanel_1_apiv1" role="tabpanel" data-tab="apiv1">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
-<table>
+<tr>
+<td align="left">identity</td>
+<td align="left">identity</td>
+<td align="left">The identity of the user associated with this attendance record. The specific type is one of the following derived types of identity, depending on the user type: communicationsUserIdentity, azureCommunicationServicesUserIdentity.</td>
+</tr>
+<tr>
+<td align="left">registrationId</td>
+<td align="left">String</td>
+<td align="left">Unique identifier of a virtualEventRegistration that is available to all participants registered for the virtualEventWebinar.</td>
+</tr>
+<tr>
+<td align="left">role</td>
+<td align="left">String</td>
+<td align="left">Role of the attendee. The possible values are: <code>None</code>, <code>Attendee</code>, <code>Presenter</code>, and <code>Organizer</code>.</td>
+</tr>
+<tr>
+<td align="left">totalAttendanceInSeconds</td>
+<td align="left">Int32</td>
+<td align="left">Total duration of the attendances in seconds.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>meetingAttendanceReport</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/meetingattendancereport?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Methods</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/onlinemeeting-get?view=graph-rest-1.0&amp;tabs=http">GET /me/onlineMeetings?$filter=joinMeetingIdSettings/joinMeetingId%20eq%20'{joinMeetingId}'</a></div></td>
+<tbody><tr>
+<td align="left">externalEventInformation</td>
+<td align="left">virtualEventExternalInformation collection</td>
+<td align="left">The external information of a virtual event. Returned only for event organizers or coorganizers. Read-only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/onlinemeeting-get?view=graph-rest-1.0&amp;tabs=http">GET /me/onlineMeetings?$filter=JoinWebUrl%20eq%20'{joinWebUrl}'</a></div></td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Unique identifier for the attendance report. Read-only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'>GET /me/onlinemeetings/{id}/attendeereport <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<td align="left">meetingEndDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">UTC time when the meeting ended. Read-only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/onlinemeeting-get?view=graph-rest-1.0&amp;tabs=http">GET /me/onlineMeetings/{meetingId}</a></div></td>
+<td align="left">meetingStartDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">UTC time when the meeting started. Read-only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/meetingattendancereport-list?view=graph-rest-1.0&amp;tabs=http">GET /me/onlineMeetings/{meetingId}/attendanceReports</a></div></td>
+<td align="left">totalParticipantCount</td>
+<td align="left">Int32</td>
+<td align="left">Total number of participants. Read-only.</td>
 </tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/meetingattendancereport-get?view=graph-rest-1.0&amp;tabs=http">GET /me/onlineMeetings/{meetingId}/attendanceReports/{reportId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/attendancerecord-list?view=graph-rest-1.0&amp;tabs=http">GET /me/onlineMeetings/{meetingId}/attendanceReports/{reportId}/attendanceRecords</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/meetingattendancereport-list?view=graph-rest-1.0&amp;tabs=http">GET /users/{userId}/onlineMeetings/{meetingId}/attendanceReports</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/meetingattendancereport-get?view=graph-rest-1.0&amp;tabs=http">GET /users/{userId}/onlineMeetings/{meetingId}/attendanceReports/{reportId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/attendancerecord-list?view=graph-rest-1.0&amp;tabs=http">GET /users/{userId}/onlineMeetings/{meetingId}/attendanceReports/{reportId}/attendanceRecords</a></div></td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_apibeta" role="tabpanel" data-tab="apibeta" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>onlineMeeting</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/onlinemeeting?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Methods</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/onlinemeeting-get?view=graph-rest-beta&amp;tabs=http">GET /me/onlineMeetings?$filter=joinMeetingIdSettings/joinMeetingId%20eq%20'{joinMeetingId}'</a></div></td>
+<tbody><tr>
+<td align="left">allowAttendeeToEnableCamera</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether attendees can turn on their camera. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/onlinemeeting-get?view=graph-rest-beta&amp;tabs=http">GET /me/onlineMeetings?$filter=JoinWebUrl%20eq%20'{joinWebUrl}'</a></div></td>
+<td align="left">allowAttendeeToEnableMic</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether attendees can turn on their microphone. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'>GET /me/onlinemeetings/{id}/alternativerecording <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<td align="left">allowBreakoutRooms</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether breakout rooms are enabled for the meeting. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'>GET /me/onlinemeetings/{id}/attendeereport <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<td align="left">allowCopyingAndSharingMeetingContent</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether the ability to copy and share meeting content is enabled for the meeting. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'>GET /me/onlinemeetings/{id}/meetingattendancereport <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<td align="left">allowedLobbyAdmitters</td>
+<td align="left">allowedLobbyAdmitterRoles</td>
+<td align="left">Specifies the users who can admit from the lobby. The possible values are: <code>organizerAndCoOrganizersAndPresenters</code>, <code>organizerAndCoOrganizers</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'>GET /me/onlinemeetings/{id}/recording <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
+<td align="left">allowedPresenters</td>
+<td align="left">onlineMeetingPresenters</td>
+<td align="left">Specifies who can be a presenter in a meeting. Possible values are listed in the following table. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/onlinemeeting-get?view=graph-rest-beta&amp;tabs=http">GET /me/onlineMeetings/{meetingId}</a></div></td>
+<td align="left">allowLiveShare</td>
+<td align="left">meetingLiveShareOptions</td>
+<td align="left">Indicates whether live share is enabled for the meeting. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/meetingattendancereport-list?view=graph-rest-beta&amp;tabs=http">GET /me/onlineMeetings/{meetingId}/attendanceReports</a></div></td>
+<td align="left">allowMeetingChat</td>
+<td align="left">meetingChatMode</td>
+<td align="left">Specifies the mode of meeting chat. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/meetingattendancereport-get?view=graph-rest-beta&amp;tabs=http">GET /me/onlineMeetings/{meetingId}/attendanceReports/{reportId}</a></div></td>
+<td align="left">allowParticipantsToChangeName</td>
+<td align="left">Boolean</td>
+<td align="left">Specifies if participants are allowed to rename themselves in an instance of the meeting. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/attendancerecord-list?view=graph-rest-beta&amp;tabs=http">GET /me/onlineMeetings/{meetingId}/attendanceReports/{reportId}/attendanceRecords</a></div></td>
+<td align="left">allowPowerPointSharing</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether PowerPoint live is enabled for the meeting. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/meetingattendancereport-list?view=graph-rest-beta&amp;tabs=http">GET /users/{userId}/onlineMeetings/{meetingId}/attendanceReports</a></div></td>
+<td align="left">allowTeamworkReactions</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether Teams reactions are enabled for the meeting. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/meetingattendancereport-get?view=graph-rest-beta&amp;tabs=http">GET /users/{userId}/onlineMeetings/{meetingId}/attendanceReports/{reportId}</a></div></td>
+<td align="left">allowRecording</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether recording is enabled for the meeting. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/attendancerecord-list?view=graph-rest-beta&amp;tabs=http">GET /users/{userId}/onlineMeetings/{meetingId}/attendanceReports/{reportId}/attendanceRecords</a></div></td>
+<td align="left">allowTeamworkReactions</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether Teams reactions are enabled for the meeting. Inherited from onlineMeetingBase.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_psv1" role="tabpanel" data-tab="psv1" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">Command supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">Command supports app-only access (access without a user)</a></p>
-<table>
+<tr>
+<td align="left">allowTranscription</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether transcription is enabled for the meeting. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowWhiteboard</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether whiteboard is enabled for the meeting. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">audioConferencing</td>
+<td align="left">audioConferencing</td>
+<td align="left">The phone access (dial-in) information for an online meeting. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">chatInfo</td>
+<td align="left">chatInfo</td>
+<td align="left">The chat information associated with this online meeting. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">chatRestrictions</td>
+<td align="left">chatRestrictions</td>
+<td align="left">Specifies the configuration settings for meeting chat restrictions. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">cloudVideoInteropInfo</td>
+<td align="left">cloudVideoInteropInfo</td>
+<td align="left">Conferencing device integration settings for Cloud Video Interop (CVI). Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">creationDateTime</td>
+<td align="left">DateTime</td>
+<td align="left">The meeting creation time in UTC. Read-only.</td>
+</tr>
+<tr>
+<td align="left">endDateTime</td>
+<td align="left">DateTime</td>
+<td align="left">The meeting end time in UTC. Required when you create an online meeting.</td>
+</tr>
+<tr>
+<td align="left">expiryDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">Indicates the date and time when the meeting resource expires. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">externalId</td>
+<td align="left">String</td>
+<td align="left">The external ID that is a custom identifier. Optional.</td>
+</tr>
+<tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The default ID associated with the online meeting. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">isEndToEndEncryptionEnabled</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether end-to-end encryption (E2EE) is enabled for the online meeting. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">isEntryExitAnnounced</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether to announce when callers join or leave. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">joinInformation</td>
+<td align="left">itemBody</td>
+<td align="left">The join information in the language and locale variant specified in the <code>Accept-Language</code> request HTTP header. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">joinMeetingIdSettings</td>
+<td align="left">joinMeetingIdSettings</td>
+<td align="left">Specifies the <strong>joinMeetingId</strong>, the meeting passcode, and the requirement for the passcode. Once an <strong>onlineMeeting</strong> is created, the <strong>joinMeetingIdSettings</strong> can&#39;t be modified. To make any changes to this property, the meeting needs to be canceled and a new one needs to be created. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">joinWebUrl</td>
+<td align="left">String</td>
+<td align="left">The join URL of the online meeting. The format of the URL may change; therefore, users shouldn&#39;t rely on any information extracted from parsing the URL. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">lobbyBypassSettings</td>
+<td align="left">lobbyBypassSettings</td>
+<td align="left">Specifies which participants can bypass the meeting lobby. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">meetingOptionsWebUrl</td>
+<td align="left">String</td>
+<td align="left">Provides the URL to the Teams meeting options page for the specified meeting. This link allows <em>only the organizer</em> to configure meeting settings. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">meetingSpokenLanguageTag</td>
+<td align="left">String</td>
+<td align="left">Specifies the spoken language used during the meeting for recording and transcription purposes. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">meetingTemplateId</td>
+<td align="left">String</td>
+<td align="left">The ID of the meeting template.</td>
+</tr>
+<tr>
+<td align="left">meetingType</td>
+<td align="left">onlineMeetingType</td>
+<td align="left">The type of the online meeting. The possible values are: <code>adhoc</code>, <code>scheduled</code>, <code>recurring</code>, <code>broadcast</code>, <code>meetnow</code>, <code>unknownFutureValue</code>. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">participants</td>
+<td align="left">meetingParticipants</td>
+<td align="left">The participants associated with the online meeting, including the organizer and the attendees.</td>
+</tr>
+<tr>
+<td align="left">recordAutomatically</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether to record the meeting automatically. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">sensitivityLabelAssignment</td>
+<td align="left">onlineMeetingSensitivityLabelAssignment</td>
+<td align="left">Specifies the sensitivity label applied to the Teams meeting.</td>
+</tr>
+<tr>
+<td align="left">shareMeetingChatHistoryDefault</td>
+<td align="left">meetingChatHistoryDefaultMode</td>
+<td align="left">Specifies whether meeting chat history is shared with participants. The possible values are: <code>all</code>, <code>none</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">startDateTime</td>
+<td align="left">DateTime</td>
+<td align="left">The meeting start time in UTC.</td>
+</tr>
+<tr>
+<td align="left">subject</td>
+<td align="left">String</td>
+<td align="left">The subject of the online meeting. Required when you create an online meeting.</td>
+</tr>
+<tr>
+<td align="left">videoTeleconferenceId</td>
+<td align="left">String</td>
+<td align="left">The video teleconferencing ID. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">watermarkProtection</td>
+<td align="left">watermarkProtectionValues</td>
+<td align="left">Specifies whether the client application should apply a watermark a content type. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">attendeeReport (deprecated)</td>
+<td align="left">Stream</td>
+<td align="left">The content stream of the attendee report of a Microsoft Teams live event. Read-only.</td>
+</tr>
+<tr>
+<td align="left">broadcastSettings (deprecated)</td>
+<td align="left">broadcastMeetingSettings</td>
+<td align="left">Settings related to a live event.</td>
+</tr>
+<tr>
+<td align="left">isBroadcast (deprecated)</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether this meeting is a Teams live event.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>virtualEvent</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/virtualevent?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Commands</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.cloudcommunications/get-mguseronlinemeetingattendeereport">Get-MgUserOnlineMeetingAttendeeReport</a></div></td>
+<tbody><tr>
+<td align="left">createdBy</td>
+<td align="left">communicationsIdentitySet</td>
+<td align="left">The identity information for the creator of the virtual event. Inherited from virtualEvent.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.bookings/get-mgvirtualeventtownhallsessionattendancereport">Get-MgVirtualEventTownhallSessionAttendanceReport</a></div></td>
+<td align="left">description</td>
+<td align="left">itemBody</td>
+<td align="left">A description of the virtual event.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.bookings/get-mgvirtualeventtownhallsessionattendancereportattendancerecord">Get-MgVirtualEventTownhallSessionAttendanceReportAttendanceRecord</a></div></td>
+<td align="left">displayName</td>
+<td align="left">String</td>
+<td align="left">The display name of the virtual event.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_psbeta" role="tabpanel" data-tab="psbeta" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">Command supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">Command supports app-only access (access without a user)</a></p>
-<table>
+<tr>
+<td align="left">endDateTime</td>
+<td align="left">dateTimeTimeZone</td>
+<td align="left">The end time of the virtual event. The <strong>timeZone</strong> property <em>can</em> be set to any of the time zones currently supported by Windows. For details on how to get all available time zones using PowerShell, see Get-TimeZone.</td>
+</tr>
+<tr>
+<td align="left">externalEventInformation</td>
+<td align="left">virtualEventExternalInformation collection</td>
+<td align="left">The external information of a virtual event. Returned only for event organizers or coorganizers; otherwise, <code>null</code>.</td>
+</tr>
+<tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier of the virtual event. Inherited from entity.</td>
+</tr>
+<tr>
+<td align="left">isRegistrationRequired</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether attendee registration is enabled for the virtual event.</td>
+</tr>
+<tr>
+<td align="left">settings</td>
+<td align="left">virtualEventSettings</td>
+<td align="left">The virtual event settings.</td>
+</tr>
+<tr>
+<td align="left">startDateTime</td>
+<td align="left">dateTimeTimeZone</td>
+<td align="left">Start time of the virtual event. The <strong>timeZone</strong> property <em>can</em> be set to any of the time zones currently supported by Windows. For details on how to get all available time zones using PowerShell, see Get-TimeZone.</td>
+</tr>
+<tr>
+<td align="left">status</td>
+<td align="left">virtualEventStatus</td>
+<td align="left">The status of the virtual event. The possible values are: <code>draft</code>, <code>published</code>, <code>canceled</code>, and <code>unknownFutureValue</code>.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>virtualEventSession</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/virtualeventsession?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Commands</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/get-mgbetauseronlinemeetingrecording">Get-MgBetaUserOnlineMeetingRecording</a></div></td>
+<tbody><tr>
+<td align="left">allowAttendeeToEnableCamera</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether attendees can turn on their camera. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.bookings/get-mgbetavirtualeventtownhallsessionattendancereport">Get-MgBetaVirtualEventTownhallSessionAttendanceReport</a></div></td>
+<td align="left">allowAttendeeToEnableMic</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether attendees can turn on their microphone. Inherited from onlineMeetingBase.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.bookings/get-mgbetavirtualeventtownhallsessionattendancereportattendancerecord">Get-MgBetaVirtualEventTownhallSessionAttendanceReportAttendanceRecord</a></div></td>
+<td align="left">allowBreakoutRooms</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether breakout rooms are enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
 </tr>
-</tbody>
-</table>
-</section>
-</div>
-<h2 id="resources">Resources</h2>
-<p>Granting this permission allows the calling application to access (and/or update) the following information in your tenant.</p>
-<div class="tabGroup" id="tabgroup_2">
-<ul role="tablist">
-<li role="presentation">
-<a href="#tabpanel_2_attendanceRecord1" role="tab" aria-controls="tabpanel_2_attendanceRecord1" data-tab="attendanceRecord1" tabindex="0" aria-selected="true">attendanceRecord</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_meetingAttendanceReport2" role="tab" aria-controls="tabpanel_2_meetingAttendanceReport2" data-tab="meetingAttendanceReport2" tabindex="-1">meetingAttendanceReport</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_onlineMeeting3" role="tab" aria-controls="tabpanel_2_onlineMeeting3" data-tab="onlineMeeting3" tabindex="-1">onlineMeeting</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_virtualEvent4" role="tab" aria-controls="tabpanel_2_virtualEvent4" data-tab="virtualEvent4" tabindex="-1">virtualEvent</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_virtualEventSession5" role="tab" aria-controls="tabpanel_2_virtualEventSession5" data-tab="virtualEventSession5" tabindex="-1">virtualEventSession</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_virtualEventTownhall6" role="tab" aria-controls="tabpanel_2_virtualEventTownhall6" data-tab="virtualEventTownhall6" tabindex="-1">virtualEventTownhall</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_virtualEventWebinar7" role="tab" aria-controls="tabpanel_2_virtualEventWebinar7" data-tab="virtualEventWebinar7" tabindex="-1">virtualEventWebinar</a>
-</li>
-</ul>
-<section id="tabpanel_2_attendanceRecord1" role="tabpanel" data-tab="attendanceRecord1">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/attendancerecord?view=graph-rest-1.0&amp;tabs=http">attendanceRecord</a></p>
-<table>
+<tr>
+<td align="left">allowCopyingAndSharingMeetingContent</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether the ability to copy and share meeting content is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowedLobbyAdmitters</td>
+<td align="left">allowedLobbyAdmitterRoles</td>
+<td align="left">Specifies the users who can admit from the lobby. The possible values are: <code>organizerAndCoOrganizersAndPresenters</code>, <code>organizerAndCoOrganizers</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowedPresenters</td>
+<td align="left">onlineMeetingPresenters</td>
+<td align="left">Specifies who can be a presenter in a virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowLiveShare</td>
+<td align="left">meetingLiveShareOptions</td>
+<td align="left">Indicates whether live share is enabled for the virtual event session. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowMeetingChat</td>
+<td align="left">meetingChatMode</td>
+<td align="left">Specifies the mode of meeting chat. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowParticipantsToChangeName</td>
+<td align="left">Boolean</td>
+<td align="left">Specifies whether participants are allowed to rename themselves in an instance of the meeting. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowPowerPointSharing</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether PowerPoint live is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowRecording</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether recording is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowTeamworkReactions</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether Teams reactions are enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowTranscription</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether transcription is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">allowWhiteboard</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether whiteboard is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">audioConferencing</td>
+<td align="left">audioConferencing</td>
+<td align="left">The phone access (dial-in) information for the virtual event session. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">capacity</td>
+<td align="left">Int32</td>
+<td align="left">Represents the expected number of attendees for the virtual event session.</td>
+</tr>
+<tr>
+<td align="left">chatInfo</td>
+<td align="left">chatInfo</td>
+<td align="left">The chat information associated with the virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">chatRestrictions</td>
+<td align="left">chatRestrictions</td>
+<td align="left">Specifies the configuration settings for meeting chat restrictions. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">cloudVideoInteropInfo</td>
+<td align="left">cloudVideoInteropInfo</td>
+<td align="left">Conferencing device integration settings for Cloud Video Interop (CVI). Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">endDateTime</td>
+<td align="left">DateTimeTimeZone</td>
+<td align="left">The virtual event session end time.</td>
+</tr>
+<tr>
+<td align="left">expiryDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">Indicates the date and time when the meeting resource expires. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier of the virtual event session. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">isEndToEndEncryptionEnabled</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether end-to-end encryption (E2EE) is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">isEntryExitAnnounced</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether to announce when callers join or leave. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">joinInformation</td>
+<td align="left">itemBody</td>
+<td align="left">The join information of the virtual event session. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">joinMeetingIdSettings</td>
+<td align="left">joinMeetingIdSettings</td>
+<td align="left">Specifies the <strong>joinMeetingId</strong>, the meeting passcode, and the requirement for the passcode. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">joinWebUrl</td>
+<td align="left">String</td>
+<td align="left">The join URL of the virtual event session. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">lobbyBypassSettings</td>
+<td align="left">lobbyBypassSettings</td>
+<td align="left">Specifies which participants can bypass the meeting lobby. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">meetingOptionsWebUrl</td>
+<td align="left">String</td>
+<td align="left">Provides the URL to the Teams meeting options page for the specified meeting. This link allows <em>only the organizer</em> to configure meeting settings. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">meetingSpokenLanguageTag</td>
+<td align="left">String</td>
+<td align="left">Specifies the spoken language used during the meeting for recording and transcription purposes. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">meetingType</td>
+<td align="left">onlineMeetingType</td>
+<td align="left">The type of the online meeting. The possible values are: <code>adhoc</code>, <code>scheduled</code>, <code>recurring</code>, <code>broadcast</code>, <code>meetnow</code>, <code>unknownFutureValue</code>. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">recordAutomatically</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether to record the virtual event session automatically. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">sensitivityLabelAssignment</td>
+<td align="left">onlineMeetingSensitivityLabelAssignment</td>
+<td align="left">Specifies the sensitivity label applied to the Teams meeting. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">startDateTime</td>
+<td align="left">DateTimeTimeZone</td>
+<td align="left">The virtual event session start time.</td>
+</tr>
+<tr>
+<td align="left">subject</td>
+<td align="left">String</td>
+<td align="left">The subject of the virtual event session. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">videoOnDemandWebUrl</td>
+<td align="left">String</td>
+<td align="left">The URL of the video on demand (VOD) for Microsoft Teams events that allows webinar and town hall organizers to quickly publish and share event recordings.</td>
+</tr>
+<tr>
+<td align="left">videoTeleconferenceId</td>
+<td align="left">String</td>
+<td align="left">The video teleconferencing ID. Read-only. Inherited from onlineMeetingBase.</td>
+</tr>
+<tr>
+<td align="left">watermarkProtection</td>
+<td align="left">watermarkProtectionValues</td>
+<td align="left">Specifies whether the client application should apply a watermark to a content type. Inherited from onlineMeetingBase.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>virtualEventTownhall</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/virtualeventtownhall?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">attendanceIntervals</td>
-<td style="text-align: left;">attendanceInterval collection</td>
-<td style="text-align: left;">List of time periods between joining and leaving a meeting.</td>
-</tr>
-<tr>
-<td style="text-align: left;">emailAddress</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Email address of the user associated with this attendance record.</td>
-</tr>
-<tr>
-<td style="text-align: left;">engagements</td>
-<td style="text-align: left;">meetingEngagement collection</td>
-<td style="text-align: left;">The list of real-time participant interaction behaviors during a meeting.</td>
-</tr>
-<tr>
-<td style="text-align: left;">externalRegistrationInformation</td>
-<td style="text-align: left;">virtualEventExternalRegistrationInformation</td>
-<td style="text-align: left;">The external information for a virtualEventRegistration.</td>
-</tr>
-<tr>
-<td style="text-align: left;">identity</td>
-<td style="text-align: left;">identity</td>
-<td style="text-align: left;">The identity of the user associated with this attendance record. The specific type is one of the following derived types of identity, depending on the user type: communicationsUserIdentity, azureCommunicationServicesUserIdentity.</td>
-</tr>
-<tr>
-<td style="text-align: left;">registrationId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Unique identifier of a virtualEventRegistration that is available to all participants registered for the virtualEventWebinar.</td>
-</tr>
-<tr>
-<td style="text-align: left;">role</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Role of the attendee. The possible values are: <code>None</code>, <code>Attendee</code>, <code>Presenter</code>, and <code>Organizer</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">totalAttendanceInSeconds</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">Total duration of the attendances in seconds.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_meetingAttendanceReport2" role="tabpanel" data-tab="meetingAttendanceReport2" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/meetingattendancereport?view=graph-rest-1.0&amp;tabs=http">meetingAttendanceReport</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">externalEventInformation</td>
-<td style="text-align: left;">virtualEventExternalInformation collection</td>
-<td style="text-align: left;">The external information of a virtual event. Returned only for event organizers or coorganizers. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Unique identifier for the attendance report. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingEndDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">UTC time when the meeting ended. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingStartDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">UTC time when the meeting started. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">totalParticipantCount</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">Total number of participants. Read-only.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_onlineMeeting3" role="tabpanel" data-tab="onlineMeeting3" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/onlinemeeting?view=graph-rest-1.0&amp;tabs=http">onlineMeeting</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">allowAttendeeToEnableCamera</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether attendees can turn on their camera. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowAttendeeToEnableMic</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether attendees can turn on their microphone. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowBreakoutRooms</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether breakout rooms are enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowCopyingAndSharingMeetingContent</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether the ability to copy and share meeting content is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowedLobbyAdmitters</td>
-<td style="text-align: left;">allowedLobbyAdmitterRoles</td>
-<td style="text-align: left;">Specifies the users who can admit from the lobby. The possible values are: <code>organizerAndCoOrganizersAndPresenters</code>, <code>organizerAndCoOrganizers</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowedPresenters</td>
-<td style="text-align: left;">onlineMeetingPresenters</td>
-<td style="text-align: left;">Specifies who can be a presenter in a meeting. Possible values are listed in the following table. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowLiveShare</td>
-<td style="text-align: left;">meetingLiveShareOptions</td>
-<td style="text-align: left;">Indicates whether live share is enabled for the meeting. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowMeetingChat</td>
-<td style="text-align: left;">meetingChatMode</td>
-<td style="text-align: left;">Specifies the mode of meeting chat. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowParticipantsToChangeName</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Specifies if participants are allowed to rename themselves in an instance of the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowPowerPointSharing</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether PowerPoint live is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowTeamworkReactions</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether Teams reactions are enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowRecording</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether recording is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowTeamworkReactions</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether Teams reactions are enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowTranscription</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether transcription is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowWhiteboard</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether whiteboard is enabled for the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">audioConferencing</td>
-<td style="text-align: left;">audioConferencing</td>
-<td style="text-align: left;">The phone access (dial-in) information for an online meeting. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">chatInfo</td>
-<td style="text-align: left;">chatInfo</td>
-<td style="text-align: left;">The chat information associated with this online meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">chatRestrictions</td>
-<td style="text-align: left;">chatRestrictions</td>
-<td style="text-align: left;">Specifies the configuration settings for meeting chat restrictions. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">cloudVideoInteropInfo</td>
-<td style="text-align: left;">cloudVideoInteropInfo</td>
-<td style="text-align: left;">Conferencing device integration settings for Cloud Video Interop (CVI). Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">creationDateTime</td>
-<td style="text-align: left;">DateTime</td>
-<td style="text-align: left;">The meeting creation time in UTC. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">endDateTime</td>
-<td style="text-align: left;">DateTime</td>
-<td style="text-align: left;">The meeting end time in UTC. Required when you create an online meeting.</td>
-</tr>
-<tr>
-<td style="text-align: left;">expiryDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Indicates the date and time when the meeting resource expires. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">externalId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The external ID that is a custom identifier. Optional.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The default ID associated with the online meeting. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">isEndToEndEncryptionEnabled</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether end-to-end encryption (E2EE) is enabled for the online meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">isEntryExitAnnounced</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether to announce when callers join or leave. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">joinInformation</td>
-<td style="text-align: left;">itemBody</td>
-<td style="text-align: left;">The join information in the language and locale variant specified in the <code>Accept-Language</code> request HTTP header. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">joinMeetingIdSettings</td>
-<td style="text-align: left;">joinMeetingIdSettings</td>
-<td style="text-align: left;">Specifies the <strong>joinMeetingId</strong>, the meeting passcode, and the requirement for the passcode. Once an <strong>onlineMeeting</strong> is created, the <strong>joinMeetingIdSettings</strong> can't be modified. To make any changes to this property, the meeting needs to be canceled and a new one needs to be created. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">joinWebUrl</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The join URL of the online meeting. The format of the URL may change; therefore, users shouldn't rely on any information extracted from parsing the URL. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">lobbyBypassSettings</td>
-<td style="text-align: left;">lobbyBypassSettings</td>
-<td style="text-align: left;">Specifies which participants can bypass the meeting lobby. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingOptionsWebUrl</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Provides the URL to the Teams meeting options page for the specified meeting. This link allows <em>only the organizer</em> to configure meeting settings. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingSpokenLanguageTag</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Specifies the spoken language used during the meeting for recording and transcription purposes. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingTemplateId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The ID of the meeting template.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingType</td>
-<td style="text-align: left;">onlineMeetingType</td>
-<td style="text-align: left;">The type of the online meeting. The possible values are: <code>adhoc</code>, <code>scheduled</code>, <code>recurring</code>, <code>broadcast</code>, <code>meetnow</code>, <code>unknownFutureValue</code>. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">participants</td>
-<td style="text-align: left;">meetingParticipants</td>
-<td style="text-align: left;">The participants associated with the online meeting, including the organizer and the attendees.</td>
-</tr>
-<tr>
-<td style="text-align: left;">recordAutomatically</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether to record the meeting automatically. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">sensitivityLabelAssignment</td>
-<td style="text-align: left;">onlineMeetingSensitivityLabelAssignment</td>
-<td style="text-align: left;">Specifies the sensitivity label applied to the Teams meeting.</td>
-</tr>
-<tr>
-<td style="text-align: left;">shareMeetingChatHistoryDefault</td>
-<td style="text-align: left;">meetingChatHistoryDefaultMode</td>
-<td style="text-align: left;">Specifies whether meeting chat history is shared with participants. The possible values are: <code>all</code>, <code>none</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">startDateTime</td>
-<td style="text-align: left;">DateTime</td>
-<td style="text-align: left;">The meeting start time in UTC.</td>
-</tr>
-<tr>
-<td style="text-align: left;">subject</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The subject of the online meeting. Required when you create an online meeting.</td>
-</tr>
-<tr>
-<td style="text-align: left;">videoTeleconferenceId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The video teleconferencing ID. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">watermarkProtection</td>
-<td style="text-align: left;">watermarkProtectionValues</td>
-<td style="text-align: left;">Specifies whether the client application should apply a watermark a content type. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">attendeeReport (deprecated)</td>
-<td style="text-align: left;">Stream</td>
-<td style="text-align: left;">The content stream of the attendee report of a Microsoft Teams live event. Read-only.</td>
-</tr>
-<tr>
-<td style="text-align: left;">broadcastSettings (deprecated)</td>
-<td style="text-align: left;">broadcastMeetingSettings</td>
-<td style="text-align: left;">Settings related to a live event.</td>
-</tr>
-<tr>
-<td style="text-align: left;">isBroadcast (deprecated)</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether this meeting is a Teams live event.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_virtualEvent4" role="tabpanel" data-tab="virtualEvent4" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/virtualevent?view=graph-rest-1.0&amp;tabs=http">virtualEvent</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">createdBy</td>
-<td style="text-align: left;">communicationsIdentitySet</td>
-<td style="text-align: left;">The identity information for the creator of the virtual event. Inherited from virtualEvent.</td>
-</tr>
-<tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">itemBody</td>
-<td style="text-align: left;">A description of the virtual event.</td>
-</tr>
-<tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The display name of the virtual event.</td>
-</tr>
-<tr>
-<td style="text-align: left;">endDateTime</td>
-<td style="text-align: left;">dateTimeTimeZone</td>
-<td style="text-align: left;">The end time of the virtual event. The <strong>timeZone</strong> property <em>can</em> be set to any of the time zones currently supported by Windows. For details on how to get all available time zones using PowerShell, see Get-TimeZone.</td>
-</tr>
-<tr>
-<td style="text-align: left;">externalEventInformation</td>
-<td style="text-align: left;">virtualEventExternalInformation collection</td>
-<td style="text-align: left;">The external information of a virtual event. Returned only for event organizers or coorganizers; otherwise, <code>null</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier of the virtual event. Inherited from entity.</td>
-</tr>
-<tr>
-<td style="text-align: left;">isRegistrationRequired</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether attendee registration is enabled for the virtual event.</td>
-</tr>
-<tr>
-<td style="text-align: left;">settings</td>
-<td style="text-align: left;">virtualEventSettings</td>
-<td style="text-align: left;">The virtual event settings.</td>
-</tr>
-<tr>
-<td style="text-align: left;">startDateTime</td>
-<td style="text-align: left;">dateTimeTimeZone</td>
-<td style="text-align: left;">Start time of the virtual event. The <strong>timeZone</strong> property <em>can</em> be set to any of the time zones currently supported by Windows. For details on how to get all available time zones using PowerShell, see Get-TimeZone.</td>
-</tr>
-<tr>
-<td style="text-align: left;">status</td>
-<td style="text-align: left;">virtualEventStatus</td>
-<td style="text-align: left;">The status of the virtual event. The possible values are: <code>draft</code>, <code>published</code>, <code>canceled</code>, and <code>unknownFutureValue</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_virtualEventSession5" role="tabpanel" data-tab="virtualEventSession5" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/virtualeventsession?view=graph-rest-1.0&amp;tabs=http">virtualEventSession</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">allowAttendeeToEnableCamera</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether attendees can turn on their camera. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowAttendeeToEnableMic</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether attendees can turn on their microphone. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowBreakoutRooms</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether breakout rooms are enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowCopyingAndSharingMeetingContent</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether the ability to copy and share meeting content is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowedLobbyAdmitters</td>
-<td style="text-align: left;">allowedLobbyAdmitterRoles</td>
-<td style="text-align: left;">Specifies the users who can admit from the lobby. The possible values are: <code>organizerAndCoOrganizersAndPresenters</code>, <code>organizerAndCoOrganizers</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowedPresenters</td>
-<td style="text-align: left;">onlineMeetingPresenters</td>
-<td style="text-align: left;">Specifies who can be a presenter in a virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowLiveShare</td>
-<td style="text-align: left;">meetingLiveShareOptions</td>
-<td style="text-align: left;">Indicates whether live share is enabled for the virtual event session. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>unknownFutureValue</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowMeetingChat</td>
-<td style="text-align: left;">meetingChatMode</td>
-<td style="text-align: left;">Specifies the mode of meeting chat. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowParticipantsToChangeName</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Specifies whether participants are allowed to rename themselves in an instance of the meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowPowerPointSharing</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether PowerPoint live is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowRecording</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether recording is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowTeamworkReactions</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether Teams reactions are enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowTranscription</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether transcription is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">allowWhiteboard</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether whiteboard is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">audioConferencing</td>
-<td style="text-align: left;">audioConferencing</td>
-<td style="text-align: left;">The phone access (dial-in) information for the virtual event session. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">capacity</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">Represents the expected number of attendees for the virtual event session.</td>
-</tr>
-<tr>
-<td style="text-align: left;">chatInfo</td>
-<td style="text-align: left;">chatInfo</td>
-<td style="text-align: left;">The chat information associated with the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">chatRestrictions</td>
-<td style="text-align: left;">chatRestrictions</td>
-<td style="text-align: left;">Specifies the configuration settings for meeting chat restrictions. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">cloudVideoInteropInfo</td>
-<td style="text-align: left;">cloudVideoInteropInfo</td>
-<td style="text-align: left;">Conferencing device integration settings for Cloud Video Interop (CVI). Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">endDateTime</td>
-<td style="text-align: left;">DateTimeTimeZone</td>
-<td style="text-align: left;">The virtual event session end time.</td>
-</tr>
-<tr>
-<td style="text-align: left;">expiryDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">Indicates the date and time when the meeting resource expires. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier of the virtual event session. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">isEndToEndEncryptionEnabled</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether end-to-end encryption (E2EE) is enabled for the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">isEntryExitAnnounced</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether to announce when callers join or leave. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">joinInformation</td>
-<td style="text-align: left;">itemBody</td>
-<td style="text-align: left;">The join information of the virtual event session. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">joinMeetingIdSettings</td>
-<td style="text-align: left;">joinMeetingIdSettings</td>
-<td style="text-align: left;">Specifies the <strong>joinMeetingId</strong>, the meeting passcode, and the requirement for the passcode. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">joinWebUrl</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The join URL of the virtual event session. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">lobbyBypassSettings</td>
-<td style="text-align: left;">lobbyBypassSettings</td>
-<td style="text-align: left;">Specifies which participants can bypass the meeting lobby. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingOptionsWebUrl</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Provides the URL to the Teams meeting options page for the specified meeting. This link allows <em>only the organizer</em> to configure meeting settings. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingSpokenLanguageTag</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Specifies the spoken language used during the meeting for recording and transcription purposes. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">meetingType</td>
-<td style="text-align: left;">onlineMeetingType</td>
-<td style="text-align: left;">The type of the online meeting. The possible values are: <code>adhoc</code>, <code>scheduled</code>, <code>recurring</code>, <code>broadcast</code>, <code>meetnow</code>, <code>unknownFutureValue</code>. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">recordAutomatically</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether to record the virtual event session automatically. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">sensitivityLabelAssignment</td>
-<td style="text-align: left;">onlineMeetingSensitivityLabelAssignment</td>
-<td style="text-align: left;">Specifies the sensitivity label applied to the Teams meeting. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">startDateTime</td>
-<td style="text-align: left;">DateTimeTimeZone</td>
-<td style="text-align: left;">The virtual event session start time.</td>
-</tr>
-<tr>
-<td style="text-align: left;">subject</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The subject of the virtual event session. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">videoOnDemandWebUrl</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The URL of the video on demand (VOD) for Microsoft Teams events that allows webinar and town hall organizers to quickly publish and share event recordings.</td>
-</tr>
-<tr>
-<td style="text-align: left;">videoTeleconferenceId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The video teleconferencing ID. Read-only. Inherited from onlineMeetingBase.</td>
-</tr>
-<tr>
-<td style="text-align: left;">watermarkProtection</td>
-<td style="text-align: left;">watermarkProtectionValues</td>
-<td style="text-align: left;">Specifies whether the client application should apply a watermark to a content type. Inherited from onlineMeetingBase.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_virtualEventTownhall6" role="tabpanel" data-tab="virtualEventTownhall6" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/virtualeventtownhall?view=graph-rest-1.0&amp;tabs=http">virtualEventTownhall</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">audience</td>
-<td style="text-align: left;">meetingAudience</td>
-<td style="text-align: left;">The audience to whom the town hall is visible. The possible values are: <code>everyone</code>, <code>organization</code>, and <code>unknownFutureValue</code>.</td>
+<tbody><tr>
+<td align="left">audience</td>
+<td align="left">meetingAudience</td>
+<td align="left">The audience to whom the town hall is visible. The possible values are: <code>everyone</code>, <code>organization</code>, and <code>unknownFutureValue</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">capacity</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">Represents the expected number of attendees for the town hall.</td>
+<td align="left">capacity</td>
+<td align="left">Int32</td>
+<td align="left">Represents the expected number of attendees for the town hall.</td>
 </tr>
 <tr>
-<td style="text-align: left;">coOrganizers</td>
-<td style="text-align: left;">communicationsUserIdentity collection</td>
-<td style="text-align: left;">Identity information of the coorganizers of the town hall.</td>
+<td align="left">coOrganizers</td>
+<td align="left">communicationsUserIdentity collection</td>
+<td align="left">Identity information of the coorganizers of the town hall.</td>
 </tr>
 <tr>
-<td style="text-align: left;">createdBy</td>
-<td style="text-align: left;">communicationsIdentitySet</td>
-<td style="text-align: left;">Identity information of the creator of the town hall. Inherited from virtualEvent. Read-only.</td>
+<td align="left">createdBy</td>
+<td align="left">communicationsIdentitySet</td>
+<td align="left">Identity information of the creator of the town hall. Inherited from virtualEvent. Read-only.</td>
 </tr>
 <tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">itemBody</td>
-<td style="text-align: left;">Description of the town hall. Inherited from virtualEvent.</td>
+<td align="left">description</td>
+<td align="left">itemBody</td>
+<td align="left">Description of the town hall. Inherited from virtualEvent.</td>
 </tr>
 <tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Display name of the town hall. Inherited from virtualEvent.</td>
+<td align="left">displayName</td>
+<td align="left">String</td>
+<td align="left">Display name of the town hall. Inherited from virtualEvent.</td>
 </tr>
 <tr>
-<td style="text-align: left;">endDateTime</td>
-<td style="text-align: left;">dateTimeTimeZone</td>
-<td style="text-align: left;">Date and time when the town hall ends. The <strong>timeZone</strong> property <em>can</em> be set to any of the time zones currently supported by Windows. For details on how to get all available time zones using PowerShell, see Get-TimeZone. Inherited from virtualEvent.</td>
+<td align="left">endDateTime</td>
+<td align="left">dateTimeTimeZone</td>
+<td align="left">Date and time when the town hall ends. The <strong>timeZone</strong> property <em>can</em> be set to any of the time zones currently supported by Windows. For details on how to get all available time zones using PowerShell, see Get-TimeZone. Inherited from virtualEvent.</td>
 </tr>
 <tr>
-<td style="text-align: left;">externalEventInformation</td>
-<td style="text-align: left;">virtualEventExternalInformation collection</td>
-<td style="text-align: left;">The external information of a town hall. Returned only for event organizers or coorganizers; otherwise, <code>null</code>.</td>
+<td align="left">externalEventInformation</td>
+<td align="left">virtualEventExternalInformation collection</td>
+<td align="left">The external information of a town hall. Returned only for event organizers or coorganizers; otherwise, <code>null</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Unique identifier of the town hall. Inherited from entity. Read-only.</td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Unique identifier of the town hall. Inherited from entity. Read-only.</td>
 </tr>
 <tr>
-<td style="text-align: left;">invitedAttendees</td>
-<td style="text-align: left;">identity collection</td>
-<td style="text-align: left;">The attendees invited to the town hall. The supported identities are: communicationsUserIdentity and communicationsGuestIdentity.</td>
+<td align="left">invitedAttendees</td>
+<td align="left">identity collection</td>
+<td align="left">The attendees invited to the town hall. The supported identities are: communicationsUserIdentity and communicationsGuestIdentity.</td>
 </tr>
 <tr>
-<td style="text-align: left;">isInviteOnly</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether the town hall is only open to invited people and groups within your organization. The <strong>isInviteOnly</strong> property can only be <code>true</code> if the value of the <strong>audience</strong> property is set to <code>organization</code>.</td>
+<td align="left">isInviteOnly</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether the town hall is only open to invited people and groups within your organization. The <strong>isInviteOnly</strong> property can only be <code>true</code> if the value of the <strong>audience</strong> property is set to <code>organization</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">isRegistrationRequired</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether attendee registration is enabled for the town hall. Inherited from virtualEvent.</td>
+<td align="left">isRegistrationRequired</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether attendee registration is enabled for the town hall. Inherited from virtualEvent.</td>
 </tr>
 <tr>
-<td style="text-align: left;">settings</td>
-<td style="text-align: left;">virtualEventSettings</td>
-<td style="text-align: left;">The virtual event settings.</td>
+<td align="left">settings</td>
+<td align="left">virtualEventSettings</td>
+<td align="left">The virtual event settings.</td>
 </tr>
 <tr>
-<td style="text-align: left;">startDateTime</td>
-<td style="text-align: left;">dateTimeTimeZone</td>
-<td style="text-align: left;">Date and time when the town hall starts. The <strong>timeZone</strong> property <em>can</em> be set to any of the time zones currently supported by Windows. For details on how to get all available time zones using PowerShell, see Get-TimeZone. Inherited from virtualEvent.</td>
+<td align="left">startDateTime</td>
+<td align="left">dateTimeTimeZone</td>
+<td align="left">Date and time when the town hall starts. The <strong>timeZone</strong> property <em>can</em> be set to any of the time zones currently supported by Windows. For details on how to get all available time zones using PowerShell, see Get-TimeZone. Inherited from virtualEvent.</td>
 </tr>
 <tr>
-<td style="text-align: left;">status</td>
-<td style="text-align: left;">virtualEventStatus</td>
-<td style="text-align: left;">Status of the town hall. The possible values are: <code>draft</code>, <code>published</code>, <code>canceled</code>, and <code>unknownFutureValue</code>. Inherited from virtualEvent.</td>
+<td align="left">status</td>
+<td align="left">virtualEventStatus</td>
+<td align="left">Status of the town hall. The possible values are: <code>draft</code>, <code>published</code>, <code>canceled</code>, and <code>unknownFutureValue</code>. Inherited from virtualEvent.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_virtualEventWebinar7" role="tabpanel" data-tab="virtualEventWebinar7" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/virtualeventwebinar?view=graph-rest-1.0&amp;tabs=http">virtualEventWebinar</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>virtualEventWebinar</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/virtualeventwebinar?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
 <th>Property</th>
@@ -1065,8 +683,7 @@
 <th>Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
+<tbody><tr>
 <td>audience</td>
 <td>meetingAudience</td>
 <td>To whom the webinar is visible. The possible values are: <code>everyone</code>, <code>organization</code>, and <code>unknownFutureValue</code>.</td>
@@ -1126,29 +743,6 @@
 <td>virtualEventStatus</td>
 <td>Status of the webinar. The possible values are: <code>draft</code>, <code>published</code>, <code>canceled</code>, and <code>unknownFutureValue</code>. Inherited from virtualEvent.</td>
 </tr>
-</tbody>
-</table>
-</section>
-</div>
-
-</article>
-
-        <div class="contribution d-print-none">
-        </div>
-
-        <div class="next-article d-print-none border-top" id="nextArticle"></div>
-
-      </div>
-
-    </main>
-
-
-    <footer class="border-top text-secondary">
-      <div class="container-xxl">
-        <div class="flex-fill">
-          <span>Created by <strong><a href='https://merill.net'>merill</a></strong></span> | <span>Sign up to my weekly <a href='https://entra.news'>Entra newsletter</a></span> | <span><a href='https://github.com/merill/graphpermissions.github.io/issues'>Submit feedback</a></span>
-        </div>
-      </div>
-    </footer>
-  </body>
-</html>
+</tbody></table>
+</div> </details> </div> </section> <section data-panel="related" hidden class="stack gap-16" aria-label="Related permissions" data-astro-cid-x3yhueda>  <div class="stack gap-8" data-astro-cid-x3yhueda> <h2 style="font-size:16px" data-astro-cid-x3yhueda>Other OnlineMeetingArtifact permissions</h2> <div class="row wrap gap-8" data-astro-cid-x3yhueda><a class="pill mono" href="/permission/OnlineMeetingArtifact.Read.Chat.html" data-astro-cid-x3yhueda>OnlineMeetingArtifact.Read.Chat</a></div> </div> </section> </article> <aside style="flex:1 1 300px;max-width:380px" class="stack gap-16" data-astro-cid-x3yhueda> <div class="card stack gap-12" data-astro-cid-x3yhueda> <div class="stack gap-6" data-astro-cid-x3yhueda> <span class="xs subtle" data-astro-cid-x3yhueda>Microsoft privilege level</span> <span class="reach l3" role="img" aria-label="Privilege level 3 of 4: High" title="Microsoft privilege level 3 of 4"><span></span><span></span><span></span><span></span></span> <span class="xs muted" data-astro-cid-x3yhueda> High (3 of 4).
+ Least privileged for 13 of its 13 APIs, 10 in v1.0. </span> </div> <div style="height:1px;background:var(--hover)" data-astro-cid-x3yhueda></div> <div class="stack gap-4" data-astro-cid-x3yhueda><span class="xs subtle" data-astro-cid-x3yhueda>Application permission ID</span><span class="mono xs row gap-8" style="justify-content:space-between" data-astro-cid-x3yhueda>df01ed3b-eb61-4eca-9965-6b3d789751b2<button type="button" class="icon-btn" style="width:26px;height:26px" data-copy="df01ed3b-eb61-4eca-9965-6b3d789751b2" aria-label="Copy application permission ID" data-astro-cid-x3yhueda><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><rect x="8" y="8" width="12" height="12" rx="2" data-astro-cid-x3yhueda></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" data-astro-cid-x3yhueda></path></svg></button></span></div> <div class="stack gap-4" data-astro-cid-x3yhueda><span class="xs subtle" data-astro-cid-x3yhueda>Delegated permission ID</span><span class="mono xs row gap-8" style="justify-content:space-between" data-astro-cid-x3yhueda>110e5abb-a10c-4b59-8b55-9b4daa4ef743<button type="button" class="icon-btn" style="width:26px;height:26px" data-copy="110e5abb-a10c-4b59-8b55-9b4daa4ef743" aria-label="Copy delegated permission ID" data-astro-cid-x3yhueda><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><rect x="8" y="8" width="12" height="12" rx="2" data-astro-cid-x3yhueda></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" data-astro-cid-x3yhueda></path></svg></button></span></div> <a class="btn" href="/compare.html?a=OnlineMeetingArtifact.Read.All&amp;b=OnlineMeetingArtifact.Read.Chat" data-astro-cid-x3yhueda>Compare with OnlineMeetingArtifact.Read.Chat</a> </div> <div class="card stack gap-8" style="background:var(--accent-bg);border-color:var(--accent-border)" data-random-newsletter data-astro-cid-x3yhueda> <span class="eyebrow" style="color:var(--accent-fg)" data-astro-cid-x3yhueda>Weekly newsletter</span> <strong data-nl-name data-astro-cid-x3yhueda>Admin.News</strong> <p class="small muted" data-nl-blurb data-astro-cid-x3yhueda>Weekly Microsoft security and admin newsletters, free.</p> <a class="btn btn-primary" style="align-self:flex-start;background:var(--accent-fg);border-color:var(--accent-fg);color:#fff" href="https://admin.news" data-nl-link data-astro-cid-x3yhueda>Subscribe</a> </div> <div class="card-dark stack gap-10" data-astro-cid-x3yhueda> <strong style="font-size:15px" data-astro-cid-x3yhueda>Who has OnlineMeetingArtifact.Read.All in your tenant?</strong> <p class="small" data-astro-cid-x3yhueda>Run the free, open-source Maester tests <a href="https://maester.dev/docs/tests/MT.1050" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1050</a>, <a href="https://maester.dev/docs/tests/MT.1051" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1051</a>, <a href="https://maester.dev/docs/tests/MT.1077" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1077</a> and <a href="https://maester.dev/docs/tests/MT.1079" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1079</a> to find apps with risky permissions. Maester Cloud runs them on a schedule and alerts you on new consents.</p> <a class="btn btn-primary" href="https://maester.cloud" data-astro-cid-x3yhueda>Monitor with Maester Cloud</a> <a href="https://maester.dev" class="small" style="text-align:center" data-astro-cid-x3yhueda>See the Maester tests</a> </div> <div class="card stack gap-10" data-astro-cid-x3yhueda> <strong class="small" data-astro-cid-x3yhueda>Ask AI about this permission</strong> <div class="row wrap gap-6" data-astro-cid-x3yhueda> <a class="btn btn-sm" href="https://claude.ai/new?q=I'm%20reviewing%20the%20Microsoft%20Graph%20permission%20OnlineMeetingArtifact.Read.All.%20Using%20https%3A%2F%2Fgraphpermissions.merill.net%2Fpermission%2FOnlineMeetingArtifact.Read.All.md%2C%20explain%20what%20an%20app%20with%20this%20permission%20can%20access%2C%20the%20risks%2C%20and%20whether%20a%20less%20privileged%20permission%20would%20work%20for%20my%20scenario%3A%20" target="_blank" rel="noopener" data-astro-cid-x3yhueda>Open in Claude</a> <a class="btn btn-sm" href="https://chatgpt.com/?q=I'm%20reviewing%20the%20Microsoft%20Graph%20permission%20OnlineMeetingArtifact.Read.All.%20Using%20https%3A%2F%2Fgraphpermissions.merill.net%2Fpermission%2FOnlineMeetingArtifact.Read.All.md%2C%20explain%20what%20an%20app%20with%20this%20permission%20can%20access%2C%20the%20risks%2C%20and%20whether%20a%20less%20privileged%20permission%20would%20work%20for%20my%20scenario%3A%20" target="_blank" rel="noopener" data-astro-cid-x3yhueda>Open in ChatGPT</a> <button type="button" class="btn btn-sm" data-copy-url="/permission/OnlineMeetingArtifact.Read.All.md" data-astro-cid-x3yhueda>Copy as Markdown</button> </div> <div style="height:1px;background:var(--hover)" data-astro-cid-x3yhueda></div> <strong class="small" data-astro-cid-x3yhueda>Use it from your AI assistant</strong> <p class="small muted" data-astro-cid-x3yhueda><a class="link" href="https://lokka.dev" data-astro-cid-x3yhueda>Lokka</a> lets Claude, Copilot and other agents call these APIs with the permissions you grant it. Give your agent current Graph knowledge with <a class="link" href="https://graph.pm" data-astro-cid-x3yhueda>graph.pm</a>, or connect it to this site's <a class="link" href="/developers.html#mcp" data-astro-cid-x3yhueda>MCP server</a>.</p> </div> </aside> </div>  </main> <footer class="site-footer"> <div class="container"> <div class="cols"> <div class="stack gap-12" style="flex: 1 1 360px"> <div class="row gap-8"> <span class="eyebrow">Featured project</span> <span class="row gap-4" role="group" aria-label="Choose featured project"> <button type="button" data-feature-dot="maester" aria-label="Show Maester Cloud" style="width:8px;height:8px;padding:0;border:0;border-radius:999px;cursor:pointer;background:var(--border-strong)"></button> <button type="button" data-feature-dot="adminnews" aria-label="Show Admin.News" style="width:8px;height:8px;padding:0;border:0;border-radius:999px;cursor:pointer;background:var(--border-strong)"></button> </span> </div> <div data-feature="maester" class="card-dark stack gap-10"> <strong style="font-size:19px">Maester Cloud</strong> <p class="small">Maester Cloud turns your daily Maester results into a continuous security record for Microsoft Entra and Microsoft 365, with history, drift detection and alerts when risky app permissions appear.</p> <a class="btn btn-primary" style="align-self:flex-start" href="https://maester.cloud">Explore Maester Cloud</a> </div> <div data-feature="adminnews" class="card stack gap-10" hidden> <strong style="font-size:19px">Admin.News</strong> <p class="small muted">Weekly Microsoft security and admin newsletters for Entra, Intune, Defender, Active Directory, Purview and Microsoft AI, curated by practitioners who run these products every day.</p> <a class="btn btn-primary" style="align-self:flex-start" href="https://admin.news">Pick your newsletters</a> </div> <p class="small muted">Found this useful? <a class="link" href="https://github.com/sponsors/merill">Sponsor Merill on GitHub</a> to keep these community tools free.</p> </div> <nav aria-label="Newsletters"> <span class="eyebrow">Weekly newsletters</span> <a href="https://entra.news">Entra News</a><a href="https://intune.admin.news">Intune News</a><a href="https://defender.admin.news">Defender News</a><a href="https://ad.admin.news">AD News</a><a href="https://purview.admin.news">Purview News</a><a href="https://msai.ms">Microsoft AI News</a><a href="https://maester.news">Maester News</a> <a href="https://entra.chat">Entra.Chat podcast</a> </nav> <nav aria-label="Community projects"> <span class="eyebrow">Community projects</span> <a href="https://maester.dev">Maester</a><a href="https://lokka.dev">Lokka</a><a href="https://graph.pm">graph.pm</a><a href="https://cmd.ms">cmd.ms</a><a href="https://mc.merill.net">M365 Message Center Archive</a><a href="https://graphxray.merill.net">Graph X-Ray</a><a href="https://idpowertoys.merill.net">idPowerToys</a> </nav> <nav aria-label="Developers and AI"> <span class="eyebrow">Developers and AI</span> <a href="/developers.html">JSON API</a> <a href="/developers.html#mcp">MCP server</a> <a href="/llms.txt">llms.txt</a> <a href="/changes/rss.xml">What changed (RSS)</a> <a href="https://github.com/merill/GraphPermission">Source on GitHub</a> </nav> </div> <div class="bottom"> <span>Data refreshed 5 Dec 2026 · rebuilt twice a day from the Microsoft Graph docs and Microsoft's permissions reference</span> <span class="spacer"></span> <a href="/about.html">About</a> <a href="https://github.com/merill/GraphPermission/issues">Report an issue</a> <a href="https://merill.net">merill.net</a> </div> </div> </footer><script type="module">var e=[`maester`,`adminnews`];function t(e){document.querySelectorAll(`[data-feature]`).forEach(t=>{t.hidden=t.dataset.feature!==e}),document.querySelectorAll(`[data-feature-dot]`).forEach(t=>{t.style.background=t.dataset.featureDot===e?`var(--fg)`:`var(--border-strong)`,t.setAttribute(`aria-pressed`,String(t.dataset.featureDot===e))})}t(e[Math.floor(Math.random()*e.length)]),document.querySelectorAll(`[data-feature-dot]`).forEach(e=>e.addEventListener(`click`,()=>t(e.dataset.featureDot)));</script> <dialog class="search" id="search-dialog" aria-label="Search"> <div class="search-input"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="color:var(--subtle)"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg> <label for="search-q" class="sr-only">Search permissions, API paths and cmdlets</label> <input id="search-q" type="search" autocomplete="off" spellcheck="false" placeholder="User.Read.All, GET /users/{id}/memberOf, Get-MgUser…"> <span class="kbd">Esc</span> </div> <div class="search-results" id="search-results" role="listbox"> <p class="small muted" style="padding:12px 10px">Type a permission name, paste an API path or URL, or a PowerShell cmdlet.</p> </div> </dialog><script type="module" src="/assets/SearchDialog.astro_astro_type_script_index_0_lang.CkNvbupA.js"></script> </body> </html><script type="module" src="/assets/_name_.astro_astro_type_script_index_0_lang.B6pU5jLi.js"></script>

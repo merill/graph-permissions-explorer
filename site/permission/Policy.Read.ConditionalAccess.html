@@ -1,680 +1,298 @@
-﻿<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-      <title>Policy.Read.ConditionalAccess | Graph Permissions </title>
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="title" content="Policy.Read.ConditionalAccess | Graph Permissions ">
-      
-      <meta name="description" content="View all the Graph APIs and data exposed when granting Policy.Read.ConditionalAccess to an application.">
-      <link rel="icon" href="../favicon.ico">
-      <link rel="stylesheet" href="../public/docfx.min.css">
-      <link rel="stylesheet" href="../public/main.css">
-      <meta name="docfx:navrel" content="../toc.html">
-      <meta name="docfx:tocrel" content="toc.html">
-      
-      
-      
-      
-      
-      <meta name="loc:inThisArticle" content="In this article">
-      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
-      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
-      <meta name="loc:tocFilter" content="Filter by title">
-      <meta name="loc:nextArticle" content="Next">
-      <meta name="loc:prevArticle" content="Previous">
-      <meta name="loc:themeLight" content="Light">
-      <meta name="loc:themeDark" content="Dark">
-      <meta name="loc:themeAuto" content="Auto">
-      <meta name="loc:changeTheme" content="Change theme">
-      <meta name="loc:copy" content="Copy">
-      <meta name="loc:downloadPdf" content="Download PDF">
-
-      <script type="module" src="./../public/docfx.min.js"></script>
-
-      <script>
-        const theme = localStorage.getItem('theme') || 'auto'
-        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
-      </script>
-
-      <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-X45QH3T4D7"></script>
-      <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-X45QH3T4D7');
-      </script>
-  </head>
-
-  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
-    <header class="bg-body border-bottom">
-      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
-        <div class="container-xxl flex-nowrap">
-          <a class="navbar-brand" href="../index.html">
-            <img id="logo" class="svg" src="../images/logo.svg" alt="">
-            
-          </a>
-          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="bi bi-three-dots"></i>
-          </button>
-          <div class="collapse navbar-collapse" id="navpanel">
-            <div id="navbar">
-            </div>
-          </div>
-        </div>
-      </nav>
-    </header>
-
-    <main class="container-xxl">
-      <div class="toc-offcanvas">
-        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
-          <div class="offcanvas-header">
-            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
-          </div>
-          <div class="offcanvas-body">
-            <nav class="toc" id="toc"></nav>
-          </div>
-        </div>
-      </div>
-
-      <div class="content">
-        <div class="actionbar">
-          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
-            <i class="bi bi-list"></i>
-          </button>
-
-          <nav id="breadcrumb"></nav>
-        </div>
-
-        <article data-uid="">
-<h1 id="policyreadconditionalaccess">Policy.Read.ConditionalAccess</h1>
-
-<blockquote>
-<p>Allows the app to read your organization's conditional access policies on behalf of the signed-in user.</p>
-</blockquote>
-<blockquote>
-<p><strong>Merill's Note</strong></p>
-<p>For an app to access data in Microsoft Graph, the user or administrator must grant it the permissions it needs. This article lists all the Microsoft Graph APIs and your tenant data that can be accessed by the application (vendor/developer) if you consent to the <code>Policy.Read.ConditionalAccess</code> permission.</p>
-<p>To review the permissions granted to the apps in your tenant, run the free, open-source <a href="https://maester.dev">Maester</a> tests for app permissions, such as <a href="https://maester.dev/docs/tests/MT.1050">MT.1050</a> and <a href="https://maester.dev/docs/tests/MT.1051">MT.1051</a> (apps with high-risk permissions that have a path to Global Admin), <a href="https://maester.dev/docs/tests/MT.1077">MT.1077</a> (app registrations with privileged API permissions should not have owners) and <a href="https://maester.dev/docs/tests/MT.1079">MT.1079</a> (unused privileged API permissions on service principals).</p>
-</blockquote>
-<div class="TIP">
-<h5>Tip</h5>
-<p><strong>Monitor your app permissions continuously with Maester Cloud.</strong> <a href="https://maester.cloud">Maester Cloud</a> runs the Maester tests on a schedule, keeps the history of your tenant and alerts you when risky app permissions or new consents show up.</p>
-<p><a class='btn btn-primary' href='https://maester.cloud' target='_blank'>Monitor with Maester Cloud</a></p>
-</div>
-<table>
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Policy.Read.ConditionalAccess permission: APIs, data and least privilege | Graph Permissions Explorer</title><meta name="description" content="Policy.Read.ConditionalAccess: Read your organization's conditional access policies. 12 Graph APIs, least privileged for 6, 6 PowerShell cmdlets. See exactly what an app can access."><link rel="canonical" href="https://graphpermissions.merill.net/permission/Policy.Read.ConditionalAccess.html"><link rel="alternate" type="text/markdown" href="/permission/Policy.Read.ConditionalAccess.md"><link rel="icon" href="/favicon.ico"><meta property="og:type" content="article"><meta property="og:site_name" content="Graph Permissions Explorer"><meta property="og:title" content="Policy.Read.ConditionalAccess permission: APIs, data and least privilege | Graph Permissions Explorer"><meta property="og:description" content="Policy.Read.ConditionalAccess: Read your organization's conditional access policies. 12 Graph APIs, least privileged for 6, 6 PowerShell cmdlets. See exactly what an app can access."><meta property="og:url" content="https://graphpermissions.merill.net/permission/Policy.Read.ConditionalAccess.html"><meta property="og:image" content="https://graphpermissions.merill.net/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@merill"><link rel="alternate" type="application/rss+xml" title="Graph permission changes" href="/changes/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Permissions","item":"https://graphpermissions.merill.net/permission/"},{"@type":"ListItem","position":2,"name":"Policy","item":"https://graphpermissions.merill.net/permission/#Policy"},{"@type":"ListItem","position":3,"name":"Policy.Read.ConditionalAccess","item":"https://graphpermissions.merill.net/permission/Policy.Read.ConditionalAccess.html"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Policy.Read.ConditionalAccess Microsoft Graph permission","description":"Policy.Read.ConditionalAccess: Read your organization's conditional access policies. 12 Graph APIs, least privileged for 6, 6 PowerShell cmdlets. See exactly what an app can access.","dateModified":"2026-12-05T03:39:59Z","author":{"@type":"Person","name":"Merill Fernando","url":"https://merill.net"},"mainEntityOfPage":"https://graphpermissions.merill.net/permission/Policy.Read.ConditionalAccess.html"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What can an app do with Policy.Read.ConditionalAccess?","acceptedAnswer":{"@type":"Answer","text":"Allows the app to read your organization's conditional access policies on behalf of the signed-in user. It grants access to 12 Microsoft Graph APIs and is the least privileged permission for 6 of them."}},{"@type":"Question","name":"Does Policy.Read.ConditionalAccess need admin consent?","acceptedAnswer":{"@type":"Answer","text":"As an application permission it always needs admin consent. As a delegated permission users can consent to it themselves unless the tenant restricts user consent."}}]}</script><script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script><script async src="https://www.googletagmanager.com/gtag/js?id=G-X45QH3T4D7"></script><script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X45QH3T4D7');
+  </script><link rel="stylesheet" href="/assets/Base.MELEb37f.css"><style>.tab[data-astro-cid-x3yhueda]{color:var(--muted);cursor:pointer;background:0 0;border:0;border-bottom:2px solid #0000;margin-bottom:-1px;padding:10px 14px;font-size:14px}.tab[data-astro-cid-x3yhueda][aria-selected=true]{color:var(--fg);border-bottom-color:var(--fg);font-weight:500}
+</style></head> <body> <a class="sr-only" href="#main">Skip to content</a> <header class="site-header"> <div class="container wide bar"> <a href="/" class="brand" aria-label="Graph Permissions Explorer home"> <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><circle cx="5" cy="18" r="2.5"></circle><circle cx="19" cy="18" r="2.5"></circle><path d="M12 7.5v4M12 11.5 6.5 16M12 11.5l5.5 4.5"></path></svg></span>
+Graph Permissions
+</a> <nav class="nav" aria-label="Main"> <a href="/permission/" aria-current="page">Permissions</a><a href="/finder.html">Least-privilege finder</a><a href="/compare.html">Compare</a><a href="/changes.html">What changed</a><a href="/developers.html">API and AI</a> </nav> <div class="spacer"></div> <button type="button" class="search-trigger" data-open-search> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+Search
+<span class="kbd">⌘K</span> </button> <div class="header-links"> <a class="hide-sm" href="https://lokka.dev">Lokka</a> <a class="hide-sm" href="https://graph.pm">graph.pm</a> <a class="btn btn-sm" href="https://maester.dev">Maester</a> <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle dark mode"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg> </button> </div> </div> </header><script type="module">document.querySelector(`[data-theme-toggle]`)?.addEventListener(`click`,()=>{let e=document.documentElement.classList.toggle(`dark`);try{localStorage.setItem(`theme`,e?`dark`:`light`)}catch{}});</script> <main id="main">  <div class="container wide" style="padding-top:28px;padding-bottom:24px" data-astro-cid-x3yhueda> <nav class="row gap-6 xs subtle" aria-label="Breadcrumb" data-astro-cid-x3yhueda><a href="/permission/" data-astro-cid-x3yhueda>Permissions</a><span data-astro-cid-x3yhueda>/</span><a href="/permission/#Policy" data-astro-cid-x3yhueda>Policy</a><span data-astro-cid-x3yhueda>/</span><span style="color:var(--fg)" data-astro-cid-x3yhueda>Policy.Read.ConditionalAccess</span></nav> </div> <div class="container wide" style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start" data-astro-cid-x3yhueda> <article style="flex:999 1 640px;min-width:0" class="stack gap-24" data-astro-cid-x3yhueda> <header class="stack gap-12" data-astro-cid-x3yhueda> <div class="row wrap gap-6" data-astro-cid-x3yhueda> <span class="pill" data-astro-cid-x3yhueda>Application</span> <span class="pill" data-astro-cid-x3yhueda>Delegated</span> <span class="pill pill-warn" data-astro-cid-x3yhueda>Admin consent required</span>  <span class="xs muted row gap-6" style="margin-left:auto" data-astro-cid-x3yhueda> <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><circle cx="12" cy="12" r="8" data-astro-cid-x3yhueda></circle><path d="M12 8v4l3 2" data-astro-cid-x3yhueda></path></svg> <span data-astro-cid-x3yhueda>Data checked <time datetime="2026-12-05T03:39:59Z" style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>5 Dec 2026</time></span> </span> </div> <h1 class="mono" style="font-size:clamp(28px,4vw,40px);font-weight:500;letter-spacing:-0.03em;overflow-wrap:anywhere" data-astro-cid-x3yhueda> Policy<span style="color:var(--faint)" data-astro-cid-x3yhueda>.</span>Read<span style="color:var(--faint)" data-astro-cid-x3yhueda>.</span>ConditionalAccess </h1> <dl class="row wrap gap-24 xs subtle" style="margin:0" data-astro-cid-x3yhueda> <div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Resource</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>Policy</strong> what it applies to</dd></div><div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Access</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>Read</strong> read only, no changes</dd></div><div data-astro-cid-x3yhueda><dt class="sr-only" data-astro-cid-x3yhueda>Scope</dt><dd style="margin:0" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>ConditionalAccess</strong> how far it reaches</dd></div> </dl> <p style="font-size:16px;line-height:1.6;color:var(--muted);max-width:780px" data-astro-cid-x3yhueda>Allows the app to read your organization&#39;s conditional access policies on behalf of the signed-in user.</p> <p class="small muted" style="max-width:780px" data-astro-cid-x3yhueda><strong style="color:var(--fg);font-weight:500" data-astro-cid-x3yhueda>As an application permission:</strong> Allows the app to read your organization&#39;s conditional access policies, without a signed-in user.</p>  </header> <div class="row wrap gap-4" role="tablist" style="border-bottom:1px solid var(--border)" data-tabs data-astro-cid-x3yhueda> <button role="tab" type="button" data-tab="apis" aria-selected="true" class="tab" data-astro-cid-x3yhueda>APIs <span class="subtle" data-astro-cid-x3yhueda>12</span></button> <button role="tab" type="button" data-tab="powershell" aria-selected="false" class="tab" data-astro-cid-x3yhueda>PowerShell <span class="subtle" data-astro-cid-x3yhueda>6</span></button> <button role="tab" type="button" data-tab="data" aria-selected="false" class="tab" data-astro-cid-x3yhueda>Data it exposes <span class="subtle" data-astro-cid-x3yhueda>8</span></button> <button role="tab" type="button" data-tab="related" aria-selected="false" class="tab" data-astro-cid-x3yhueda>Related permissions</button> </div> <section data-panel="apis" class="stack gap-12" aria-label="APIs" data-astro-cid-x3yhueda>  <div class="row wrap gap-8" data-filters data-astro-cid-x3yhueda> <label class="input" style="flex:1 1 220px;max-width:320px" data-astro-cid-x3yhueda> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="color:var(--subtle)" data-astro-cid-x3yhueda><circle cx="11" cy="11" r="7" data-astro-cid-x3yhueda></circle><path d="m20 20-3.5-3.5" data-astro-cid-x3yhueda></path></svg> <span class="sr-only" data-astro-cid-x3yhueda>Filter APIs</span> <input data-filter-text placeholder="Filter paths or cmdlets" data-astro-cid-x3yhueda> </label> <div class="seg" role="group" aria-label="Method" data-astro-cid-x3yhueda> <button type="button" data-filter-method="" aria-pressed="true" data-astro-cid-x3yhueda>All</button> <button type="button" data-filter-method="GET" aria-pressed="false" data-astro-cid-x3yhueda>GET</button><button type="button" data-filter-method="POST" aria-pressed="false" data-astro-cid-x3yhueda>POST</button><button type="button" data-filter-method="DELETE" aria-pressed="false" data-astro-cid-x3yhueda>DELETE</button> </div> <div class="seg" role="group" aria-label="Permission type" data-astro-cid-x3yhueda> <button type="button" data-filter-scheme="" aria-pressed="true" data-astro-cid-x3yhueda>All</button> <button type="button" data-filter-scheme="app" aria-pressed="false" data-astro-cid-x3yhueda>Application</button> <button type="button" data-filter-scheme="del" aria-pressed="false" data-astro-cid-x3yhueda>Delegated</button> </div> <button type="button" class="toggle" data-filter-least aria-pressed="false" data-astro-cid-x3yhueda><span class="track" data-astro-cid-x3yhueda></span>Only where least privileged</button> <div class="seg" role="group" aria-label="API version" style="margin-left:auto" data-astro-cid-x3yhueda> <button type="button" data-filter-version="all" aria-pressed="false" data-astro-cid-x3yhueda>All</button> <button type="button" data-filter-version="v1" aria-pressed="true" data-astro-cid-x3yhueda>v1.0</button> <button type="button" data-filter-version="beta" aria-pressed="false" data-astro-cid-x3yhueda>beta</button> </div> </div> <div class="table-wrap" data-astro-cid-x3yhueda><div class="table-scroll" data-astro-cid-x3yhueda> <table class="data" data-api-table style="table-layout:fixed;min-width:820px" data-astro-cid-x3yhueda> <thead data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><th style="width:72px" data-astro-cid-x3yhueda>Method</th><th data-astro-cid-x3yhueda>API path</th><th style="width:76px" data-astro-cid-x3yhueda>Works as</th><th style="width:190px" title="A lower privileged permission that also works for this API" data-astro-cid-x3yhueda>Smaller option</th><th style="width:190px" data-astro-cid-x3yhueda>Cmdlet</th></tr></thead> <tbody data-astro-cid-x3yhueda>  <tr class="group" data-group="/identity" data-astro-cid-x3yhueda><td colspan="5" data-astro-cid-x3yhueda><span class="mono" data-astro-cid-x3yhueda>/identity</span> <span class="subtle" style="font-weight:400" data-group-count data-astro-cid-x3yhueda>12</span></td></tr> <tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-v1="1" data-beta="1" data-text="get /identity/conditionalaccess/authenticationcontextclassreferences get-mgidentityconditionalaccessauthenticationcontextclassreference get-mgbetaidentityconditionalaccessauthenticationcontextclassreference" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/conditionalaccessroot-list-authenticationcontextclassreferences?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>conditionalAccess/<wbr>authenticationContextClassReferences</a>   </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><div class="mono xs" data-astro-cid-x3yhueda><a class="link" href="/permission/AuthenticationContext.Read.All.html" data-astro-cid-x3yhueda>AuthenticationContext.Read.All</a></div></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/get-mgidentityconditionalaccessauthenticationcontextclassreference" title="Get-MgIdentityConditionalAccessAuthenticationContextClassReference" rel="nofollow" data-astro-cid-x3yhueda>Get-MgIdentityConditionalAccessAuthenticationContextClassReference</a></div></td> </tr><tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-v1="1" data-beta="1" data-text="get /identity/conditionalaccess/authenticationcontextclassreferences/{id} get-mgidentityconditionalaccessauthenticationcontextclassreference get-mgbetaidentityconditionalaccessauthenticationcontextclassreference" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/authenticationcontextclassreference-get?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>conditionalAccess/<wbr>authenticationContextClassReferences/<wbr><span class="param">{id}</span></a>   </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><div class="mono xs" data-astro-cid-x3yhueda><a class="link" href="/permission/AuthenticationContext.Read.All.html" data-astro-cid-x3yhueda>AuthenticationContext.Read.All</a></div></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/get-mgidentityconditionalaccessauthenticationcontextclassreference" title="Get-MgIdentityConditionalAccessAuthenticationContextClassReference" rel="nofollow" data-astro-cid-x3yhueda>Get-MgIdentityConditionalAccessAuthenticationContextClassReference</a></div></td> </tr><tr data-row data-group-of="/identity" data-m="DELETE" data-app="1" data-del="1" data-v1="1" data-beta="1" data-text="delete /identity/conditionalaccess/authenticationcontextclassreferences/{id} remove-mgbetaidentityconditionalaccessauthenticationcontextclassreference remove-mgidentityconditionalaccessauthenticationcontextclassreference" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-DELETE" data-astro-cid-x3yhueda>DELETE</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/authenticationcontextclassreference-delete?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>conditionalAccess/<wbr>authenticationContextClassReferences/<wbr><span class="param">{id}</span></a>   </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><div class="mono xs" data-astro-cid-x3yhueda><a class="link" href="/permission/AuthenticationContext.ReadWrite.All.html" data-astro-cid-x3yhueda>AuthenticationContext.ReadWrite.All</a></div></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/remove-mgidentityconditionalaccessauthenticationcontextclassreference" title="Remove-MgIdentityConditionalAccessAuthenticationContextClassReference" rel="nofollow" data-astro-cid-x3yhueda>Remove-MgIdentityConditionalAccessAuthenticationContextClassReference</a></div></td> </tr><tr data-row data-group-of="/identity" data-m="POST" data-app="1" data-del="1" data-least="1" data-v1="1" data-beta="1" data-text="post /identity/conditionalaccess/evaluate test-mgidentityconditionalaccess test-mgbetaidentityconditionalaccess" data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-POST" data-astro-cid-x3yhueda>POST</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/conditionalaccessroot-evaluate?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>conditionalAccess/<wbr>evaluate</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span>  </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda><div class="cmd-cell" data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/test-mgidentityconditionalaccess" title="Test-MgIdentityConditionalAccess" rel="nofollow" data-astro-cid-x3yhueda>Test-MgIdentityConditionalAccess</a></div></td> </tr><tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-least="1" data-beta="1" data-text="get /identity/conditionalaccess/plans " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/conditionalaccessroot-list-plans?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>conditionalAccess/<wbr>plans</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-least="1" data-beta="1" data-text="get /identity/conditionalaccess/plans/{id} " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/conditionalaccesspolicyplan-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>conditionalAccess/<wbr>plans/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-least="1" data-beta="1" data-text="get /identity/conditionalaccess/plans/{id}/rules " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/conditionalaccesspolicyplan-list-rules?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>conditionalAccess/<wbr>plans/<wbr><span class="param">{id}</span>/<wbr>rules</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-least="1" data-beta="1" data-text="get /identity/conditionalaccess/plans/{id}/rules/{id} " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/conditionalaccesspolicyrule-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>conditionalAccess/<wbr>plans/<wbr><span class="param">{id}</span>/<wbr>rules/<wbr><span class="param">{id}</span></a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-least="1" data-beta="1" data-text="get /identity/conditionalaccess/settings " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <a class="path" href="https://learn.microsoft.com/graph/api/conditionalaccesssettings-get?view=graph-rest-beta" rel="nofollow" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>conditionalAccess/<wbr>settings</a> <span class="pill-ok pill" title="Least privileged for delegated and application" data-astro-cid-x3yhueda>Least privileged</span> <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-beta="1" data-text="get /identity/securitydefaults " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <span class="path" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>securitydefaults</span>  <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-beta="1" data-text="get /identity/securitydefaults/rules " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <span class="path" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>securitydefaults/<wbr>rules</span>  <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr><tr data-row data-group-of="/identity" data-m="GET" data-app="1" data-del="1" data-beta="1" data-text="get /identity/securitydefaults/rules/{id} " hidden data-astro-cid-x3yhueda> <td data-astro-cid-x3yhueda><span class="method m-GET" data-astro-cid-x3yhueda>GET</span></td> <td data-astro-cid-x3yhueda> <div class="row wrap gap-8" data-astro-cid-x3yhueda> <span class="path" data-astro-cid-x3yhueda>/<wbr>identity/<wbr>securitydefaults/<wbr>rules/<wbr><span class="param">{id}</span></span>  <span class="pill xs" style="padding:0 6px;font-size:11px" data-astro-cid-x3yhueda>beta</span> </div>  </td> <td data-astro-cid-x3yhueda><span class="row gap-4" data-astro-cid-x3yhueda><span class="scheme-badge" title="Application" data-astro-cid-x3yhueda>A</span><span class="scheme-badge" title="Delegated" data-astro-cid-x3yhueda>D</span></span></td> <td data-astro-cid-x3yhueda><span class="faint subtle" data-astro-cid-x3yhueda>—</span></td> <td data-astro-cid-x3yhueda></td> </tr>  <tr data-empty hidden data-astro-cid-x3yhueda><td colspan="5" style="text-align:center;padding:28px" class="muted" data-astro-cid-x3yhueda>No APIs match these filters.</td></tr> </tbody> </table> </div></div> <p class="xs subtle" data-astro-cid-x3yhueda>A = application, D = delegated. Path parameters are shortened to <span class="param mono" data-astro-cid-x3yhueda>{id}</span> and duplicate paths are merged. Least privileged flags come from Microsoft's docs and permissions reference. <span data-shown data-astro-cid-x3yhueda></span></p>  </section> <section data-panel="powershell" hidden class="stack gap-12" aria-label="PowerShell cmdlets" data-astro-cid-x3yhueda> <p class="small muted" data-astro-cid-x3yhueda>Microsoft Graph PowerShell cmdlets that call the APIs above. Connect with <code data-astro-cid-x3yhueda>Connect-MgGraph -Scopes Policy.Read.ConditionalAccess</code>.</p> <div class="table-wrap" data-astro-cid-x3yhueda><div class="table-scroll" data-astro-cid-x3yhueda><table class="data" data-astro-cid-x3yhueda> <thead data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><th data-astro-cid-x3yhueda>Cmdlet</th><th data-astro-cid-x3yhueda>Module</th><th data-astro-cid-x3yhueda>Calls</th></tr></thead> <tbody data-astro-cid-x3yhueda><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/get-mgidentityconditionalaccessauthenticationcontextclassreference" rel="nofollow" data-astro-cid-x3yhueda>Get-MgIdentityConditionalAccessAuthenticationContextClassReference</a></td><td class="xs muted" data-astro-cid-x3yhueda>Identity.SignIns</td><td class="path xs" data-astro-cid-x3yhueda>GET /identity/conditionalAccess/authenticationContextClassReferences, GET /identity/conditionalAccess/authenticationContextClassReferences/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/remove-mgidentityconditionalaccessauthenticationcontextclassreference" rel="nofollow" data-astro-cid-x3yhueda>Remove-MgIdentityConditionalAccessAuthenticationContextClassReference</a></td><td class="xs muted" data-astro-cid-x3yhueda>Identity.SignIns</td><td class="path xs" data-astro-cid-x3yhueda>DELETE /identity/conditionalAccess/authenticationContextClassReferences/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/test-mgidentityconditionalaccess" rel="nofollow" data-astro-cid-x3yhueda>Test-MgIdentityConditionalAccess</a></td><td class="xs muted" data-astro-cid-x3yhueda>Identity.SignIns</td><td class="path xs" data-astro-cid-x3yhueda>POST /identity/conditionalAccess/evaluate</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/get-mgbetaidentityconditionalaccessauthenticationcontextclassreference" rel="nofollow" data-astro-cid-x3yhueda>Get-MgBetaIdentityConditionalAccessAuthenticationContextClassReference</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.Identity.SignIns</td><td class="path xs" data-astro-cid-x3yhueda>GET /identity/conditionalAccess/authenticationContextClassReferences, GET /identity/conditionalAccess/authenticationContextClassReferences/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/remove-mgbetaidentityconditionalaccessauthenticationcontextclassreference" rel="nofollow" data-astro-cid-x3yhueda>Remove-MgBetaIdentityConditionalAccessAuthenticationContextClassReference</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.Identity.SignIns</td><td class="path xs" data-astro-cid-x3yhueda>DELETE /identity/conditionalAccess/authenticationContextClassReferences/{id}</td></tr><tr data-astro-cid-x3yhueda><td data-astro-cid-x3yhueda><a class="cmd" href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/test-mgbetaidentityconditionalaccess" rel="nofollow" data-astro-cid-x3yhueda>Test-MgBetaIdentityConditionalAccess</a></td><td class="xs muted" data-astro-cid-x3yhueda>Beta.Identity.SignIns</td><td class="path xs" data-astro-cid-x3yhueda>POST /identity/conditionalAccess/evaluate</td></tr></tbody> </table></div></div> </section> <section data-panel="data" hidden class="stack gap-12" aria-label="Data it exposes" data-astro-cid-x3yhueda> <p class="small muted" data-astro-cid-x3yhueda>Granting Policy.Read.ConditionalAccess lets an app read these Microsoft Graph resources in your tenant.</p> <div class="stack gap-8" data-astro-cid-x3yhueda> <details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>authenticationContextClassReference</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/authenticationcontextclassreference?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th>Category</th>
-<th>Application</th>
-<th>Delegated</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td>Identifier</td>
-<td>37730810-e9ba-4e46-b07e-8ca78d182097</td>
-<td>633e0fce-8c58-4cfb-9495-12bbd5a24f7c</td>
+<tbody><tr>
+<td align="left">description</td>
+<td align="left">String</td>
+<td align="left">A short explanation of the policies that are enforced by authenticationContextClassReference. This value should be used to provide secondary text to describe the authentication context class reference when building user-facing admin experiences. For example, a selection UX.</td>
 </tr>
 <tr>
-<td>DisplayText</td>
-<td>Read your organization's conditional access policies</td>
-<td>Read your organization's conditional access policies</td>
+<td align="left">displayName</td>
+<td align="left">String</td>
+<td align="left">The display name is the friendly name of the authenticationContextClassReference object. This value should be used to identify the authentication context class reference when building user-facing admin experiences. For example, a selection UX.</td>
 </tr>
 <tr>
-<td>Description</td>
-<td>Allows the app to read your organization's conditional access policies, without a signed-in user.</td>
-<td>Allows the app to read your organization's conditional access policies on behalf of the signed-in user.</td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Identifier used to reference the authentication context class. The ID is used to trigger step-up authentication for the referenced authentication requirements and is the value that will be issued in the <code>acrs</code> claim of an access token. This value in the claim is used to verify that the required authentication context has been satisfied. The allowed values are <code>c1</code> through <code>c25</code>. <br/> Supports <code>$filter</code> (<code>eq</code>).</td>
 </tr>
 <tr>
-<td>AdminConsentRequired</td>
-<td>Yes</td>
-<td>No</td>
+<td align="left">isAvailable</td>
+<td align="left">Boolean</td>
+<td align="left">Indicates whether the authenticationContextClassReference has been published by the security admin and is ready for use by apps. When it&#39;s set to <code>false</code>, it shouldn&#39;t be shown in authentication context selection UX, or used to protect app resources. It&#39;s shown and available for Conditional Access policy authoring. The default value is <code>false</code>. <br/> Supports <code>$filter</code> (<code>eq</code>).</td>
 </tr>
-</tbody>
-</table>
-<h2 id="graph-methods">Graph Methods</h2>
-<div class="tabGroup" id="tabgroup_1">
-<ul role="tablist">
-<li role="presentation">
-<a href="#tabpanel_1_apiv1" role="tab" aria-controls="tabpanel_1_apiv1" data-tab="apiv1" tabindex="0" aria-selected="true"><span><i class='bi bi-braces'></i></span> API [v1.0]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_apibeta" role="tab" aria-controls="tabpanel_1_apibeta" data-tab="apibeta" tabindex="-1"><span><i class='bi bi-braces'></i></span> API [beta]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_psv1" role="tab" aria-controls="tabpanel_1_psv1" data-tab="psv1" tabindex="-1"><span><i class='bi bi-terminal-fill'></i></span> PowerShell [v1.0]</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_1_psbeta" role="tab" aria-controls="tabpanel_1_psbeta" data-tab="psbeta" tabindex="-1"><span><i class='bi bi-terminal-fill'></i></span> PowerShell [beta]</a>
-</li>
-</ul>
-<section id="tabpanel_1_apiv1" role="tabpanel" data-tab="apiv1">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>conditionalAccessPolicyPlan</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/conditionalaccesspolicyplan?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Methods</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authenticationcontextclassreference-delete?view=graph-rest-1.0&amp;tabs=http">DELETE /identity/conditionalAccess/authenticationContextClassReferences/{id}</a></div></td>
+<tbody><tr>
+<td align="left">createdDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The date and time the plan was created, in UTC. Read-only.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/conditionalaccessroot-list-authenticationcontextclassreferences?view=graph-rest-1.0&amp;tabs=http">GET /identity/conditionalAccess/authenticationContextClassReferences</a></div></td>
+<td align="left">description</td>
+<td align="left">String</td>
+<td align="left">A free-text description of the plan&#39;s purpose and scope.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authenticationcontextclassreference-get?view=graph-rest-1.0&amp;tabs=http">GET /identity/conditionalAccess/authenticationContextClassReferences/{id}</a></div></td>
+<td align="left">displayName</td>
+<td align="left">String</td>
+<td align="left">The administrator-defined display name for the plan.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/conditionalaccessroot-evaluate?view=graph-rest-1.0&amp;tabs=http">POST /identity/conditionalAccess/evaluate</a></div></td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier for the plan. Read-only. Inherits from entity.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_apibeta" role="tabpanel" data-tab="apibeta" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">API supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">API supports app-only access (access without a user)</a>
-<br><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API'>least</span> → this is the least privileged permission for this API (as published by Microsoft)
-<br><i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i> → API is <a href="https://github.com/microsoftgraph/microsoft-graph-devx-content/blob/master/permissions/new/permissions.json">not in the Graph API docs yet, listed in Microsoft's Graph permissions reference</a></p>
-<table>
+<tr>
+<td align="left">modifiedDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The date and time the plan was last modified, in UTC. Read-only.</td>
+</tr>
+<tr>
+<td align="left">owners</td>
+<td align="left">String collection</td>
+<td align="left">The IDs of users and groups recorded as metadata owners of the plan. Does not grant any role or permission to the plan.</td>
+</tr>
+<tr>
+<td align="left">sharedConditions</td>
+<td align="left">conditionalAccessConditionSet</td>
+<td align="left">The conditions that apply to every rule in the plan. During evaluation, these conditions are combined with each rule&#39;s <strong>conditions</strong> property; rules can add conditions but can&#39;t remove plan-level conditions.</td>
+</tr>
+<tr>
+<td align="left">tags</td>
+<td align="left">String collection</td>
+<td align="left">The administrator-defined tags used to categorize and organize the plan.</td>
+</tr>
+<tr>
+<td align="left">templateId</td>
+<td align="left">String</td>
+<td align="left">The identifier of the Microsoft-managed template from which the plan was created. The value is <code>null</code> for custom plans.</td>
+</tr>
+<tr>
+<td align="left">version</td>
+<td align="left">Int32</td>
+<td align="left">The version number of the plan. The service increments this value each time the plan is updated. Read-only.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>conditionalAccessPolicyRule</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/conditionalaccesspolicyrule?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Methods</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authenticationcontextclassreference-delete?view=graph-rest-beta&amp;tabs=http">DELETE /identity/conditionalAccess/authenticationContextClassReferences/{authenticationContextClassReferenceId}</a></div></td>
+<tbody><tr>
+<td align="left">conditions</td>
+<td align="left">conditionalAccessConditionSet</td>
+<td align="left">The conditions specific to the rule. During evaluation, these conditions are combined with the parent plan&#39;s <strong>sharedConditions</strong> property to determine the rule&#39;s effective targeting.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/conditionalaccessroot-list-authenticationcontextclassreferences?view=graph-rest-beta&amp;tabs=http">GET /identity/conditionalAccess/authenticationContextClassReferences</a></div></td>
+<td align="left">controls</td>
+<td align="left">conditionalAccessPolicyRuleControls</td>
+<td align="left">The grant and session controls enforced when the rule&#39;s effective conditions are met.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/authenticationcontextclassreference-get?view=graph-rest-beta&amp;tabs=http">GET /identity/conditionalAccess/authenticationContextClassReferences/{id}</a></div></td>
+<td align="left">description</td>
+<td align="left">String</td>
+<td align="left">A free-text description of the rule&#39;s purpose.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/conditionalaccessroot-list-plans?view=graph-rest-beta&amp;tabs=http">GET /identity/conditionalAccess/plans</a></div></td>
+<td align="left">displayName</td>
+<td align="left">String</td>
+<td align="left">The administrator-defined display name for the rule.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/conditionalaccesspolicyplan-get?view=graph-rest-beta&amp;tabs=http">GET /identity/conditionalAccess/plans/{conditionalAccessPolicyPlanId}</a></div></td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier for the rule. Read-only. Inherits from entity.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/conditionalaccesspolicyplan-list-rules?view=graph-rest-beta&amp;tabs=http">GET /identity/conditionalAccess/plans/{conditionalAccessPolicyPlanId}/rules</a></div></td>
+<td align="left">state</td>
+<td align="left">conditionalAccessPolicyState</td>
+<td align="left">The state of the rule. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>enabledForReportingButNotEnforced</code>.</td>
 </tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/conditionalaccesspolicyrule-get?view=graph-rest-beta&amp;tabs=http">GET /identity/conditionalAccess/plans/{conditionalAccessPolicyPlanId}/rules/{conditionalAccessPolicyRuleId}</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/conditionalaccesssettings-get?view=graph-rest-beta&amp;tabs=http">GET /identity/conditionalAccess/settings</a></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'>GET /identity/securitydefaults <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'>GET /identity/securitydefaults/rules <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'>GET /identity/securitydefaults/rules/{id} <i class='bi bi-info-circle text-secondary' title="not in the Graph API docs yet, listed in Microsoft's Graph permissions reference"></i></div></td>
-</tr>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div><span class='badge rounded-pill text-bg-success ms-1' title='least privileged permission for this API (delegated and application)'>least</span></div></td>
-<td><div class='text-break'><a href="https://docs.microsoft.com/graph/api/conditionalaccessroot-evaluate?view=graph-rest-beta&amp;tabs=http">POST /identity/conditionalAccess/evaluate</a></div></td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_psv1" role="tabpanel" data-tab="psv1" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">Command supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">Command supports app-only access (access without a user)</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>conditionalaccesssettings</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/conditionalaccesssettings?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Commands</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/get-mgidentityconditionalaccessauthenticationcontextclassreference">Get-MgIdentityConditionalAccessAuthenticationContextClassReference</a></div></td>
+<tbody><tr>
+<td align="left">exclusions</td>
+<td align="left">conditionalAccessExclusions</td>
+<td align="left">The tenant-wide exclusions configuration.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/remove-mgidentityconditionalaccessauthenticationcontextclassreference">Remove-MgIdentityConditionalAccessAuthenticationContextClassReference</a></div></td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">The unique identifier of the settings resource. Read-only. Inherited from entity.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/test-mgidentityconditionalaccess">Test-MgIdentityConditionalAccess</a></div></td>
+<td align="left">modifiedDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The date and time the settings were last modified, in ISO 8601 format and UTC. Nullable. Read-only.</td>
 </tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_1_psbeta" role="tabpanel" data-tab="psbeta" aria-hidden="true" hidden="hidden">
-
-<p><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user">Command supports delegated access (access on behalf of a user)</a><br>
-<a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a> → <a href="https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user">Command supports app-only access (access without a user)</a></p>
-<table>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>signInConditions</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/signinconditions?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th></th>
-<th>Commands</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/get-mgbetaidentityconditionalaccessauthenticationcontextclassreference">Get-MgBetaIdentityConditionalAccessAuthenticationContextClassReference</a></div></td>
+<tbody><tr>
+<td align="left">authenticationFlow</td>
+<td align="left">authenticationFlow</td>
+<td align="left">Type of authentication flow. The possible value is: <code>deviceCodeFlow</code> or <code>authenticationTransfer</code>. Default value is <code>none</code>.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/remove-mgbetaidentityconditionalaccessauthenticationcontextclassreference">Remove-MgBetaIdentityConditionalAccessAuthenticationContextClassReference</a></div></td>
+<td align="left">clientAppType</td>
+<td align="left">conditionalAccessClientApp</td>
+<td align="left">Client application type. The possible value is: <code>all</code>, <code>browser</code>, <code>mobileAppsAndDesktopClients</code>, <code>exchangeActiveSync</code>, <code>easSupported</code>, <code>other</code>, <code>unknownFutureValue</code>. Default value is <code>all</code>.</td>
 </tr>
 <tr>
-<td><div class='d-flex flex-row w-100'><div><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#delegated-access-access-on-behalf-of-a-user' title='supports delegated access (access on behalf of a user)'><i class='bi bi-person-bounding-box'></i></a></div><div class='w-100 flex-column d-flex align-items-end'><a class='btn border-0 p-1' target='_blank' href='https://learn.microsoft.com/en-us/graph/auth/auth-concepts#app-only-access-access-without-a-user' title='supports app-only access (access without a user)'><i class='bi bi-box-fill'></i></a></div></div></td>
-<td><div class='text-break'><a href="https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/test-mgbetaidentityconditionalaccess">Test-MgBetaIdentityConditionalAccess</a></div></td>
+<td align="left">country</td>
+<td align="left">String</td>
+<td align="left">Country from where the identity is authenticating.</td>
 </tr>
-</tbody>
-</table>
-</section>
-</div>
-<h2 id="resources">Resources</h2>
-<p>Granting this permission allows the calling application to access (and/or update) the following information in your tenant.</p>
-<div class="tabGroup" id="tabgroup_2">
-<ul role="tablist">
-<li role="presentation">
-<a href="#tabpanel_2_authenticationContextClassReference1" role="tab" aria-controls="tabpanel_2_authenticationContextClassReference1" data-tab="authenticationContextClassReference1" tabindex="0" aria-selected="true">authenticationContextClassReference</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_conditionalAccessPolicyPlan2" role="tab" aria-controls="tabpanel_2_conditionalAccessPolicyPlan2" data-tab="conditionalAccessPolicyPlan2" tabindex="-1">conditionalAccessPolicyPlan</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_conditionalAccessPolicyRule3" role="tab" aria-controls="tabpanel_2_conditionalAccessPolicyRule3" data-tab="conditionalAccessPolicyRule3" tabindex="-1">conditionalAccessPolicyRule</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_conditionalaccesssettings4" role="tab" aria-controls="tabpanel_2_conditionalaccesssettings4" data-tab="conditionalaccesssettings4" tabindex="-1">conditionalaccesssettings</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_signInConditions5" role="tab" aria-controls="tabpanel_2_signInConditions5" data-tab="signInConditions5" tabindex="-1">signInConditions</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_signInContext6" role="tab" aria-controls="tabpanel_2_signInContext6" data-tab="signInContext6" tabindex="-1">signInContext</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_signInIdentity7" role="tab" aria-controls="tabpanel_2_signInIdentity7" data-tab="signInIdentity7" tabindex="-1">signInIdentity</a>
-</li>
-<li role="presentation">
-<a href="#tabpanel_2_whatIfAnalysisResult8" role="tab" aria-controls="tabpanel_2_whatIfAnalysisResult8" data-tab="whatIfAnalysisResult8" tabindex="-1">whatIfAnalysisResult</a>
-</li>
-</ul>
-<section id="tabpanel_2_authenticationContextClassReference1" role="tabpanel" data-tab="authenticationContextClassReference1">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/authenticationcontextclassreference?view=graph-rest-1.0&amp;tabs=http">authenticationContextClassReference</a></p>
-<table>
+<tr>
+<td align="left">deviceInfo</td>
+<td align="left">deviceInfo</td>
+<td align="left">Information about the device used for the sign-in.</td>
+</tr>
+<tr>
+<td align="left">devicePlatform</td>
+<td align="left">conditionalAccessDevicePlatform</td>
+<td align="left">Device platform. The possible value is: <code>android</code>, <code>iOS</code>, <code>windows</code>, <code>windowsPhone</code>, <code>macOS</code>, <code>all</code>, <code>unknownFutureValue</code>, <code>linux</code>. Default value is <code>all</code>.</td>
+</tr>
+<tr>
+<td align="left">insiderRiskLevel</td>
+<td align="left">insiderRiskLevel</td>
+<td align="left">Insider risk associated with the authenticating user. The possible value is: <code>none</code>, <code>minor</code>, <code>moderate</code>, <code>elevated</code>, <code>unknownFutureValue</code>. Default value is <code>none</code>.</td>
+</tr>
+<tr>
+<td align="left">ipAddress</td>
+<td align="left">String</td>
+<td align="left">Ip address of the authenticating identity.</td>
+</tr>
+<tr>
+<td align="left">servicePrincipalRiskLevel</td>
+<td align="left">riskLevel</td>
+<td align="left">Risk associated with the service principal. The possible value is: <code>low</code>, <code>medium</code>, <code>high</code>, <code>hidden</code>, <code>none</code>, <code>unknownFutureValue</code>. Default value is <code>none</code>.</td>
+</tr>
+<tr>
+<td align="left">signInRiskLevel</td>
+<td align="left">riskLevel</td>
+<td align="left">Sign-in risk associated with the user. The possible value is: <code>low</code>, <code>medium</code>, <code>high</code>, <code>hidden</code>, <code>none</code>, <code>unknownFutureValue</code>. Default value is <code>none</code>.</td>
+</tr>
+<tr>
+<td align="left">userRiskLevel</td>
+<td align="left">riskLevel</td>
+<td align="left">The authenticating user&#39;s risk level. The possible value is: <code>low</code>, <code>medium</code>, <code>high</code>, <code>hidden</code>, <code>none</code>, <code>unknownFutureValue</code>. Default value is <code>none</code>.</td>
+</tr>
+</tbody></table>
+</div> </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>signInContext</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/signincontext?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary>  </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>signInIdentity</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/signinidentity?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary>  </details><details class="card" style="padding:12px 16px" data-astro-cid-x3yhueda> <summary style="cursor:pointer" class="row gap-8" data-astro-cid-x3yhueda><strong class="mono small" data-astro-cid-x3yhueda>whatIfAnalysisResult</strong><a class="link xs" style="margin-left:auto" href="https://learn.microsoft.com/graph/api/resources/whatifanalysisresult?view=graph-rest-1.0" rel="nofollow" data-astro-cid-x3yhueda>Graph reference</a></summary> <div class="prose" style="margin-top:10px" data-astro-cid-x3yhueda><table>
 <thead>
 <tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
+<th align="left">Property</th>
+<th align="left">Type</th>
+<th align="left">Description</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">A short explanation of the policies that are enforced by authenticationContextClassReference. This value should be used to provide secondary text to describe the authentication context class reference when building user-facing admin experiences. For example, a selection UX.</td>
+<tbody><tr>
+<td align="left">analysisReasons</td>
+<td align="left">whatIfAnalysisReasons</td>
+<td align="left">Specifies the reasons why a policy didn&#39;t apply. <code>analysisReasons</code> is set to <code>notSet</code> when <code>policyApplies</code> is <code>true</code> and one of the following values when <code>policyApplies</code> is <code>false</code>: <code>notEnoughInformation</code>, <code>invalidCondition</code>, <code>users</code>, <code>workloadIdentities</code>, <code>application</code>, <code>userActions</code>, <code>authenticationContext</code>, <code>devicePlatform</code>, <code>devices</code>, <code>clientApps</code>, <code>location</code>, <code>signInRisk</code>, <code>emptyPolicy</code>, <code>invalidPolicy</code>, <code>policyNotEnabled</code>, <code>userRisk</code>, <code>time</code>, <code>insiderRisk</code>, <code>authenticationFlow</code>, <code>unknownFutureValue</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The display name is the friendly name of the authenticationContextClassReference object. This value should be used to identify the authentication context class reference when building user-facing admin experiences. For example, a selection UX.</td>
+<td align="left">conditions</td>
+<td align="left">conditionalAccessConditionSet</td>
+<td align="left">Specifies the rules that must be met for the policy to apply. Inherited from conditionalAccessPolicy.</td>
 </tr>
 <tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Identifier used to reference the authentication context class. The ID is used to trigger step-up authentication for the referenced authentication requirements and is the value that will be issued in the <code>acrs</code> claim of an access token. This value in the claim is used to verify that the required authentication context has been satisfied. The allowed values are <code>c1</code> through <code>c25</code>. <br> Supports <code>$filter</code> (<code>eq</code>).</td>
+<td align="left">createdDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Inherited from conditionalAccessPolicy.</td>
 </tr>
 <tr>
-<td style="text-align: left;">isAvailable</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Indicates whether the authenticationContextClassReference has been published by the security admin and is ready for use by apps. When it's set to <code>false</code>, it shouldn't be shown in authentication context selection UX, or used to protect app resources. It's shown and available for Conditional Access policy authoring. The default value is <code>false</code>. <br> Supports <code>$filter</code> (<code>eq</code>).</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_conditionalAccessPolicyPlan2" role="tabpanel" data-tab="conditionalAccessPolicyPlan2" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/conditionalaccesspolicyplan?view=graph-rest-1.0&amp;tabs=http">conditionalAccessPolicyPlan</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">createdDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The date and time the plan was created, in UTC. Read-only.</td>
+<td align="left">description</td>
+<td align="left">String</td>
+<td align="left">Not used. Inherited from conditionalAccessPolicy.</td>
 </tr>
 <tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">A free-text description of the plan's purpose and scope.</td>
+<td align="left">displayName</td>
+<td align="left">String</td>
+<td align="left">Specifies a display name for the conditionalAccessPolicy object. Inherited from conditionalAccessPolicy.</td>
 </tr>
 <tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The administrator-defined display name for the plan.</td>
+<td align="left">grantControls</td>
+<td align="left">conditionalAccessGrantControls</td>
+<td align="left">Specifies the grant controls that must be fulfilled to pass the policy. Inherited from conditionalAccessPolicy.</td>
 </tr>
 <tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier for the plan. Read-only. Inherits from entity.</td>
+<td align="left">id</td>
+<td align="left">String</td>
+<td align="left">Specifies the identifier of a conditionalAccessPolicy object. Inherited from entity.</td>
 </tr>
 <tr>
-<td style="text-align: left;">modifiedDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The date and time the plan was last modified, in UTC. Read-only.</td>
+<td align="left">modifiedDateTime</td>
+<td align="left">DateTimeOffset</td>
+<td align="left">The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Inherited from conditionalAccessPolicy.</td>
 </tr>
 <tr>
-<td style="text-align: left;">owners</td>
-<td style="text-align: left;">String collection</td>
-<td style="text-align: left;">The IDs of users and groups recorded as metadata owners of the plan. Does not grant any role or permission to the plan.</td>
+<td align="left">policyApplies</td>
+<td align="left">Boolean</td>
+<td align="left">Specifies whether the policy applies to the sign-in properties provided in the request body. If <code>policyApplies</code> is <code>true</code>, the policy applies to the sign-in based on the sign-in properties provided. If <code>policyApplies</code> is <code>false</code>, the policy doesn&#39;t apply to the sign-in based on the sign-in properties provided and the <code>analysisReasons</code> property is populated to show the reason for the policy not applying.</td>
 </tr>
 <tr>
-<td style="text-align: left;">sharedConditions</td>
-<td style="text-align: left;">conditionalAccessConditionSet</td>
-<td style="text-align: left;">The conditions that apply to every rule in the plan. During evaluation, these conditions are combined with each rule's <strong>conditions</strong> property; rules can add conditions but can't remove plan-level conditions.</td>
+<td align="left">sessionControls</td>
+<td align="left">conditionalAccessSessionControls</td>
+<td align="left">Specifies the session controls that are enforced after sign-in. Inherited from conditionalAccessPolicy.</td>
 </tr>
 <tr>
-<td style="text-align: left;">tags</td>
-<td style="text-align: left;">String collection</td>
-<td style="text-align: left;">The administrator-defined tags used to categorize and organize the plan.</td>
+<td align="left">state</td>
+<td align="left">conditionalAccessPolicyState</td>
+<td align="left">Specifies the state of the conditionalAccessPolicy object. Inherited from conditionalAccessPolicy. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>enabledForReportingButNotEnforced</code>, <code>unknownFutureValue</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;">templateId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The identifier of the Microsoft-managed template from which the plan was created. The value is <code>null</code> for custom plans.</td>
+<td align="left">templateId</td>
+<td align="left">String</td>
+<td align="left">Specifies the unique identifier of a Conditional Access template. Inherited from conditionalAccessPolicy.</td>
 </tr>
-<tr>
-<td style="text-align: left;">version</td>
-<td style="text-align: left;">Int32</td>
-<td style="text-align: left;">The version number of the plan. The service increments this value each time the plan is updated. Read-only.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_conditionalAccessPolicyRule3" role="tabpanel" data-tab="conditionalAccessPolicyRule3" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/conditionalaccesspolicyrule?view=graph-rest-1.0&amp;tabs=http">conditionalAccessPolicyRule</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">conditions</td>
-<td style="text-align: left;">conditionalAccessConditionSet</td>
-<td style="text-align: left;">The conditions specific to the rule. During evaluation, these conditions are combined with the parent plan's <strong>sharedConditions</strong> property to determine the rule's effective targeting.</td>
-</tr>
-<tr>
-<td style="text-align: left;">controls</td>
-<td style="text-align: left;">conditionalAccessPolicyRuleControls</td>
-<td style="text-align: left;">The grant and session controls enforced when the rule's effective conditions are met.</td>
-</tr>
-<tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">A free-text description of the rule's purpose.</td>
-</tr>
-<tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The administrator-defined display name for the rule.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier for the rule. Read-only. Inherits from entity.</td>
-</tr>
-<tr>
-<td style="text-align: left;">state</td>
-<td style="text-align: left;">conditionalAccessPolicyState</td>
-<td style="text-align: left;">The state of the rule. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>enabledForReportingButNotEnforced</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_conditionalaccesssettings4" role="tabpanel" data-tab="conditionalaccesssettings4" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/conditionalaccesssettings?view=graph-rest-1.0&amp;tabs=http">conditionalaccesssettings</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">exclusions</td>
-<td style="text-align: left;">conditionalAccessExclusions</td>
-<td style="text-align: left;">The tenant-wide exclusions configuration.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">The unique identifier of the settings resource. Read-only. Inherited from entity.</td>
-</tr>
-<tr>
-<td style="text-align: left;">modifiedDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The date and time the settings were last modified, in ISO 8601 format and UTC. Nullable. Read-only.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_signInConditions5" role="tabpanel" data-tab="signInConditions5" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/signinconditions?view=graph-rest-1.0&amp;tabs=http">signInConditions</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">authenticationFlow</td>
-<td style="text-align: left;">authenticationFlow</td>
-<td style="text-align: left;">Type of authentication flow. The possible value is: <code>deviceCodeFlow</code> or <code>authenticationTransfer</code>. Default value is <code>none</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">clientAppType</td>
-<td style="text-align: left;">conditionalAccessClientApp</td>
-<td style="text-align: left;">Client application type. The possible value is: <code>all</code>, <code>browser</code>, <code>mobileAppsAndDesktopClients</code>, <code>exchangeActiveSync</code>, <code>easSupported</code>, <code>other</code>, <code>unknownFutureValue</code>. Default value is <code>all</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">country</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Country from where the identity is authenticating.</td>
-</tr>
-<tr>
-<td style="text-align: left;">deviceInfo</td>
-<td style="text-align: left;">deviceInfo</td>
-<td style="text-align: left;">Information about the device used for the sign-in.</td>
-</tr>
-<tr>
-<td style="text-align: left;">devicePlatform</td>
-<td style="text-align: left;">conditionalAccessDevicePlatform</td>
-<td style="text-align: left;">Device platform. The possible value is: <code>android</code>, <code>iOS</code>, <code>windows</code>, <code>windowsPhone</code>, <code>macOS</code>, <code>all</code>, <code>unknownFutureValue</code>, <code>linux</code>. Default value is <code>all</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">insiderRiskLevel</td>
-<td style="text-align: left;">insiderRiskLevel</td>
-<td style="text-align: left;">Insider risk associated with the authenticating user. The possible value is: <code>none</code>, <code>minor</code>, <code>moderate</code>, <code>elevated</code>, <code>unknownFutureValue</code>. Default value is <code>none</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">ipAddress</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Ip address of the authenticating identity.</td>
-</tr>
-<tr>
-<td style="text-align: left;">servicePrincipalRiskLevel</td>
-<td style="text-align: left;">riskLevel</td>
-<td style="text-align: left;">Risk associated with the service principal. The possible value is: <code>low</code>, <code>medium</code>, <code>high</code>, <code>hidden</code>, <code>none</code>, <code>unknownFutureValue</code>. Default value is <code>none</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">signInRiskLevel</td>
-<td style="text-align: left;">riskLevel</td>
-<td style="text-align: left;">Sign-in risk associated with the user. The possible value is: <code>low</code>, <code>medium</code>, <code>high</code>, <code>hidden</code>, <code>none</code>, <code>unknownFutureValue</code>. Default value is <code>none</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">userRiskLevel</td>
-<td style="text-align: left;">riskLevel</td>
-<td style="text-align: left;">The authenticating user's risk level. The possible value is: <code>low</code>, <code>medium</code>, <code>high</code>, <code>hidden</code>, <code>none</code>, <code>unknownFutureValue</code>. Default value is <code>none</code>.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="tabpanel_2_signInContext6" role="tabpanel" data-tab="signInContext6" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/signincontext?view=graph-rest-1.0&amp;tabs=http">signInContext</a></p>
-</section>
-<section id="tabpanel_2_signInIdentity7" role="tabpanel" data-tab="signInIdentity7" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/signinidentity?view=graph-rest-1.0&amp;tabs=http">signInIdentity</a></p>
-</section>
-<section id="tabpanel_2_whatIfAnalysisResult8" role="tabpanel" data-tab="whatIfAnalysisResult8" aria-hidden="true" hidden="hidden">
-
-<p>Graph reference: <a href="https://docs.microsoft.com/graph/api/resources/whatifanalysisresult?view=graph-rest-1.0&amp;tabs=http">whatIfAnalysisResult</a></p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Property</th>
-<th style="text-align: left;">Type</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">analysisReasons</td>
-<td style="text-align: left;">whatIfAnalysisReasons</td>
-<td style="text-align: left;">Specifies the reasons why a policy didn't apply. <code>analysisReasons</code> is set to <code>notSet</code> when <code>policyApplies</code> is <code>true</code> and one of the following values when <code>policyApplies</code> is <code>false</code>: <code>notEnoughInformation</code>, <code>invalidCondition</code>, <code>users</code>, <code>workloadIdentities</code>, <code>application</code>, <code>userActions</code>, <code>authenticationContext</code>, <code>devicePlatform</code>, <code>devices</code>, <code>clientApps</code>, <code>location</code>, <code>signInRisk</code>, <code>emptyPolicy</code>, <code>invalidPolicy</code>, <code>policyNotEnabled</code>, <code>userRisk</code>, <code>time</code>, <code>insiderRisk</code>, <code>authenticationFlow</code>, <code>unknownFutureValue</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">conditions</td>
-<td style="text-align: left;">conditionalAccessConditionSet</td>
-<td style="text-align: left;">Specifies the rules that must be met for the policy to apply. Inherited from conditionalAccessPolicy.</td>
-</tr>
-<tr>
-<td style="text-align: left;">createdDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Inherited from conditionalAccessPolicy.</td>
-</tr>
-<tr>
-<td style="text-align: left;">description</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Not used. Inherited from conditionalAccessPolicy.</td>
-</tr>
-<tr>
-<td style="text-align: left;">displayName</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Specifies a display name for the conditionalAccessPolicy object. Inherited from conditionalAccessPolicy.</td>
-</tr>
-<tr>
-<td style="text-align: left;">grantControls</td>
-<td style="text-align: left;">conditionalAccessGrantControls</td>
-<td style="text-align: left;">Specifies the grant controls that must be fulfilled to pass the policy. Inherited from conditionalAccessPolicy.</td>
-</tr>
-<tr>
-<td style="text-align: left;">id</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Specifies the identifier of a conditionalAccessPolicy object. Inherited from entity.</td>
-</tr>
-<tr>
-<td style="text-align: left;">modifiedDateTime</td>
-<td style="text-align: left;">DateTimeOffset</td>
-<td style="text-align: left;">The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is <code>2014-01-01T00:00:00Z</code>. Inherited from conditionalAccessPolicy.</td>
-</tr>
-<tr>
-<td style="text-align: left;">policyApplies</td>
-<td style="text-align: left;">Boolean</td>
-<td style="text-align: left;">Specifies whether the policy applies to the sign-in properties provided in the request body. If <code>policyApplies</code> is <code>true</code>, the policy applies to the sign-in based on the sign-in properties provided. If <code>policyApplies</code> is <code>false</code>, the policy doesn't apply to the sign-in based on the sign-in properties provided and the <code>analysisReasons</code> property is populated to show the reason for the policy not applying.</td>
-</tr>
-<tr>
-<td style="text-align: left;">sessionControls</td>
-<td style="text-align: left;">conditionalAccessSessionControls</td>
-<td style="text-align: left;">Specifies the session controls that are enforced after sign-in. Inherited from conditionalAccessPolicy.</td>
-</tr>
-<tr>
-<td style="text-align: left;">state</td>
-<td style="text-align: left;">conditionalAccessPolicyState</td>
-<td style="text-align: left;">Specifies the state of the conditionalAccessPolicy object. Inherited from conditionalAccessPolicy. The possible values are: <code>enabled</code>, <code>disabled</code>, <code>enabledForReportingButNotEnforced</code>, <code>unknownFutureValue</code>.</td>
-</tr>
-<tr>
-<td style="text-align: left;">templateId</td>
-<td style="text-align: left;">String</td>
-<td style="text-align: left;">Specifies the unique identifier of a Conditional Access template. Inherited from conditionalAccessPolicy.</td>
-</tr>
-</tbody>
-</table>
-</section>
-</div>
-
-</article>
-
-        <div class="contribution d-print-none">
-        </div>
-
-        <div class="next-article d-print-none border-top" id="nextArticle"></div>
-
-      </div>
-
-    </main>
-
-
-    <footer class="border-top text-secondary">
-      <div class="container-xxl">
-        <div class="flex-fill">
-          <span>Created by <strong><a href='https://merill.net'>merill</a></strong></span> | <span>Sign up to my weekly <a href='https://entra.news'>Entra newsletter</a></span> | <span><a href='https://github.com/merill/graphpermissions.github.io/issues'>Submit feedback</a></span>
-        </div>
-      </div>
-    </footer>
-  </body>
-</html>
+</tbody></table>
+</div> </details> </div> </section> <section data-panel="related" hidden class="stack gap-16" aria-label="Related permissions" data-astro-cid-x3yhueda> <div class="stack gap-8" data-astro-cid-x3yhueda> <h2 style="font-size:16px" data-astro-cid-x3yhueda>Smaller permissions that cover some of these APIs</h2> <div class="row wrap gap-8" data-astro-cid-x3yhueda><a class="pill mono" href="/permission/AuthenticationContext.Read.All.html" data-astro-cid-x3yhueda>AuthenticationContext.Read.All <span class="subtle" data-astro-cid-x3yhueda>2 APIs</span></a><a class="pill mono" href="/permission/AuthenticationContext.ReadWrite.All.html" data-astro-cid-x3yhueda>AuthenticationContext.ReadWrite.All <span class="subtle" data-astro-cid-x3yhueda>1 APIs</span></a></div> </div> <div class="stack gap-8" data-astro-cid-x3yhueda> <h2 style="font-size:16px" data-astro-cid-x3yhueda>Other Policy permissions</h2> <div class="row wrap gap-8" data-astro-cid-x3yhueda><a class="pill mono" href="/permission/Policy.Read.All.html" data-astro-cid-x3yhueda>Policy.Read.All</a><a class="pill mono" href="/permission/Policy.Read.AuthenticationMethod.html" data-astro-cid-x3yhueda>Policy.Read.AuthenticationMethod</a><a class="pill mono" href="/permission/Policy.Read.AuthFeatureToggle.html" data-astro-cid-x3yhueda>Policy.Read.AuthFeatureToggle</a><a class="pill mono" href="/permission/Policy.Read.B2BManagementPolicy.html" data-astro-cid-x3yhueda>Policy.Read.B2BManagementPolicy</a><a class="pill mono" href="/permission/Policy.Read.CrossTenantAccess.html" data-astro-cid-x3yhueda>Policy.Read.CrossTenantAccess</a><a class="pill mono" href="/permission/Policy.Read.DeviceConfiguration.html" data-astro-cid-x3yhueda>Policy.Read.DeviceConfiguration</a><a class="pill mono" href="/permission/Policy.Read.HybridAuthentication.html" data-astro-cid-x3yhueda>Policy.Read.HybridAuthentication</a><a class="pill mono" href="/permission/Policy.Read.IdentityProtection.html" data-astro-cid-x3yhueda>Policy.Read.IdentityProtection</a><a class="pill mono" href="/permission/Policy.Read.OnPremAuthenticationPolicy.html" data-astro-cid-x3yhueda>Policy.Read.OnPremAuthenticationPolicy</a><a class="pill mono" href="/permission/Policy.Read.PermissionGrant.html" data-astro-cid-x3yhueda>Policy.Read.PermissionGrant</a><a class="pill mono" href="/permission/Policy.Read.Recovery.html" data-astro-cid-x3yhueda>Policy.Read.Recovery</a><a class="pill mono" href="/permission/Policy.Read.SecurityDefaults.html" data-astro-cid-x3yhueda>Policy.Read.SecurityDefaults</a><a class="pill mono" href="/permission/Policy.ReadWrite.AccessReview.html" data-astro-cid-x3yhueda>Policy.ReadWrite.AccessReview</a><a class="pill mono" href="/permission/Policy.ReadWrite.ApplicationConfiguration.html" data-astro-cid-x3yhueda>Policy.ReadWrite.ApplicationConfiguration</a><a class="pill mono" href="/permission/Policy.ReadWrite.AuthenticationFlows.html" data-astro-cid-x3yhueda>Policy.ReadWrite.AuthenticationFlows</a><a class="pill mono" href="/permission/Policy.ReadWrite.AuthenticationMethod.html" data-astro-cid-x3yhueda>Policy.ReadWrite.AuthenticationMethod</a><a class="pill mono" href="/permission/Policy.ReadWrite.AuthFeatureToggle.html" data-astro-cid-x3yhueda>Policy.ReadWrite.AuthFeatureToggle</a><a class="pill mono" href="/permission/Policy.ReadWrite.Authorization.html" data-astro-cid-x3yhueda>Policy.ReadWrite.Authorization</a><a class="pill mono" href="/permission/Policy.ReadWrite.B2BManagementPolicy.html" data-astro-cid-x3yhueda>Policy.ReadWrite.B2BManagementPolicy</a><a class="pill mono" href="/permission/Policy.ReadWrite.ConditionalAccess.html" data-astro-cid-x3yhueda>Policy.ReadWrite.ConditionalAccess</a><a class="pill mono" href="/permission/Policy.ReadWrite.ConsentRequest.html" data-astro-cid-x3yhueda>Policy.ReadWrite.ConsentRequest</a><a class="pill mono" href="/permission/Policy.ReadWrite.CrossTenantAccess.html" data-astro-cid-x3yhueda>Policy.ReadWrite.CrossTenantAccess</a><a class="pill mono" href="/permission/Policy.ReadWrite.CrossTenantCapability.html" data-astro-cid-x3yhueda>Policy.ReadWrite.CrossTenantCapability</a><a class="pill mono" href="/permission/Policy.ReadWrite.DeviceConfiguration.html" data-astro-cid-x3yhueda>Policy.ReadWrite.DeviceConfiguration</a><a class="pill mono" href="/permission/Policy.ReadWrite.ExternalIdentities.html" data-astro-cid-x3yhueda>Policy.ReadWrite.ExternalIdentities</a><a class="pill mono" href="/permission/Policy.ReadWrite.FeatureRollout.html" data-astro-cid-x3yhueda>Policy.ReadWrite.FeatureRollout</a><a class="pill mono" href="/permission/Policy.ReadWrite.FedTokenValidation.html" data-astro-cid-x3yhueda>Policy.ReadWrite.FedTokenValidation</a><a class="pill mono" href="/permission/Policy.ReadWrite.HybridAuthentication.html" data-astro-cid-x3yhueda>Policy.ReadWrite.HybridAuthentication</a><a class="pill mono" href="/permission/Policy.ReadWrite.IdentityProtection.html" data-astro-cid-x3yhueda>Policy.ReadWrite.IdentityProtection</a><a class="pill mono" href="/permission/Policy.ReadWrite.MobilityManagement.html" data-astro-cid-x3yhueda>Policy.ReadWrite.MobilityManagement</a><a class="pill mono" href="/permission/Policy.ReadWrite.OnPremAuthenticationPolicy.html" data-astro-cid-x3yhueda>Policy.ReadWrite.OnPremAuthenticationPolicy</a><a class="pill mono" href="/permission/Policy.ReadWrite.PermissionGrant.html" data-astro-cid-x3yhueda>Policy.ReadWrite.PermissionGrant</a><a class="pill mono" href="/permission/Policy.ReadWrite.Recovery.html" data-astro-cid-x3yhueda>Policy.ReadWrite.Recovery</a><a class="pill mono" href="/permission/Policy.ReadWrite.SecurityDefaults.html" data-astro-cid-x3yhueda>Policy.ReadWrite.SecurityDefaults</a><a class="pill mono" href="/permission/Policy.ReadWrite.TrustFramework.html" data-astro-cid-x3yhueda>Policy.ReadWrite.TrustFramework</a></div> </div> </section> </article> <aside style="flex:1 1 300px;max-width:380px" class="stack gap-16" data-astro-cid-x3yhueda> <div class="card stack gap-12" data-astro-cid-x3yhueda> <div class="stack gap-6" data-astro-cid-x3yhueda> <span class="xs subtle" data-astro-cid-x3yhueda>Microsoft privilege level</span> <span class="reach l3" role="img" aria-label="Privilege level 3 of 4: High" title="Microsoft privilege level 3 of 4"><span></span><span></span><span></span><span></span></span> <span class="xs muted" data-astro-cid-x3yhueda> High (3 of 4).
+ Least privileged for 6 of its 12 APIs, 4 in v1.0. </span> </div> <div style="height:1px;background:var(--hover)" data-astro-cid-x3yhueda></div> <div class="stack gap-4" data-astro-cid-x3yhueda><span class="xs subtle" data-astro-cid-x3yhueda>Application permission ID</span><span class="mono xs row gap-8" style="justify-content:space-between" data-astro-cid-x3yhueda>37730810-e9ba-4e46-b07e-8ca78d182097<button type="button" class="icon-btn" style="width:26px;height:26px" data-copy="37730810-e9ba-4e46-b07e-8ca78d182097" aria-label="Copy application permission ID" data-astro-cid-x3yhueda><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><rect x="8" y="8" width="12" height="12" rx="2" data-astro-cid-x3yhueda></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" data-astro-cid-x3yhueda></path></svg></button></span></div> <div class="stack gap-4" data-astro-cid-x3yhueda><span class="xs subtle" data-astro-cid-x3yhueda>Delegated permission ID</span><span class="mono xs row gap-8" style="justify-content:space-between" data-astro-cid-x3yhueda>633e0fce-8c58-4cfb-9495-12bbd5a24f7c<button type="button" class="icon-btn" style="width:26px;height:26px" data-copy="633e0fce-8c58-4cfb-9495-12bbd5a24f7c" aria-label="Copy delegated permission ID" data-astro-cid-x3yhueda><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-astro-cid-x3yhueda><rect x="8" y="8" width="12" height="12" rx="2" data-astro-cid-x3yhueda></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" data-astro-cid-x3yhueda></path></svg></button></span></div> <a class="btn" href="/compare.html?a=Policy.Read.ConditionalAccess&amp;b=Policy.ReadWrite.AccessReview" data-astro-cid-x3yhueda>Compare with Policy.ReadWrite.AccessReview</a> </div> <div class="card stack gap-8" style="background:var(--accent-bg);border-color:var(--accent-border)" data-astro-cid-x3yhueda> <span class="eyebrow" style="color:var(--accent-fg)" data-astro-cid-x3yhueda>For Microsoft Entra admins</span> <strong data-astro-cid-x3yhueda>Entra News, every week</strong> <p class="small muted" data-astro-cid-x3yhueda>The weekly roundup of what changed in Microsoft Entra. Edited by Merill Fernando. Free.</p> <a class="btn btn-primary" style="align-self:flex-start;background:var(--accent-fg);border-color:var(--accent-fg);color:#fff" href="https://entra.news/subscribe" data-astro-cid-x3yhueda>Subscribe to Entra News</a> </div> <div class="card-dark stack gap-10" data-astro-cid-x3yhueda> <strong style="font-size:15px" data-astro-cid-x3yhueda>Who has Policy.Read.ConditionalAccess in your tenant?</strong> <p class="small" data-astro-cid-x3yhueda>Run the free, open-source Maester tests <a href="https://maester.dev/docs/tests/MT.1050" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1050</a>, <a href="https://maester.dev/docs/tests/MT.1051" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1051</a>, <a href="https://maester.dev/docs/tests/MT.1077" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1077</a> and <a href="https://maester.dev/docs/tests/MT.1079" style="text-decoration:underline" data-astro-cid-x3yhueda>MT.1079</a> to find apps with risky permissions. Maester Cloud runs them on a schedule and alerts you on new consents.</p> <a class="btn btn-primary" href="https://maester.cloud" data-astro-cid-x3yhueda>Monitor with Maester Cloud</a> <a href="https://maester.dev" class="small" style="text-align:center" data-astro-cid-x3yhueda>See the Maester tests</a> </div> <div class="card stack gap-10" data-astro-cid-x3yhueda> <strong class="small" data-astro-cid-x3yhueda>Ask AI about this permission</strong> <div class="row wrap gap-6" data-astro-cid-x3yhueda> <a class="btn btn-sm" href="https://claude.ai/new?q=I'm%20reviewing%20the%20Microsoft%20Graph%20permission%20Policy.Read.ConditionalAccess.%20Using%20https%3A%2F%2Fgraphpermissions.merill.net%2Fpermission%2FPolicy.Read.ConditionalAccess.md%2C%20explain%20what%20an%20app%20with%20this%20permission%20can%20access%2C%20the%20risks%2C%20and%20whether%20a%20less%20privileged%20permission%20would%20work%20for%20my%20scenario%3A%20" target="_blank" rel="noopener" data-astro-cid-x3yhueda>Open in Claude</a> <a class="btn btn-sm" href="https://chatgpt.com/?q=I'm%20reviewing%20the%20Microsoft%20Graph%20permission%20Policy.Read.ConditionalAccess.%20Using%20https%3A%2F%2Fgraphpermissions.merill.net%2Fpermission%2FPolicy.Read.ConditionalAccess.md%2C%20explain%20what%20an%20app%20with%20this%20permission%20can%20access%2C%20the%20risks%2C%20and%20whether%20a%20less%20privileged%20permission%20would%20work%20for%20my%20scenario%3A%20" target="_blank" rel="noopener" data-astro-cid-x3yhueda>Open in ChatGPT</a> <button type="button" class="btn btn-sm" data-copy-url="/permission/Policy.Read.ConditionalAccess.md" data-astro-cid-x3yhueda>Copy as Markdown</button> </div> <div style="height:1px;background:var(--hover)" data-astro-cid-x3yhueda></div> <strong class="small" data-astro-cid-x3yhueda>Use it from your AI assistant</strong> <p class="small muted" data-astro-cid-x3yhueda><a class="link" href="https://lokka.dev" data-astro-cid-x3yhueda>Lokka</a> lets Claude, Copilot and other agents call these APIs with the permissions you grant it. Give your agent current Graph knowledge with <a class="link" href="https://graph.pm" data-astro-cid-x3yhueda>graph.pm</a>, or connect it to this site's <a class="link" href="/developers.html#mcp" data-astro-cid-x3yhueda>MCP server</a>.</p> </div> </aside> </div>  </main> <footer class="site-footer"> <div class="container"> <div class="cols"> <div class="stack gap-12" style="flex: 1 1 360px"> <div class="row gap-8"> <span class="eyebrow">Featured project</span> <span class="row gap-4" role="group" aria-label="Choose featured project"> <button type="button" data-feature-dot="maester" aria-label="Show Maester Cloud" style="width:8px;height:8px;padding:0;border:0;border-radius:999px;cursor:pointer;background:var(--border-strong)"></button> <button type="button" data-feature-dot="adminnews" aria-label="Show Admin.News" style="width:8px;height:8px;padding:0;border:0;border-radius:999px;cursor:pointer;background:var(--border-strong)"></button> </span> </div> <div data-feature="maester" class="card-dark stack gap-10"> <strong style="font-size:19px">Maester Cloud</strong> <p class="small">Maester Cloud turns your daily Maester results into a continuous security record for Microsoft Entra and Microsoft 365, with history, drift detection and alerts when risky app permissions appear.</p> <a class="btn btn-primary" style="align-self:flex-start" href="https://maester.cloud">Explore Maester Cloud</a> </div> <div data-feature="adminnews" class="card stack gap-10" hidden> <strong style="font-size:19px">Admin.News</strong> <p class="small muted">Weekly Microsoft security and admin newsletters for Entra, Intune, Defender, Active Directory, Purview and Microsoft AI, curated by practitioners who run these products every day.</p> <a class="btn btn-primary" style="align-self:flex-start" href="https://admin.news">Pick your newsletters</a> </div> <p class="small muted">Found this useful? <a class="link" href="https://github.com/sponsors/merill">Sponsor Merill on GitHub</a> to keep these community tools free.</p> </div> <nav aria-label="Newsletters"> <span class="eyebrow">Weekly newsletters</span> <a href="https://entra.news">Entra News</a><a href="https://intune.admin.news">Intune News</a><a href="https://defender.admin.news">Defender News</a><a href="https://ad.admin.news">AD News</a><a href="https://purview.admin.news">Purview News</a><a href="https://msai.ms">Microsoft AI News</a><a href="https://maester.news">Maester News</a> <a href="https://entra.chat">Entra.Chat podcast</a> </nav> <nav aria-label="Community projects"> <span class="eyebrow">Community projects</span> <a href="https://maester.dev">Maester</a><a href="https://lokka.dev">Lokka</a><a href="https://graph.pm">graph.pm</a><a href="https://cmd.ms">cmd.ms</a><a href="https://mc.merill.net">M365 Message Center Archive</a><a href="https://graphxray.merill.net">Graph X-Ray</a><a href="https://idpowertoys.merill.net">idPowerToys</a> </nav> <nav aria-label="Developers and AI"> <span class="eyebrow">Developers and AI</span> <a href="/developers.html">JSON API</a> <a href="/developers.html#mcp">MCP server</a> <a href="/llms.txt">llms.txt</a> <a href="/changes/rss.xml">What changed (RSS)</a> <a href="https://github.com/merill/GraphPermission">Source on GitHub</a> </nav> </div> <div class="bottom"> <span>Data refreshed 5 Dec 2026 · rebuilt twice a day from the Microsoft Graph docs and Microsoft's permissions reference</span> <span class="spacer"></span> <a href="/about.html">About</a> <a href="https://github.com/merill/GraphPermission/issues">Report an issue</a> <a href="https://merill.net">merill.net</a> </div> </div> </footer><script type="module">var e=[`maester`,`adminnews`];function t(e){document.querySelectorAll(`[data-feature]`).forEach(t=>{t.hidden=t.dataset.feature!==e}),document.querySelectorAll(`[data-feature-dot]`).forEach(t=>{t.style.background=t.dataset.featureDot===e?`var(--fg)`:`var(--border-strong)`,t.setAttribute(`aria-pressed`,String(t.dataset.featureDot===e))})}t(e[Math.floor(Math.random()*e.length)]),document.querySelectorAll(`[data-feature-dot]`).forEach(e=>e.addEventListener(`click`,()=>t(e.dataset.featureDot)));</script> <dialog class="search" id="search-dialog" aria-label="Search"> <div class="search-input"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="color:var(--subtle)"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg> <label for="search-q" class="sr-only">Search permissions, API paths and cmdlets</label> <input id="search-q" type="search" autocomplete="off" spellcheck="false" placeholder="User.Read.All, GET /users/{id}/memberOf, Get-MgUser…"> <span class="kbd">Esc</span> </div> <div class="search-results" id="search-results" role="listbox"> <p class="small muted" style="padding:12px 10px">Type a permission name, paste an API path or URL, or a PowerShell cmdlet.</p> </div> </dialog><script type="module" src="/assets/SearchDialog.astro_astro_type_script_index_0_lang.CkNvbupA.js"></script> </body> </html><script type="module" src="/assets/_name_.astro_astro_type_script_index_0_lang.B6pU5jLi.js"></script>

@@ -1,0 +1,49 @@
+# ThreatHunting.ReadWrite.All
+
+> Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.
+
+Source: https://graphpermissions.merill.net/permission/ThreatHunting.ReadWrite.All.html
+Data checked: 2026-12-05
+
+## Permission types
+
+### Application
+
+- Display name: Run hunting queries and manage all hunting functions
+- Description: Allows the app to run hunting queries and to read and write hunting functions, without a signed-in user.
+- ID: 6e251752-0d87-4158-b87b-b60e768fa657
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
+
+### Delegated
+
+- Display name: Run hunting queries and manage hunting functions
+- Description: Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.
+- ID: a2e55068-32fd-4091-a37c-120338337abd
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
+
+## APIs (12)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+| GET | `/security/getHuntingSchemaTables` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
+| GET | `/security/getHuntingSchemaTables(workspaceId={id})` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
+| GET | `/security/getrunhuntingquery` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
+| GET | `/security/huntingsavedfunctions` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
+| POST | `/security/huntingsavedfunctions` | beta | Application, Delegated | Application, Delegated |  |  |
+| PATCH | `/security/huntingsavedfunctions` | beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/security/huntingsavedfunctions` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/security/huntingsavedfunctions/{id}` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
+| POST | `/security/huntingsavedfunctions/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| PATCH | `/security/huntingsavedfunctions/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/security/huntingsavedfunctions/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/security/runHuntingQuery` | v1.0, beta | Application, Delegated |  | ThreatHunting.Read.All (Application) | Start-MgSecurityHuntingQuery, Start-MgBetaSecurityHuntingQuery |
+
+## Data it exposes
+
+- [huntingQueryResults](https://learn.microsoft.com/graph/api/resources/security-huntingqueryresults?view=graph-rest-1.0)
+- [huntingSchemaResult](https://learn.microsoft.com/graph/api/resources/security-huntingschemaresult?view=graph-rest-1.0)
+- [huntingSchemaTable](https://learn.microsoft.com/graph/api/resources/security-huntingschematable?view=graph-rest-1.0)
