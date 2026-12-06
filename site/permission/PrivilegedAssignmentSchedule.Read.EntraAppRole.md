@@ -3,7 +3,7 @@
 > Allows the app to read time-based assignment schedules for permission grants for application permissions to any API (including Microsoft Graph) and application assignments for any app, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAssignmentSchedule.Read.EntraAppRole.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

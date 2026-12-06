@@ -3,7 +3,7 @@
 > Allows the app to read and write the organization and related resources, on behalf of the signed-in user. Related resources include things like subscribed skus and tenant branding information.
 
 Source: https://graphpermissions.merill.net/permission/Organization.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

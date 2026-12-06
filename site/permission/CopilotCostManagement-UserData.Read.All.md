@@ -3,7 +3,7 @@
 > Allows the app to read identity-attributed Copilot cost management data for the organization on behalf of the signed-in user, including any named user's Copilot credit balance, per-user consumption rankings, and usage aggregated by security group. This exposes individual users' Copilot consumption and the identifiers of the security groups used to scope Copilot spending.
 
 Source: https://graphpermissions.merill.net/permission/CopilotCostManagement-UserData.Read.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

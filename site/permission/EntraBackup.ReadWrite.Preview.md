@@ -3,7 +3,7 @@
 > Allows the app to  list the all the snapshots, create a preview job and enumerate the changes of a specific preview job, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EntraBackup.ReadWrite.Preview.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

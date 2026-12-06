@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Tasks.ReadWrite.html
 Last changed: 2026-12-05 (12 APIs added)
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

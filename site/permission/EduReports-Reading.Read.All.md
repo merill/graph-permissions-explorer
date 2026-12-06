@@ -3,7 +3,7 @@
 > Allows the app to read all tenant users reading assignments submissions data without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EduReports-Reading.Read.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

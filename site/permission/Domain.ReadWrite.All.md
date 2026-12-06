@@ -3,7 +3,7 @@
 > Allows the app to read and write all domain properties on behalf of the signed-in user. Also allows the app to add, verify and remove domains.
 
 Source: https://graphpermissions.merill.net/permission/Domain.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

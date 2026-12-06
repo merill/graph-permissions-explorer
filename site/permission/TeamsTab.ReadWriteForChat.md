@@ -3,7 +3,7 @@
 > Allows a Teams app to read, install, upgrade, and uninstall all tabs in chats the signed-in user can access.
 
 Source: https://graphpermissions.merill.net/permission/TeamsTab.ReadWriteForChat.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

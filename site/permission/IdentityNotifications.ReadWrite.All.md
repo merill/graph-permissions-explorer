@@ -3,7 +3,7 @@
 > Allows the app to read and write identity notification settings, customize email templates, and send test emails on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/IdentityNotifications.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

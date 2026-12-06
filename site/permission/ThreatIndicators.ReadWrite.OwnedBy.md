@@ -3,7 +3,7 @@
 > Allows the app to create threat indicators, and fully manage those threat indicators (read, update and delete), on behalf of the signed-in user.  It cannot update any threat indicators it does not own.
 
 Source: https://graphpermissions.merill.net/permission/ThreatIndicators.ReadWrite.OwnedBy.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

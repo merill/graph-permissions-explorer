@@ -3,7 +3,7 @@
 > Allows the app to read mail a user can access, including their own and shared mail.
 
 Source: https://graphpermissions.merill.net/permission/Mail.Read.Shared.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

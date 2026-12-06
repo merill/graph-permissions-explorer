@@ -3,7 +3,7 @@
 > Allows the app to read and write resource policy assignments, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ResourcePolicyAssignment.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

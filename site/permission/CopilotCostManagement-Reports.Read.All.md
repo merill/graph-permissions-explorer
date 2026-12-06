@@ -3,7 +3,7 @@
 > Allows the app to read the organization's aggregate Copilot cost data on behalf of the signed-in user, including its credit balance and usage and spending reports. It can also check Copilot cost export job status and download completed exports, which may contain full report details. This permission is separate from Reports.Read.All for Microsoft 365 Copilot usage reporting.
 
 Source: https://graphpermissions.merill.net/permission/CopilotCostManagement-Reports.Read.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read a ranked list of relevant people of the signed-in user. The list includes local contacts, contacts from social networking, your organization's directory, and people from recent communications (such as email and Skype).
 
 Source: https://graphpermissions.merill.net/permission/People.Read.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

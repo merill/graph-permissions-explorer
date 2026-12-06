@@ -3,7 +3,7 @@
 > Allows users to sign in to the app with their work or school accounts and allows the app to see basic user profile information.
 
 Source: https://graphpermissions.merill.net/permission/openid.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

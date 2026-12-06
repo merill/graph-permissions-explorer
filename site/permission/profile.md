@@ -3,7 +3,7 @@
 > Allows the app to see your users' basic profile (e.g., name, picture, user name, email address)
 
 Source: https://graphpermissions.merill.net/permission/profile.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

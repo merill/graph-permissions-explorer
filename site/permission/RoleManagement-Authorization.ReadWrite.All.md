@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete unified role definitions; create, read, and delete multi-scope role assignments; and create, read, update, and delete their resource scopes, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagement-Authorization.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to have the same access to mailboxes as the signed-in user via Exchange ActiveSync.
 
 Source: https://graphpermissions.merill.net/permission/EAS.AccessAsUser.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

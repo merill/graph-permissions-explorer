@@ -3,7 +3,7 @@
 > Allows the app to be able to send emails from the user’s mailbox using the SMTP AUTH client submission protocol.
 
 Source: https://graphpermissions.merill.net/permission/SMTP.Send.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

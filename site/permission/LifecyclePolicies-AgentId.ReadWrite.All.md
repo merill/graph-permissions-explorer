@@ -3,7 +3,7 @@
 > Allows the app to read, create, update and delete identity lifecycle policies for agent identities that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-AgentId.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

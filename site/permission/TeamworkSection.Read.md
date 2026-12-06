@@ -3,7 +3,7 @@
 > Allows the app to read the signed-in user's sections (folders) for organizing chats and channels in Teams.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkSection.Read.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read Copilot spending policies and their configuration on behalf of the signed-in user, including budget limits and alert thresholds. This also exposes the identities of the users who created and last modified each policy and of the users who receive its alert notifications.
 
 Source: https://graphpermissions.merill.net/permission/CopilotCostManagement-Policy.Read.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

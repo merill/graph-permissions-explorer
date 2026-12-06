@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/TeamsAppInstallation.Read.Group.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

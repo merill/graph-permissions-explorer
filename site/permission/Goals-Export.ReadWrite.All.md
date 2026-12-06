@@ -3,7 +3,7 @@
 > Allows the app to read goals, create and read export jobs that the signed-in user can access.
 
 Source: https://graphpermissions.merill.net/permission/Goals-Export.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

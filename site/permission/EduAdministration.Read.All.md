@@ -3,7 +3,7 @@
 > Read the state and settings of all Microsoft education apps.
 
 Source: https://graphpermissions.merill.net/permission/EduAdministration.Read.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

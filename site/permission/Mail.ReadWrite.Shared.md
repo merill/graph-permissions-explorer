@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete mail a user has permission to access, including their own and shared mail. Does not include permission to send mail.
 
 Source: https://graphpermissions.merill.net/permission/Mail.ReadWrite.Shared.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

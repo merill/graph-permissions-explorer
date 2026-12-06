@@ -3,7 +3,7 @@
 > Allows the app to read which Content Hub security content packages and content items your organization has installed, and to create, update, and delete installed packages and package-scoped content items in your organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ContentHub-Installed.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

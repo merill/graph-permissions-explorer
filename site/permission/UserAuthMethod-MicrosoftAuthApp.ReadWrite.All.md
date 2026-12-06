@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-MicrosoftAuthApp.ReadWrite.All.html
 Last changed: 2026-12-05 (6 APIs added)
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

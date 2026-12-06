@@ -3,7 +3,7 @@
 > Allows the app to read your tenant's user configurations on behalf of the signed-in admin user. User configuration may include attributes related to user, such as telephone number, assigned policies, etc.
 
 Source: https://graphpermissions.merill.net/permission/TeamsUserConfiguration.Read.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

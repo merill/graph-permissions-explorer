@@ -3,7 +3,7 @@
 > Allows the app to delete and restore all users, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/User.DeleteRestore.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

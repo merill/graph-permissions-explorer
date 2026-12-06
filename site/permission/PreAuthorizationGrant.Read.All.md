@@ -3,7 +3,7 @@
 > Allows the app to read preauthorization grants for service principals on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PreAuthorizationGrant.Read.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

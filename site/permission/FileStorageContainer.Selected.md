@@ -3,7 +3,7 @@
 > Allows the application to utilize the file storage container platform to manage containers on behalf of the signed in user. The specific file storage containers and the permissions granted to them will be configured in Microsoft 365 by the developer of each container type.
 
 Source: https://graphpermissions.merill.net/permission/FileStorageContainer.Selected.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

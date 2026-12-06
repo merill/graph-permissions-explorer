@@ -3,7 +3,7 @@
 > Allow the application to access a subset of listitems on behalf of the signed in user.  The specific listitems and the permissions granted will be configured in SharePoint Online.
 
 Source: https://graphpermissions.merill.net/permission/ListItems.SelectedOperations.Selected.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

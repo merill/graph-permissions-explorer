@@ -3,7 +3,7 @@
 > Allows the app to read and write agent card manifests that name it as manager in your organization's Agent Registry without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentCardManifest.ReadWrite.ManagedBy.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

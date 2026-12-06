@@ -3,7 +3,7 @@
 > Allows the app to read data for the learning provider in the organization's directory, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LearningProvider.Read.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

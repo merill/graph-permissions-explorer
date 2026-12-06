@@ -3,7 +3,7 @@
 > Allows the app to read your organization's conditional access policies on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.ConditionalAccess.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

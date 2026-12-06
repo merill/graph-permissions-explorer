@@ -3,7 +3,7 @@
 > Allows the app to read the authentication method policies, on behalf of the signed-in user. 
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.AuthenticationMethod.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

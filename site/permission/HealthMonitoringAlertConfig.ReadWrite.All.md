@@ -3,7 +3,7 @@
 > Allows the app to read and write all scenario monitoring alert configurations, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/HealthMonitoringAlertConfig.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allow the app to read and write the management data for Teams devices on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkDevice.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the user to read and update the packages information
 
 Source: https://graphpermissions.merill.net/permission/CopilotPackages.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 

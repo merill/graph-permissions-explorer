@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete on the list of tenant-level or group-specific group settings objects that you have access to in the organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/GroupSettings.ReadWrite.All.html
-Data checked: 2026-12-05
+Data checked: 2026-12-06
 
 ## Permission types
 
