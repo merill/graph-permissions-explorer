@@ -3,7 +3,7 @@
 > Allows the app to read a user's windows settings which are stored in cloud and their values on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/UserWindowsSettings.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

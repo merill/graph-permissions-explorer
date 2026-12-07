@@ -3,7 +3,7 @@
 > Allows the app to read all users' shift schedule preferences without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/UserShiftPreferences.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

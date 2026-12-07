@@ -3,7 +3,7 @@
 > Allows the app to read time-based eligibility schedules for access to Azure AD groups, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedEligibilitySchedule.Read.AzureADGroup.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

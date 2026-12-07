@@ -3,7 +3,7 @@
 > Allows the app to create chat and channel messages, without a signed in user. The app specifies which user appears as the sender, and can backdate the message to appear as if it was sent long ago. The messages can be sent to any chat or channel in the organization.
 
 Source: https://graphpermissions.merill.net/permission/Teamwork.Migrate.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

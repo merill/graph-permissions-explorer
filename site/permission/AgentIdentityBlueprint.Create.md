@@ -3,7 +3,7 @@
 > Allows creating new agent identity blueprints on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentityBlueprint.Create.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

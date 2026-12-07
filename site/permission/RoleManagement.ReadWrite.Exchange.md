@@ -3,7 +3,7 @@
 > Allows the app to read and manage the role-based access control (RBAC) settings for your organization's Exchange Online service, on behalf of the signed-in user. This includes reading, creating, updating, and deleting Exchange management role definitions, role groups, role group membership, role assignments, management scopes, and role assignment policies.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagement.ReadWrite.Exchange.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

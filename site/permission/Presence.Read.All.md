@@ -3,7 +3,7 @@
 > Allows the app to read presence information of all users in the directory on behalf of the signed-in user. Presence information includes activity, availability, status note, calendar out-of-office message, timezone and location.
 
 Source: https://graphpermissions.merill.net/permission/Presence.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

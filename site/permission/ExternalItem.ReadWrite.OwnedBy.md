@@ -3,7 +3,7 @@
 > Allows the app to read and write external items on behalf of a signed-in user. The signed-in user must be an administrator. The app can only read external items of the connection that it is authorized to.
 
 Source: https://graphpermissions.merill.net/permission/ExternalItem.ReadWrite.OwnedBy.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

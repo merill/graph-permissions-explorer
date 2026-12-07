@@ -3,7 +3,7 @@
 > Allow the application to access files explicitly permissioned to the application on behalf of the signed in user.  The specific files and the permissions granted will be configured in SharePoint Online or OneDrive.
 
 Source: https://graphpermissions.merill.net/permission/Files.SelectedOperations.Selected.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

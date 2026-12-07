@@ -3,7 +3,7 @@
 > Allows the app to create, read, update and delete the trusted certificate authority configuration which can be used to restrict application certificates based on their issuing authority, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AppCertTrustConfiguration.ReadWrite.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

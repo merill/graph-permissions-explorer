@@ -3,7 +3,7 @@
 > Allows the app to read and write Microsoft Intune device compliance scripts, device management scripts, device shell scripts, device custom attribute shell scripts and device health scripts on behalf of the signed in user.
 
 Source: https://graphpermissions.merill.net/permission/DeviceManagementScripts.ReadWrite.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

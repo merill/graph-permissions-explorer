@@ -3,7 +3,7 @@
 > Allows custom authentication extensions associated with the app to receive HTTP requests triggered by an authentication event. The request can include information about a user, client and resource service principals, and other information about the authentication.
 
 Source: https://graphpermissions.merill.net/permission/CustomAuthenticationExtension.Receive.Payload.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

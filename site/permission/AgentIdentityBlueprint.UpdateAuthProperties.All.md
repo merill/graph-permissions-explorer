@@ -3,7 +3,7 @@
 > Allows updating agent identity blueprint authorization and authentication properties on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentityBlueprint.UpdateAuthProperties.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

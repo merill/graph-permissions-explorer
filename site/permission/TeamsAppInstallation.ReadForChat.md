@@ -3,7 +3,7 @@
 > Allows the app to read the Teams apps that are installed in chats the signed-in user can access. Does not give the ability to read application-specific settings.
 
 Source: https://graphpermissions.merill.net/permission/TeamsAppInstallation.ReadForChat.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

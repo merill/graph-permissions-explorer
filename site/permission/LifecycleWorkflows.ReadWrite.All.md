@@ -3,7 +3,7 @@
 > Allows the app to create, update, list, read and delete all workflows, tasks and related lifecycle workflows resources on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecycleWorkflows.ReadWrite.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read schedule, schedule groups, shifts and associated entities in the Teams or Shifts application on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Schedule.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

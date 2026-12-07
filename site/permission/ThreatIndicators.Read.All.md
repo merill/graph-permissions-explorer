@@ -3,7 +3,7 @@
 > Allows the app to read all the indicators for your organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ThreatIndicators.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

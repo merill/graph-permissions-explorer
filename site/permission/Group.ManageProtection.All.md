@@ -3,7 +3,7 @@
 > Allows the app to list groups, and to read their basic properties and manage the MIP label for all label enabled groups on behalf of the signed-in user. 
 
 Source: https://graphpermissions.merill.net/permission/Group.ManageProtection.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

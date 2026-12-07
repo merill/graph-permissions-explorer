@@ -3,7 +3,7 @@
 > Allows the app to read and write all modules and resources, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EduCurricula.ReadWrite.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

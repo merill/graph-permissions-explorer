@@ -3,7 +3,7 @@
 > Allows the app to read your tenant's service announcement messages on behalf of the signed-in user. Messages may include information about new or changed features.
 
 Source: https://graphpermissions.merill.net/permission/ServiceMessage.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

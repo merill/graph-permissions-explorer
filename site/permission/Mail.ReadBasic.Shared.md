@@ -3,7 +3,7 @@
 > Allows the app to read mail the signed-in user can access, including their own and shared mail, except for body, bodyPreview, uniqueBody, attachments, extensions, and any extended properties.
 
 Source: https://graphpermissions.merill.net/permission/Mail.ReadBasic.Shared.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

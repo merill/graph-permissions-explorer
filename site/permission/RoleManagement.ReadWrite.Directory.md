@@ -3,7 +3,7 @@
 > Allows the app to read and manage the role-based access control (RBAC) settings for your company's directory, on behalf of the signed-in user. This includes instantiating directory roles and managing directory role membership, and reading directory role templates, directory roles and memberships.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagement.ReadWrite.Directory.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

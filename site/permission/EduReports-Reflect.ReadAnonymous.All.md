@@ -3,7 +3,7 @@
 > Allows the app to read all tenant users reflect check-ins submissions data (excludes responder-identifying information) without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EduReports-Reflect.ReadAnonymous.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the client to create agent identities on behalf of the signed-in user, even if the client is not the parent agent identity blueprint.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentity.Create.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

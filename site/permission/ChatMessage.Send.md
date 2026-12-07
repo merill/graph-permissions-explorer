@@ -3,7 +3,7 @@
 > Allows an app to send one-to-one and group chat messages in Microsoft Teams, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ChatMessage.Send.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read access packages and related entitlement management resources on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EntitlementManagement.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

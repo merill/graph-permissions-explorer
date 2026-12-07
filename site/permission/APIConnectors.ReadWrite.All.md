@@ -3,7 +3,7 @@
 > Allows the app to read, create and manage the API connectors used in user authentication flows, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/APIConnectors.ReadWrite.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

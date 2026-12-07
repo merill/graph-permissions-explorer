@@ -3,7 +3,7 @@
 > Allows the app to read call event information for all users in your organization, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CallEvents.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

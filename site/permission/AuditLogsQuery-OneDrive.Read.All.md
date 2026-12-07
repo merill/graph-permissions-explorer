@@ -3,7 +3,7 @@
 > Allows the app to read and query audit logs from OneDrive workload, on behalf of a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AuditLogsQuery-OneDrive.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

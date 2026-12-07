@@ -3,7 +3,7 @@
 > Allows the app to read and write the tenant-wide resource policy configuration, including setting the privileged-read app ID used by all fetch() calls during policy evaluation, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ResourcePolicyConfiguration.ReadWrite.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

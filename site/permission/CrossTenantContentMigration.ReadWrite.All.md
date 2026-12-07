@@ -3,7 +3,7 @@
 > Allows the app to read and write your tenant's all cross tenant content migration job details on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CrossTenantContentMigration.ReadWrite.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

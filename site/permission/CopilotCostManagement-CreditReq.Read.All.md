@@ -3,7 +3,7 @@
 > Allows the app to read credit requests submitted in the organization, on behalf of the signed-in user. This exposes request details and the identities associated with each request.
 
 Source: https://graphpermissions.merill.net/permission/CopilotCostManagement-CreditReq.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows a Teams app to read, install, upgrade, and uninstall itself in chats the signed-in user can access, and manage its permission grants for accessing those specific chats' data.
 
 Source: https://graphpermissions.merill.net/permission/TeamsAppInstallation.ReadWriteAndConsentSelfForChat.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

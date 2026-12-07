@@ -3,7 +3,7 @@
 > Allows the app to read your organization's authentication event listeners on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EventListener.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read the Entra Backup configuration, list snapshots and jobs, and enumerate the changes of a specific preview job, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EntraBackup.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

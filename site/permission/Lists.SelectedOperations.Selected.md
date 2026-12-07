@@ -3,7 +3,7 @@
 > Allow the application to access a subset of lists on behalf of the signed in user.  The specific lists and the permissions granted will be configured in SharePoint Online.
 
 Source: https://graphpermissions.merill.net/permission/Lists.SelectedOperations.Selected.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

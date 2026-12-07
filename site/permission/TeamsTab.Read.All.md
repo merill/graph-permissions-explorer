@@ -3,7 +3,7 @@
 > Read the names and settings of tabs inside any team in Microsoft Teams, on behalf of the signed-in user. This does not give access to the content inside the tabs.
 
 Source: https://graphpermissions.merill.net/permission/TeamsTab.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read your organization's security and routing network access policies on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/NetworkAccessPolicy.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

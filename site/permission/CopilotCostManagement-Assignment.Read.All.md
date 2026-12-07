@@ -3,7 +3,7 @@
 > Allows the app to read which users and security groups each Copilot spending policy applies to, on behalf of the signed-in user. This exposes the identifiers of the security groups and the users that are targeted by each policy.
 
 Source: https://graphpermissions.merill.net/permission/CopilotCostManagement-Assignment.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

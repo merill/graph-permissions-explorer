@@ -3,7 +3,7 @@
 > Allows an app to read all bookmarks that the signed-in user can access.
 
 Source: https://graphpermissions.merill.net/permission/Bookmark.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

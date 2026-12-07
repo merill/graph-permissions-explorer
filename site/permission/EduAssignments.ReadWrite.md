@@ -3,7 +3,7 @@
 > Allows the app to read and write assignments and their grades on behalf of the user.
 
 Source: https://graphpermissions.merill.net/permission/EduAssignments.ReadWrite.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

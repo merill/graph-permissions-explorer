@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete tasks a user has permissions to, including their own and shared tasks.
 
 Source: https://graphpermissions.merill.net/permission/Tasks.ReadWrite.Shared.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

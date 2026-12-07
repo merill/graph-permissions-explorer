@@ -3,7 +3,7 @@
 > Allow the application to create site collections on behalf of the signed in user. Upon creation the application will be granted Sites.Selected(delegated) + FullControl to the newly created site.
 
 Source: https://graphpermissions.merill.net/permission/Sites.Create.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

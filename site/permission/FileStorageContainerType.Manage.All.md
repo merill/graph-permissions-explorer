@@ -3,7 +3,7 @@
 > Allows the application to manage file storage container types on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.
 
 Source: https://graphpermissions.merill.net/permission/FileStorageContainerType.Manage.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

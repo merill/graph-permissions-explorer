@@ -3,7 +3,7 @@
 > Allows the app to read and modify lockbox configuration settings on behalf of the signed-in user
 
 Source: https://graphpermissions.merill.net/permission/LockboxSettings.ReadWrite.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

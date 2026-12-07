@@ -3,7 +3,7 @@
 > Allows the app to read call records for all calls and online meetings without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CallRecords.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

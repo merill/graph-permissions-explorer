@@ -3,7 +3,7 @@
 > Allows the user to update group chat or channel targeted messages in Microsoft Teams.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkTargetedMessage.ReadWrite.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

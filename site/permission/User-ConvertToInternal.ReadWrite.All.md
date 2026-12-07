@@ -3,7 +3,7 @@
 > Allow the app to convert an external user to an internal member user, on behalf of signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/User-ConvertToInternal.ReadWrite.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

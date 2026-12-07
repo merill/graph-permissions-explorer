@@ -3,7 +3,7 @@
 > Allows the app to read organization-wide Dynamics customer voice settings on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OrgSettings-DynamicsVoice.Read.All.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

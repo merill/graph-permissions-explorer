@@ -3,7 +3,7 @@
 > Allows the app to upload bulk user data to the identity synchronization service, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SynchronizationData-User.Upload.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/ContentActivity.Write.html
 Last changed: 2026-12-05 (1 API added)
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 

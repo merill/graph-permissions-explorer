@@ -3,7 +3,7 @@
 > Allows the application to read and update the metadata of print jobs that the signed-in user created. Does not allow access to print job document content.
 
 Source: https://graphpermissions.merill.net/permission/PrintJob.ReadWriteBasic.html
-Data checked: 2026-12-06
+Data checked: 2026-12-07
 
 ## Permission types
 
