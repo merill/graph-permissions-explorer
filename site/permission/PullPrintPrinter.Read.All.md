@@ -3,7 +3,7 @@
 > Allows the application to read pull-print printers on behalf of the signed-in user. 
 
 Source: https://graphpermissions.merill.net/permission/PullPrintPrinter.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

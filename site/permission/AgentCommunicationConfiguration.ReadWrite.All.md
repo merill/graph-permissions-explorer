@@ -3,7 +3,7 @@
 > Allows the app to read and update the communication configuration of agent blueprints without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentCommunicationConfiguration.ReadWrite.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

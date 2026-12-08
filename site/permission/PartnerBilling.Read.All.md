@@ -3,7 +3,7 @@
 > Allows the app to read all of billing data from Microsoft for your company's tenant, on behalf of the signed-in user. This includes reading billed and unbilled Usage and Invoice reconciliation data.
 
 Source: https://graphpermissions.merill.net/permission/PartnerBilling.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read the Content Hub catalog of published security content packages and the content items they ship, on behalf of the signed-in user. Does not grant access to what your organization has installed.
 
 Source: https://graphpermissions.merill.net/permission/ContentHub-Catalog.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

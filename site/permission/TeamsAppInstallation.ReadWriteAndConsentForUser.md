@@ -3,7 +3,7 @@
 > Allows the app to read, install, upgrade, and uninstall Teams apps in user accounts, on behalf of the signed-in user. Gives the ability to manage permission grants for accessing those specific users' data.
 
 Source: https://graphpermissions.merill.net/permission/TeamsAppInstallation.ReadWriteAndConsentForUser.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

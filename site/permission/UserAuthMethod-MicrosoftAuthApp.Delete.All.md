@@ -3,7 +3,7 @@
 > Allows the application to delete Microsoft Authentication methods of all users in your organization, without a signed-in user. This does not allow the app to read, create, or modify Microsoft Authentication methods.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-MicrosoftAuthApp.Delete.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

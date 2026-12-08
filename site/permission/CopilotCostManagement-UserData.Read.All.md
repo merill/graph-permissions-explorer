@@ -1,17 +1,24 @@
 # CopilotCostManagement-UserData.Read.All
 
-> Allows the app to read identity-attributed Copilot cost management data for the organization on behalf of the signed-in user, including any named user's Copilot credit balance, per-user consumption rankings, and usage aggregated by security group. This exposes individual users' Copilot consumption and the identifiers of the security groups used to scope Copilot spending.
+> Allows the app to read organizational Copilot cost data on behalf of the signed-in user: any named user's credit balance, per-user consumption rankings, usage by security group, and raw per-user consumption by service or activity session. This exposes users' consumption, group identifiers, native session identifiers when available, and first and last activity timestamps.
 
 Source: https://graphpermissions.merill.net/permission/CopilotCostManagement-UserData.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
+### Application
+
+- Display name: Read Copilot cost data for all users and groups
+- Description: Allows the app to read organizational Copilot cost data without a signed-in user: any named user's credit balance, per-user consumption rankings, usage by security group, and raw per-user consumption by service or activity session. This exposes users' consumption, group identifiers, native session identifiers when available, and first and last activity timestamps.
+- ID: 1e10acef-60ab-47bf-bf88-7fd8d39f7faa
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
 
 ### Delegated
 
 - Display name: Read Copilot cost data for all users and groups
-- Description: Allows the app to read identity-attributed Copilot cost management data for the organization on behalf of the signed-in user, including any named user's Copilot credit balance, per-user consumption rankings, and usage aggregated by security group. This exposes individual users' Copilot consumption and the identifiers of the security groups used to scope Copilot spending.
+- Description: Allows the app to read organizational Copilot cost data on behalf of the signed-in user: any named user's credit balance, per-user consumption rankings, usage by security group, and raw per-user consumption by service or activity session. This exposes users' consumption, group identifiers, native session identifiers when available, and first and last activity timestamps.
 - ID: d3f39420-6eec-4e63-98ba-b2866ef3ba99
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)

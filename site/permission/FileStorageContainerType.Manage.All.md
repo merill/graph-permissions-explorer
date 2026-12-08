@@ -1,17 +1,17 @@
 # FileStorageContainerType.Manage.All
 
-> Allows the application to manage file storage container types on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.
+> Allows the app to create, read, update, and delete file storage container types on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/FileStorageContainerType.Manage.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
 
 ### Delegated
 
-- Display name: Manage file storage container types on behalf of the signed in user
-- Description: Allows the application to manage file storage container types on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.
+- Display name: Manage file storage container types
+- Description: Allows the app to create, read, update, and delete file storage container types on behalf of the signed-in user.
 - ID: 8e6ec84c-5fcd-4cc7-ac8a-2296efc0ed9b
 - Admin consent required: No
 - Microsoft privilege level: unknown

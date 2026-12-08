@@ -3,7 +3,7 @@
 > Allows the app to read and update the backup configuration, and list of Microsoft 365 service resources to be backed-up, on behalf of the signed in user.
 
 Source: https://graphpermissions.merill.net/permission/BackupRestore-Configuration.ReadWrite.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

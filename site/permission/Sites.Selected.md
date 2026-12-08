@@ -3,7 +3,7 @@
 > Allow the application to access a subset of site collections on behalf of the signed-in user.  The specific site collections and the permissions granted will be configured in SharePoint Online.
 
 Source: https://graphpermissions.merill.net/permission/Sites.Selected.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

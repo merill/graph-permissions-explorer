@@ -3,15 +3,15 @@
 > Allows the app to read identity lifecycle policies for external guests on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-Guests.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Read identity lifecycle policies for external guests
+- Description: Allows the app to read identity lifecycle policies for external guests in the organization, without a signed-in user.
+- ID: b5847c52-61b1-4d49-af78-317c35c0312b
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 

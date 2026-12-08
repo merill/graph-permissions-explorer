@@ -3,7 +3,7 @@
 > Allows the app to read connected security content source-control repositories and their deployment status, and to discover candidate repositories accessible with a supplied provider credential, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Repository.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

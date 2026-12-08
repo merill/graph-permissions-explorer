@@ -3,7 +3,7 @@
 > Allows the app to read the role-based access control (RBAC) settings for your organization's Exchange Online service, on behalf of the signed-in user. This includes reading Exchange management role definitions, role groups, role group membership, role assignments, management scopes, and role assignment policies.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagement.Read.Exchange.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's M365 cross tenant access capabilities on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.CrossTenantCapability.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

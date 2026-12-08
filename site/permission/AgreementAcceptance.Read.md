@@ -3,7 +3,7 @@
 > Allows the app to read terms of use acceptance statuses on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgreementAcceptance.Read.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

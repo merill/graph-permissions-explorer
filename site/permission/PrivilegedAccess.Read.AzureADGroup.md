@@ -3,7 +3,7 @@
 > Allows the app to read time-based assignment and just-in-time elevation (including scheduled elevation) of Azure AD groups, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAccess.Read.AzureADGroup.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

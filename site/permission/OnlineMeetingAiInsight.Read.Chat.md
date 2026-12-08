@@ -3,7 +3,7 @@
 > Allows the teams-app to read all aiInsights for online meetings where the Teams-app is installed, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OnlineMeetingAiInsight.Read.Chat.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

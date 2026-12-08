@@ -3,14 +3,14 @@
 > Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ThreatHunting.ReadWrite.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
 ### Application
 
-- Display name: Run hunting queries and manage all hunting functions
-- Description: Allows the app to run hunting queries and to read and write hunting functions, without a signed-in user.
+- Display name: Run hunting queries and manage shared hunting functions
+- Description: Allows the app to run hunting queries and to read and write shared hunting functions, without a signed-in user.
 - ID: 6e251752-0d87-4158-b87b-b60e768fa657
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)

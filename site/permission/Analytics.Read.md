@@ -3,7 +3,7 @@
 > Allows the app to read the signed-in user's activity statistics, such as how much time the user has spent on emails, in meetings, or in chat sessions.
 
 Source: https://graphpermissions.merill.net/permission/Analytics.Read.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read basic administrative unit properties on behalf of the signed-in user. Does not include membership information.
 
 Source: https://graphpermissions.merill.net/permission/AdministrativeUnit.ReadBasic.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

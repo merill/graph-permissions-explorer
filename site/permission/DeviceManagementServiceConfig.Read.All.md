@@ -3,7 +3,7 @@
 > Allows the app to read Microsoft Intune service properties including device enrollment and third party service connection configuration.
 
 Source: https://graphpermissions.merill.net/permission/DeviceManagementServiceConfig.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

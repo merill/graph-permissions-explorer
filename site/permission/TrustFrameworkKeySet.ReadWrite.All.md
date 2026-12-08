@@ -3,7 +3,7 @@
 > Allows the app to read and write trust framework key set properties on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TrustFrameworkKeySet.ReadWrite.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

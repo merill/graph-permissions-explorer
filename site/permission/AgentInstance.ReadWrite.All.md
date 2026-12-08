@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete agent instances in your organization's Agent Registry on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentInstance.ReadWrite.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the application to read and update pull-print printers on behalf of the signed-in user. Does not allow creating or deleting  pull-print printers or managing member printers.
 
 Source: https://graphpermissions.merill.net/permission/PullPrintPrinter.ReadWrite.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

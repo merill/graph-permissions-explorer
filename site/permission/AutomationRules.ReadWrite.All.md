@@ -1,16 +1,16 @@
 # AutomationRules.ReadWrite.All
 
-> Allows the app to read and write all security automation rules, and read their runs, on behalf of the signed-in user.
+> Allows the app to read and write all security automation rules, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AutomationRules.ReadWrite.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
 ### Application
 
 - Display name: Read and write all security automation rules
-- Description: Allows the app to read and write all security automation rules, and read their runs, without a signed-in user.
+- Description: Allows the app to read and write all security automation rules, without a signed-in user.
 - ID: 7204d4f0-1c22-42ce-adf2-a9f29db01c68
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
@@ -18,7 +18,7 @@ Data checked: 2026-12-07
 ### Delegated
 
 - Display name: Read and write all security automation rules
-- Description: Allows the app to read and write all security automation rules, and read their runs, on behalf of the signed-in user.
+- Description: Allows the app to read and write all security automation rules, on behalf of the signed-in user.
 - ID: 8319ce7f-47f7-4c79-b118-9690338f9356
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)

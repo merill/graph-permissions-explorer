@@ -3,7 +3,7 @@
 > Allows the app to add and remove members from all chats where the associated Teams application is installed, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ChatMember.ReadWrite.WhereInstalled.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

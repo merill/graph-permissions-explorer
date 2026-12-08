@@ -3,7 +3,7 @@
 > Allows the app to read all the identity security sensors of signed user
 
 Source: https://graphpermissions.merill.net/permission/SecurityIdentitiesSensors.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

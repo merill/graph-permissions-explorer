@@ -1,9 +1,9 @@
 # FileStorageContainerTypeReg.Selected
 
-> Allows the application to manage selected file storage container type registrations on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.
+> Allows the application to manage selected file storage container type registrations on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/FileStorageContainerTypeReg.Selected.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
@@ -17,8 +17,8 @@ Data checked: 2026-12-07
 
 ### Delegated
 
-- Display name: Access selected file storage container type registrations.
-- Description: Allows the application to manage selected file storage container type registrations on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.
+- Display name: Manage selected file storage container type registrations
+- Description: Allows the application to manage selected file storage container type registrations on behalf of the signed-in user.
 - ID: d1e4f63a-1569-475c-b9b2-bdc140405e38
 - Admin consent required: No
 - Microsoft privilege level: unknown

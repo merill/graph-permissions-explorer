@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete the trusted federated credential issuers that can be used to restrict which identity providers must be used when configuring federated identity credentials, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AppFederatedCredentialIssuers.ReadWrite.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows to read all Change Management items.
 
 Source: https://graphpermissions.merill.net/permission/ChangeManagement.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

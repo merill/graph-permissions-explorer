@@ -3,7 +3,7 @@
 > Allows the app to read and write tags in Teams, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkTag.ReadWrite.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

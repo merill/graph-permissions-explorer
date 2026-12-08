@@ -3,7 +3,7 @@
 > Allows the app to manage self-service entitlement management resources on behalf of the signed-in user. This includes operations such as requesting access and approving access of others.
 
 Source: https://graphpermissions.merill.net/permission/EntitlementMgmt-SubjectAccess.ReadWrite.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

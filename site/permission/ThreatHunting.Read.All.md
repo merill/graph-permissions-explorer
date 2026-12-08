@@ -1,24 +1,24 @@
 # ThreatHunting.Read.All
 
-> Allows the app to run hunting queries and read saved hunting queries, on behalf of the signed-in user.
+> Allows the app to run hunting queries and read hunting schema tables, saved hunting queries, and built-in and saved hunting functions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ThreatHunting.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
 ### Application
 
-- Display name: Run hunting queries and read shared saved hunting queries
-- Description: Allows the app to run hunting queries and read shared saved hunting queries, without a signed-in user.
+- Display name: Run hunting queries and read schemas, shared queries, and functions
+- Description: Allows the app to run hunting queries and read hunting schema tables, shared saved hunting queries, and built-in and shared saved hunting functions, without a signed-in user.
 - ID: dd98c7f5-2d42-42d3-a0e4-633161547251
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
 ### Delegated
 
-- Display name: Run hunting queries and read saved hunting queries
-- Description: Allows the app to run hunting queries and read saved hunting queries, on behalf of the signed-in user.
+- Display name: Run hunting queries and read schemas, saved queries, and functions
+- Description: Allows the app to run hunting queries and read hunting schema tables, saved hunting queries, and built-in and saved hunting functions, on behalf of the signed-in user.
 - ID: b152eca8-ea73-4a48-8c98-1a6742673d99
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)

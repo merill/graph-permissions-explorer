@@ -3,7 +3,7 @@
 > Allows the app to read mail tips for all users in the organization without a signed-in user. Mail tips include automatic replies, mailbox status, custom tips, and delivery information.
 
 Source: https://graphpermissions.merill.net/permission/MailTips.ReadBasic.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

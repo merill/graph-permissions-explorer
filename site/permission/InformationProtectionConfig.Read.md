@@ -3,7 +3,7 @@
 > Allows the app to read the configurations applicable to the signed-in user for protecting organizational data, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/InformationProtectionConfig.Read.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

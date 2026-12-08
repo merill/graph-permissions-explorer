@@ -1,24 +1,24 @@
 # AutomationRules.Read.All
 
-> Allows the app to read all security automation rules and runs, on behalf of the signed-in user.
+> Allows the app to read all security automation rules, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AutomationRules.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
 ### Application
 
-- Display name: Read all security automation rules and runs
-- Description: Allows the app to read all security automation rules and runs, without a signed-in user.
+- Display name: Read all security automation rules
+- Description: Allows the app to read all security automation rules, without a signed-in user.
 - ID: d80433ba-c09b-4b88-a6bf-1082396453c1
 - Admin consent required: Yes
 - Microsoft privilege level: 2 (Medium)
 
 ### Delegated
 
-- Display name: Read all security automation rules and runs
-- Description: Allows the app to read all security automation rules and runs, on behalf of the signed-in user.
+- Display name: Read all security automation rules
+- Description: Allows the app to read all security automation rules, on behalf of the signed-in user.
 - ID: bca94595-72ec-4c72-9d5b-dd0161da49bb
 - Admin consent required: Yes
 - Microsoft privilege level: 2 (Medium)

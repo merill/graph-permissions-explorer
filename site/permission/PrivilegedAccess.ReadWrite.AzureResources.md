@@ -3,7 +3,7 @@
 > Allows the app to request and manage time-based assignment and just-in-time elevation of user privileges to manage Azure resources (like subscriptions, resource groups, storage, compute) on behalf of the signed-in users.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAccess.ReadWrite.AzureResources.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

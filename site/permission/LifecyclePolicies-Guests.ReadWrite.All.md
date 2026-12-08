@@ -3,15 +3,15 @@
 > Allows the app to create, update, and delete identity lifecycle policies for external guests on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-Guests.ReadWrite.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Read and write identity lifecycle policies for external guests
+- Description: Allows the app to create, update, and delete identity lifecycle policies for external guests in the organization, without a signed-in user.
+- ID: c1f593ee-95ab-4ff0-9112-476cc8105f6d
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 

@@ -3,7 +3,7 @@
 > Allows the app to read your organization's branches for network access on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/NetworkAccessBranch.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

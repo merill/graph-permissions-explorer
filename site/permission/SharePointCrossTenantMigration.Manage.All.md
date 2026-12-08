@@ -3,7 +3,7 @@
 > Allows the app to read, write and manage your tenant's SharePoint Cross-Tenant migration settings and tasks, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SharePointCrossTenantMigration.Manage.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

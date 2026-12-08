@@ -3,7 +3,7 @@
 > Allows the app to read all external connections on behalf of a signed-in user. The signed-in user must be an administrator.
 
 Source: https://graphpermissions.merill.net/permission/ExternalConnection.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 

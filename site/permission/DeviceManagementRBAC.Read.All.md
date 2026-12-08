@@ -3,7 +3,7 @@
 > Allows the app to read the properties relating to the Microsoft Intune Role-Based Access Control (RBAC) settings.
 
 Source: https://graphpermissions.merill.net/permission/DeviceManagementRBAC.Read.All.html
-Data checked: 2026-12-07
+Data checked: 2026-12-08
 
 ## Permission types
 
