@@ -3,7 +3,7 @@
 > Allows the app to read the properties, group assignments and status of apps, app configurations and app protection policies managed by Microsoft Intune.
 
 Source: https://graphpermissions.merill.net/permission/DeviceManagementApps.Read.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

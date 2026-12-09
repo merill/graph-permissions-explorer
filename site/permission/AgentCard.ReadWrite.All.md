@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete agent cards and manage their skills in your organization's Agent Registry on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentCard.ReadWrite.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

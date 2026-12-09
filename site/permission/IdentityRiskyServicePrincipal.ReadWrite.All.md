@@ -3,7 +3,7 @@
 > Allows the app to read and update identity risky service principal information for all service principals in your organization, on behalf of the signed-in user. Update operations include dismissing risky service principals.
 
 Source: https://graphpermissions.merill.net/permission/IdentityRiskyServicePrincipal.ReadWrite.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

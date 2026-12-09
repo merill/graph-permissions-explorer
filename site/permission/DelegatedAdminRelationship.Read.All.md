@@ -3,7 +3,7 @@
 > Allows the app to read details of delegated admin relationships with customers like access details (that includes roles) and the duration as well as specific role assignments to security groups on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/DelegatedAdminRelationship.Read.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

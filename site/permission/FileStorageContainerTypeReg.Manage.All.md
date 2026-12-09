@@ -3,7 +3,7 @@
 > Allows the application to manage file storage container type registrations on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/FileStorageContainerTypeReg.Manage.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

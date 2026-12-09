@@ -3,7 +3,7 @@
 > Allows the app to read and write Security Copilot resources owned by the signed-in user on their behalf.
 
 Source: https://graphpermissions.merill.net/permission/SecurityCopilotWorkspaces.ReadWrite.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

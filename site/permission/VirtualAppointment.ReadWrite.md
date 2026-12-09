@@ -3,7 +3,7 @@
 > Allows an application to read and write virtual appointments for the signed-in user. Only an organizer or participant user can read and write their virtual appointments. 
 
 Source: https://graphpermissions.merill.net/permission/VirtualAppointment.ReadWrite.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

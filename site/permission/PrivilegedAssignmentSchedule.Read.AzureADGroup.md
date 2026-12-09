@@ -3,7 +3,7 @@
 > Allows the app to read time-based assignment schedules for access to Azure AD groups, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAssignmentSchedule.Read.AzureADGroup.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

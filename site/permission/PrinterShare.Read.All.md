@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/PrinterShare.Read.All.html
 Last changed: 2026-12-05 (1 API added)
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

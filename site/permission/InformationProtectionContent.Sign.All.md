@@ -3,7 +3,7 @@
 > Allows an app to sign digests for data without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/InformationProtectionContent.Sign.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

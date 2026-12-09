@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's mobility management policies on behalf of the signed-in user.  For example, a mobility management policy can set the enrollment scope for a given mobility management application.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.MobilityManagement.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

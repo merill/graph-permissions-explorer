@@ -3,7 +3,7 @@
 > Allows the app to get direct access to media streams in a call, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Calls.AccessMedia.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

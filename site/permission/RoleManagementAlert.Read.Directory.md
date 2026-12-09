@@ -3,7 +3,7 @@
 > Allows the app to read the role-based access control (RBAC) alerts for your company's directory, on behalf of the signed-in user. This includes reading alert statuses, alert definitions, alert configurations and incidents that lead to an alert.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagementAlert.Read.Directory.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

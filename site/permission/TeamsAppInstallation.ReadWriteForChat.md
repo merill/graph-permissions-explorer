@@ -3,7 +3,7 @@
 > Allows the app to read, install, upgrade, and uninstall Teams apps in chats the signed-in user can access. Does not give the ability to read application-specific settings.
 
 Source: https://graphpermissions.merill.net/permission/TeamsAppInstallation.ReadWriteForChat.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

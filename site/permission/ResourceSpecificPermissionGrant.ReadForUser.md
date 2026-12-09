@@ -3,7 +3,7 @@
 > Allows the app to read the resource specific permissions granted on a user account, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ResourceSpecificPermissionGrant.ReadForUser.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

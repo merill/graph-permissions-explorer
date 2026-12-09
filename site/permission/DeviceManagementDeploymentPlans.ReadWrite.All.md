@@ -3,7 +3,7 @@
 > Allows the app to read and write properties of Microsoft Intune-managed deployment plans and their ring configurations.
 
 Source: https://graphpermissions.merill.net/permission/DeviceManagementDeploymentPlans.ReadWrite.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

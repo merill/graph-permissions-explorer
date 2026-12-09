@@ -3,7 +3,7 @@
 > Allow the app to read or write/update the policy assignment and unassigment for Teams users for all policy type categories.
 
 Source: https://graphpermissions.merill.net/permission/TeamsPolicyUserAssign.ReadWrite.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

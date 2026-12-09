@@ -3,7 +3,7 @@
 > Allows the application to read the tenant-level settings in SharePoint and OneDrive on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SharePointTenantSettings.Read.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

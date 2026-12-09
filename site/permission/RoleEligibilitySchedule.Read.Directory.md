@@ -3,7 +3,7 @@
 > Allows the app to read the eligible role-based access control (RBAC) assignments for your company's directory, on behalf of the signed-in user. This includes reading directory role templates, and directory roles.
 
 Source: https://graphpermissions.merill.net/permission/RoleEligibilitySchedule.Read.Directory.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the application to read and write virtual appointments for all users, without a signed-in user. The app must also be authorized to access an individual user’s data by the online meetings application access policy.
 
 Source: https://graphpermissions.merill.net/permission/VirtualAppointment.ReadWrite.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

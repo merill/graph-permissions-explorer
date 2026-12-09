@@ -3,7 +3,7 @@
 > Add and remove members from all teams, on behalf of the signed-in user. Does not allow adding or removing a member with the owner role. Additionally, does not allow the app to elevate an existing member to the owner role.
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.ReadWriteNonOwnerRole.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

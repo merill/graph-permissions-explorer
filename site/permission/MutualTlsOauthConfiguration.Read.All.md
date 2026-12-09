@@ -3,7 +3,7 @@
 > Allows the app to read configuration used for OAuth 2.0 mutual-TLS client authentication, on behalf of the signed-in user. This includes reading trusted certificate authorities.
 
 Source: https://graphpermissions.merill.net/permission/MutualTlsOauthConfiguration.Read.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

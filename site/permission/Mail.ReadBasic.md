@@ -3,7 +3,7 @@
 > Allows the app to read email in the signed-in user's mailbox except body, previewBody, attachments and any extended properties.
 
 Source: https://graphpermissions.merill.net/permission/Mail.ReadBasic.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

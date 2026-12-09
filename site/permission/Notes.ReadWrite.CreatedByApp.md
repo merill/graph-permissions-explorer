@@ -3,7 +3,7 @@
 > This is deprecated!  Do not use! This permission no longer has any effect. You can safely consent to it. No additional privileges will be granted to the app.
 
 Source: https://graphpermissions.merill.net/permission/Notes.ReadWrite.CreatedByApp.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

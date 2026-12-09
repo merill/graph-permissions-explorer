@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's authorization policy on behalf of the signed-in user.  For example, authorization policies can control some of the permissions that the out-of-the-box user role has by default.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.Authorization.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

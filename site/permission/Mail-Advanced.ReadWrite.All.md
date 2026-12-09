@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete all email, including contents of non-draft emails in user mailboxes, without a signed-in user. Does not include permission to send mail.
 
 Source: https://graphpermissions.merill.net/permission/Mail-Advanced.ReadWrite.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

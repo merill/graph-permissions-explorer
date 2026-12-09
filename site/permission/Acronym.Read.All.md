@@ -3,7 +3,7 @@
 > Allows an app to read all acronyms that the signed-in user can access.
 
 Source: https://graphpermissions.merill.net/permission/Acronym.Read.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

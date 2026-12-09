@@ -3,7 +3,7 @@
 > Allows the app to read your organization’s security events on behalf of the signed-in user. Also allows the app to update editable properties in security events on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SecurityEvents.ReadWrite.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read the structure of schools and classes in the organization's roster and education-specific information about all users to be read.
 
 Source: https://graphpermissions.merill.net/permission/EduRoster.Read.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

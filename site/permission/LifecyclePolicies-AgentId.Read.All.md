@@ -3,7 +3,7 @@
 > Allows the app to read identity lifecycle policies for agent identities that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-AgentId.Read.All.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 

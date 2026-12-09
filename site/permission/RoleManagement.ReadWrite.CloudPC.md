@@ -3,7 +3,7 @@
 > Allows the app to read and manage the Cloud PC role-based access control (RBAC) settings, on behalf of the signed-in user. This includes reading and managing Cloud PC role definitions and role assignments.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagement.ReadWrite.CloudPC.html
-Data checked: 2026-12-08
+Data checked: 2026-12-09
 
 ## Permission types
 
