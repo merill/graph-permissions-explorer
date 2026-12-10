@@ -3,7 +3,7 @@
 > Allows the app to have the same access to mailboxes as the signed-in user via IMAP protocol.
 
 Source: https://graphpermissions.merill.net/permission/IMAP.AccessAsUser.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

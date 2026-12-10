@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete collections that designate the calling app as their manager and manage their membership in your organization's Agent Registry without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentCollection.ReadWrite.ManagedBy.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

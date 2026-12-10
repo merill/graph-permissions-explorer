@@ -3,7 +3,7 @@
 > Allows the app to read and update all authentication context information in your organization on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AuthenticationContext.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

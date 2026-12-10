@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/UserAuthenticationMethod.Read.All.html
 Last changed: 2026-12-05 (27 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -86,8 +86,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/authentication/qrcodepinmethod/pin` | beta | Application, Delegated |  | UserAuthMethod-QR.Read.All (Application), UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodPin |
 | GET | `/users/{id}/authentication/qrcodepinmethod/standardqrcode` | beta | Application, Delegated |  | UserAuthMethod-QR.Read.All (Application), UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodStandardQrCode |
 | GET | `/users/{id}/authentication/qrcodepinmethod/temporaryqrcode` | beta | Application, Delegated |  | UserAuthMethod-QR.Read.All (Application), UserAuthMethod-QR.Read (Delegated) | Get-MgBetaUserAuthenticationQrCodePinMethodTemporaryQrCode |
-| GET | `/users/{id}/authentication/resourceAccountKeyAuthenticationMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-ResourceKey.Read.All (Application) | Get-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethod |
-| GET | `/users/{id}/authentication/resourceAccountKeyAuthenticationMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-ResourceKey.Read.All (Application) | Get-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethod |
+| GET | `/users/{id}/authentication/resourceAccountKeyAuthenticationMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-ResourceKey.Read.All (Application) | Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethod, Get-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethod |
+| GET | `/users/{id}/authentication/resourceAccountKeyAuthenticationMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-ResourceKey.Read.All (Application) | Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethod, Get-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethod |
 | GET | `/users/{id}/authentication/resourcekeyauthenticationmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-ResourceKey.Read.All (Application) |  |
 | GET | `/users/{id}/authentication/resourcekeyauthenticationmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-ResourceKey.Read.All (Application) |  |
 | GET | `/users/{id}/authentication/softwareoathmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-SoftwareOATH.Read.All (Application), UserAuthMethod-SoftwareOATH.Read (Delegated) | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |

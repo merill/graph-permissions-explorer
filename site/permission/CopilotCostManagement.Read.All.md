@@ -3,7 +3,7 @@
 > Allows the app to read all Copilot cost data on behalf of the signed-in user: any user's credit balance, rankings, raw usage by service or activity session, native session identifiers when available, first and last activity timestamps, security-group usage, spending policies, configuration, assignments, and creator, modifier and alert-recipient identities. This is the broadest read permission.
 
 Source: https://graphpermissions.merill.net/permission/CopilotCostManagement.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

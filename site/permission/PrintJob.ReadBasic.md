@@ -3,7 +3,8 @@
 > Allows the application to read the metadata of print jobs that the signed-in user created. Does not allow access to print job document content.
 
 Source: https://graphpermissions.merill.net/permission/PrintJob.ReadBasic.html
-Data checked: 2026-12-09
+Last changed: 2026-12-10 (1 API added)
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -20,7 +21,7 @@ Data checked: 2026-12-09
 
 In addition to *PrintJob.ReadBasic*, the app requires at least the *Printer.Read.All* (or a more privileged permission) because print jobs are stored within printers.
 
-## APIs (9)
+## APIs (10)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -29,6 +30,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/print/printers/{id}/jobs` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaPrintPrinterJob, Get-MgPrintPrinterJob |
 | GET | `/print/printers/{id}/jobs/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgPrintPrinterJob, Get-MgBetaPrintPrinterJob |
 | GET | `/print/printers/{id}/jobs/releaseWait` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/print/pullPrintPrinters/{id}/jobs` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/print/services` | v1.0, beta | Delegated | Delegated |  | Get-MgPrintService, Get-MgBetaPrintService |
 | GET | `/print/services/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaPrintService, Get-MgPrintService |
 | GET | `/print/services/{id}/endpoints` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaPrintServiceEndpoint, Get-MgPrintServiceEndpoint |

@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Tasks.ReadWrite.html
 Last changed: 2026-12-05 (12 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -54,7 +54,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/groups/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgBetaGroupExtension, Update-MgGroupExtension |
 | DELETE | `/groups/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgBetaGroupExtension, Remove-MgGroupExtension |
 | GET | `/groups/{id}/planner/plans` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) | Get-MgGroupPlannerPlan, Get-MgBetaGroupPlannerPlan |
-| GET | `/groups/{id}/planner/plans_v2` | beta | Delegated |  | Tasks.Read (Delegated) |  |
+| GET | `/groups/{id}/planner/plans_v2` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaGroupPlannerPlanV2 |
 | POST | `/groups/{id}/threads` | v1.0, beta | Delegated | Delegated |  | New-MgGroupThread, New-MgBetaGroupThread |
 | GET | `/groups/{id}/threads/{id}/posts/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaGroupThreadPostExtension, Get-MgGroupThreadPostExtension |
 | PATCH | `/groups/{id}/threads/{id}/posts/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgBetaGroupThreadPostExtension, Update-MgGroupThreadPostExtension |
@@ -184,13 +184,13 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/planner/goals/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaPlannerGoal |
 | GET | `/planner/plans` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerPlan, Get-MgBetaPlannerPlan |
 | POST | `/planner/plans` | v1.0, beta | Delegated | Delegated |  | New-MgPlannerPlan, New-MgBetaPlannerPlan |
-| GET | `/planner/plans_v2/{id}` | beta | Delegated |  | Tasks.Read (Delegated) |  |
-| GET | `/planner/plans_v2/{id}?$expand=planView($expand=categories)` | beta | Delegated |  | Tasks.Read (Delegated) |  |
-| GET | `/planner/plans_v2/{id}/buckets` | beta | Delegated |  | Tasks.Read (Delegated) |  |
-| GET | `/planner/plans_v2/{id}/dependencies` | beta | Delegated |  | Tasks.Read (Delegated) |  |
-| GET | `/planner/plans_v2/{id}/goals` | beta | Delegated |  | Tasks.Read (Delegated) |  |
-| GET | `/planner/plans_v2/{id}/historyItems` | beta | Delegated |  | Tasks.Read (Delegated) |  |
-| GET | `/planner/plans_v2/{id}/tasks` | beta | Delegated |  | Tasks.Read (Delegated) |  |
+| GET | `/planner/plans_v2/{id}` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerPlanV2 |
+| GET | `/planner/plans_v2/{id}?$expand=planView($expand=categories)` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerPlanV2 |
+| GET | `/planner/plans_v2/{id}/buckets` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerPlanV2Bucket |
+| GET | `/planner/plans_v2/{id}/dependencies` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerPlanV2Dependency |
+| GET | `/planner/plans_v2/{id}/goals` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerPlanV2Goal |
+| GET | `/planner/plans_v2/{id}/historyItems` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerPlanV2HistoryItem |
+| GET | `/planner/plans_v2/{id}/tasks` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerPlanV2Task |
 | GET | `/planner/plans/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerPlan, Get-MgBetaPlannerPlan |
 | PATCH | `/planner/plans/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgPlannerPlan, Update-MgBetaPlannerPlan |
 | DELETE | `/planner/plans/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgPlannerPlan, Remove-MgBetaPlannerPlan |
@@ -199,7 +199,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/plans/{id}/dependencies` | v1.0, beta | Delegated |  | Tasks.Read (Delegated) |  |
 | GET | `/planner/plans/{id}/details` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerPlanDetail, Get-MgBetaPlannerPlanDetail |
 | PATCH | `/planner/plans/{id}/details` | v1.0, beta | Delegated | Delegated |  | Update-MgPlannerPlanDetail, Update-MgBetaPlannerPlanDetail |
-| POST | `/planner/plans/{id}/extendExpiry` | beta | Delegated | Delegated |  |  |
+| POST | `/planner/plans/{id}/extendExpiry` | beta | Delegated | Delegated |  | Invoke-MgBetaExtendPlannerPlanExpiry |
 | GET | `/planner/plans/{id}/goals` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerPlanGoal |
 | GET | `/planner/plans/{id}/historyItems` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerPlanHistoryItem |
 | POST | `/planner/plans/{id}/moveToContainer` | beta | Delegated |  | Tasks.Read (Delegated) | Move-MgBetaPlannerPlanToContainer |
@@ -216,7 +216,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/rosters/{id}/plans` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerRosterPlan |
 | GET | `/planner/tasks` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerTask, Get-MgBetaPlannerTask |
 | POST | `/planner/tasks` | v1.0, beta | Delegated | Delegated |  | New-MgPlannerTask, New-MgBetaPlannerTask |
-| GET | `/planner/tasks_v2/{id}` | beta | Delegated |  | Tasks.Read (Delegated) |  |
+| GET | `/planner/tasks_v2/{id}` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaPlannerTaskV2 |
 | GET | `/planner/tasks/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerTask, Get-MgBetaPlannerTask |
 | PATCH | `/planner/tasks/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgPlannerTask, Update-MgBetaPlannerTask |
 | DELETE | `/planner/tasks/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgPlannerTask, Remove-MgBetaPlannerTask |
@@ -243,9 +243,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/subscriptions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgSubscription, Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgSubscription, Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Delegated | Delegated |  | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/teams/{id}/channels/{id}/planner/plans` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaTeamChannelPlannerPlan |
-| GET | `/teams/{id}/channels/{id}/planner/plans_v2` | beta | Delegated |  | Tasks.Read (Delegated) |  |
+| GET | `/teams/{id}/channels/{id}/planner/plans_v2` | beta | Delegated |  | Tasks.Read (Delegated) | Get-MgBetaTeamChannelPlannerPlanV2 |
 | DELETE | `/users/{id}/calendar/events/{id}/attachments/{id}` | beta | Delegated | Delegated |  |  |
 | POST | `/users/{id}/calendars` | v1.0, beta | Delegated | Delegated |  | New-MgUserCalendar, New-MgBetaUserCalendar |
 | POST | `/users/{id}/contactFolders` | v1.0, beta | Delegated | Delegated |  | New-MgUserContactFolder, New-MgBetaUserContactFolder |
@@ -374,7 +374,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [administrativeUnit](https://learn.microsoft.com/graph/api/resources/administrativeunit?view=graph-rest-1.0)
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
-- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [attachment](https://learn.microsoft.com/graph/api/resources/attachment?view=graph-rest-1.0)
 - [attachmentInfo](https://learn.microsoft.com/graph/api/resources/attachmentinfo?view=graph-rest-1.0)
 - [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)

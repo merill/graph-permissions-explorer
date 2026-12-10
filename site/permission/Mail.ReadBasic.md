@@ -3,7 +3,7 @@
 > Allows the app to read email in the signed-in user's mailbox except body, previewBody, attachments and any extended properties.
 
 Source: https://graphpermissions.merill.net/permission/Mail.ReadBasic.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -44,7 +44,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/subscriptions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgSubscription, Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgSubscription, Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Delegated | Delegated |  | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/users/{id}/mailFolders` | v1.0, beta | Delegated | Delegated |  | Get-MgUserMailFolder, Get-MgBetaUserMailFolder |
 | GET | `/users/{id}/mailFolders/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserMailFolder, Get-MgBetaUserMailFolder |
 | GET | `/users/{id}/mailFolders/{id}/childFolders` | v1.0, beta | Delegated | Delegated |  | Get-MgUserMailFolderChildFolder, Get-MgBetaUserMailFolderChildFolder |
@@ -58,7 +58,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
-- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [callRecording](https://learn.microsoft.com/graph/api/resources/callrecording?view=graph-rest-1.0)
 - [callRecord](https://learn.microsoft.com/graph/api/resources/callrecords-callrecord?view=graph-rest-1.0)

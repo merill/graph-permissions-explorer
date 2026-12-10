@@ -3,7 +3,7 @@
 > Allows the app to create tabs in any team in Microsoft Teams, on behalf of the signed-in user. This does not grant the ability to read, modify or delete tabs after they are created, or give access to the content inside the tabs.
 
 Source: https://graphpermissions.merill.net/permission/TeamsTab.Create.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read all organizational contacts on behalf of the signed-in user.  These contacts are managed by the organization and are different from a user's personal contacts.
 
 Source: https://graphpermissions.merill.net/permission/OrgContact.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

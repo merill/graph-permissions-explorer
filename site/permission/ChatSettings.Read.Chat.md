@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/ChatSettings.Read.Chat.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -32,13 +32,12 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/subscriptions/{id}` | v1.0, beta | Application |  |  | Update-MgSubscription, Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Application |  |  | Remove-MgSubscription, Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Application |  |  | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application |  |  | Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application |  |  | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/users/{id}/chats/{id}` | v1.0, beta | Application |  |  | Get-MgUserChat, Get-MgBetaUserChat |
 
 ## Data it exposes
 
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
-- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [callRecording](https://learn.microsoft.com/graph/api/resources/callrecording?view=graph-rest-1.0)
 - [callRecord](https://learn.microsoft.com/graph/api/resources/callrecords-callrecord?view=graph-rest-1.0)

@@ -3,7 +3,7 @@
 > Allows the app to read and write security incidents, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SecurityIncident.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

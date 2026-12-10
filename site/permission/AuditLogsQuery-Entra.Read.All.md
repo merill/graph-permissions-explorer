@@ -3,7 +3,7 @@
 > Allows the app to read and query audit logs from Entra (Azure AD) workload, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AuditLogsQuery-Entra.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

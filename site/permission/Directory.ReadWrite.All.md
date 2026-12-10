@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Directory.ReadWrite.All.html
 Last changed: 2026-12-05 (19 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -523,7 +523,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [targetDeviceGroup](https://learn.microsoft.com/graph/api/resources/targetdevicegroup?view=graph-rest-1.0)
 - [team](https://learn.microsoft.com/graph/api/resources/team?view=graph-rest-1.0)
 - [teamsApp](https://learn.microsoft.com/graph/api/resources/teamsapp?view=graph-rest-1.0)
-- [teamsAppDefinition](https://learn.microsoft.com/graph/api/resources/teamsappdefinition?view=graph-rest-1.0)
 - [teamsAppInstallation](https://learn.microsoft.com/graph/api/resources/teamsappinstallation?view=graph-rest-1.0)
 - [teamsAppPermissionSet](https://learn.microsoft.com/graph/api/resources/teamsapppermissionset?view=graph-rest-1.0)
 - [teamsAsyncOperation](https://learn.microsoft.com/graph/api/resources/teamsasyncoperation?view=graph-rest-1.0)
@@ -532,7 +531,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [teamvisibilitytype](https://learn.microsoft.com/graph/api/resources/teamvisibilitytype?view=graph-rest-1.0)
 - [teamworkBot](https://learn.microsoft.com/graph/api/resources/teamworkbot?view=graph-rest-1.0)
 - [unifiedRoleAssignment](https://learn.microsoft.com/graph/api/resources/unifiedroleassignment?view=graph-rest-1.0)
-- [unifiedRoleDefinition](https://learn.microsoft.com/graph/api/resources/unifiedroledefinition?view=graph-rest-1.0)
 - [unifiedRolePermission](https://learn.microsoft.com/graph/api/resources/unifiedrolepermission?view=graph-rest-1.0)
 - [usageRight](https://learn.microsoft.com/graph/api/resources/usageright?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)

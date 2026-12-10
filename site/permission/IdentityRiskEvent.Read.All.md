@@ -3,7 +3,7 @@
 > Allows the app to read identity risk event information for all users in your organization on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/IdentityRiskEvent.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

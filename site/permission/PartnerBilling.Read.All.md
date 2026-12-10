@@ -3,7 +3,7 @@
 > Allows the app to read all of billing data from Microsoft for your company's tenant, on behalf of the signed-in user. This includes reading billed and unbilled Usage and Invoice reconciliation data.
 
 Source: https://graphpermissions.merill.net/permission/PartnerBilling.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -29,7 +29,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| POST | `/reports/partners/billing/aggregatedUsage/billed/export` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/reports/partners/billing/aggregatedUsage/billed/export` | v1.0, beta | Application, Delegated | Application, Delegated |  | Export-MgBetaReportPartnerBillingAggregatedUsageBilled |
 | GET | `/reports/partners/billing/manifests/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgReportPartnerBillingManifest, Get-MgBetaReportPartnerBillingManifest |
 | GET | `/reports/partners/billing/operations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgReportPartnerBillingOperation, Get-MgBetaReportPartnerBillingOperation |
 | POST | `/reports/partners/billing/reconciliation/billed/export` | v1.0, beta | Application, Delegated | Application, Delegated |  | Export-MgReportPartnerBillingReconciliationBilled, Export-MgBetaReportPartnerBillingReconciliationBilled |

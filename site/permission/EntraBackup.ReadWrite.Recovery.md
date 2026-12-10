@@ -3,7 +3,7 @@
 > Allows the app to  list the all the snapshots, create a recovery job and enumerate the changes of a specific recovery job, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EntraBackup.ReadWrite.Recovery.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

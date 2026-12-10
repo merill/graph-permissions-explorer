@@ -3,7 +3,7 @@
 > Allows the app to read all Microsoft 365 Web service activity, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ServiceActivity-Microsoft365Web.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

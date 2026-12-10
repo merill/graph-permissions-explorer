@@ -3,7 +3,7 @@
 > Allows the application to list, read, create, and update Tenant Governance requests on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TenantGovernance-Request.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

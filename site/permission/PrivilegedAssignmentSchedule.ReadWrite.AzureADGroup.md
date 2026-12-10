@@ -3,7 +3,7 @@
 > Allows the app to read, create, and delete time-based assignment schedules for access to Azure AD groups, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAssignmentSchedule.ReadWrite.AzureADGroup.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -46,7 +46,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identityGovernance/privilegedAccess/group/assignmentScheduleRequests?$filter=principalIdeq'{id}'` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequest, Get-MgBetaIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequest |
 | GET | `/identityGovernance/privilegedAccess/group/assignmentScheduleRequests/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequest, Get-MgBetaIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequest |
 | POST | `/identityGovernance/privilegedAccess/group/assignmentScheduleRequests/{id}/cancel` | v1.0, beta | Application, Delegated | Application, Delegated |  | Stop-MgIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequest, Stop-MgBetaIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequest |
-| POST | `/identityGovernance/privilegedAccess/group/assignmentScheduleRequests/{id}/updateRequest` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/identityGovernance/privilegedAccess/group/assignmentScheduleRequests/{id}/updateRequest` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgUpdateIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequest |
 | GET | `/identityGovernance/privilegedAccess/group/assignmentScheduleRequests/filterByCurrentUser(on='parameterValue')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgFilterIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequestByCurrentUser, Invoke-MgBetaFilterIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequestByCurrentUser |
 | GET | `/identityGovernance/privilegedAccess/group/assignmentSchedules?$filter=groupIdeq'{id}'` | v1.0, beta | Application, Delegated |  | PrivilegedAssignmentSchedule.Read.AzureADGroup (Application) | Get-MgIdentityGovernancePrivilegedAccessGroupAssignmentSchedule, Get-MgBetaIdentityGovernancePrivilegedAccessGroupAssignmentSchedule |
 | GET | `/identityGovernance/privilegedAccess/group/assignmentSchedules?$filter=principalIdeq'{id}'` | v1.0, beta | Application, Delegated |  | PrivilegedAssignmentSchedule.Read.AzureADGroup (Application) | Get-MgIdentityGovernancePrivilegedAccessGroupAssignmentSchedule, Get-MgBetaIdentityGovernancePrivilegedAccessGroupAssignmentSchedule |

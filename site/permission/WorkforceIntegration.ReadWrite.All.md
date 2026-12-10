@@ -3,7 +3,7 @@
 > Allows the app to manage workforce integrations, to synchronize data from Microsoft Teams Shifts, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/WorkforceIntegration.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

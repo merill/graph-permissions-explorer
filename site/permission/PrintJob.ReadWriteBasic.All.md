@@ -3,7 +3,8 @@
 > Allows the application to read and update the metadata of print jobs on behalf of the signed-in user. Does not allow access to print job document content.
 
 Source: https://graphpermissions.merill.net/permission/PrintJob.ReadWriteBasic.All.html
-Data checked: 2026-12-09
+Last changed: 2026-12-10 (1 API added)
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -27,7 +28,7 @@ Data checked: 2026-12-09
 
 In addition to *PrintJob.ReadWriteBasic.All*, the app requires at least the *Printer.Read.All* (or a more privileged permission) because print jobs are stored within printers.
 
-## APIs (18)
+## APIs (19)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -41,6 +42,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/print/printers/{id}/jobs/{id}/cancel` | v1.0, beta | Delegated |  | PrintJob.ReadWriteBasic (Delegated) | Stop-MgBetaPrintPrinterJob, Stop-MgPrintPrinterJob |
 | POST | `/print/printers/{id}/jobs/release` | v1.0, beta | Delegated |  | PrintJob.ReadWriteBasic (Delegated) |  |
 | GET | `/print/printers/{id}/jobs/releaseWait` | v1.0, beta | Application, Delegated |  | PrintJob.ReadBasic.All (Application), PrintJob.ReadBasic (Delegated) |  |
+| GET | `/print/pullPrintPrinters/{id}/jobs` | v1.0, beta | Application, Delegated |  | PrintJob.ReadBasic.All (Application), PrintJob.ReadBasic (Delegated) |  |
 | GET | `/print/services` | v1.0, beta | Delegated |  | PrintJob.ReadBasic (Delegated) | Get-MgPrintService, Get-MgBetaPrintService |
 | GET | `/print/services/{id}` | v1.0, beta | Delegated |  | PrintJob.ReadBasic (Delegated) | Get-MgBetaPrintService, Get-MgPrintService |
 | GET | `/print/services/{id}/endpoints` | v1.0, beta | Delegated |  | PrintJob.ReadBasic (Delegated) | Get-MgBetaPrintServiceEndpoint, Get-MgPrintServiceEndpoint |
@@ -54,6 +56,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ## Data it exposes
 
+- [printDocument](https://learn.microsoft.com/graph/api/resources/printdocument?view=graph-rest-1.0)
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printerShare](https://learn.microsoft.com/graph/api/resources/printershare?view=graph-rest-1.0)
 - [printJob](https://learn.microsoft.com/graph/api/resources/printjob?view=graph-rest-1.0)

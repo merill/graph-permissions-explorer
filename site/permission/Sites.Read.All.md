@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Sites.Read.All.html
 Last changed: 2026-12-05 (36 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -193,7 +193,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/shares/{id}/driveItem/content` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgShareDriveItemContent, Get-MgBetaShareDriveItemContent |
 | GET | `/shares/{id}/driveItem/contentStream` | beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgBetaShareDriveItemContentStream |
 | POST | `/shares/{id}/driveItem/preview` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
-| GET | `/sites` | v1.0, beta | Application |  |  | Get-MgSite, Get-MgBetaSite |
+| GET | `/sites` | v1.0, beta | Application | Application |  | Get-MgSite, Get-MgBetaSite |
 | GET | `/sites?search={id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgSite, Get-MgBetaSite |
 | GET | `/sites/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgSite, Get-MgBetaSite |
 | GET | `/sites/{id}:/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
@@ -336,7 +336,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/sites/getAllSites` | v1.0, beta | Application | Application |  | Get-MgAllSite, Get-MgBetaAllSite |
 | GET | `/sites/root` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/subscriptions` | v1.0 | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | New-MgSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0 | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) |  |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0 | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgSubscriptionVapidPublicKey |
 | GET | `/teams/{id}/channels/{id}/filesFolder` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgTeamChannelFileFolder, Get-MgBetaTeamChannelFileFolder |
 | GET | `/users/{id}/contacts/{id}/extensions/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserContactExtension |
 | GET | `/users/{id}/drive` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgUserDefaultDrive, Get-MgBetaUserDefaultDrive |

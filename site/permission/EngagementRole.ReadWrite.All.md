@@ -3,7 +3,7 @@
 > Allows the app to assign Viva Engage role to a user, and remove a Viva Engage role from a user behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EngagementRole.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

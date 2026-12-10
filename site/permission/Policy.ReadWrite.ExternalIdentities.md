@@ -3,7 +3,7 @@
 > Allows the application to read and update the organization's external identities policy on behalf of the signed-in user.  For example, external identities policy controls if users invited to access resources in your organization via B2B collaboration or B2B direct connect are allowed to self-service leave.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.ExternalIdentities.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

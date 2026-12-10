@@ -3,7 +3,7 @@
 > Allows the app to read the authentication method policies, on behalf of the signed-in user. 
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.AuthenticationMethod.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -41,7 +41,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/fido2` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/hardwareOath` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/microsoftAuthenticator` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/policies/authenticationmethodspolicy/authenticationmethodconfigurations/password` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/Password` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/qrCodePin` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/sms` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/softwareOath` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
@@ -69,6 +69,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [fido2CombinationConfiguration](https://learn.microsoft.com/graph/api/resources/fido2combinationconfiguration?view=graph-rest-1.0)
 - [hardwareOathAuthenticationMethodConfiguration](https://learn.microsoft.com/graph/api/resources/hardwareoathauthenticationmethodconfiguration?view=graph-rest-1.0)
 - [microsoftAuthenticatorAuthenticationMethodConfiguration](https://learn.microsoft.com/graph/api/resources/microsoftauthenticatorauthenticationmethodconfiguration?view=graph-rest-1.0)
+- [passwordAuthenticationMethodConfiguration](https://learn.microsoft.com/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-1.0)
 - [qrCodePinAuthenticationMethodConfiguration](https://learn.microsoft.com/graph/api/resources/qrcodepinauthenticationmethodconfiguration?view=graph-rest-1.0)
 - [smsAuthenticationMethodConfiguration](https://learn.microsoft.com/graph/api/resources/smsauthenticationmethodconfiguration?view=graph-rest-1.0)
 - [softwareOathAuthenticationMethodConfiguration](https://learn.microsoft.com/graph/api/resources/softwareoathauthenticationmethodconfiguration?view=graph-rest-1.0)

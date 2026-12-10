@@ -3,7 +3,7 @@
 > Allows the app to read identity lifecycle policies for agent identities that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-AgentId.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -31,16 +31,16 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies` | v1.0 | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}` | v1.0 | Application, Delegated | Application, Delegated |  |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) | Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowLifecyclePolicy |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReport |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReportSubject |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyRule |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyRule |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/versions` | v1.0 | Application, Delegated | Application, Delegated |  |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfiguration |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfiguration |
 
 ## Data it exposes
 

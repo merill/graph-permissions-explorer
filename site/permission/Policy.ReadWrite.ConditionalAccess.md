@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's conditional access policies on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.ConditionalAccess.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -106,7 +106,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [enums](https://learn.microsoft.com/graph/api/resources/enums?view=graph-rest-1.0)
 - [fido2CombinationConfiguration](https://learn.microsoft.com/graph/api/resources/fido2combinationconfiguration?view=graph-rest-1.0)
 - [identitySecurityDefaultsEnforcementPolicy](https://learn.microsoft.com/graph/api/resources/identitysecuritydefaultsenforcementpolicy?view=graph-rest-1.0)
-- [ipNamedLocation](https://learn.microsoft.com/graph/api/resources/ipnamedlocation?view=graph-rest-1.0)
 - [ipRange](https://learn.microsoft.com/graph/api/resources/iprange?view=graph-rest-1.0)
 - [conditionalAccessPolicyCoverage](https://learn.microsoft.com/graph/api/resources/managedtenants-conditionalaccesspolicycoverage?view=graph-rest-1.0)
 - [namedLocation](https://learn.microsoft.com/graph/api/resources/namedlocation?view=graph-rest-1.0)

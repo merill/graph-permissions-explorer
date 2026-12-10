@@ -3,7 +3,7 @@
 > Allows the app to read and manage the Cloud PC role-based access control (RBAC) settings, on behalf of the signed-in user. This includes reading and managing Cloud PC role definitions and role assignments.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagement.ReadWrite.CloudPC.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -42,5 +42,4 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ## Data it exposes
 
-- [unifiedRoleDefinition](https://learn.microsoft.com/graph/api/resources/unifiedroledefinition?view=graph-rest-1.0)
 - [unifiedRolePermission](https://learn.microsoft.com/graph/api/resources/unifiedrolepermission?view=graph-rest-1.0)

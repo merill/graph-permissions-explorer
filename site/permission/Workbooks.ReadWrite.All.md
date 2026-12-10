@@ -3,7 +3,7 @@
 > Allows the app to read and write all workbooks on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Workbooks.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -29,11 +29,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| GET | `/security/workbooks` | beta | Application, Delegated |  | Workbooks.Read.All (Application) |  |
-| POST | `/security/workbooks` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/security/workbooks/{id}` | beta | Application, Delegated |  | Workbooks.Read.All (Application) |  |
-| PATCH | `/security/workbooks/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
-| DELETE | `/security/workbooks/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/security/workbooks` | beta | Application, Delegated |  | Workbooks.Read.All (Application) | Get-MgBetaSecurityWorkbook |
+| POST | `/security/workbooks` | beta | Application, Delegated | Application, Delegated |  | New-MgBetaSecurityWorkbook |
+| GET | `/security/workbooks/{id}` | beta | Application, Delegated |  | Workbooks.Read.All (Application) | Get-MgBetaSecurityWorkbook |
+| PATCH | `/security/workbooks/{id}` | beta | Application, Delegated | Application, Delegated |  | Update-MgBetaSecurityWorkbook |
+| DELETE | `/security/workbooks/{id}` | beta | Application, Delegated | Application, Delegated |  | Remove-MgBetaSecurityWorkbook |
 
 ## Data it exposes
 

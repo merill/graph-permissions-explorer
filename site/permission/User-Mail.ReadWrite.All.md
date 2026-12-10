@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/User-Mail.ReadWrite.All.html
 Last changed: 2026-12-05 (1 API added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

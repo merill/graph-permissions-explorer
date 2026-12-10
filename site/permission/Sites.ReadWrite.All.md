@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Sites.ReadWrite.All.html
 Last changed: 2026-12-05 (54 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -112,7 +112,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/drives/{id}/items/{id}/permissions/{id}` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgDriveItemPermission, Get-MgBetaDriveItemPermission |
 | PATCH | `/drives/{id}/items/{id}/permissions/{id}` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) | Update-MgDriveItemPermission, Update-MgBetaDriveItemPermission |
 | DELETE | `/drives/{id}/items/{id}/permissions/{id}` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) | Remove-MgDriveItemPermission, Remove-MgBetaDriveItemPermission |
-| POST | `/drives/{id}/items/{id}/permissions/{id}/revokeGrants` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) | Revoke-MgBetaDriveItemPermissionGrant |
+| POST | `/drives/{id}/items/{id}/permissions/{id}/revokeGrants` | v1.0, beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) | Revoke-MgDriveItemPermissionGrant, Revoke-MgBetaDriveItemPermissionGrant |
 | POST | `/drives/{id}/items/{id}/preview` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Invoke-MgPreviewDriveItem, Invoke-MgBetaPreviewDriveItem |
 | POST | `/drives/{id}/items/{id}/releaseLock` | beta | Application, Delegated |  | Files.ReadWrite.All (Application), Files.ReadWrite (Delegated) | Publish-MgBetaDriveItemLock |
 | PATCH | `/drives/{id}/items/{id}/retentionLabel` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application) | Update-MgDriveItemRetentionLabel, Update-MgBetaDriveItemRetentionLabel |
@@ -436,7 +436,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
-- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [baseSitePage](https://learn.microsoft.com/graph/api/resources/basesitepage?view=graph-rest-1.0)
 - [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [basetasklist](https://learn.microsoft.com/graph/api/resources/basetasklist?view=graph-rest-1.0)
@@ -467,6 +466,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [fileStorageContainer](https://learn.microsoft.com/graph/api/resources/filestoragecontainer?view=graph-rest-1.0)
 - [group](https://learn.microsoft.com/graph/api/resources/group?view=graph-rest-1.0)
 - [alert](https://learn.microsoft.com/graph/api/resources/healthmonitoring-alert?view=graph-rest-1.0)
+- [horizontalSection](https://learn.microsoft.com/graph/api/resources/horizontalsection?view=graph-rest-1.0)
 - [horizontalSectionColumn](https://learn.microsoft.com/graph/api/resources/horizontalsectioncolumn?view=graph-rest-1.0)
 - [identity](https://learn.microsoft.com/graph/api/resources/identity?view=graph-rest-1.0)
 - [resourceVisualization](https://learn.microsoft.com/graph/api/resources/insights-resourcevisualization?view=graph-rest-1.0)
@@ -511,12 +511,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [site](https://learn.microsoft.com/graph/api/resources/site?view=graph-rest-1.0)
 - [sitePage](https://learn.microsoft.com/graph/api/resources/sitepage?view=graph-rest-1.0)
 - [siteSettings](https://learn.microsoft.com/graph/api/resources/sitesettings?view=graph-rest-1.0)
-- [standardWebPart](https://learn.microsoft.com/graph/api/resources/standardwebpart?view=graph-rest-1.0)
 - [subscription](https://learn.microsoft.com/graph/api/resources/subscription?view=graph-rest-1.0)
 - [swapShiftsChangeRequest](https://learn.microsoft.com/graph/api/resources/swapshiftschangerequest?view=graph-rest-1.0)
 - [systemfacet](https://learn.microsoft.com/graph/api/resources/systemfacet?view=graph-rest-1.0)
 - [team](https://learn.microsoft.com/graph/api/resources/team?view=graph-rest-1.0)
-- [textWebPart](https://learn.microsoft.com/graph/api/resources/textwebpart?view=graph-rest-1.0)
 - [Thumbnail](https://learn.microsoft.com/graph/api/resources/thumbnail?view=graph-rest-1.0)
 - [ThumbnailSet](https://learn.microsoft.com/graph/api/resources/thumbnailset?view=graph-rest-1.0)
 - [timeOffRequest](https://learn.microsoft.com/graph/api/resources/timeoffrequest?view=graph-rest-1.0)
@@ -525,8 +523,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [todoTaskList](https://learn.microsoft.com/graph/api/resources/todotasklist?view=graph-rest-1.0)
 - [uploadSession](https://learn.microsoft.com/graph/api/resources/uploadsession?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)
-- [verticalSection](https://learn.microsoft.com/graph/api/resources/verticalsection?view=graph-rest-1.0)
 - [virtualEventTownhall](https://learn.microsoft.com/graph/api/resources/virtualeventtownhall?view=graph-rest-1.0)
 - [virtualEventWebinar](https://learn.microsoft.com/graph/api/resources/virtualeventwebinar?view=graph-rest-1.0)
+- [webPart](https://learn.microsoft.com/graph/api/resources/webpart?view=graph-rest-1.0)
 - [webPartPosition](https://learn.microsoft.com/graph/api/resources/webpartposition?view=graph-rest-1.0)
 - [workbookNamedItem](https://learn.microsoft.com/graph/api/resources/workbooknameditem?view=graph-rest-1.0)

@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Files.ReadWrite.html
 Last changed: 2026-12-05 (634 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -109,7 +109,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/drives/{id}/items/{id}/permissions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgDriveItemPermission, Get-MgBetaDriveItemPermission |
 | PATCH | `/drives/{id}/items/{id}/permissions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgDriveItemPermission, Update-MgBetaDriveItemPermission |
 | DELETE | `/drives/{id}/items/{id}/permissions/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgDriveItemPermission, Remove-MgBetaDriveItemPermission |
-| POST | `/drives/{id}/items/{id}/permissions/{id}/revokeGrants` | v1.0, beta | Delegated | Delegated |  | Revoke-MgBetaDriveItemPermissionGrant |
+| POST | `/drives/{id}/items/{id}/permissions/{id}/revokeGrants` | v1.0, beta | Delegated | Delegated |  | Revoke-MgDriveItemPermissionGrant, Revoke-MgBetaDriveItemPermissionGrant |
 | POST | `/drives/{id}/items/{id}/preview` | v1.0, beta | Delegated |  | Files.Read (Delegated) | Invoke-MgPreviewDriveItem, Invoke-MgBetaPreviewDriveItem |
 | POST | `/drives/{id}/items/{id}/releaseLock` | beta | Delegated | Delegated |  | Publish-MgBetaDriveItemLock |
 | GET | `/drives/{id}/items/{id}/thumbnails` | v1.0, beta | Delegated |  | Files.Read (Delegated) | Get-MgDriveItemThumbnail, Get-MgBetaDriveItemThumbnail |

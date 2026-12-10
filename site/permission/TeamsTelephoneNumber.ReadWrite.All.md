@@ -3,7 +3,7 @@
 > Allows the app to read and modify your tenant's acquired telephone number details on behalf of the signed-in admin user. Acquired telephone numbers may include attributes related to assigned object, emergency location, network site, etc.
 
 Source: https://graphpermissions.merill.net/permission/TeamsTelephoneNumber.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

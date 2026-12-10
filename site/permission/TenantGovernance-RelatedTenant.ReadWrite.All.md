@@ -3,7 +3,7 @@
 > Allows the application to list, read, and refresh related tenants information on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TenantGovernance-RelatedTenant.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -25,7 +25,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/directory/tenantGovernance/relatedTenants` | v1.0, beta | Delegated |  | TenantGovernance-RelatedTenant.Read.All (Delegated) | Get-MgDirectoryTenantGovernanceRelatedTenant, Get-MgBetaDirectoryTenantGovernanceRelatedTenant |
 | GET | `/directory/tenantGovernance/relatedTenants/{id}` | v1.0, beta | Delegated |  | TenantGovernance-RelatedTenant.Read.All (Delegated) | Get-MgDirectoryTenantGovernanceRelatedTenant, Get-MgBetaDirectoryTenantGovernanceRelatedTenant |
 | POST | `/directory/tenantGovernance/relatedTenants/refresh` | v1.0, beta | Delegated | Delegated |  | Update-MgDirectoryTenantGovernanceRelatedTenant, Update-MgBetaDirectoryTenantGovernanceRelatedTenant |
-| GET | `/directory/tenantGovernance/relatedTenants/refreshStatus` | v1.0, beta | Delegated |  | TenantGovernance-RelatedTenant.Read.All (Delegated) | Update-MgBetaDirectoryTenantGovernanceRelatedTenantStatus |
+| GET | `/directory/tenantGovernance/relatedTenants/refreshStatus` | v1.0, beta | Delegated |  | TenantGovernance-RelatedTenant.Read.All (Delegated) | Update-MgDirectoryTenantGovernanceRelatedTenantStatus, Update-MgBetaDirectoryTenantGovernanceRelatedTenantStatus |
 
 ## Data it exposes
 

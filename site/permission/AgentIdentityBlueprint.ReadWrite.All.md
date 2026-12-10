@@ -3,7 +3,7 @@
 > Allows the client to read, update, create, and delete agent identity blueprints on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentityBlueprint.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -63,7 +63,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [agentIdentity](https://learn.microsoft.com/graph/api/resources/agentidentity?view=graph-rest-1.0)
 - [agentIdentityBlueprint](https://learn.microsoft.com/graph/api/resources/agentidentityblueprint?view=graph-rest-1.0)
-- [agentIdentityBlueprintPrincipal](https://learn.microsoft.com/graph/api/resources/agentidentityblueprintprincipal?view=graph-rest-1.0)
 - [agentUser](https://learn.microsoft.com/graph/api/resources/agentuser?view=graph-rest-1.0)
 - [application](https://learn.microsoft.com/graph/api/resources/application?view=graph-rest-1.0)
 - [certificateAuthorityDetail](https://learn.microsoft.com/graph/api/resources/certificateauthoritydetail?view=graph-rest-1.0)

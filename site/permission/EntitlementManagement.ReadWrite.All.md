@@ -3,7 +3,7 @@
 > Allows the app to request access to and management of access packages and related entitlement management resources on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EntitlementManagement.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -120,11 +120,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/identityGovernance/entitlementManagement/accessPackageResourceRequests` | beta | Application, Delegated | Application, Delegated |  | New-MgBetaEntitlementManagementAccessPackageResourceRequest |
 | GET | `/identityGovernance/entitlementManagement/accessPackages` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgEntitlementManagementAccessPackage, Get-MgBetaEntitlementManagementAccessPackage |
 | POST | `/identityGovernance/entitlementManagement/accessPackages` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgEntitlementManagementAccessPackage, New-MgBetaEntitlementManagementAccessPackage |
-| GET | `/identityGovernance/entitlementManagement/accessPackages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgEntitlementManagementAccessPackage, Get-MgBetaEntitlementManagementAccessPackage |
+| GET | `/identityGovernance/entitlementManagement/accessPackages/{id}` | v1.0, beta | Application, Delegated |  | EntitlementManagement.Read.All (Application) | Get-MgEntitlementManagementAccessPackage, Get-MgBetaEntitlementManagementAccessPackage |
 | PATCH | `/identityGovernance/entitlementManagement/accessPackages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgEntitlementManagementAccessPackage, Update-MgBetaEntitlementManagementAccessPackage |
 | DELETE | `/identityGovernance/entitlementManagement/accessPackages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgEntitlementManagementAccessPackage, Remove-MgBetaEntitlementManagementAccessPackage |
 | GET | `/identityGovernance/entitlementManagement/accessPackages/{id}?$expand=accessPackageResourceRoleScopes($expand=accessPackageResourceRole,accessPackageResourceScope)` | beta | Application, Delegated |  | EntitlementManagement.Read.All (Application) | Get-MgBetaEntitlementManagementAccessPackage |
-| GET | `/identityGovernance/entitlementManagement/accessPackages/{id}?$expand=resourceRoleScopes($expand=role,scope)` | v1.0 | Application, Delegated |  | EntitlementManagement.Read.All (Application) | Get-MgEntitlementManagementAccessPackage |
+| GET | `/identityGovernance/entitlementManagement/accessPackages/{id}?$expand=resourceRoleScopes($expand=role,scope)` | v1.0 | Application, Delegated | Application, Delegated |  | Get-MgEntitlementManagementAccessPackage |
 | POST | `/identityGovernance/entitlementManagement/accessPackages/{id}/accessPackageResourceRoleScopes` | beta | Application, Delegated | Application, Delegated |  | New-MgBetaEntitlementManagementAccessPackageResourceRoleScope |
 | DELETE | `/identityGovernance/entitlementManagement/accessPackages/{id}/accessPackageResourceRoleScopes/{id}` | beta | Application, Delegated | Application, Delegated |  | Remove-MgBetaEntitlementManagementAccessPackageResourceRoleScope |
 | GET | `/identityGovernance/entitlementManagement/accessPackages/{id}/accessPackagesIncompatibleWith` | v1.0, beta | Application, Delegated |  | EntitlementManagement.Read.All (Application) | Get-MgEntitlementManagementAccessPackageIncompatibleWith, Get-MgBetaEntitlementManagementAccessPackageIncompatibleWith |
@@ -327,6 +327,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [subjectSet](https://learn.microsoft.com/graph/api/resources/subjectset?view=graph-rest-1.0)
 - [unifiedRoleAssignment](https://learn.microsoft.com/graph/api/resources/unifiedroleassignment?view=graph-rest-1.0)
 - [unifiedRoleAssignmentScheduleRequest](https://learn.microsoft.com/graph/api/resources/unifiedroleassignmentschedulerequest?view=graph-rest-1.0)
-- [unifiedRoleDefinition](https://learn.microsoft.com/graph/api/resources/unifiedroledefinition?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)
 - [userSet](https://learn.microsoft.com/graph/api/resources/userset?view=graph-rest-1.0)

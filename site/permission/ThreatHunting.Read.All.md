@@ -3,7 +3,7 @@
 > Allows the app to run hunting queries and read hunting schema tables, saved hunting queries, and built-in and saved hunting functions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ThreatHunting.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -32,7 +32,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/security/getHuntingSchema` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaSecurityHuntingSchema |
 | GET | `/security/gethuntingschema()` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/security/getHuntingSchemaTables` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/security/getHuntingSchemaTables(workspaceId={id})` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/security/getHuntingSchemaTables(workspaceId={id})` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaSecurityHuntingSchemaTable |
 | GET | `/security/getrunhuntingquery` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/security/getRunHuntingQuery(query='{id}',timespan='{id}',workspaceId={id})` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaSecurityRunHuntingQuery |
 | GET | `/security/huntingsavedfunctions` | beta | Application, Delegated | Application, Delegated |  |  |

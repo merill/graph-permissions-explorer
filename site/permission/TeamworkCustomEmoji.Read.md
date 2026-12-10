@@ -3,7 +3,7 @@
 > Read custom emoji on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkCustomEmoji.Read.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

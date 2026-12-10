@@ -3,7 +3,7 @@
 > Allows the app to request and manage just in time elevation (including scheduled elevation) of users to Azure AD built-in administrative roles, on behalf of signed-in users.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAccess.ReadWrite.AzureAD.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

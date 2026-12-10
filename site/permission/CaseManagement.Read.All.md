@@ -3,7 +3,7 @@
 > Allows the app to read all cases, relations, tasks, attachments and activities, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CaseManagement.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

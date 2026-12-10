@@ -3,7 +3,7 @@
 > Allows an approved app to claim and unclaim supported product licenses for users in the tenant, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CloudLicensing.ClaimLicenses.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

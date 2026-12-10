@@ -3,7 +3,7 @@
 > Allows the app to create device templates on behalf of the signed in user. The user is marked as owners of the created device template. As a member of owners, the user will be allowed to manage devices created from the template.
 
 Source: https://graphpermissions.merill.net/permission/DeviceTemplate.Create.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read and write Privileged Access (PIM) custom extensions for your organization, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAccess-CustomExt.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -29,11 +29,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| GET | `/identityGovernance/privilegedAccess/customExtensions` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/identityGovernance/privilegedAccess/customExtensions` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/identityGovernance/privilegedAccess/customExtensions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| PATCH | `/identityGovernance/privilegedAccess/customExtensions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| DELETE | `/identityGovernance/privilegedAccess/customExtensions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identityGovernance/privilegedAccess/customExtensions` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgIdentityGovernancePrivilegedAccessCustomExtension |
+| POST | `/identityGovernance/privilegedAccess/customExtensions` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgIdentityGovernancePrivilegedAccessCustomExtension |
+| GET | `/identityGovernance/privilegedAccess/customExtensions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgIdentityGovernancePrivilegedAccessCustomExtension |
+| PATCH | `/identityGovernance/privilegedAccess/customExtensions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgIdentityGovernancePrivilegedAccessCustomExtension |
+| DELETE | `/identityGovernance/privilegedAccess/customExtensions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgIdentityGovernancePrivilegedAccessCustomExtension |
 
 ## Data it exposes
 

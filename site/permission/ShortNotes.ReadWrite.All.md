@@ -3,7 +3,7 @@
 > Allows the app to read, create, edit, and delete all the short notes without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ShortNotes.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

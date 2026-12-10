@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/TeamsActivity.Send.User.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

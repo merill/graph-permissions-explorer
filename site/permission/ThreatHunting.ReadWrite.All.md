@@ -3,7 +3,7 @@
 > Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ThreatHunting.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -30,7 +30,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | GET | `/security/getHuntingSchemaTables` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
-| GET | `/security/getHuntingSchemaTables(workspaceId={id})` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
+| GET | `/security/getHuntingSchemaTables(workspaceId={id})` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) | Get-MgBetaSecurityHuntingSchemaTable |
 | GET | `/security/getrunhuntingquery` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
 | GET | `/security/huntingsavedfunctions` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
 | POST | `/security/huntingsavedfunctions` | beta | Application, Delegated | Application, Delegated |  |  |

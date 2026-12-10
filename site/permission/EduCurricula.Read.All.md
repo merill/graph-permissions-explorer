@@ -3,7 +3,7 @@
 > Allows the app to read all modules and resources, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EduCurricula.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -29,4 +29,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ## Data it exposes
 
+- [educationModule](https://learn.microsoft.com/graph/api/resources/educationmodule?view=graph-rest-1.0)
 - [educationModuleResource](https://learn.microsoft.com/graph/api/resources/educationmoduleresource?view=graph-rest-1.0)

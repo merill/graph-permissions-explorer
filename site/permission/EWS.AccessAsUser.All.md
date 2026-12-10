@@ -3,7 +3,7 @@
 > Allows the app to have the same access to mailboxes as the signed-in user via Exchange Web Services.
 
 Source: https://graphpermissions.merill.net/permission/EWS.AccessAsUser.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

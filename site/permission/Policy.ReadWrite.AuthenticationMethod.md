@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.AuthenticationMethod.html
 Last changed: 2026-12-05 (2 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -66,9 +66,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/microsoftAuthenticator` | v1.0, beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) |  |
 | PATCH | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/microsoftAuthenticator` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/microsoftAuthenticator` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/policies/authenticationmethodspolicy/authenticationmethodconfigurations/password` | v1.0, beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) |  |
-| PATCH | `/policies/authenticationmethodspolicy/authenticationmethodconfigurations/password` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/policies/authenticationmethodspolicy/authenticationmethodconfigurations/password` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/Password` | beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) |  |
+| PATCH | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/Password` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/policies/authenticationmethodspolicy/authenticationmethodconfigurations/passwordlessmicrosoftauthenticator` | v1.0, beta | Delegated | Delegated |  |  |
 | PATCH | `/policies/authenticationmethodspolicy/authenticationmethodconfigurations/passwordlessmicrosoftauthenticator` | v1.0, beta | Delegated | Delegated |  |  |
 | DELETE | `/policies/authenticationmethodspolicy/authenticationmethodconfigurations/passwordlessmicrosoftauthenticator` | v1.0, beta | Delegated | Delegated |  |  |
@@ -129,6 +129,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [identityVerificationEventsConfiguration](https://learn.microsoft.com/graph/api/resources/identityverificationeventsconfiguration?view=graph-rest-1.0)
 - [microsoftAuthenticatorAuthenticationMethodConfiguration](https://learn.microsoft.com/graph/api/resources/microsoftauthenticatorauthenticationmethodconfiguration?view=graph-rest-1.0)
 - [openIdConnectSetting](https://learn.microsoft.com/graph/api/resources/openidconnectsetting?view=graph-rest-1.0)
+- [passwordAuthenticationMethodConfiguration](https://learn.microsoft.com/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-1.0)
 - [qrCodePinAuthenticationMethodConfiguration](https://learn.microsoft.com/graph/api/resources/qrcodepinauthenticationmethodconfiguration?view=graph-rest-1.0)
 - [registrationEnforcement](https://learn.microsoft.com/graph/api/resources/registrationenforcement?view=graph-rest-1.0)
 - [reportSuspiciousActivitySettings](https://learn.microsoft.com/graph/api/resources/reportsuspiciousactivitysettings?view=graph-rest-1.0)

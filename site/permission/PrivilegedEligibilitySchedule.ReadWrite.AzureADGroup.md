@@ -3,7 +3,7 @@
 > Allows the app to read, create, and delete time-based eligibility schedules for access to Azure AD groups, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedEligibilitySchedule.ReadWrite.AzureADGroup.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

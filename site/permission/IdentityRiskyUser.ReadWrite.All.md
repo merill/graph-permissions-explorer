@@ -3,7 +3,7 @@
 > Allows the app to read and update identity risky user information for all users in your organization on behalf of the signed-in user. Update operations include dismissing risky users.
 
 Source: https://graphpermissions.merill.net/permission/IdentityRiskyUser.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to trigger the working time policies and read the working time status for other users in your organization, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Schedule-WorkingTime.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

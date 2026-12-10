@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/CloudLicensing.AssignLicenses.Organization.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

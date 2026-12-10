@@ -3,7 +3,7 @@
 > Allows the app to read and write the properties of devices managed by Microsoft Intune. Does not allow high impact operations such as remote wipe and password reset on the device’s owner.
 
 Source: https://graphpermissions.merill.net/permission/DeviceManagementManagedDevices.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

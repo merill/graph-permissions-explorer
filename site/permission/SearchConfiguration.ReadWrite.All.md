@@ -3,7 +3,7 @@
 > Allows the app to read and write search configuration, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SearchConfiguration.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -49,8 +49,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [acronym](https://learn.microsoft.com/graph/api/resources/search-acronym?view=graph-rest-1.0)
-- [answerKeyword](https://learn.microsoft.com/graph/api/resources/search-answerkeyword?view=graph-rest-1.0)
-- [answerVariant](https://learn.microsoft.com/graph/api/resources/search-answervariant?view=graph-rest-1.0)
 - [search-api-answers-overview](https://learn.microsoft.com/graph/api/resources/search-api-answers-overview?view=graph-rest-1.0)
 - [bookmark](https://learn.microsoft.com/graph/api/resources/search-bookmark?view=graph-rest-1.0)
 - [qna](https://learn.microsoft.com/graph/api/resources/search-qna?view=graph-rest-1.0)

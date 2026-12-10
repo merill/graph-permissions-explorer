@@ -3,7 +3,7 @@
 > Allows the app to create, read, update and delete events in all calendars in the organization user has permissions to access. This includes delegate and shared calendars.
 
 Source: https://graphpermissions.merill.net/permission/Calendars.ReadWrite.Shared.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

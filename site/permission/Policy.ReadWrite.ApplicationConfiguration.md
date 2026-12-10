@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's application configuration policies on behalf of the signed-in user.  This includes policies such as activityBasedTimeoutPolicy, claimsMappingPolicy, homeRealmDiscoveryPolicy,  tokenIssuancePolicy and tokenLifetimePolicy.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.ApplicationConfiguration.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -149,5 +149,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [policyBase](https://learn.microsoft.com/graph/api/resources/policybase?view=graph-rest-1.0)
 - [redirectUriConfiguration](https://learn.microsoft.com/graph/api/resources/redirecturiconfiguration?view=graph-rest-1.0)
 - [servicePrincipal](https://learn.microsoft.com/graph/api/resources/serviceprincipal?view=graph-rest-1.0)
+- [tenantAppManagementPolicy](https://learn.microsoft.com/graph/api/resources/tenantappmanagementpolicy?view=graph-rest-1.0)
 - [tokenIssuancePolicy](https://learn.microsoft.com/graph/api/resources/tokenissuancepolicy?view=graph-rest-1.0)
 - [tokenLifetimePolicy](https://learn.microsoft.com/graph/api/resources/tokenlifetimepolicy?view=graph-rest-1.0)

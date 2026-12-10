@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Tasks.Read.html
 Last changed: 2026-12-05 (4 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -33,7 +33,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/drive/root/createdByUser/planner/plans` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/drive/root/createdbyuser/planner/tasks` | beta | Delegated | Delegated |  |  |
 | GET | `/groups/{id}/planner/plans` | v1.0, beta | Delegated | Delegated |  | Get-MgGroupPlannerPlan, Get-MgBetaGroupPlannerPlan |
-| GET | `/groups/{id}/planner/plans_v2` | beta | Delegated | Delegated |  |  |
+| GET | `/groups/{id}/planner/plans_v2` | beta | Delegated | Delegated |  | Get-MgBetaGroupPlannerPlanV2 |
 | GET | `/groups/{id}/planner/plans/delta` | beta | Delegated | Delegated |  | Get-MgBetaGroupPlannerPlanDelta |
 | GET | `/me/events/{id}/attachments/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserEventAttachment |
 | GET | `/me/events/{id}/attachments/{id}/$value` | beta | Delegated | Delegated |  |  |
@@ -92,16 +92,16 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/goals_v2/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/planner/goals/{id}` | beta | Delegated | Delegated |  | Get-MgBetaPlannerGoal |
 | GET | `/planner/plans` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerPlan, Get-MgBetaPlannerPlan |
-| GET | `/planner/plans_v2?$filter=container/containerTypeeq'{id}'andcontainer/containerIdeq'{id}'` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/plans_v2/{id}` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/plans_v2/{id}?$expand=planView($expand=categories)` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/plans_v2/{id}/buckets` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/plans_v2/{id}/contexts` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/plans_v2/{id}/customFieldDefinitions` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/plans_v2/{id}/dependencies` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/plans_v2/{id}/goals` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/plans_v2/{id}/historyItems` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/plans_v2/{id}/tasks` | beta | Delegated | Delegated |  |  |
+| GET | `/planner/plans_v2?$filter=container/containerTypeeq'{id}'andcontainer/containerIdeq'{id}'` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2 |
+| GET | `/planner/plans_v2/{id}` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2 |
+| GET | `/planner/plans_v2/{id}?$expand=planView($expand=categories)` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2 |
+| GET | `/planner/plans_v2/{id}/buckets` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2Bucket |
+| GET | `/planner/plans_v2/{id}/contexts` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2Context |
+| GET | `/planner/plans_v2/{id}/customFieldDefinitions` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2CustomFieldDefinition |
+| GET | `/planner/plans_v2/{id}/dependencies` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2Dependency |
+| GET | `/planner/plans_v2/{id}/goals` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2Goal |
+| GET | `/planner/plans_v2/{id}/historyItems` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2HistoryItem |
+| GET | `/planner/plans_v2/{id}/tasks` | beta | Delegated | Delegated |  | Get-MgBetaPlannerPlanV2Task |
 | GET | `/planner/plans/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerPlan, Get-MgBetaPlannerPlan |
 | GET | `/planner/plans/{id}/buckets` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerPlanBucket, Get-MgBetaPlannerPlanBucket |
 | GET | `/planner/plans/{id}/buckets/delta` | beta | Delegated | Delegated |  |  |
@@ -118,11 +118,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/rosters/{id}/plans` | beta | Delegated | Delegated |  | Get-MgBetaPlannerRosterPlan |
 | GET | `/planner/rosters/{id}/plans/delta` | beta | Delegated | Delegated |  |  |
 | GET | `/planner/tasks` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerTask, Get-MgBetaPlannerTask |
-| GET | `/planner/tasks_v2` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/tasks_v2/{id}` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/tasks_v2/{id}/checklist` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/tasks_v2/{id}/links` | beta | Delegated | Delegated |  |  |
-| GET | `/planner/tasks_v2/{id}/userAssignments` | beta | Delegated | Delegated |  |  |
+| GET | `/planner/tasks_v2` | beta | Delegated | Delegated |  | Get-MgBetaPlannerTaskV2 |
+| GET | `/planner/tasks_v2/{id}` | beta | Delegated | Delegated |  | Get-MgBetaPlannerTaskV2 |
+| GET | `/planner/tasks_v2/{id}/checklist` | beta | Delegated | Delegated |  | Get-MgBetaPlannerTaskV2Checklist |
+| GET | `/planner/tasks_v2/{id}/links` | beta | Delegated | Delegated |  | Get-MgBetaPlannerTaskV2Link |
+| GET | `/planner/tasks_v2/{id}/userAssignments` | beta | Delegated | Delegated |  | Get-MgBetaPlannerTaskV2UserAssignment |
 | GET | `/planner/tasks/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerTask, Get-MgBetaPlannerTask |
 | GET | `/planner/tasks/{id}/assignedToTaskBoardFormat` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerTaskAssignedToTaskBoardFormat, Get-MgBetaPlannerTaskAssignedToTaskBoardFormat |
 | GET | `/planner/tasks/{id}/bucketTaskBoardFormat` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerTaskBucketTaskBoardFormat, Get-MgBetaPlannerTaskBucketTaskBoardFormat |
@@ -131,7 +131,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/tasks/{id}/progressTaskBoardFormat` | v1.0, beta | Delegated | Delegated |  | Get-MgPlannerTaskProgressTaskBoardFormat, Get-MgBetaPlannerTaskProgressTaskBoardFormat |
 | GET | `/planner/tasks/delta` | beta | Delegated | Delegated |  | Get-MgBetaPlannerTaskDelta |
 | GET | `/teams/{id}/channels/{id}/planner/plans` | beta | Delegated | Delegated |  | Get-MgBetaTeamChannelPlannerPlan |
-| GET | `/teams/{id}/channels/{id}/planner/plans_v2` | beta | Delegated | Delegated |  |  |
+| GET | `/teams/{id}/channels/{id}/planner/plans_v2` | beta | Delegated | Delegated |  | Get-MgBetaTeamChannelPlannerPlanV2 |
 | GET | `/users/{id}/events/{id}/attachments/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserEventAttachment |
 | GET | `/users/{id}/events/{id}/attachments/{id}/$value` | beta | Delegated | Delegated |  |  |
 | GET | `/users/{id}/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | beta | Delegated | Delegated |  | Get-MgBetaUserMessage |
@@ -185,7 +185,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [attachment](https://learn.microsoft.com/graph/api/resources/attachment?view=graph-rest-1.0)
-- [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [basetasklist](https://learn.microsoft.com/graph/api/resources/basetasklist?view=graph-rest-1.0)
 - [bucket](https://learn.microsoft.com/graph/api/resources/bucket?view=graph-rest-1.0)
 - [calendar](https://learn.microsoft.com/graph/api/resources/calendar?view=graph-rest-1.0)
@@ -236,6 +235,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [singleValueLegacyExtendedProperty](https://learn.microsoft.com/graph/api/resources/singlevaluelegacyextendedproperty?view=graph-rest-1.0)
 - [task](https://learn.microsoft.com/graph/api/resources/task?view=graph-rest-1.0)
 - [taskFileAttachment](https://learn.microsoft.com/graph/api/resources/taskfileattachment?view=graph-rest-1.0)
-- [todoTask](https://learn.microsoft.com/graph/api/resources/todotask?view=graph-rest-1.0)
 - [todoTaskList](https://learn.microsoft.com/graph/api/resources/todotasklist?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)

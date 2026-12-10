@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Group.ReadWrite.All.html
 Last changed: 2026-12-05 (7 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -304,7 +304,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/subscriptions/{id}` | beta | Delegated | Delegated |  | Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Delegated | Delegated |  | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
 | POST | `/teams` | v1.0, beta | Application, Delegated |  | Team.Create (Application) | New-MgTeam, New-MgBetaTeam |
 | PATCH | `/teams/(team-id)/channels/{id}/messages/{id}` | v1.0 | Application, Delegated |  | Chat.UpdatePolicyViolation.All (Application), Chat.ReadWrite (Delegated) |  |
 | PATCH | `/teams/(team-id)/channels/{id}/messages/{id}/replies/{id}` | v1.0 | Application, Delegated |  | Chat.UpdatePolicyViolation.All (Application), Chat.ReadWrite (Delegated) |  |
@@ -452,7 +452,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [agentUser](https://learn.microsoft.com/graph/api/resources/agentuser?view=graph-rest-1.0)
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
 - [application](https://learn.microsoft.com/graph/api/resources/application?view=graph-rest-1.0)
-- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [assignedLabel](https://learn.microsoft.com/graph/api/resources/assignedlabel?view=graph-rest-1.0)
 - [assignedLicense](https://learn.microsoft.com/graph/api/resources/assignedlicense?view=graph-rest-1.0)
 - [attachment](https://learn.microsoft.com/graph/api/resources/attachment?view=graph-rest-1.0)

@@ -3,7 +3,7 @@
 > Allows the app to read and write all external items on behalf of a signed-in user. The signed-in user must be an administrator.
 
 Source: https://graphpermissions.merill.net/permission/ExternalItem.ReadWrite.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -41,7 +41,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/external/connections/{id}/groups/{id}/members/{id}` | v1.0, beta | Application, Delegated |  | ExternalItem.ReadWrite.OwnedBy (Application) | Remove-MgBetaExternalConnectionGroupMember, Remove-MgExternalConnectionGroupMember |
 | GET | `/external/connections/{id}/items/{id}` | v1.0, beta | Application, Delegated |  | ExternalItem.ReadWrite.OwnedBy (Application) | Get-MgBetaExternalConnectionItem, Get-MgExternalConnectionItem |
 | PUT | `/external/connections/{id}/items/{id}` | v1.0, beta | Application, Delegated |  | ExternalItem.ReadWrite.OwnedBy (Application) | Set-MgExternalConnectionItem, Set-MgBetaExternalConnectionItem |
-| PATCH | `/external/connections/{id}/items/{id}` | v1.0, beta | Application, Delegated |  | ExternalItem.ReadWrite.OwnedBy (Application) |  |
+| PATCH | `/external/connections/{id}/items/{id}` | v1.0 | Application, Delegated |  | ExternalItem.ReadWrite.OwnedBy (Application) |  |
 | DELETE | `/external/connections/{id}/items/{id}` | v1.0, beta | Application, Delegated |  | ExternalItem.ReadWrite.OwnedBy (Application) | Remove-MgBetaExternalConnectionItem, Remove-MgExternalConnectionItem |
 | POST | `external/connections/{id}/items/{id}/addActivities` | v1.0, beta | Application |  | ExternalItem.ReadWrite.OwnedBy (Application) |  |
 

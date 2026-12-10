@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Calendars.ReadBasic.html
 Last changed: 2026-12-05 (14 APIs added)
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read all workbooks on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Workbooks.Read.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
@@ -29,8 +29,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| GET | `/security/workbooks` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/security/workbooks/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/security/workbooks` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaSecurityWorkbook |
+| GET | `/security/workbooks/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaSecurityWorkbook |
 
 ## Data it exposes
 

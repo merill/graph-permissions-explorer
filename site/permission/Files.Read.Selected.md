@@ -3,7 +3,7 @@
 > (Preview) Allows the app to read files that the user selects. The app has access for several hours after the user selects a file.
 
 Source: https://graphpermissions.merill.net/permission/Files.Read.Selected.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

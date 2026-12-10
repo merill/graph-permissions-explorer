@@ -3,7 +3,7 @@
 > Allows the app to read basic mail properties in all mailboxes without a signed-in user. Includes all properties except body, previewBody, attachments and any extended properties.
 
 Source: https://graphpermissions.merill.net/permission/Mail.ReadBasic.All.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 

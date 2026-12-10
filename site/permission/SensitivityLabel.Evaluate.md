@@ -3,7 +3,7 @@
 > Allow the app to determine if there is any sensitivity label to be applied automatically to the content or recommended to the user for manual application, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SensitivityLabel.Evaluate.html
-Data checked: 2026-12-09
+Data checked: 2026-12-10
 
 ## Permission types
 
