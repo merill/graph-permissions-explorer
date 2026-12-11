@@ -3,7 +3,7 @@
 > Allows the app to join group calls and scheduled meetings in your organization, without a signed-in user.  The app will be joined with the privileges of a directory user to meetings in your organization.
 
 Source: https://graphpermissions.merill.net/permission/Calls.JoinGroupCall.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

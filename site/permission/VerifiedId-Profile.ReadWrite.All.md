@@ -3,7 +3,7 @@
 > This role can read and write Verified Id profiles in a tenant.
 
 Source: https://graphpermissions.merill.net/permission/VerifiedId-Profile.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

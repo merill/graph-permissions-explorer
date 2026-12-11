@@ -3,7 +3,7 @@
 > Allows the app to read and update agent cards that designate the calling app as their manager and manage their skills in your organization's Agent Registry without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentCard.ReadWrite.ManagedBy.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

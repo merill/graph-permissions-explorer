@@ -3,7 +3,7 @@
 > Allows the app to read all virtual events without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/VirtualEvent.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -46,7 +46,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/subscriptions/{id}` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgSubscription, Get-MgBetaSubscription |
 | PATCH | `/subscriptions/{id}` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Update-MgSubscription, Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Remove-MgSubscription, Remove-MgBetaSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
 
 ## Data it exposes
 
@@ -74,6 +74,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [presence](https://learn.microsoft.com/graph/api/resources/presence?view=graph-rest-1.0)
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printTaskDefinition](https://learn.microsoft.com/graph/api/resources/printtaskdefinition?view=graph-rest-1.0)
+- [pullPrintPrinter](https://learn.microsoft.com/graph/api/resources/pullprintprinter?view=graph-rest-1.0)
 - [shift](https://learn.microsoft.com/graph/api/resources/shift?view=graph-rest-1.0)
 - [subscription](https://learn.microsoft.com/graph/api/resources/subscription?view=graph-rest-1.0)
 - [swapShiftsChangeRequest](https://learn.microsoft.com/graph/api/resources/swapshiftschangerequest?view=graph-rest-1.0)

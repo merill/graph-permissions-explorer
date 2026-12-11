@@ -3,7 +3,7 @@
 > Allows the app to read a user's list of devices on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Device.Read.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

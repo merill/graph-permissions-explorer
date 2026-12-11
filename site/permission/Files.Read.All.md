@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Files.Read.All.html
 Last changed: 2026-12-05 (22 APIs added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -299,6 +299,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [presence](https://learn.microsoft.com/graph/api/resources/presence?view=graph-rest-1.0)
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printTaskDefinition](https://learn.microsoft.com/graph/api/resources/printtaskdefinition?view=graph-rest-1.0)
+- [pullPrintPrinter](https://learn.microsoft.com/graph/api/resources/pullprintprinter?view=graph-rest-1.0)
 - [recycleBin](https://learn.microsoft.com/graph/api/resources/recyclebin?view=graph-rest-1.0)
 - [recycleBinItem](https://learn.microsoft.com/graph/api/resources/recyclebinitem?view=graph-rest-1.0)
 - [remoteItem](https://learn.microsoft.com/graph/api/resources/remoteitem?view=graph-rest-1.0)

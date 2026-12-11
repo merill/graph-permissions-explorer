@@ -3,7 +3,7 @@
 > Allows the app to read and manage the role-based access control (RBAC) settings for your company's directory, on behalf of the signed-in user. This includes instantiating directory roles and managing directory role membership, and reading directory role templates, directory roles and memberships.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagement.ReadWrite.Directory.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -85,10 +85,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/rolemanagement/devicemanagement/roledefinitions/{id}` | beta | Application, Delegated |  | DeviceManagementRBAC.Read.All (Application) | Get-MgBetaRoleManagementDeviceManagementRoleDefinition |
 | PATCH | `/roleManagement/deviceManagement/roleDefinitions/{id}` | beta | Application, Delegated | Application, Delegated |  | Update-MgBetaRoleManagementDeviceManagementRoleDefinition |
 | DELETE | `/roleManagement/deviceManagement/roleDefinitions/{id}` | beta | Application, Delegated | Application, Delegated |  | Remove-MgBetaRoleManagementDeviceManagementRoleDefinition |
-| GET | `/roleManagement/directory/deletedItems/roleDefinitions` | v1.0, beta | Application, Delegated |  | RoleManagement.Read.Directory (Application) | Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition |
-| GET | `/rolemanagement/directory/deleteditems/roledefinitions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition |
-| DELETE | `/rolemanagement/directory/deleteditems/roledefinitions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition |
-| POST | `/roleManagement/directory/deletedItems/roleDefinitions/{id}/restore` | v1.0, beta | Application, Delegated | Application, Delegated |  | Restore-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition |
+| GET | `/roleManagement/directory/deletedItems/roleDefinitions` | v1.0, beta | Application, Delegated |  | RoleManagement.Read.Directory (Application) |  |
+| GET | `/rolemanagement/directory/deleteditems/roledefinitions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/rolemanagement/directory/deleteditems/roledefinitions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/roleManagement/directory/deletedItems/roleDefinitions/{id}/restore` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/roleManagement/directory/resourceNamespaces` | beta | Application, Delegated |  | RoleManagement.Read.Directory (Application) | Get-MgBetaRoleManagementDirectoryResourceNamespace |
 | GET | `/roleManagement/directory/resourceNamespaces/{id}` | beta | Application, Delegated |  | RoleManagement.Read.Directory (Application) | Get-MgBetaRoleManagementDirectoryResourceNamespace |
 | GET | `/roleManagement/directory/resourceNamespaces/{id}/resourceActions` | beta | Application, Delegated |  | RoleManagement.Read.Directory (Application) | Get-MgBetaRoleManagementDirectoryResourceNamespaceResourceAction |
@@ -105,7 +105,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/roleManagement/directory/roleAssignmentScheduleRequests` | v1.0, beta | Application, Delegated | Application | RoleAssignmentSchedule.ReadWrite.Directory (Delegated) | New-MgRoleManagementDirectoryRoleAssignmentScheduleRequest, New-MgBetaRoleManagementDirectoryRoleAssignmentScheduleRequest |
 | GET | `/roleManagement/directory/roleAssignmentScheduleRequests/{id}` | v1.0, beta | Application, Delegated |  | RoleAssignmentSchedule.ReadWrite.Directory (Application) | Get-MgRoleManagementDirectoryRoleAssignmentScheduleRequest, Get-MgBetaRoleManagementDirectoryRoleAssignmentScheduleRequest |
 | POST | `/roleManagement/directory/roleAssignmentScheduleRequests/{id}/cancel` | v1.0, beta | Application, Delegated |  | RoleAssignmentSchedule.ReadWrite.Directory (Application) | Stop-MgRoleManagementDirectoryRoleAssignmentScheduleRequest, Stop-MgBetaRoleManagementDirectoryRoleAssignmentScheduleRequest |
-| POST | `/roleManagement/directory/roleAssignmentScheduleRequests/{id}/updateRequest` | v1.0, beta | Application, Delegated |  | RoleAssignmentSchedule.ReadWrite.Directory (Application) | Invoke-MgUpdateRoleManagementDirectoryRoleAssignmentScheduleRequest |
+| POST | `/roleManagement/directory/roleAssignmentScheduleRequests/{id}/updateRequest` | v1.0, beta | Application, Delegated |  | RoleAssignmentSchedule.ReadWrite.Directory (Application) |  |
 | GET | `/roleManagement/directory/roleAssignmentScheduleRequests/filterByCurrentUser(on='parameterValue')` | v1.0 | Application, Delegated |  | RoleAssignmentSchedule.ReadWrite.Directory (Application) | Invoke-MgFilterRoleManagementDirectoryRoleAssignmentScheduleRequestByCurrentUser |
 | GET | `/roleManagement/directory/roleAssignmentScheduleRequests/filterByCurrentUser(on='principal')` | beta | Application, Delegated |  | RoleAssignmentSchedule.ReadWrite.Directory (Application) | Invoke-MgBetaFilterRoleManagementDirectoryRoleAssignmentScheduleRequestByCurrentUser |
 | GET | `/roleManagement/directory/roleAssignmentSchedules` | v1.0, beta | Application, Delegated |  | RoleAssignmentSchedule.Read.Directory (Application) | Get-MgRoleManagementDirectoryRoleAssignmentSchedule, Get-MgBetaRoleManagementDirectoryRoleAssignmentSchedule |

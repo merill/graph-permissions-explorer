@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/PrintJob.ReadWrite.All.html
 Last changed: 2026-12-10 (1 API added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -60,7 +60,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ## Data it exposes
 
-- [printDocument](https://learn.microsoft.com/graph/api/resources/printdocument?view=graph-rest-1.0)
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printerCapabilities](https://learn.microsoft.com/graph/api/resources/printercapabilities?view=graph-rest-1.0)
 - [printerShare](https://learn.microsoft.com/graph/api/resources/printershare?view=graph-rest-1.0)

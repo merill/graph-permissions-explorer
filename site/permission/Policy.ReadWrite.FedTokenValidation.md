@@ -3,7 +3,7 @@
 > Allows the application to read and update the organization's federated token validation policy on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.FedTokenValidation.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

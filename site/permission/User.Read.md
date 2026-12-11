@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/User.Read.html
 Last changed: 2026-12-05 (21 APIs added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -85,7 +85,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/licenseDetails` | v1.0, beta | Delegated |  |  | Get-MgUserLicenseDetail, Get-MgBetaUserLicenseDetail |
 | GET | `/me/memberOf` | v1.0, beta | Delegated | Delegated |  | Get-MgUserMemberOf, Get-MgBetaUserMemberOf |
 | GET | `/me/memberof/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserMemberOf, Get-MgBetaUserMemberOf |
-| GET | `/me/onenote` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/me/onenote` | v1.0, beta | Delegated | Delegated |  | Get-MgUserOnenote, Get-MgBetaUserOnenote |
 | GET | `/me/outlook` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/outlook/supportedLanguages` | v1.0, beta | Delegated | Delegated |  | Invoke-MgSupportedUserOutlookLanguage, Invoke-MgBetaSupportedUserOutlookLanguage |
 | GET | `/me/outlook/supportedTimeZones` | v1.0, beta | Delegated | Delegated |  | Invoke-MgTimeUserOutlook, Invoke-MgBetaTimeUserOutlook |

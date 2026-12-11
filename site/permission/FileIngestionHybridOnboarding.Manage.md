@@ -3,7 +3,7 @@
 > Allows the app to manage onboarding for a Hybrid Cloud tenant, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/FileIngestionHybridOnboarding.Manage.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

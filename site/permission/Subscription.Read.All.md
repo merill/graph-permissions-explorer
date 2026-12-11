@@ -3,7 +3,7 @@
 > Allows the app to read all webhook subscriptions on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Subscription.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -49,6 +49,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [presence](https://learn.microsoft.com/graph/api/resources/presence?view=graph-rest-1.0)
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printTaskDefinition](https://learn.microsoft.com/graph/api/resources/printtaskdefinition?view=graph-rest-1.0)
+- [pullPrintPrinter](https://learn.microsoft.com/graph/api/resources/pullprintprinter?view=graph-rest-1.0)
 - [shift](https://learn.microsoft.com/graph/api/resources/shift?view=graph-rest-1.0)
 - [subscription](https://learn.microsoft.com/graph/api/resources/subscription?view=graph-rest-1.0)
 - [swapShiftsChangeRequest](https://learn.microsoft.com/graph/api/resources/swapshiftschangerequest?view=graph-rest-1.0)

@@ -3,8 +3,8 @@
 > Allows the app to list groups, and to read their properties and all group memberships on behalf of the signed-in user.  Also allows the app to read calendar, conversations, files, and other group content for all groups the signed-in user can access.
 
 Source: https://graphpermissions.merill.net/permission/Group.Read.All.html
-Last changed: 2026-12-05 (6 APIs added)
-Data checked: 2026-12-10
+Last changed: 2026-12-11 (8 APIs added)
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -34,7 +34,7 @@ In some cases, an app might need extra permissions to read some group properties
 
 *Group.** permissions are also used to control access to [Microsoft Planner](https://docs.microsoft.com/graph/api/resources/planner-overview) resources and APIs. Only delegated permissions are supported for Microsoft Planner APIs; application permissions are not supported. Personal Microsoft accounts are not supported.
 
-## APIs (265)
+## APIs (273)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -145,7 +145,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/groups/{id}/rejectedSenders` | v1.0, beta | Delegated | Delegated |  | Get-MgGroupRejectedSender, Get-MgBetaGroupRejectedSender |
 | GET | `/groups/{id}/settings` | v1.0, beta | Application, Delegated |  | GroupSettings.Read.All (Application) | Get-MgGroupSetting, Get-MgBetaGroupSetting |
 | GET | `/groups/{id}/settings/{id}` | v1.0, beta | Application, Delegated |  | GroupSettings.Read.All (Application) | Get-MgGroupSetting, Get-MgBetaGroupSetting |
-| GET | `/groups/{id}/sponsorOf` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/groups/{id}/sponsorOf` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/groups/{id}/sponsorOf/$count` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentity` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentityBlueprint` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentityBlueprintPrincipal` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentUser` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.application` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.servicePrincipal` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.user` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/groups/{id}/team` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgGroupTeam, Get-MgBetaGroupTeam |
 | GET | `/groups/{id}/team/channels` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgGroupTeamChannel, Get-MgBetaGroupTeamChannel |
 | GET | `/groups/{id}/team/channels/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgGroupTeamChannel, Get-MgBetaGroupTeamChannel |
@@ -225,7 +233,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/subscriptions/{id}` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Update-MgSubscription, Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Remove-MgSubscription, Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/teams/{id}` | v1.0, beta | Application, Delegated |  | TeamSettings.Read.Group (Application), Team.ReadBasic.All (Delegated) | Get-MgTeam, Get-MgBetaTeam |
 | GET | `/teams/{id}/channels` | v1.0, beta | Application, Delegated |  | ChannelSettings.Read.Group (Application), Channel.ReadBasic.All (Delegated) | Get-MgTeamChannel, Get-MgBetaTeamChannel |
 | GET | `/teams/{id}/channels/{id}` | v1.0, beta | Application, Delegated |  | ChannelSettings.Read.Group (Application), Channel.ReadBasic.All (Delegated) | Get-MgTeamChannel, Get-MgBetaTeamChannel |
@@ -317,6 +325,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [application](https://learn.microsoft.com/graph/api/resources/application?view=graph-rest-1.0)
 - [appRole](https://learn.microsoft.com/graph/api/resources/approle?view=graph-rest-1.0)
 - [appRoleAssignment](https://learn.microsoft.com/graph/api/resources/approleassignment?view=graph-rest-1.0)
+- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [attachment](https://learn.microsoft.com/graph/api/resources/attachment?view=graph-rest-1.0)
 - [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [basetasklist](https://learn.microsoft.com/graph/api/resources/basetasklist?view=graph-rest-1.0)
@@ -394,6 +403,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printTaskDefinition](https://learn.microsoft.com/graph/api/resources/printtaskdefinition?view=graph-rest-1.0)
 - [profilePhoto](https://learn.microsoft.com/graph/api/resources/profilephoto?view=graph-rest-1.0)
+- [pullPrintPrinter](https://learn.microsoft.com/graph/api/resources/pullprintprinter?view=graph-rest-1.0)
 - [referenceAttachment](https://learn.microsoft.com/graph/api/resources/referenceattachment?view=graph-rest-1.0)
 - [resourceSpecificPermissionGrant](https://learn.microsoft.com/graph/api/resources/resourcespecificpermissiongrant?view=graph-rest-1.0)
 - [schedule](https://learn.microsoft.com/graph/api/resources/schedule?view=graph-rest-1.0)

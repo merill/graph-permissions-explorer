@@ -3,7 +3,7 @@
 > Add and remove members from chats, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ChatMember.ReadWrite.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -32,13 +32,14 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/subscriptions/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgSubscription, Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgSubscription, Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Delegated | Delegated |  | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/users/{id}/chats/{id}/members` | v1.0, beta | Delegated |  | Chat.ReadBasic (Delegated) | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 | GET | `/users/{id}/chats/{id}/members/{id}` | v1.0, beta | Delegated |  | Chat.ReadBasic (Delegated) | Get-MgUserChatMember, Get-MgBetaUserChatMember |
 
 ## Data it exposes
 
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
+- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [callRecording](https://learn.microsoft.com/graph/api/resources/callrecording?view=graph-rest-1.0)
 - [callRecord](https://learn.microsoft.com/graph/api/resources/callrecords-callrecord?view=graph-rest-1.0)
@@ -61,6 +62,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [presence](https://learn.microsoft.com/graph/api/resources/presence?view=graph-rest-1.0)
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printTaskDefinition](https://learn.microsoft.com/graph/api/resources/printtaskdefinition?view=graph-rest-1.0)
+- [pullPrintPrinter](https://learn.microsoft.com/graph/api/resources/pullprintprinter?view=graph-rest-1.0)
 - [shift](https://learn.microsoft.com/graph/api/resources/shift?view=graph-rest-1.0)
 - [subscription](https://learn.microsoft.com/graph/api/resources/subscription?view=graph-rest-1.0)
 - [swapShiftsChangeRequest](https://learn.microsoft.com/graph/api/resources/swapshiftschangerequest?view=graph-rest-1.0)

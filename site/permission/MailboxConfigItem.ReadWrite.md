@@ -3,7 +3,7 @@
 > Allows the app to create, read, update and delete user's UserConfiguration objects, on behalf of the the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/MailboxConfigItem.ReadWrite.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

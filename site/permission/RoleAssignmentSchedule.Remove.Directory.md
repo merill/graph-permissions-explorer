@@ -3,7 +3,7 @@
 > Allows the app to delete the active role-based access control (RBAC) assignments for your company's directory, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/RoleAssignmentSchedule.Remove.Directory.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read available properties of external user profiles, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ExternalUserProfile.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

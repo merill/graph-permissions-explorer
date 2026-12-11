@@ -3,7 +3,7 @@
 > Allows the app to manage policies related to consent and permission grants for applications, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.PermissionGrant.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -54,6 +54,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [permissionGrantConditionSet](https://learn.microsoft.com/graph/api/resources/permissiongrantconditionset?view=graph-rest-1.0)
-- [permissionGrantPolicy](https://learn.microsoft.com/graph/api/resources/permissiongrantpolicy?view=graph-rest-1.0)
 - [permissionGrantPreApprovalPolicy](https://learn.microsoft.com/graph/api/resources/permissiongrantpreapprovalpolicy?view=graph-rest-1.0)
 - [preApprovalDetail](https://learn.microsoft.com/graph/api/resources/preapprovaldetail?view=graph-rest-1.0)

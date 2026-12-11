@@ -3,7 +3,7 @@
 > Allows the app to read all the users' mailbox items, without signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/MailboxItem.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the application to delete external authentication methods of all users in your organization, without a signed-in user. This does not allow the app to read, create, or modify external authentication methods.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-External.Delete.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

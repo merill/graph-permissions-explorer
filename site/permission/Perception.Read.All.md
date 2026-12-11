@@ -3,7 +3,7 @@
 > Allows the app to read Agentic Security playbook definitions, sessions, agent runs, inputs, outputs and messages on behalf of the signed-in user, subject to the user's access.
 
 Source: https://graphpermissions.merill.net/permission/Perception.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

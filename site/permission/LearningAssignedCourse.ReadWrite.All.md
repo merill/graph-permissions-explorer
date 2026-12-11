@@ -3,7 +3,7 @@
 > Allows the app to create, update, read and delete all assignments in the organization's directory, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LearningAssignedCourse.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

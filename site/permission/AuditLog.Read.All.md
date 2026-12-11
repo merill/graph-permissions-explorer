@@ -3,7 +3,7 @@
 > Allows the app to read and query your audit log activities, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AuditLog.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to create new notifications in users' teamwork activity feeds on behalf of the signed in user. These notifications may not be discoverable or be held or governed by compliance policies.
 
 Source: https://graphpermissions.merill.net/permission/TeamsActivity.Send.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to create other applications, and fully manage those applications (read, update, update application secrets and delete), without a signed-in user.  It cannot update any apps that it is not an owner of.
 
 Source: https://graphpermissions.merill.net/permission/Application.ReadWrite.OwnedBy.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

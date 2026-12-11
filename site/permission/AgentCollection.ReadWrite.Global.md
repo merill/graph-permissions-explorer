@@ -3,7 +3,7 @@
 > Allows the app to read and update global collection and manage its membership in your organization's Agent Registry on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentCollection.ReadWrite.Global.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

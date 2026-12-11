@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Tasks.Read.All.html
 Last changed: 2026-12-05 (3 APIs added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -25,7 +25,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/drive/root/createdbyuser/planner/tasks` | beta | Application | Application |  |  |
 | GET | `/groups/{id}/planner/plans` | v1.0, beta | Application | Application |  | Get-MgGroupPlannerPlan, Get-MgBetaGroupPlannerPlan |
-| GET | `/groups/{id}/planner/plans_v2` | beta | Application | Application |  | Get-MgBetaGroupPlannerPlanV2 |
+| GET | `/groups/{id}/planner/plans_v2` | beta | Application | Application |  |  |
 | GET | `/groups/{id}/planner/plans/delta` | beta | Application | Application |  | Get-MgBetaGroupPlannerPlanDelta |
 | GET | `/me/mailFolders/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application |  | Mail.Read (Application) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
 | GET | `/me/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application |  | Mail.Read (Application) | Get-MgUserMessage, Get-MgBetaUserMessage |
@@ -54,16 +54,16 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/goals_v2/{id}` | beta | Application | Application |  |  |
 | GET | `/planner/goals/{id}` | beta | Application | Application |  | Get-MgBetaPlannerGoal |
 | GET | `/planner/plans` | v1.0, beta | Application | Application |  | Get-MgPlannerPlan, Get-MgBetaPlannerPlan |
-| GET | `/planner/plans_v2?$filter=container/containerTypeeq'{id}'andcontainer/containerIdeq'{id}'` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2 |
-| GET | `/planner/plans_v2/{id}` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2 |
-| GET | `/planner/plans_v2/{id}?$expand=planView($expand=categories)` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2 |
-| GET | `/planner/plans_v2/{id}/buckets` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2Bucket |
-| GET | `/planner/plans_v2/{id}/contexts` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2Context |
-| GET | `/planner/plans_v2/{id}/customFieldDefinitions` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2CustomFieldDefinition |
-| GET | `/planner/plans_v2/{id}/dependencies` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2Dependency |
-| GET | `/planner/plans_v2/{id}/goals` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2Goal |
-| GET | `/planner/plans_v2/{id}/historyItems` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2HistoryItem |
-| GET | `/planner/plans_v2/{id}/tasks` | beta | Application | Application |  | Get-MgBetaPlannerPlanV2Task |
+| GET | `/planner/plans_v2?$filter=container/containerTypeeq'{id}'andcontainer/containerIdeq'{id}'` | beta | Application | Application |  |  |
+| GET | `/planner/plans_v2/{id}` | beta | Application | Application |  |  |
+| GET | `/planner/plans_v2/{id}?$expand=planView($expand=categories)` | beta | Application | Application |  |  |
+| GET | `/planner/plans_v2/{id}/buckets` | beta | Application | Application |  |  |
+| GET | `/planner/plans_v2/{id}/contexts` | beta | Application | Application |  |  |
+| GET | `/planner/plans_v2/{id}/customFieldDefinitions` | beta | Application | Application |  |  |
+| GET | `/planner/plans_v2/{id}/dependencies` | beta | Application | Application |  |  |
+| GET | `/planner/plans_v2/{id}/goals` | beta | Application | Application |  |  |
+| GET | `/planner/plans_v2/{id}/historyItems` | beta | Application | Application |  |  |
+| GET | `/planner/plans_v2/{id}/tasks` | beta | Application | Application |  |  |
 | GET | `/planner/plans/{id}` | v1.0, beta | Application | Application |  | Get-MgPlannerPlan, Get-MgBetaPlannerPlan |
 | GET | `/planner/plans/{id}/buckets` | v1.0, beta | Application | Application |  | Get-MgPlannerPlanBucket, Get-MgBetaPlannerPlanBucket |
 | GET | `/planner/plans/{id}/buckets/delta` | beta | Application | Application |  |  |
@@ -79,11 +79,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/rosters/{id}/plans` | beta | Application | Application |  | Get-MgBetaPlannerRosterPlan |
 | GET | `/planner/rosters/{id}/plans/delta` | beta | Application | Application |  |  |
 | GET | `/planner/tasks` | v1.0, beta | Application | Application |  | Get-MgPlannerTask, Get-MgBetaPlannerTask |
-| GET | `/planner/tasks_v2` | beta | Application | Application |  | Get-MgBetaPlannerTaskV2 |
-| GET | `/planner/tasks_v2/{id}` | beta | Application | Application |  | Get-MgBetaPlannerTaskV2 |
-| GET | `/planner/tasks_v2/{id}/checklist` | beta | Application | Application |  | Get-MgBetaPlannerTaskV2Checklist |
-| GET | `/planner/tasks_v2/{id}/links` | beta | Application | Application |  | Get-MgBetaPlannerTaskV2Link |
-| GET | `/planner/tasks_v2/{id}/userAssignments` | beta | Application | Application |  | Get-MgBetaPlannerTaskV2UserAssignment |
+| GET | `/planner/tasks_v2` | beta | Application | Application |  |  |
+| GET | `/planner/tasks_v2/{id}` | beta | Application | Application |  |  |
+| GET | `/planner/tasks_v2/{id}/checklist` | beta | Application | Application |  |  |
+| GET | `/planner/tasks_v2/{id}/links` | beta | Application | Application |  |  |
+| GET | `/planner/tasks_v2/{id}/userAssignments` | beta | Application | Application |  |  |
 | GET | `/planner/tasks/{id}` | v1.0, beta | Application | Application |  | Get-MgPlannerTask, Get-MgBetaPlannerTask |
 | GET | `/planner/tasks/{id}/assignedToTaskBoardFormat` | v1.0, beta | Application | Application |  | Get-MgPlannerTaskAssignedToTaskBoardFormat, Get-MgBetaPlannerTaskAssignedToTaskBoardFormat |
 | GET | `/planner/tasks/{id}/bucketTaskBoardFormat` | v1.0, beta | Application | Application |  | Get-MgPlannerTaskBucketTaskBoardFormat, Get-MgBetaPlannerTaskBucketTaskBoardFormat |
@@ -91,7 +91,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/tasks/{id}/progressTaskBoardFormat` | v1.0, beta | Application | Application |  | Get-MgPlannerTaskProgressTaskBoardFormat, Get-MgBetaPlannerTaskProgressTaskBoardFormat |
 | GET | `/planner/tasks/delta` | beta | Application | Application |  | Get-MgBetaPlannerTaskDelta |
 | GET | `/teams/{id}/channels/{id}/planner/plans` | beta | Application | Application |  | Get-MgBetaTeamChannelPlannerPlan |
-| GET | `/teams/{id}/channels/{id}/planner/plans_v2` | beta | Application | Application |  | Get-MgBetaTeamChannelPlannerPlanV2 |
+| GET | `/teams/{id}/channels/{id}/planner/plans_v2` | beta | Application | Application |  |  |
 | GET | `/users/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application |  | Mail.Read (Application) | Get-MgUserMessage, Get-MgBetaUserMessage |
 | GET | `/users/{id}/planner` | beta | Application | Application |  | Get-MgBetaUserPlanner |
 | GET | `/users/{id}/planner/myDayTasks` | beta | Application | Application |  | Get-MgBetaUserPlannerMyDayTask |
@@ -153,4 +153,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [singleValueLegacyExtendedProperty](https://learn.microsoft.com/graph/api/resources/singlevaluelegacyextendedproperty?view=graph-rest-1.0)
 - [task](https://learn.microsoft.com/graph/api/resources/task?view=graph-rest-1.0)
 - [taskFileAttachment](https://learn.microsoft.com/graph/api/resources/taskfileattachment?view=graph-rest-1.0)
+- [todoTask](https://learn.microsoft.com/graph/api/resources/todotask?view=graph-rest-1.0)
 - [todoTaskList](https://learn.microsoft.com/graph/api/resources/todotasklist?view=graph-rest-1.0)

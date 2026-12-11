@@ -3,7 +3,7 @@
 > Add and remove members from channels, on behalf of the signed-in user. Also allows changing a member's role, for example from owner to non-owner.
 
 Source: https://graphpermissions.merill.net/permission/ChannelMember.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

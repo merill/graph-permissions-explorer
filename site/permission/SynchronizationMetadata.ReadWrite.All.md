@@ -3,7 +3,7 @@
 > Allows the app to read, delete object connections, and manage synchronization job metadata and linkage information across all service principal provisioning jobs the signed-in user can access.
 
 Source: https://graphpermissions.merill.net/permission/SynchronizationMetadata.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

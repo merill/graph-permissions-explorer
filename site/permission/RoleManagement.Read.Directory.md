@@ -3,7 +3,7 @@
 > Allows the app to read the role-based access control (RBAC) settings for your company's directory, on behalf of the signed-in user.  This includes reading directory role templates, directory roles and memberships.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagement.Read.Directory.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -63,8 +63,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/roleManagement/cloudPC/roleDefinitions/{id}` | beta | Application, Delegated |  | DeviceManagementRBAC.Read.All (Application) | Get-MgBetaRoleManagementCloudPcRoleDefinition |
 | GET | `/rolemanagement/devicemanagement/roledefinitions` | beta | Application, Delegated |  | DeviceManagementRBAC.Read.All (Application) | Get-MgBetaRoleManagementDeviceManagementRoleDefinition |
 | GET | `/rolemanagement/devicemanagement/roledefinitions/{id}` | beta | Application, Delegated |  | DeviceManagementRBAC.Read.All (Application) | Get-MgBetaRoleManagementDeviceManagementRoleDefinition |
-| GET | `/roleManagement/directory/deletedItems/roleDefinitions` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition |
-| GET | `/rolemanagement/directory/deleteditems/roledefinitions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition |
+| GET | `/roleManagement/directory/deletedItems/roleDefinitions` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/rolemanagement/directory/deleteditems/roledefinitions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/roleManagement/directory/resourceNamespaces` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaRoleManagementDirectoryResourceNamespace |
 | GET | `/roleManagement/directory/resourceNamespaces/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaRoleManagementDirectoryResourceNamespace |
 | GET | `/roleManagement/directory/resourceNamespaces/{id}/resourceActions` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaRoleManagementDirectoryResourceNamespaceResourceAction |
@@ -113,6 +113,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [unifiedRoleAssignment](https://learn.microsoft.com/graph/api/resources/unifiedroleassignment?view=graph-rest-1.0)
 - [unifiedRoleAssignmentSchedule](https://learn.microsoft.com/graph/api/resources/unifiedroleassignmentschedule?view=graph-rest-1.0)
 - [unifiedRoleAssignmentScheduleInstance](https://learn.microsoft.com/graph/api/resources/unifiedroleassignmentscheduleinstance?view=graph-rest-1.0)
+- [unifiedRoleDefinition](https://learn.microsoft.com/graph/api/resources/unifiedroledefinition?view=graph-rest-1.0)
 - [unifiedRoleEligibilitySchedule](https://learn.microsoft.com/graph/api/resources/unifiedroleeligibilityschedule?view=graph-rest-1.0)
 - [unifiedRoleEligibilityScheduleInstance](https://learn.microsoft.com/graph/api/resources/unifiedroleeligibilityscheduleinstance?view=graph-rest-1.0)
 - [unifiedRoleManagementPolicy](https://learn.microsoft.com/graph/api/resources/unifiedrolemanagementpolicy?view=graph-rest-1.0)

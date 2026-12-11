@@ -3,7 +3,7 @@
 > Allows the app to update or read the status of M365 backup service (enable/disable), on behalf of the signed in user.
 
 Source: https://graphpermissions.merill.net/permission/BackupRestore-Control.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

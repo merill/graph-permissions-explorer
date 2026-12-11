@@ -3,7 +3,7 @@
 > Allows the application to list and query user profile information associated with the current tenant on behalf of the signed-in user.  It also permits the application to export and remove external user data (e.g. customer content or system-generated logs), associated with the current tenant on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CrossTenantUserProfileSharing.ReadWrite.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

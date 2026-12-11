@@ -3,8 +3,8 @@
 > Allows the app to create groups and read all group properties and memberships on behalf of the signed-in user.  Additionally allows group owners to manage their groups and allows group members to update group content.
 
 Source: https://graphpermissions.merill.net/permission/Group.ReadWrite.All.html
-Last changed: 2026-12-05 (7 APIs added)
-Data checked: 2026-12-10
+Last changed: 2026-12-11 (8 APIs added)
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -34,7 +34,7 @@ In some cases, an app may need extra properties to update some group properties 
 
 *Group.** permissions are also used to control access to [Microsoft Planner](https://docs.microsoft.com/graph/api/resources/planner-overview) resources and APIs. Only delegated permissions are supported for Microsoft Planner APIs; application permissions are not supported. Personal Microsoft accounts are not supported.
 
-## APIs (422)
+## APIs (430)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -184,7 +184,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/groups/{id}/retryServiceProvisioning` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgRetryGroupServiceProvisioning, Invoke-MgBetaRetryGroupServiceProvisioning |
 | GET | `/groups/{id}/settings` | v1.0, beta | Application, Delegated |  | GroupSettings.Read.All (Application) | Get-MgGroupSetting, Get-MgBetaGroupSetting |
 | GET | `/groups/{id}/settings/{id}` | v1.0, beta | Application, Delegated |  | GroupSettings.Read.All (Application) | Get-MgGroupSetting, Get-MgBetaGroupSetting |
-| GET | `/groups/{id}/sponsorOf` | v1.0, beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/$count` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentity` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentityBlueprint` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentityBlueprintPrincipal` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentUser` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.application` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.servicePrincipal` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.user` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
 | POST | `/groups/{id}/subscribeByMail` | v1.0, beta | Delegated | Delegated |  | Invoke-MgSubscribeGroupByMail, Invoke-MgBetaSubscribeGroupByMail |
 | PUT | `/groups/{id}/team` | v1.0, beta | Application, Delegated | Application, Delegated |  | Set-MgGroupTeam, Set-MgBetaGroupTeam |
 | GET | `/groups/{id}/threads` | v1.0, beta | Application, Delegated |  | Group-Conversation.Read.All (Application) | Get-MgGroupThread, Get-MgBetaGroupThread |
@@ -304,7 +312,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/subscriptions/{id}` | beta | Delegated | Delegated |  | Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | beta | Delegated | Delegated |  | Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Delegated | Delegated |  | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaSubscriptionVapidPublicKey |
 | POST | `/teams` | v1.0, beta | Application, Delegated |  | Team.Create (Application) | New-MgTeam, New-MgBetaTeam |
 | PATCH | `/teams/(team-id)/channels/{id}/messages/{id}` | v1.0 | Application, Delegated |  | Chat.UpdatePolicyViolation.All (Application), Chat.ReadWrite (Delegated) |  |
 | PATCH | `/teams/(team-id)/channels/{id}/messages/{id}/replies/{id}` | v1.0 | Application, Delegated |  | Chat.UpdatePolicyViolation.All (Application), Chat.ReadWrite (Delegated) |  |
@@ -432,16 +440,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/getmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgUserMemberObject, Get-MgBetaUserMemberObject |
 | POST | `/users/{id}/mailFolders` | v1.0, beta | Delegated | Delegated |  | New-MgUserMailFolder, New-MgBetaUserMailFolder |
 | POST | `/users/{id}/messages` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | New-MgUserMessage, New-MgBetaUserMessage |
-| PATCH | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | Update-MgUserMessageExtension, Update-MgBetaUserMessageExtension |
-| DELETE | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) | Remove-MgUserMessageExtension, Remove-MgBetaUserMessageExtension |
-| POST | `/users/{id}/notes` | v1.0, beta | Application, Delegated | Delegated | ShortNotes.ReadWrite.All (Application) |  |
-| PATCH | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) |  |
-| DELETE | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated | Mail.ReadWrite (Application) |  |
-| POST | `/users/{id}/outlook/taskFolders` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolder |
-| POST | `/users/{id}/outlook/taskFolders/{id}/tasks` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskFolderTask |
-| POST | `/users/{id}/outlook/taskGroups/{id}/taskFolders` | beta | Delegated | Delegated |  | New-MgBetaUserOutlookTaskGroupTaskFolder |
 
-22 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
+30 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
 
 ## Data it exposes
 
@@ -452,6 +452,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [agentUser](https://learn.microsoft.com/graph/api/resources/agentuser?view=graph-rest-1.0)
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
 - [application](https://learn.microsoft.com/graph/api/resources/application?view=graph-rest-1.0)
+- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [assignedLabel](https://learn.microsoft.com/graph/api/resources/assignedlabel?view=graph-rest-1.0)
 - [assignedLicense](https://learn.microsoft.com/graph/api/resources/assignedlicense?view=graph-rest-1.0)
 - [attachment](https://learn.microsoft.com/graph/api/resources/attachment?view=graph-rest-1.0)
@@ -547,6 +548,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printTaskDefinition](https://learn.microsoft.com/graph/api/resources/printtaskdefinition?view=graph-rest-1.0)
 - [profilePhoto](https://learn.microsoft.com/graph/api/resources/profilephoto?view=graph-rest-1.0)
+- [pullPrintPrinter](https://learn.microsoft.com/graph/api/resources/pullprintprinter?view=graph-rest-1.0)
 - [recipient](https://learn.microsoft.com/graph/api/resources/recipient?view=graph-rest-1.0)
 - [referenceAttachment](https://learn.microsoft.com/graph/api/resources/referenceattachment?view=graph-rest-1.0)
 - [resourceSpecificPermissionGrant](https://learn.microsoft.com/graph/api/resources/resourcespecificpermissiongrant?view=graph-rest-1.0)

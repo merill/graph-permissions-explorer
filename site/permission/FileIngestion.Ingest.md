@@ -3,7 +3,7 @@
 > Allows the app to ingest SharePoint and OneDrive content to make it available in the search index, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/FileIngestion.Ingest.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

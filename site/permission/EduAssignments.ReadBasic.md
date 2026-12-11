@@ -3,7 +3,7 @@
 > Allows the app to read assignments without grades on behalf of the user.
 
 Source: https://graphpermissions.merill.net/permission/EduAssignments.ReadBasic.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

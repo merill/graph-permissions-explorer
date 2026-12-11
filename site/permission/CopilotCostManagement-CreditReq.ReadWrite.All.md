@@ -3,7 +3,7 @@
 > Allows the app to read, approve, and reject credit requests in the organization, on behalf of the signed-in user. Approving a request records the decision but does not itself assign credits.
 
 Source: https://graphpermissions.merill.net/permission/CopilotCostManagement-CreditReq.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to get direct access to media streams in a call, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Calls.AccessMedia.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -54,6 +54,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [call](https://learn.microsoft.com/graph/api/resources/call?view=graph-rest-1.0)
+- [commsOperation](https://learn.microsoft.com/graph/api/resources/commsoperation?view=graph-rest-1.0)
 - [mediaPrompt](https://learn.microsoft.com/graph/api/resources/mediaprompt?view=graph-rest-1.0)
 - [MuteParticipantOperation](https://learn.microsoft.com/graph/api/resources/muteparticipantoperation?view=graph-rest-1.0)
 - [participant](https://learn.microsoft.com/graph/api/resources/participant?view=graph-rest-1.0)

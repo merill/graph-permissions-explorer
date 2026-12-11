@@ -3,7 +3,7 @@
 > Allows the app to read and write to all cases, relations, tasks, attachments and activities, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CaseManagement.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

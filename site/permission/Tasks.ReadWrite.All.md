@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Tasks.ReadWrite.All.html
 Last changed: 2026-12-05 (8 APIs added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -41,7 +41,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/groups/{id}/extensions/{id}` | v1.0 | Application |  | Mail.ReadWrite (Application) | Update-MgGroupExtension |
 | DELETE | `/groups/{id}/extensions/{id}` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | Remove-MgBetaGroupExtension, Remove-MgGroupExtension |
 | GET | `/groups/{id}/planner/plans` | v1.0, beta | Application |  | Tasks.Read.All (Application) | Get-MgGroupPlannerPlan, Get-MgBetaGroupPlannerPlan |
-| GET | `/groups/{id}/planner/plans_v2` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaGroupPlannerPlanV2 |
+| GET | `/groups/{id}/planner/plans_v2` | beta | Application |  | Tasks.Read.All (Application) |  |
 | POST | `/groups/{id}/threads` | v1.0, beta | Application |  | Mail.ReadWrite (Application) | New-MgGroupThread, New-MgBetaGroupThread |
 | GET | `/groups/{id}/threads/{id}/posts/{id}/extensions/{id}` | v1.0 | Application |  | Mail.Read (Application) | Get-MgGroupThreadPostExtension |
 | PATCH | `/groups/{id}/threads/{id}/posts/{id}/extensions/{id}` | v1.0 | Application |  | Mail.ReadWrite (Application) | Update-MgGroupThreadPostExtension |
@@ -106,13 +106,13 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/planner/goals/{id}` | beta | Application | Application |  | Remove-MgBetaPlannerGoal |
 | GET | `/planner/plans` | v1.0, beta | Application | Application |  | Get-MgPlannerPlan, Get-MgBetaPlannerPlan |
 | POST | `/planner/plans` | v1.0, beta | Application | Application |  | New-MgPlannerPlan, New-MgBetaPlannerPlan |
-| GET | `/planner/plans_v2/{id}` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerPlanV2 |
-| GET | `/planner/plans_v2/{id}?$expand=planView($expand=categories)` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerPlanV2 |
-| GET | `/planner/plans_v2/{id}/buckets` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerPlanV2Bucket |
-| GET | `/planner/plans_v2/{id}/dependencies` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerPlanV2Dependency |
-| GET | `/planner/plans_v2/{id}/goals` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerPlanV2Goal |
-| GET | `/planner/plans_v2/{id}/historyItems` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerPlanV2HistoryItem |
-| GET | `/planner/plans_v2/{id}/tasks` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerPlanV2Task |
+| GET | `/planner/plans_v2/{id}` | beta | Application |  | Tasks.Read.All (Application) |  |
+| GET | `/planner/plans_v2/{id}?$expand=planView($expand=categories)` | beta | Application |  | Tasks.Read.All (Application) |  |
+| GET | `/planner/plans_v2/{id}/buckets` | beta | Application |  | Tasks.Read.All (Application) |  |
+| GET | `/planner/plans_v2/{id}/dependencies` | beta | Application |  | Tasks.Read.All (Application) |  |
+| GET | `/planner/plans_v2/{id}/goals` | beta | Application |  | Tasks.Read.All (Application) |  |
+| GET | `/planner/plans_v2/{id}/historyItems` | beta | Application |  | Tasks.Read.All (Application) |  |
+| GET | `/planner/plans_v2/{id}/tasks` | beta | Application |  | Tasks.Read.All (Application) |  |
 | GET | `/planner/plans/{id}` | v1.0, beta | Application | Application |  | Get-MgPlannerPlan, Get-MgBetaPlannerPlan |
 | PATCH | `/planner/plans/{id}` | v1.0, beta | Application | Application |  | Update-MgPlannerPlan, Update-MgBetaPlannerPlan |
 | DELETE | `/planner/plans/{id}` | v1.0, beta | Application | Application |  | Remove-MgPlannerPlan, Remove-MgBetaPlannerPlan |
@@ -121,7 +121,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/plans/{id}/dependencies` | v1.0, beta | Application |  | Tasks.Read.All (Application) |  |
 | GET | `/planner/plans/{id}/details` | v1.0, beta | Application | Application |  | Get-MgPlannerPlanDetail, Get-MgBetaPlannerPlanDetail |
 | PATCH | `/planner/plans/{id}/details` | v1.0, beta | Application | Application |  | Update-MgPlannerPlanDetail, Update-MgBetaPlannerPlanDetail |
-| POST | `/planner/plans/{id}/extendExpiry` | beta | Application | Application |  | Invoke-MgBetaExtendPlannerPlanExpiry |
+| POST | `/planner/plans/{id}/extendExpiry` | beta | Application | Application |  |  |
 | GET | `/planner/plans/{id}/goals` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerPlanGoal |
 | GET | `/planner/plans/{id}/historyItems` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerPlanHistoryItem |
 | POST | `/planner/plans/{id}/moveToContainer` | beta | Application |  | Tasks.Read.All (Application) | Move-MgBetaPlannerPlanToContainer |
@@ -138,7 +138,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/planner/rosters/{id}/plans` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerRosterPlan |
 | GET | `/planner/tasks` | v1.0, beta | Application | Application |  | Get-MgPlannerTask, Get-MgBetaPlannerTask |
 | POST | `/planner/tasks` | v1.0, beta | Application | Application |  | New-MgPlannerTask, New-MgBetaPlannerTask |
-| GET | `/planner/tasks_v2/{id}` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaPlannerTaskV2 |
+| GET | `/planner/tasks_v2/{id}` | beta | Application |  | Tasks.Read.All (Application) |  |
 | GET | `/planner/tasks/{id}` | v1.0, beta | Application | Application |  | Get-MgPlannerTask, Get-MgBetaPlannerTask |
 | PATCH | `/planner/tasks/{id}` | v1.0, beta | Application | Application |  | Update-MgPlannerTask, Update-MgBetaPlannerTask |
 | DELETE | `/planner/tasks/{id}` | v1.0, beta | Application | Application |  | Remove-MgPlannerTask, Remove-MgBetaPlannerTask |
@@ -153,9 +153,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/planner/undo` | beta | Application | Application |  |  |
 | DELETE | `/sites/{id}/extensions/{id}` | beta | Application |  | Files.ReadWrite.All (Application) |  |
 | POST | `/subscriptions` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | New-MgSubscription, New-MgBetaSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0 | Application |  | ChatMember.Read.Chat (Application) | Get-MgSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0 | Application |  | ChatMember.Read.Chat (Application) |  |
 | GET | `/teams/{id}/channels/{id}/planner/plans` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaTeamChannelPlannerPlan |
-| GET | `/teams/{id}/channels/{id}/planner/plans_v2` | beta | Application |  | Tasks.Read.All (Application) | Get-MgBetaTeamChannelPlannerPlanV2 |
+| GET | `/teams/{id}/channels/{id}/planner/plans_v2` | beta | Application |  | Tasks.Read.All (Application) |  |
 | POST | `/users/{id}/calendars` | v1.0, beta | Application |  | Calendars.ReadWrite (Application) | New-MgUserCalendar, New-MgBetaUserCalendar |
 | POST | `/users/{id}/contactFolders` | v1.0, beta | Application |  | Contacts.ReadWrite (Application) | New-MgUserContactFolder, New-MgBetaUserContactFolder |
 | POST | `/users/{id}/contacts` | v1.0, beta | Application |  | Contacts.ReadWrite (Application) | New-MgUserContact, New-MgBetaUserContact |
@@ -304,6 +304,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [presence](https://learn.microsoft.com/graph/api/resources/presence?view=graph-rest-1.0)
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printTaskDefinition](https://learn.microsoft.com/graph/api/resources/printtaskdefinition?view=graph-rest-1.0)
+- [pullPrintPrinter](https://learn.microsoft.com/graph/api/resources/pullprintprinter?view=graph-rest-1.0)
 - [sensitivityLabelAssignment](https://learn.microsoft.com/graph/api/resources/sensitivitylabelassignment?view=graph-rest-1.0)
 - [shift](https://learn.microsoft.com/graph/api/resources/shift?view=graph-rest-1.0)
 - [singleValueLegacyExtendedProperty](https://learn.microsoft.com/graph/api/resources/singlevaluelegacyextendedproperty?view=graph-rest-1.0)

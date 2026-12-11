@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete mail including contents of non-draft emails for all mails a user has permission to access, on behalf of the signed-in user. This includes their own and shared mail. Does not include permission to send mail.
 
 Source: https://graphpermissions.merill.net/permission/Mail-Advanced.ReadWrite.Shared.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

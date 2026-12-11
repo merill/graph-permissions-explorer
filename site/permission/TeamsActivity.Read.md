@@ -3,7 +3,7 @@
 > Allows the app to read the signed-in user's teamwork activity feed.
 
 Source: https://graphpermissions.merill.net/permission/TeamsActivity.Read.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

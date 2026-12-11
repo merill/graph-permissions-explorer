@@ -3,7 +3,7 @@
 > Allows the app to create, update, and delete identity lifecycle policies for external guests on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-Guests.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -33,19 +33,19 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}` | v1.0 | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
 | DELETE | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
 | POST | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}/microsoft.graph.identityGovernance.restore` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
-| POST | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}/restore` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) | Restore-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicy |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy |
-| POST | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) | New-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy |
+| POST | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}/restore` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| POST | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
-| DELETE | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) | Remove-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) | Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowLifecyclePolicy |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReport |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReportSubject |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyRule |
+| DELETE | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/versions` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
-| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) | Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfiguration |
-| PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) | Update-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfiguration |
+| GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
 | GET | `/users/{id}/lifecycle` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
 | POST | `/users/{id}/microsoft.graph.identityGovernance.attest` | v1.0, beta | Delegated | Delegated |  |  |
 

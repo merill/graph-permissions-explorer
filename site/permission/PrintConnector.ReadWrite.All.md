@@ -3,7 +3,7 @@
 > Allows the application to read and write print connectors on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrintConnector.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

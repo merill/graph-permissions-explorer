@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Sites.FullControl.All.html
 Last changed: 2026-12-05 (10 APIs added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to provision, read, create, and respond to approvals on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ApprovalSolution.ReadWrite.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read and update identity risky service principal information for all service principals in your organization, on behalf of the signed-in user. Update operations include dismissing risky service principals.
 
 Source: https://graphpermissions.merill.net/permission/IdentityRiskyServicePrincipal.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -37,4 +37,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ## Data it exposes
 
+- [riskyServicePrincipal](https://learn.microsoft.com/graph/api/resources/riskyserviceprincipal?view=graph-rest-1.0)
 - [riskyServicePrincipalHistoryItem](https://learn.microsoft.com/graph/api/resources/riskyserviceprincipalhistoryitem?view=graph-rest-1.0)

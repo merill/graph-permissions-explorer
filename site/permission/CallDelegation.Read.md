@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/CallDelegation.Read.html
 Last changed: 2026-12-05 (1 API added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -34,4 +34,4 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ## Data it exposes
 
-- [delegationSettings](https://learn.microsoft.com/graph/api/resources/delegationsettings?view=graph-rest-1.0)
+- [delegationsettings](https://learn.microsoft.com/graph/api/resources/delegationsettings?view=graph-rest-1.0)

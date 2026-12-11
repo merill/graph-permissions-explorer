@@ -3,7 +3,7 @@
 > Allows the app to read and write channel messages, on behalf of the signed-in user. This doesn't allow the app to edit the policyViolation of a channel message.
 
 Source: https://graphpermissions.merill.net/permission/ChannelMessage.ReadWrite.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -33,3 +33,4 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [channel](https://learn.microsoft.com/graph/api/resources/channel?view=graph-rest-1.0)
 - [chat](https://learn.microsoft.com/graph/api/resources/chat?view=graph-rest-1.0)
+- [chatMessage](https://learn.microsoft.com/graph/api/resources/chatmessage?view=graph-rest-1.0)

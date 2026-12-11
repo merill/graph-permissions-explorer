@@ -3,7 +3,7 @@
 > Allows the app to fully manage all data associated with the business scenarios it owns. Data access and changes will be attributed to the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/BusinessScenarioData.ReadWrite.OwnedBy.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

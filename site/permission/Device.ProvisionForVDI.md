@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/Device.ProvisionForVDI.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -22,7 +22,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| POST | `/devices/provision` | v1.0, beta | Delegated | Delegated |  | Invoke-MgProvisionDevice, Invoke-MgBetaProvisionDevice |
+| POST | `/devices/provision` | v1.0, beta | Delegated | Delegated |  | Invoke-MgBetaProvisionDevice |
 
 ## Data it exposes
 

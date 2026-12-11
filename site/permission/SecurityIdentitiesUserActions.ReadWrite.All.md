@@ -3,7 +3,7 @@
 > Allows the app to read and write identity security available user actions on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SecurityIdentitiesUserActions.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

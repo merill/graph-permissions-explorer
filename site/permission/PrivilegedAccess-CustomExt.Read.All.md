@@ -3,7 +3,7 @@
 > Allows the app to read Privileged Access (PIM) custom extensions for your organization, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAccess-CustomExt.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -29,8 +29,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| GET | `/identityGovernance/privilegedAccess/customExtensions` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgIdentityGovernancePrivilegedAccessCustomExtension |
-| GET | `/identityGovernance/privilegedAccess/customExtensions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgIdentityGovernancePrivilegedAccessCustomExtension |
+| GET | `/identityGovernance/privilegedAccess/customExtensions` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identityGovernance/privilegedAccess/customExtensions/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 
 ## Data it exposes
 

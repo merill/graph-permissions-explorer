@@ -3,7 +3,7 @@
 > Allows the app to search the backup snapshots for Microsoft 365 resources, and restore Microsoft 365 resources from a backed-up snapshot, on behalf of the signed in user.
 
 Source: https://graphpermissions.merill.net/permission/BackupRestore-Restore.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

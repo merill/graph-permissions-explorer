@@ -3,7 +3,7 @@
 > Allows the app to read your tenant's resource accounts on behalf of the signed-in admin user.
 
 Source: https://graphpermissions.merill.net/permission/TeamsResourceAccount.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

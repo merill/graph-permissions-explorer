@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Calendars.Read.html
 Last changed: 2026-12-05 (19 APIs added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -110,7 +110,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/subscriptions/{id}` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Update-MgSubscription, Update-MgBetaSubscription |
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Remove-MgSubscription, Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
-| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
+| GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
 | GET | `/users/{id}/calendar` | v1.0, beta | Application, Delegated | Delegated | Calendars.ReadWrite (Application) | Get-MgUserDefaultCalendar, Get-MgBetaUserDefaultCalendar |
 | GET | `/users/{id}/calendar/calendarPermissions` | v1.0, beta | Application, Delegated | Delegated | Calendars.ReadWrite (Application) | Get-MgUserCalendarPermission, Get-MgBetaUserCalendarPermission |
 | POST | `/users/{id}/calendar/calendarPermissions` | v1.0, beta | Application, Delegated | Delegated | Calendars.ReadWrite (Application) | New-MgUserCalendarPermission, New-MgBetaUserCalendarPermission |
@@ -175,6 +175,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [administrativeUnit](https://learn.microsoft.com/graph/api/resources/administrativeunit?view=graph-rest-1.0)
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
+- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [attachment](https://learn.microsoft.com/graph/api/resources/attachment?view=graph-rest-1.0)
 - [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [basetasklist](https://learn.microsoft.com/graph/api/resources/basetasklist?view=graph-rest-1.0)
@@ -222,6 +223,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [presence](https://learn.microsoft.com/graph/api/resources/presence?view=graph-rest-1.0)
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printTaskDefinition](https://learn.microsoft.com/graph/api/resources/printtaskdefinition?view=graph-rest-1.0)
+- [pullPrintPrinter](https://learn.microsoft.com/graph/api/resources/pullprintprinter?view=graph-rest-1.0)
 - [recipient](https://learn.microsoft.com/graph/api/resources/recipient?view=graph-rest-1.0)
 - [referenceAttachment](https://learn.microsoft.com/graph/api/resources/referenceattachment?view=graph-rest-1.0)
 - [reminder](https://learn.microsoft.com/graph/api/resources/reminder?view=graph-rest-1.0)

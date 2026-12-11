@@ -3,7 +3,7 @@
 > Allows the user to read all agent registration information
 
 Source: https://graphpermissions.merill.net/permission/AgentRegistration.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

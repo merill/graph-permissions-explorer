@@ -3,8 +3,8 @@
 > Allows the app to read and write data in your organization's directory, such as users, and groups.  It does not allow the app to delete users or groups, or reset user passwords.
 
 Source: https://graphpermissions.merill.net/permission/Directory.ReadWrite.All.html
-Last changed: 2026-12-05 (19 APIs added)
-Data checked: 2026-12-10
+Last changed: 2026-12-11 (8 APIs added)
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -35,7 +35,7 @@ Before December 3rd, 2020, when the application permission *Directory.ReadWrite.
 
 A service update disabling this behavior began rolling out on December 3rd, 2020. Deployment to all customers completed on January 11, 2021. Directory roles are no longer automatically assigned when application permissions are granted.
 
-## APIs (515)
+## APIs (523)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -254,7 +254,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/groups/{id}/settings/{id}` | v1.0, beta | Application, Delegated |  | GroupSettings.Read.All (Application) | Get-MgGroupSetting, Get-MgBetaGroupSetting |
 | PATCH | `/groups/{id}/settings/{id}` | v1.0, beta | Application, Delegated |  | GroupSettings.ReadWrite.All (Application) | Update-MgGroupSetting, Update-MgBetaGroupSetting |
 | DELETE | `/groups/{id}/settings/{id}` | v1.0, beta | Application, Delegated |  | GroupSettings.ReadWrite.All (Application) | Remove-MgGroupSetting, Remove-MgBetaGroupSetting |
-| GET | `/groups/{id}/sponsorOf` | v1.0, beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/$count` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentity` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentityBlueprint` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentityBlueprintPrincipal` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentUser` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.application` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.servicePrincipal` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.user` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
 | PUT | `/groups/{id}/team` | v1.0, beta | Application, Delegated |  | Group.ReadWrite.All (Application) | Set-MgGroupTeam, Set-MgBetaGroupTeam |
 | GET | `/groups/{id}/transitiveMemberOf` | v1.0, beta | Application, Delegated |  | GroupMember.ReadBasic.All (Application) | Get-MgGroupTransitiveMemberOf, Get-MgBetaGroupTransitiveMemberOf |
 | GET | `/groups/delta` | v1.0, beta | Application, Delegated |  | Group.ReadBasic.All (Application) | Get-MgGroupDelta, Get-MgBetaGroupDelta |
@@ -433,16 +441,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/servicePrincipals/{id}/createdObjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgServicePrincipalCreatedObject, Get-MgBetaServicePrincipalCreatedObject |
 | POST | `/servicePrincipals/{id}/createPasswordSingleSignOnCredentials` | beta | Application, Delegated |  | Directory.Read.All (Application) | New-MgBetaServicePrincipalPasswordSingleSignOnCredential |
 | POST | `/servicePrincipals/{id}/deletePasswordSingleSignOnCredentials` | beta | Application, Delegated |  | Directory.Read.All (Application) | Remove-MgBetaServicePrincipalPasswordSingleSignOnCredential |
-| POST | `/serviceprincipals/{id}/getmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgServicePrincipalMemberGroup, Get-MgBetaServicePrincipalMemberGroup |
-| POST | `/serviceprincipals/{id}/getmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgServicePrincipalMemberObject, Get-MgBetaServicePrincipalMemberObject |
-| POST | `/servicePrincipals/{id}/getPasswordSingleSignOnCredentials` | beta | Application, Delegated |  | Directory.Read.All (Application) | Get-MgBetaServicePrincipalPasswordSingleSignOnCredential |
-| GET | `/serviceprincipals/{id}/inheritedapproleassignments` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) |  |
-| GET | `/serviceprincipals/{id}/inheritedoauth2permissiongrants` | v1.0, beta | Application, Delegated |  | Directory.Read.All (Application) |  |
-| GET | `/servicePrincipals/{id}/memberOf` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Get-MgServicePrincipalMemberOf, Get-MgBetaServicePrincipalMemberOf |
-| GET | `/servicePrincipals/{id}/microsoft.graph.agentIdentityBlueprintPrincipal/ownedObjects` | v1.0 | Application, Delegated |  | Application.Read.All (Application) |  |
-| GET | `/servicePrincipals/{id}/oauth2PermissionGrants` | v1.0, beta | Application, Delegated |  | Directory.Read.All (Application) | Get-MgServicePrincipalOauth2PermissionGrant, Get-MgBetaServicePrincipalOauth2PermissionGrant |
 
-115 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
+123 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
 
 ## Data it exposes
 
@@ -523,6 +523,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [targetDeviceGroup](https://learn.microsoft.com/graph/api/resources/targetdevicegroup?view=graph-rest-1.0)
 - [team](https://learn.microsoft.com/graph/api/resources/team?view=graph-rest-1.0)
 - [teamsApp](https://learn.microsoft.com/graph/api/resources/teamsapp?view=graph-rest-1.0)
+- [teamsAppDefinition](https://learn.microsoft.com/graph/api/resources/teamsappdefinition?view=graph-rest-1.0)
 - [teamsAppInstallation](https://learn.microsoft.com/graph/api/resources/teamsappinstallation?view=graph-rest-1.0)
 - [teamsAppPermissionSet](https://learn.microsoft.com/graph/api/resources/teamsapppermissionset?view=graph-rest-1.0)
 - [teamsAsyncOperation](https://learn.microsoft.com/graph/api/resources/teamsasyncoperation?view=graph-rest-1.0)
@@ -531,6 +532,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [teamvisibilitytype](https://learn.microsoft.com/graph/api/resources/teamvisibilitytype?view=graph-rest-1.0)
 - [teamworkBot](https://learn.microsoft.com/graph/api/resources/teamworkbot?view=graph-rest-1.0)
 - [unifiedRoleAssignment](https://learn.microsoft.com/graph/api/resources/unifiedroleassignment?view=graph-rest-1.0)
+- [unifiedRoleDefinition](https://learn.microsoft.com/graph/api/resources/unifiedroledefinition?view=graph-rest-1.0)
 - [unifiedRolePermission](https://learn.microsoft.com/graph/api/resources/unifiedrolepermission?view=graph-rest-1.0)
 - [usageRight](https://learn.microsoft.com/graph/api/resources/usageright?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)

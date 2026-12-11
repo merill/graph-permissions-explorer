@@ -3,7 +3,7 @@
 > Allows the app to submit application packages to the catalog and cancel submissions that are pending review on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AppCatalog.Submit.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

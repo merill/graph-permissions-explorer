@@ -3,7 +3,7 @@
 > Allows the app to read and manage the active role-based access control (RBAC) assignments for your company's directory, on behalf of the signed-in user. This includes managing active directory role membership, and reading directory role templates, directory roles and active memberships.
 
 Source: https://graphpermissions.merill.net/permission/RoleAssignmentSchedule.ReadWrite.Directory.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -41,7 +41,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/roleManagement/directory/roleAssignmentScheduleRequests` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgRoleManagementDirectoryRoleAssignmentScheduleRequest, New-MgBetaRoleManagementDirectoryRoleAssignmentScheduleRequest |
 | GET | `/roleManagement/directory/roleAssignmentScheduleRequests/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgRoleManagementDirectoryRoleAssignmentScheduleRequest, Get-MgBetaRoleManagementDirectoryRoleAssignmentScheduleRequest |
 | POST | `/roleManagement/directory/roleAssignmentScheduleRequests/{id}/cancel` | v1.0, beta | Application, Delegated | Application, Delegated |  | Stop-MgRoleManagementDirectoryRoleAssignmentScheduleRequest, Stop-MgBetaRoleManagementDirectoryRoleAssignmentScheduleRequest |
-| POST | `/roleManagement/directory/roleAssignmentScheduleRequests/{id}/updateRequest` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgUpdateRoleManagementDirectoryRoleAssignmentScheduleRequest |
+| POST | `/roleManagement/directory/roleAssignmentScheduleRequests/{id}/updateRequest` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/roleManagement/directory/roleAssignmentScheduleRequests/filterByCurrentUser(on='parameterValue')` | v1.0 | Application, Delegated | Application, Delegated |  | Invoke-MgFilterRoleManagementDirectoryRoleAssignmentScheduleRequestByCurrentUser |
 | GET | `/roleManagement/directory/roleAssignmentScheduleRequests/filterByCurrentUser(on='principal')` | beta | Application, Delegated | Application, Delegated |  | Invoke-MgBetaFilterRoleManagementDirectoryRoleAssignmentScheduleRequestByCurrentUser |
 | GET | `/roleManagement/directory/roleAssignmentSchedules` | v1.0, beta | Application, Delegated |  | RoleAssignmentSchedule.Read.Directory (Application) | Get-MgRoleManagementDirectoryRoleAssignmentSchedule, Get-MgBetaRoleManagementDirectoryRoleAssignmentSchedule |

@@ -3,7 +3,7 @@
 > Allows the app to create, read and update groups’ preferred data location property that you have access to in the organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Group-PreferredDataLocation.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

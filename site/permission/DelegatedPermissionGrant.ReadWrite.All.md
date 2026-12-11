@@ -3,7 +3,7 @@
 > Allows the app to manage permission grants for delegated permissions exposed by any API (including Microsoft Graph), on behalf of the signed in user.
 
 Source: https://graphpermissions.merill.net/permission/DelegatedPermissionGrant.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

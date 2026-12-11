@@ -3,7 +3,7 @@
 > Allows enabling or disabling agent identity blueprint principals on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentityBlueprintPrincipal.EnableDisable.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

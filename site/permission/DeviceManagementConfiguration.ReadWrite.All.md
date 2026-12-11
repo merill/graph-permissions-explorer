@@ -3,7 +3,7 @@
 > Allows the app to read and write properties of Microsoft Intune-managed device configuration and device compliance policies and their assignment to groups.
 
 Source: https://graphpermissions.merill.net/permission/DeviceManagementConfiguration.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

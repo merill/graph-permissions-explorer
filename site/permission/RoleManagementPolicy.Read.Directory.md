@@ -3,7 +3,7 @@
 > Allows the app to read policies for privileged role-based access control (RBAC) assignments of your company's directory, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagementPolicy.Read.Directory.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

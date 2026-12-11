@@ -3,7 +3,7 @@
 > Allows the application to list and read related tenants information on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TenantGovernance-RelatedTenant.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -31,7 +31,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/directory/tenantGovernance/relatedTenants` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgDirectoryTenantGovernanceRelatedTenant, Get-MgBetaDirectoryTenantGovernanceRelatedTenant |
 | GET | `/directory/tenantGovernance/relatedTenants/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgDirectoryTenantGovernanceRelatedTenant, Get-MgBetaDirectoryTenantGovernanceRelatedTenant |
-| GET | `/directory/tenantGovernance/relatedTenants/refreshStatus` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgDirectoryTenantGovernanceRelatedTenantStatus, Update-MgBetaDirectoryTenantGovernanceRelatedTenantStatus |
+| GET | `/directory/tenantGovernance/relatedTenants/refreshStatus` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgBetaDirectoryTenantGovernanceRelatedTenantStatus |
 
 ## Data it exposes
 

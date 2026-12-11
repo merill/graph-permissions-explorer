@@ -3,7 +3,7 @@
 > Allows an app to read all service usage reports on behalf of the signed-in user.  Services that provide usage reports include Office 365 and Azure Active Directory.
 
 Source: https://graphpermissions.merill.net/permission/Reports.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

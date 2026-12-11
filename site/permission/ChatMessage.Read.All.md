@@ -3,7 +3,7 @@
 > Allows the app to read all one-to-one and group chats messages in Microsoft Teams, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ChatMessage.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

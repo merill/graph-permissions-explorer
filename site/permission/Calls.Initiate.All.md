@@ -3,7 +3,7 @@
 > Allows the app to place outbound calls to a single user and transfer calls to users in your organization’s directory, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Calls.Initiate.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

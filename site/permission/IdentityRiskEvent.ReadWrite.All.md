@@ -3,7 +3,7 @@
 > Allows the app to read and update identity risk event information for all users in your organization on behalf of the signed-in user. Update operations include confirming risk event detections.
 
 Source: https://graphpermissions.merill.net/permission/IdentityRiskEvent.ReadWrite.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read all resource specific permissions granted on user accounts, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ResourceSpecificPermissionGrant.ReadForUser.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

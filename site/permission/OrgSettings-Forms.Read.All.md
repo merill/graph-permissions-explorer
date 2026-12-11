@@ -3,7 +3,7 @@
 > Allows the app to read organization-wide Microsoft Forms settings on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OrgSettings-Forms.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

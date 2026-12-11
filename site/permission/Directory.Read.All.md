@@ -3,8 +3,8 @@
 > Allows the app to read data in your organization's directory, such as users, groups and apps.
 
 Source: https://graphpermissions.merill.net/permission/Directory.Read.All.html
-Last changed: 2026-12-05 (12 APIs added)
-Data checked: 2026-12-10
+Last changed: 2026-12-11 (8 APIs added)
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -35,7 +35,7 @@ Before December 3rd, 2020, when the application permission *Directory.Read.All* 
 
 A service update disabling this behavior began rolling out on December 3rd, 2020. Deployment to all customers completed on January 11th, 2021. Directory roles are no longer automatically assigned when application permissions are granted.
 
-## APIs (369)
+## APIs (377)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -189,7 +189,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/groupLifecyclePolicies` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgGroupLifecyclePolicy, Get-MgBetaGroupLifecyclePolicy |
 | GET | `/groupLifecyclePolicies/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgGroupLifecyclePolicy, Get-MgBetaGroupLifecyclePolicy |
 | GET | `/groups` | v1.0, beta | Application, Delegated |  | Group.ReadBasic.All (Application) | Get-MgGroup, Get-MgBetaGroup |
-| POST | `/groups` | v1.0, beta | Application, Delegated |  | Group.Create (Application) | New-MgGroup, New-MgBetaGroup |
+| POST | `/groups` | v1.0 | Application, Delegated |  | Group.Create (Application) | New-MgGroup |
 | PATCH | `/groups(uniqueName='uniqueName')` | v1.0, beta | Application, Delegated |  |  | Update-MgGroupByUniqueName, Update-MgBetaGroupByUniqueName |
 | GET | `/groups/{id}` | v1.0, beta | Application, Delegated |  | Group-NestingSupport.ReadWrite.All (Application) | Get-MgGroup, Get-MgBetaGroup |
 | GET | `/groups/{id}/appRoleAssignments` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgGroupAppRoleAssignment, Get-MgBetaGroupAppRoleAssignment |
@@ -211,7 +211,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/groups/{id}/owners` | v1.0, beta | Application, Delegated |  | GroupMember.Read.All (Application) | Get-MgGroupOwner, Get-MgBetaGroupOwner |
 | GET | `/groups/{id}/settings` | v1.0, beta | Application, Delegated |  | GroupSettings.Read.All (Application) | Get-MgGroupSetting, Get-MgBetaGroupSetting |
 | GET | `/groups/{id}/settings/{id}` | v1.0, beta | Application, Delegated |  | GroupSettings.Read.All (Application) | Get-MgGroupSetting, Get-MgBetaGroupSetting |
-| GET | `/groups/{id}/sponsorOf` | v1.0, beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/$count` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentity` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentityBlueprint` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentIdentityBlueprintPrincipal` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.agentUser` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.application` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.servicePrincipal` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
+| GET | `/groups/{id}/sponsorOf/microsoft.graph.user` | beta | Application, Delegated |  | Group.Read.All (Application) |  |
 | GET | `/groups/{id}/threads/{id}/posts/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaGroupThreadPostExtension, Get-MgGroupThreadPostExtension |
 | GET | `/groups/{id}/transitiveMemberOf` | v1.0, beta | Application, Delegated |  | GroupMember.ReadBasic.All (Application) | Get-MgGroupTransitiveMemberOf, Get-MgBetaGroupTransitiveMemberOf |
 | GET | `/groups/{id}/transitiveMembers` | v1.0, beta | Application, Delegated |  | Member.Read.Hidden (Application) | Get-MgGroupTransitiveMember, Get-MgBetaGroupTransitiveMember |
@@ -493,6 +501,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [tokenIssuancePolicy](https://learn.microsoft.com/graph/api/resources/tokenissuancepolicy?view=graph-rest-1.0)
 - [tokenLifetimePolicy](https://learn.microsoft.com/graph/api/resources/tokenlifetimepolicy?view=graph-rest-1.0)
 - [unifiedRoleAssignment](https://learn.microsoft.com/graph/api/resources/unifiedroleassignment?view=graph-rest-1.0)
+- [unifiedRoleDefinition](https://learn.microsoft.com/graph/api/resources/unifiedroledefinition?view=graph-rest-1.0)
 - [usageRight](https://learn.microsoft.com/graph/api/resources/usageright?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)
 - [users](https://learn.microsoft.com/graph/api/resources/users?view=graph-rest-1.0)

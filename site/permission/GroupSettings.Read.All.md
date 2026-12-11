@@ -3,7 +3,7 @@
 > Allows the app to read a list of tenant-level or group-specific group settings objects, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/GroupSettings.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

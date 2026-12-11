@@ -3,7 +3,7 @@
 > Allows the app to create device objects based on device templates owned by the signed-in user, on behalf of the signed in user.
 
 Source: https://graphpermissions.merill.net/permission/Device.CreateFromOwnedTemplate.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

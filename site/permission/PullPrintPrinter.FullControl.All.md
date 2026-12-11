@@ -3,7 +3,7 @@
 > Allows the application to create, read, update and delete pull-print printers and manage member printers on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PullPrintPrinter.FullControl.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read custom detection rules on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CustomDetection.Read.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

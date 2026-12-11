@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/User.ReadWrite.All.html
 Last changed: 2026-12-05 (25 APIs added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -313,7 +313,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/getTeamsLicensingDetails` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/joinedTeams` | v1.0, beta | Delegated |  | Team.ReadBasic.All (Delegated) | Get-MgUserJoinedTeam, Get-MgBetaUserJoinedTeam |
 | GET | `/users/{id}/licenseDetails` | v1.0, beta | Delegated |  | LicenseAssignment.Read.All (Delegated) | Get-MgUserLicenseDetail, Get-MgBetaUserLicenseDetail |
-| GET | `/users/{id}/manager` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserManager, Get-MgBetaUserManager |
+| GET | `/users/{id}/manager` | v1.0, beta | Application, Delegated | Delegated | User.Read.All (Application) | Get-MgUserManager, Get-MgBetaUserManager |
 | PUT | `/users/{id}/manager` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/users/{id}/manager` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/users/{id}/manager/{id}/$ref` | v1.0, beta | Application, Delegated |  | AgentIdUser.ReadWrite.IdentityParentedBy (Application) |  |

@@ -3,7 +3,7 @@
 > Allows the app to place outbound calls to multiple users and add participants to meetings in your organization, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Calls.InitiateGroupCall.All.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

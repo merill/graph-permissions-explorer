@@ -3,7 +3,7 @@
 > Allows the app to read, update, delete and perform actions on access reviews, reviewers, decisions and settings for group and app memberships that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/AccessReview.ReadWrite.Membership.html
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 

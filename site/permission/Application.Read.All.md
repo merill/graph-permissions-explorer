@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Application.Read.All.html
 Last changed: 2026-12-05 (4 APIs added)
-Data checked: 2026-12-10
+Data checked: 2026-12-11
 
 ## Permission types
 
@@ -111,7 +111,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/directoryObjects/delta?$filter=isof('microsoft.graph.orgContact')` | v1.0, beta | Delegated | Delegated |  | Get-MgDirectoryObjectDelta, Get-MgBetaDirectoryObjectDelta |
 | GET | `/directoryObjects/delta?$filter=isof('microsoft.graph.servicePrincipal')` | v1.0, beta | Delegated | Delegated |  | Get-MgDirectoryObjectDelta, Get-MgBetaDirectoryObjectDelta |
 | GET | `/directoryObjects/delta?$filter=isof('microsoft.graph.user')` | v1.0, beta | Delegated | Delegated |  | Get-MgDirectoryObjectDelta, Get-MgBetaDirectoryObjectDelta |
-| POST | `/groups` | v1.0, beta | Application |  | Group.Create (Application) | New-MgGroup, New-MgBetaGroup |
+| POST | `/groups` | v1.0 | Application |  | Group.Create (Application) | New-MgGroup |
 | PATCH | `/groups(uniqueName='uniqueName')` | v1.0, beta | Application |  |  | Update-MgGroupByUniqueName, Update-MgBetaGroupByUniqueName |
 | POST | `/groups/{id}/checkmembergroups` | v1.0, beta | Application, Delegated |  | GroupMember.ReadBasic.All (Application) | Confirm-MgGroupMemberGroup, Confirm-MgBetaGroupMemberGroup |
 | POST | `/groups/{id}/checkmemberobjects` | v1.0, beta | Application, Delegated |  | GroupMember.ReadBasic.All (Application) | Confirm-MgGroupMemberObject, Confirm-MgBetaGroupMemberObject |
