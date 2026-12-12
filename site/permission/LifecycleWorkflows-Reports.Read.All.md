@@ -3,7 +3,7 @@
 > Allows the app to read all Lifecycle workflows reports on behalf of a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecycleWorkflows-Reports.Read.All.html
-Data checked: 2026-12-11
+Data checked: 2026-12-12
 
 ## Permission types
 

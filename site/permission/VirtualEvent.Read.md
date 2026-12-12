@@ -3,7 +3,7 @@
 > Allows the app to read virtual events created by you
 
 Source: https://graphpermissions.merill.net/permission/VirtualEvent.Read.html
-Data checked: 2026-12-11
+Data checked: 2026-12-12
 
 ## Permission types
 

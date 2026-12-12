@@ -3,7 +3,7 @@
 > Allows the app to read details of delegated admin relationships with customers like access details (that includes roles) and the duration as well as specific role assignments to security groups on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/DelegatedAdminRelationship.Read.All.html
-Data checked: 2026-12-11
+Data checked: 2026-12-12
 
 ## Permission types
 
@@ -32,7 +32,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/tenantRelationships/delegatedAdminCustomers` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgTenantRelationshipDelegatedAdminCustomer, Get-MgBetaTenantRelationshipDelegatedAdminCustomer |
 | GET | `/tenantRelationships/delegatedAdminCustomers/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgTenantRelationshipDelegatedAdminCustomer, Get-MgBetaTenantRelationshipDelegatedAdminCustomer |
 | GET | `/tenantRelationships/delegatedAdminCustomers/{id}/serviceManagementDetails` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgTenantRelationshipDelegatedAdminCustomerServiceManagementDetail, Get-MgBetaTenantRelationshipDelegatedAdminCustomerServiceManagementDetail |
-| GET | `/tenantrelationships/delegatedadmincustomers/filterbycurrentuser` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/tenantRelationships/delegatedAdminCustomers/filterByCurrentUser` | beta | Delegated | Delegated |  |  |
 | GET | `/tenantRelationships/delegatedAdminRelationships` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgTenantRelationshipDelegatedAdminRelationship, Get-MgBetaTenantRelationshipDelegatedAdminRelationship |
 | GET | `/tenantRelationships/delegatedAdminRelationships/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgTenantRelationshipDelegatedAdminRelationship, Get-MgBetaTenantRelationshipDelegatedAdminRelationship |
 | GET | `/tenantRelationships/delegatedAdminRelationships/{id}/accessAssignments` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgTenantRelationshipDelegatedAdminRelationshipAccessAssignment, Get-MgBetaTenantRelationshipDelegatedAdminRelationshipAccessAssignment |

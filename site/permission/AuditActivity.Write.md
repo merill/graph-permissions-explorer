@@ -3,7 +3,7 @@
 > Allows the application to upload bulk activity audit logs to the audit store.
 
 Source: https://graphpermissions.merill.net/permission/AuditActivity.Write.html
-Data checked: 2026-12-11
+Data checked: 2026-12-12
 
 ## Permission types
 

@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-Guests.ReadWrite.html
 Last changed: 2026-12-08 (new permission)
-Data checked: 2026-12-11
+Data checked: 2026-12-12
 
 ## Permission types
 

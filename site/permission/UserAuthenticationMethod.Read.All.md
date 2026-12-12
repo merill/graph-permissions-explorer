@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/UserAuthenticationMethod.Read.All.html
 Last changed: 2026-12-05 (27 APIs added)
-Data checked: 2026-12-11
+Data checked: 2026-12-12
 
 ## Permission types
 
