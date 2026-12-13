@@ -3,7 +3,7 @@
 > Allows the app to send mail as the signed-in user, including sending on-behalf of others.
 
 Source: https://graphpermissions.merill.net/permission/Mail.Send.Shared.html
-Data checked: 2026-12-12
+Data checked: 2026-12-13
 
 ## Permission types
 

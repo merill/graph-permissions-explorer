@@ -3,7 +3,7 @@
 > Allows the client to read all agent identities on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentity.Read.All.html
-Data checked: 2026-12-12
+Data checked: 2026-12-13
 
 ## Permission types
 

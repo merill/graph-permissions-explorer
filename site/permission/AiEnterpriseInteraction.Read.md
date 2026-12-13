@@ -3,7 +3,7 @@
 > Allows the app to read user AI enterprise interactions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AiEnterpriseInteraction.Read.html
-Data checked: 2026-12-12
+Data checked: 2026-12-13
 
 ## Permission types
 

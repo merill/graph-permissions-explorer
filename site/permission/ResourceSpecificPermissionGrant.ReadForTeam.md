@@ -3,7 +3,7 @@
 > Allows the app to read the resource specific permissions granted on the team, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ResourceSpecificPermissionGrant.ReadForTeam.html
-Data checked: 2026-12-12
+Data checked: 2026-12-13
 
 ## Permission types
 

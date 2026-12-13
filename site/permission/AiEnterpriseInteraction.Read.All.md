@@ -3,7 +3,7 @@
 > Allows the app to read all AI enterprise interactions.
 
 Source: https://graphpermissions.merill.net/permission/AiEnterpriseInteraction.Read.All.html
-Data checked: 2026-12-12
+Data checked: 2026-12-13
 
 ## Permission types
 

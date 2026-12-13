@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/ChatMember.Read.Chat.html
-Data checked: 2026-12-12
+Data checked: 2026-12-13
 
 ## Permission types
 

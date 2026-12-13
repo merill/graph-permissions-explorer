@@ -3,7 +3,7 @@
 > Allows the app to read and write all the users' mailbox folders, without signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/MailboxFolder.ReadWrite.All.html
-Data checked: 2026-12-12
+Data checked: 2026-12-13
 
 ## Permission types
 

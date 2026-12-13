@@ -3,7 +3,7 @@
 > Allows the app to read your organization's security defaults policy on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.SecurityDefaults.html
-Data checked: 2026-12-12
+Data checked: 2026-12-13
 
 ## Permission types
 
