@@ -3,7 +3,7 @@
 > Allows the app to read your family information, members and their basic profile.
 
 Source: https://graphpermissions.merill.net/permission/Family.Read.html
-Data checked: 2026-12-13
+Data checked: 2026-12-14
 
 ## Permission types
 

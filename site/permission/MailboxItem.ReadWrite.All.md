@@ -3,7 +3,7 @@
 > Allows the app to read, write, and delete all users' mailbox items, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/MailboxItem.ReadWrite.All.html
-Data checked: 2026-12-13
+Data checked: 2026-12-14
 
 ## Permission types
 

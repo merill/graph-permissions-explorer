@@ -3,7 +3,7 @@
 > Allows the app to read all approvals and approval item subscriptions, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ApprovalSolution.Read.All.html
-Data checked: 2026-12-13
+Data checked: 2026-12-14
 
 ## Permission types
 

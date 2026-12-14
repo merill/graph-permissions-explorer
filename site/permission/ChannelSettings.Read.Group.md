@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/ChannelSettings.Read.Group.html
-Data checked: 2026-12-13
+Data checked: 2026-12-14
 
 ## Permission types
 

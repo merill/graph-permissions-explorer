@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Sites.Read.All.html
 Last changed: 2026-12-05 (36 APIs added)
-Data checked: 2026-12-13
+Data checked: 2026-12-14
 
 ## Permission types
 

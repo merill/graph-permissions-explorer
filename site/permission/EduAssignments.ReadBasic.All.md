@@ -3,7 +3,7 @@
 > Allows the app to read all class assignments without grades for all users without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EduAssignments.ReadBasic.All.html
-Data checked: 2026-12-13
+Data checked: 2026-12-14
 
 ## Permission types
 

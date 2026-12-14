@@ -3,7 +3,7 @@
 > Allows the app to configure the Azure AD synchronization service, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Synchronization.ReadWrite.All.html
-Data checked: 2026-12-13
+Data checked: 2026-12-14
 
 ## Permission types
 

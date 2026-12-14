@@ -3,7 +3,7 @@
 > Allows the app to read your users' primary email address
 
 Source: https://graphpermissions.merill.net/permission/email.html
-Data checked: 2026-12-13
+Data checked: 2026-12-14
 
 ## Permission types
 

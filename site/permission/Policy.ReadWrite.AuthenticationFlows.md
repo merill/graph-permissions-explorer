@@ -3,7 +3,7 @@
 > Allows the app to read and write the authentication flow policies, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.AuthenticationFlows.html
-Data checked: 2026-12-13
+Data checked: 2026-12-14
 
 ## Permission types
 
