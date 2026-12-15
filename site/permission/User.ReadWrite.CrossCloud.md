@@ -3,7 +3,7 @@
 > Allows the app to read and update external cloud user profiles without a signed in user.
 
 Source: https://graphpermissions.merill.net/permission/User.ReadWrite.CrossCloud.html
-Data checked: 2026-12-14
+Data checked: 2026-12-15
 
 ## Permission types
 

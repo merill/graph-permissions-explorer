@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/PrintJob.ReadWriteBasic.html
 Last changed: 2026-12-10 (1 API added)
-Data checked: 2026-12-14
+Data checked: 2026-12-15
 
 ## Permission types
 

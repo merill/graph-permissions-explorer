@@ -3,7 +3,7 @@
 > Allows the app to read and write Privileged Access (PIM) custom extensions for your organization, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAccess-CustomExt.ReadWrite.All.html
-Data checked: 2026-12-14
+Data checked: 2026-12-15
 
 ## Permission types
 

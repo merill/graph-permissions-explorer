@@ -3,7 +3,7 @@
 > Allows the app to create protected content without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/InformationProtectionContent.Write.All.html
-Data checked: 2026-12-14
+Data checked: 2026-12-15
 
 ## Permission types
 

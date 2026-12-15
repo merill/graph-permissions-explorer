@@ -3,7 +3,7 @@
 > Create custom emoji on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkCustomEmoji.Create.html
-Data checked: 2026-12-14
+Data checked: 2026-12-15
 
 ## Permission types
 

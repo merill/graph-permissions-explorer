@@ -3,7 +3,7 @@
 > Allows the app to update service principal endpoints
 
 Source: https://graphpermissions.merill.net/permission/ServicePrincipalEndpoint.ReadWrite.All.html
-Data checked: 2026-12-14
+Data checked: 2026-12-15
 
 ## Permission types
 
