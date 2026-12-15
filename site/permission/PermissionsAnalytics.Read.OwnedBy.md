@@ -1,6 +1,6 @@
 # PermissionsAnalytics.Read.OwnedBy
 
-> 
+> **Hidden permission.** Microsoft has set it up but not released it yet. It is not on the Microsoft Graph service principal, so apps cannot request or be granted it today. It might show up in the future, or not at all. Listed for reference only.
 
 Source: https://graphpermissions.merill.net/permission/PermissionsAnalytics.Read.OwnedBy.html
 Data checked: 2026-12-15

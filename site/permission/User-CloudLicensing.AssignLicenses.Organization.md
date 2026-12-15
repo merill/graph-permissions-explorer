@@ -1,6 +1,6 @@
 # User-CloudLicensing.AssignLicenses.Organization
 
-> 
+> **Hidden permission.** Microsoft has set it up but not released it yet. It is not on the Microsoft Graph service principal, so apps cannot request or be granted it today. It might show up in the future, or not at all. Listed for reference only.
 
 Source: https://graphpermissions.merill.net/permission/User-CloudLicensing.AssignLicenses.Organization.html
 Data checked: 2026-12-15
@@ -29,14 +29,14 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| POST | `/admin/cloudLicensing/allotments/{id}/assignments` | beta | Application, Delegated |  | CloudLicensing.AssignLicenses.Organization (Application), CloudLicensing.AssignLicenses (Delegated) |  |
-| PATCH | `/admin/cloudLicensing/allotments/{id}/assignments/{id}` | beta | Application, Delegated | Application | CloudLicensing.AssignLicenses (Delegated) |  |
-| DELETE | `/admin/cloudLicensing/allotments/{id}/assignments/{id}` | beta | Application, Delegated | Application | CloudLicensing.AssignLicenses (Delegated) |  |
-| POST | `/admin/cloudLicensing/assignments` | beta | Application, Delegated |  | CloudLicensing.AssignLicenses.Organization (Application), CloudLicensing.AssignLicenses (Delegated) |  |
-| PATCH | `/admin/cloudLicensing/assignments/{id}` | beta | Application, Delegated | Application | CloudLicensing.AssignLicenses (Delegated) |  |
-| DELETE | `/admin/cloudLicensing/assignments/{id}` | beta | Application, Delegated | Application | CloudLicensing.AssignLicenses (Delegated) |  |
+| POST | `/admin/cloudLicensing/allotments/{id}/assignments` | beta | Application, Delegated |  | User.ReadWrite.All (Application) |  |
+| PATCH | `/admin/cloudLicensing/allotments/{id}/assignments/{id}` | beta | Application, Delegated | Application | AgentIdUser.ReadWrite.All (Delegated) |  |
+| DELETE | `/admin/cloudLicensing/allotments/{id}/assignments/{id}` | beta | Application, Delegated | Application | AgentIdUser.ReadWrite.All (Delegated) |  |
+| POST | `/admin/cloudLicensing/assignments` | beta | Application, Delegated |  | User.ReadWrite.All (Application) |  |
+| PATCH | `/admin/cloudLicensing/assignments/{id}` | beta | Application, Delegated | Application | AgentIdUser.ReadWrite.All (Delegated) |  |
+| DELETE | `/admin/cloudLicensing/assignments/{id}` | beta | Application, Delegated | Application | AgentIdUser.ReadWrite.All (Delegated) |  |
 | POST | `/me/cloudLicensing/assignments` | beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/users/{id}/cloudLicensing/assignments/reprocessAssignments` | beta | Application, Delegated |  | CloudLicensing.AssignLicenses.Organization (Application), CloudLicensing.AssignLicenses (Delegated) |  |
+| POST | `/users/{id}/cloudLicensing/assignments/reprocessAssignments` | beta | Application, Delegated |  | AgentIdUser.ReadWrite.All (Application), User.ReadWrite (Delegated) |  |
 
 ## Data it exposes
 

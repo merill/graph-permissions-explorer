@@ -1,6 +1,6 @@
 # Group-CloudLicensing.Read
 
-> 
+> **Hidden permission.** Microsoft has set it up but not released it yet. It is not on the Microsoft Graph service principal, so apps cannot request or be granted it today. It might show up in the future, or not at all. Listed for reference only.
 
 Source: https://graphpermissions.merill.net/permission/Group-CloudLicensing.Read.html
 Data checked: 2026-12-15
@@ -23,15 +23,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | GET | `/admin/cloudLicensing/allotments/{id}` | beta | Delegated | Delegated |  |  |
-| GET | `/admin/cloudLicensing/allotments/{id}/assignments` | beta | Delegated |  | CloudLicensing.Read (Delegated) |  |
+| GET | `/admin/cloudLicensing/allotments/{id}/assignments` | beta | Delegated |  | User.Read.All (Delegated) |  |
 | GET | `/admin/cloudLicensing/allotments/{id}/assignments/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/admin/cloudLicensing/assignments/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/admin/cloudLicensing/assignments/{id}/allotment` | beta | Delegated | Delegated |  |  |
-| GET | `/groups/{id}/cloudLicensing/usageRights` | beta | Delegated |  | Group-UsageRight.Read.All (Delegated) |  |
-| GET | `/me/cloudLicensing/usageRights/{id}` | beta | Delegated |  | User-UsageRight.Read (Delegated) |  |
-| GET | `/me/cloudLicensing/usageRights/{id}/assignments` | beta | Delegated |  | User-CloudLicensing.Read (Delegated) |  |
-| GET | `/users/{id}/cloudLicensing/usageRights/{id}` | beta | Delegated |  | User-UsageRight.Read (Delegated) |  |
-| GET | `/users/{id}/cloudLicensing/usageRights/{id}/assignments` | beta | Delegated |  | User-CloudLicensing.Read (Delegated) |  |
+| GET | `/groups/{id}/cloudLicensing/usageRights` | beta | Delegated |  | User.Read.All (Delegated) |  |
+| GET | `/me/cloudLicensing/usageRights/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/me/cloudLicensing/usageRights/{id}/assignments` | beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/usageRights/{id}` | beta | Delegated |  | User.Read (Delegated) |  |
+| GET | `/users/{id}/cloudLicensing/usageRights/{id}/assignments` | beta | Delegated |  | User.Read (Delegated) |  |
 
 ## Data it exposes
 

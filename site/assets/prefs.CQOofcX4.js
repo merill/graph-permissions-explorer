@@ -1,0 +1,1 @@
+var e=`gp-show-hidden`;function t(){try{return localStorage.getItem(e)===`1`}catch{return!1}}function n(t){try{t?localStorage.setItem(e,`1`):localStorage.removeItem(e)}catch{}}export{n,t};
