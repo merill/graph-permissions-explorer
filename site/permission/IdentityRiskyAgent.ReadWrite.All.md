@@ -3,7 +3,8 @@
 > Allows the app to read and update identity risky agents information for all agents in your organization on behalf of the signed-in user. Update operations include dismissing risky agents.
 
 Source: https://graphpermissions.merill.net/permission/IdentityRiskyAgent.ReadWrite.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (4 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -23,12 +24,16 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (4)
+## APIs (8)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
+| GET | `/identityprotection/bulkoperations` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identityprotection/bulkoperations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/identityprotection/bulkoperations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/identityprotection/riskyagents/bulkdismiss` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/identityProtection/riskyAgents/confirmCompromised` | beta | Application, Delegated | Application, Delegated |  | Confirm-MgBetaRiskyAgentCompromised |
 | POST | `/identityProtection/riskyAgents/confirmSafe` | beta | Application, Delegated | Application, Delegated |  | Confirm-MgBetaRiskyAgentSafe |
 | POST | `/identityProtection/riskyAgents/dismiss` | beta | Application, Delegated | Application, Delegated |  | Invoke-MgBetaDismissRiskyAgent |

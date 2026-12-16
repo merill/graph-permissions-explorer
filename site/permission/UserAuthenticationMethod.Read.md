@@ -3,8 +3,8 @@
 > Allows the app to read the signed-in user's authentication methods, including phone numbers and Authenticator app settings. This does not allow the app to see secret information like the signed-in user's passwords, or to sign-in  or otherwise use the signed-in user's authentication methods.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthenticationMethod.Read.html
-Last changed: 2026-12-05 (30 APIs added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (4 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -24,13 +24,15 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (70)
+## APIs (74)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | GET | `/identityGovernance/roleManagementAlerts/operations/{id}` | beta | Delegated |  |  | Get-MgBetaIdentityGovernanceRoleManagementAlertOperation |
+| GET | `/me/authentication/applicationPushMethods` | v1.0, beta | Delegated |  |  |  |
+| GET | `/me/authentication/applicationPushMethods/{id}` | v1.0, beta | Delegated |  |  |  |
 | GET | `/me/authentication/emailMethods` | v1.0, beta | Delegated |  | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | GET | `/me/authentication/emailMethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | GET | `/me/authentication/externalAuthenticationMethods` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |
@@ -63,6 +65,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/authentication/temporaryAccessPassMethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | GET | `/me/authentication/windowsHelloForBusinessMethods` | v1.0, beta | Delegated |  | UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 | GET | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| GET | `/users/{id}/authentication/applicationPushMethods` | v1.0, beta | Delegated |  |  |  |
+| GET | `/users/{id}/authentication/applicationPushMethods/{id}` | v1.0, beta | Delegated |  |  |  |
 | GET | `/users/{id}/authentication/emailmethods` | v1.0, beta | Delegated |  | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | GET | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | GET | `/users/{id}/authentication/externalauthenticationmethods` | v1.0, beta | Delegated |  | UserAuthMethod-External.Read (Delegated) | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |

@@ -3,7 +3,8 @@
 > Allows an app to read all service usage reports on behalf of the signed-in user.  Services that provide usage reports include Office 365 and Azure Active Directory.
 
 Source: https://graphpermissions.merill.net/permission/Reports.Read.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (10 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -23,17 +24,23 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (210)
+## APIs (220)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
+| GET | `/copilot/admin/catalog/packages/{id}/agentUsage` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/admin/catalog/packages/agentUsage` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/copilot/reports/getmicrosoft365copilotemissions` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/copilot/reports/getmicrosoft365copilotusageuserdetail(period={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/copilot/reports/getmicrosoft365copilotusageuserdetailbydate(date={id})` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/copilot/reports/getmicrosoft365copilotusercountsummary(period={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/copilot/reports/getmicrosoft365copilotusercounttrend(period={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/reports/getmicrosoftcopilotchatusageuserdetail(period={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/reports/getmicrosoftcopilotchatusageuserdetailbydate(date={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/reports/getmicrosoftcopilotchatusercountsummary(period={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/reports/getmicrosoftcopilotchatusercounttrend(period={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/print/reports/dailyPrintUsageByPrinter` | beta | Delegated | Delegated |  |  |
 | GET | `/print/reports/dailyPrintUsageByPrinter/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/print/reports/dailyPrintUsageByUser` | beta | Delegated | Delegated |  |  |
@@ -62,6 +69,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/reports/getBrowserDistributionUserCounts(period='{id}')` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportBrowserDistributionUserCount |
 | GET | `/reports/getBrowserUserCounts(period='{id}')` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportBrowserUserCount |
 | GET | `/reports/getBrowserUserDetail(period='{id}')` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportBrowserUserDetail |
+| GET | `/reports/getclipchampactivityusercounts(period={id})` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/reports/getclipchampactivityusercountstrend(period={id})` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/reports/getclipchampactivityuserdetail(period={id})` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/reports/getCredentialUsageSummary(period='{id}')` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportCredentialUsageSummary |
 | GET | `/reports/getCredentialUserRegistrationCount` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportCredentialUserRegistrationCount |
 | GET | `/reports/getEmailActivityCounts(period='{id}')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgReportEmailActivityCount, Get-MgBetaReportEmailActivityCount |
@@ -129,6 +139,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/reports/getSharePointApiUsage(period='{id}',reportType='{id}')` | beta | Delegated | Delegated |  | Get-MgBetaReportSharePointApiUsage |
 | GET | `/reports/getSharePointApiUsage(period='{id}')` | beta | Delegated | Delegated |  | Get-MgBetaReportSharePointApiUsage |
 | GET | `/reports/getSharePointApiUsage(period='{id}')?$format={id}` | beta | Delegated | Delegated |  | Get-MgBetaReportSharePointApiUsage |
+| GET | `/reports/getsharepointdetailedusagemetrics(startdatetime={id},enddatetime={id},appid={id},reporttype={id})` | beta | Delegated | Delegated |  |  |
 | GET | `/reports/getSharePointSiteUsageDetail(date={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgReportSharePointSiteUsageDetail, Get-MgBetaReportSharePointSiteUsageDetail |
 | GET | `/reports/getSharePointSiteUsageDetail(period='{id}')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgReportSharePointSiteUsageDetail, Get-MgBetaReportSharePointSiteUsageDetail |
 | GET | `/reports/getSharePointSiteUsageFileCounts(period='{id}')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgReportSharePointSiteUsageFileCount, Get-MgBetaReportSharePointSiteUsageFileCount |

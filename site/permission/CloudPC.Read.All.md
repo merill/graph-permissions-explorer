@@ -3,8 +3,8 @@
 > Allows the app to read the properties of Cloud PCs on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CloudPC.Read.All.html
-Last changed: 2026-12-05 (3 APIs added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (10 APIs added, 5 removed)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -24,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (147)
+## APIs (152)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -61,11 +61,14 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/devicemanagement/virtualendpoint/cloudpcpools/{id}/operations/microsoft.graph.cloudpcpoolsyncmetadataoperation` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/devicemanagement/virtualendpoint/cloudpcpools/microsoft.graph.cloudpcagentpool` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/devicemanagement/virtualendpoint/cloudpcpools/microsoft.graph.cloudpcflexpool` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/devicemanagement/virtualendpoint/cloudpcprivateresourceaccessconfigurations` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/devicemanagement/virtualendpoint/cloudpcprivateresourceaccessconfigurations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgDeviceManagementVirtualEndpointCloudPc, Get-MgBetaDeviceManagementVirtualEndpointCloudPc |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}` | v1.0 | Application, Delegated | Application, Delegated |  | Get-MgDeviceManagementVirtualEndpointCloudPc |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/getCloudPcConnectivityHistory` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/devicemanagement/virtualendpoint/cloudpcs/{id}/getCloudPcLaunchInfo` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/getSupportedCloudPcRemoteActions` | beta | Delegated | Delegated |  |  |
+| GET | `/devicemanagement/virtualendpoint/cloudpcs/{id}/retrievecloudpcconnectivityhistory` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/retrieveFlexCloudPcAccessConfiguration` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/retrieveFlexCloudPcConfigurationDetail` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/retrieveFrontlineCloudPcDetail` | beta | Application, Delegated | Application, Delegated |  |  |
@@ -102,6 +105,13 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/deviceManagement/virtualEndpoint/provisioningPolicies/{id}/assignments/{id}/cloudPCUserSettingsPersistence/retrieveUserSettingsPersistenceProfileUsage(configurationId='{id}')` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/provisioningPolicies/{id}/assignments/{id}/userSettingsPersistenceDetail` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/provisioningPolicies/{id}/assignments/{id}/userSettingsPersistenceDetail/userProfileSnapshots` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/devicemanagement/virtualendpoint/provisioningpolicies/retrievebyuserids` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcConfigurationMonitoringReports` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcLicenseUtilizationReports` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcTabularReports` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcTenantMonitoringReports` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcUserDeviceReports` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/devicemanagement/virtualendpoint/report/retrievedailyaggregatedremoteconnectionreports` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/getActionStatusReports` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/getCloudPCPerformanceReport` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/getCloudPcRecommendationReports` | beta | Application, Delegated | Application, Delegated |  |  |
@@ -116,15 +126,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/deviceManagement/virtualEndpoint/reports/getSharedUseLicenseUsageReport` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/getTotalAggregatedRemoteConnectionReports` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveBulkActionStatusReport` | beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcConfigurationMonitoringReports` | beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcLicenseUtilizationReports` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcPerformanceMetricsReport` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcSettingStatusReport` | beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcTabularReports` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcTenantMetricsReport` | beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcTenantMonitoringReports` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcTroubleshootReports` | beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcUserDeviceReports` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCrossRegionDisasterRecoveryReport` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/devicemanagement/virtualendpoint/reports/retrievenotificationdeliveryhistoryreports` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/retrieveScopedPermissions` | beta | Delegated | Delegated |  |  |

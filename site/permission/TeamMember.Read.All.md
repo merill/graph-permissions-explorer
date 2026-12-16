@@ -3,7 +3,7 @@
 > Read the members of teams, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.Read.All.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -36,8 +36,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Remove-MgSubscription, Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
 | GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
-| GET | `/teams/{id}/joinRequests` | v1.0, beta | Delegated | Delegated |  |  |
-| GET | `/teams/{id}/joinRequests/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/teams/{id}/joinRequests` | beta | Delegated | Delegated |  |  |
+| GET | `/teams/{id}/joinRequests/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/members` | v1.0, beta | Application, Delegated | Delegated | TeamMember.Read.Group (Application) | Get-MgTeamMember, Get-MgBetaTeamMember |
 | GET | `/teams/{id}/members/{id}` | v1.0, beta | Application, Delegated | Delegated | TeamMember.Read.Group (Application) | Get-MgTeamMember, Get-MgBetaTeamMember |
 

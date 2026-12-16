@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/InformationProtectionPolicy.Read.html
 Last changed: 2026-12-05 (1 API added)
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 

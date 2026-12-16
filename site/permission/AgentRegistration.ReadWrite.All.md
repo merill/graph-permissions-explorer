@@ -3,7 +3,8 @@
 > Allows the user to read and write all agent registration information
 
 Source: https://graphpermissions.merill.net/permission/AgentRegistration.ReadWrite.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (4 moved to v1.0)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -29,7 +30,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| POST | `/copilot/agentRegistrations` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/copilot/agentRegistrations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
-| PATCH | `/copilot/agentRegistrations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
-| DELETE | `/copilot/agentRegistrations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/copilot/agentRegistrations` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/agentRegistrations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| PATCH | `/copilot/agentRegistrations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/copilot/agentRegistrations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |

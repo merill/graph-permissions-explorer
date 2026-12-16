@@ -3,7 +3,8 @@
 > Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ThreatHunting.ReadWrite.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (5 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -23,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (12)
+## APIs (17)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -41,6 +42,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/security/huntingSavedFunctions/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/security/huntingSavedFunctions/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/security/runHuntingQuery` | v1.0, beta | Application, Delegated |  | ThreatHunting.Read.All (Application) | Start-MgSecurityHuntingQuery, Start-MgBetaSecurityHuntingQuery |
+| GET | `/security/threathunting/queries` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
+| POST | `/security/threathunting/queries` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/security/threathunting/queries/{id}` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
+| PATCH | `/security/threathunting/queries/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| DELETE | `/security/threathunting/queries/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 
 ## Data it exposes
 

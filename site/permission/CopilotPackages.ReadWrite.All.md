@@ -3,7 +3,8 @@
 > Allows the user to read and update the packages information
 
 Source: https://graphpermissions.merill.net/permission/CopilotPackages.ReadWrite.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (6 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -23,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (13)
+## APIs (19)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -37,8 +38,14 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/copilot/admin/catalog/packages/{id}/activate` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/copilot/admin/catalog/packages/{id}/approve` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/copilot/admin/catalog/packages/{id}/block` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/copilot/admin/catalog/packages/{id}/publish` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/copilot/admin/catalog/packages/{id}/reassign` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/copilot/admin/catalog/packages/{id}/reject` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/copilot/admin/catalog/packages/{id}/restore` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/copilot/admin/catalog/packages/{id}/unblock` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/copilot/admin/catalog/packages/{id}/update` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/admin/catalog/policyTemplates` | v1.0, beta | Application, Delegated |  | CopilotPackages.Read.All (Application) |  |
+| GET | `/copilot/admin/catalog/policyTemplates/{id}` | v1.0, beta | Application, Delegated |  | CopilotPackages.Read.All (Application) |  |
+| PATCH | `/copilot/admin/catalog/policyTemplates/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/copilot/admin/catalog/policyTemplates/{id}/copy` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/admin/catalog/policyTemplates/{id}/policyDefinitions` | v1.0, beta | Application, Delegated |  | CopilotPackages.Read.All (Application) |  |

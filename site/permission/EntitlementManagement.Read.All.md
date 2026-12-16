@@ -3,7 +3,8 @@
 > Allows the app to read access packages and related entitlement management resources on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EntitlementManagement.Read.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (1 API added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -23,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (103)
+## APIs (104)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -104,6 +105,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identityGovernance/entitlementManagement/connectedOrganizations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgEntitlementManagementConnectedOrganization, Get-MgBetaEntitlementManagementConnectedOrganization |
 | GET | `/identityGovernance/entitlementManagement/connectedOrganizations/{id}/externalSponsors` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgEntitlementManagementConnectedOrganizationExternalSponsor, Get-MgBetaEntitlementManagementConnectedOrganizationExternalSponsor |
 | GET | `/identityGovernance/entitlementManagement/connectedOrganizations/{id}/internalSponsors` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgEntitlementManagementConnectedOrganizationInternalSponsor, Get-MgBetaEntitlementManagementConnectedOrganizationInternalSponsor |
+| GET | `/identitygovernance/entitlementmanagement/controlconfigurations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgEntitlementManagementControlConfiguration, Get-MgBetaEntitlementManagementControlConfiguration |
 | GET | `/identityGovernance/entitlementManagement/controlConfigurations/endUserSettings` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identitygovernance/entitlementmanagement/dynamicaccessassignments/{id}` | v1.0, beta | Delegated |  | EntitlementMgmt-SubjectAccess.ReadWrite (Delegated) |  |
 | GET | `/identitygovernance/entitlementmanagement/dynamicaccessassignments/{id}/request` | v1.0, beta | Delegated |  | EntitlementMgmt-SubjectAccess.ReadWrite (Delegated) |  |

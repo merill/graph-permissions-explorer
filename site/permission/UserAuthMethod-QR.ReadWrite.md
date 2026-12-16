@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-QR.ReadWrite.html
 Last changed: 2026-12-05 (11 APIs added)
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 

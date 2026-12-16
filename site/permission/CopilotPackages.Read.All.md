@@ -3,7 +3,8 @@
 > Allows the user to read the packages information
 
 Source: https://graphpermissions.merill.net/permission/CopilotPackages.Read.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (3 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -23,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (2)
+## APIs (5)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -31,3 +32,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/copilot/admin/catalog/packages` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/copilot/admin/catalog/packages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/admin/catalog/policyTemplates` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/admin/catalog/policyTemplates/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/admin/catalog/policyTemplates/{id}/policyDefinitions` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |

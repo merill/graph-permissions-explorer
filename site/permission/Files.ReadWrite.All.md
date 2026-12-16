@@ -3,8 +3,8 @@
 > Allows the app to read, create, update and delete all files the signed-in user can access.
 
 Source: https://graphpermissions.merill.net/permission/Files.ReadWrite.All.html
-Last changed: 2026-12-05 (51 APIs added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (4 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -24,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (476)
+## APIs (480)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -118,6 +118,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/drives/{id}/items/{id}/streams/{id}/content` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
 | GET | `/drives/{id}/items/{id}/thumbnails` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgDriveItemThumbnail, Get-MgBetaDriveItemThumbnail |
 | POST | `/drives/{id}/items/{id}/unarchive` | beta | Application, Delegated | Application | Files.ReadWrite (Delegated) | Invoke-MgBetaUnarchiveDriveItem |
+| GET | `/drives/{id}/items/{id}/uploadsession` | v1.0, beta | Delegated |  | Files.ReadWrite (Delegated) |  |
+| POST | `/drives/{id}/items/{id}/uploadsession` | v1.0, beta | Delegated |  | Files.ReadWrite (Delegated) |  |
+| PUT | `/drives/{id}/items/{id}/uploadsession` | v1.0, beta | Delegated |  | Files.ReadWrite (Delegated) |  |
+| DELETE | `/drives/{id}/items/{id}/uploadsession` | v1.0, beta | Delegated |  | Files.ReadWrite (Delegated) |  |
 | GET | `/drives/{id}/items/{id}/versions` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgDriveItemVersion, Get-MgBetaDriveItemVersion |
 | GET | `/drives/{id}/items/{id}/versions/{id}` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgDriveItemVersion, Get-MgBetaDriveItemVersion |
 | GET | `/drives/{id}/items/{id}/versions/{id}/content` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgDriveItemVersionContent, Get-MgBetaDriveItemVersionContent |
@@ -426,12 +430,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PUT | `/users/{id}/drive/items/{id}:/{id}:/content` | v1.0, beta | Application, Delegated | Application | Files.ReadWrite (Delegated) |  |
 | PUT | `/users/{id}/drive/items/{id}:/{id}:/contentStream` | v1.0, beta | Application, Delegated | Application | Files.ReadWrite (Delegated) |  |
 | POST | `/users/{id}/drive/items/{id}:/{id}:/createUploadSession` | v1.0, beta | Delegated |  | Files.ReadWrite (Delegated) |  |
-| POST | `/users/{id}/drive/items/{id}/assignSensitivityLabel` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/users/{id}/drive/items/{id}/checkin` | v1.0, beta | Application, Delegated | Application | Files.ReadWrite (Delegated) |  |
-| POST | `/users/{id}/drive/items/{id}/checkout` | v1.0, beta | Application, Delegated | Application | Files.ReadWrite (Delegated) |  |
-| GET | `/users/{id}/drive/items/{id}/children` | v1.0, beta | Application, Delegated | Application | Files.Read (Delegated) |  |
 
-76 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
+80 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
 
 ## Data it exposes
 

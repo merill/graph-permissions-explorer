@@ -3,7 +3,7 @@
 > Add and remove members from channels, on behalf of the signed-in user. Also allows changing a member's role, for example from owner to non-owner.
 
 Source: https://graphpermissions.merill.net/permission/ChannelMember.ReadWrite.All.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -38,10 +38,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/teams/{id}/channels/{id}/joinedUsers` | beta | Application, Delegated | Application, Delegated |  | New-MgBetaTeamChannelJoinedUser |
 | GET | `/teams/{id}/channels/{id}/joinedUsers/{id}` | beta | Application, Delegated |  | ChannelMember.Read.All (Application) | Get-MgBetaTeamChannelJoinedUser |
 | POST | `/teams/{id}/channels/{id}/joinedUsers/add` | beta | Application, Delegated | Application, Delegated |  | Add-MgBetaTeamChannelJoinedUser |
-| GET | `/teams/{id}/channels/{id}/joinRequests` | v1.0, beta | Delegated |  | ChannelMember.Read.All (Delegated) |  |
-| GET | `/teams/{id}/channels/{id}/joinRequests/{id}` | v1.0, beta | Delegated |  | ChannelMember.Read.All (Delegated) |  |
-| POST | `/teams/{id}/channels/{id}/joinRequests/approve` | v1.0, beta | Delegated | Delegated |  |  |
-| POST | `/teams/{id}/channels/{id}/joinRequests/reject` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/teams/{id}/channels/{id}/joinRequests` | beta | Delegated |  | ChannelMember.Read.All (Delegated) |  |
+| GET | `/teams/{id}/channels/{id}/joinRequests/{id}` | beta | Delegated |  | ChannelMember.Read.All (Delegated) |  |
+| POST | `/teams/{id}/channels/{id}/joinRequests/approve` | beta | Delegated | Delegated |  |  |
+| POST | `/teams/{id}/channels/{id}/joinRequests/reject` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/channels/{id}/members` | v1.0, beta | Application, Delegated |  | ChannelMember.Read.Group (Application), ChannelMember.Read.All (Delegated) |  |
 | POST | `/teams/{id}/channels/{id}/members` | v1.0, beta | Application, Delegated | Delegated | ChannelMember.ReadWrite.Group (Application) |  |
 | GET | `/teams/{id}/channels/{id}/members/{id}` | v1.0, beta | Application, Delegated |  | ChannelMember.Read.Group (Application), ChannelMember.Read.All (Delegated) |  |

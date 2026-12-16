@@ -3,8 +3,8 @@
 >  Allows the app to read and write authentication methods of all users in your organization that the signed-in user has access to.                       Authentication methods include things like a user's phone numbers and Authenticator app settings. This                      does not allow the app to see secret information like passwords, or to sign-in or otherwise use the authentication methods.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthenticationMethod.ReadWrite.All.html
-Last changed: 2026-12-05 (56 APIs added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (6 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -24,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
-## APIs (150)
+## APIs (156)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -33,6 +33,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/directory/authenticationMethodDevices/hardwareOathDevices` | beta | Delegated |  | Policy.ReadWrite.AuthenticationMethod (Delegated) | New-MgBetaDirectoryAuthenticationMethodDeviceHardwareOathDevice |
 | PATCH | `/directory/authenticationMethodDevices/hardwareOathDevices` | beta | Delegated |  | Policy.ReadWrite.AuthenticationMethod (Delegated) |  |
 | GET | `/identityGovernance/roleManagementAlerts/operations/{id}` | beta | Delegated |  | UserAuthenticationMethod.Read.All (Delegated) | Get-MgBetaIdentityGovernanceRoleManagementAlertOperation |
+| GET | `/me/authentication/applicationPushMethods` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthenticationMethod.Read (Delegated) |  |
+| GET | `/me/authentication/applicationPushMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthenticationMethod.Read (Delegated) |  |
+| DELETE | `/me/authentication/applicationPushMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthenticationMethod.ReadWrite (Delegated) |  |
 | POST | `/me/authentication/emailmethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.ReadWrite (Delegated) | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
 | GET | `/me/authentication/emailMethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | PATCH | `/me/authentication/emailmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.ReadWrite (Delegated) | Update-MgUserAuthenticationEmailMethod, Update-MgBetaUserAuthenticationEmailMethod |
@@ -95,6 +98,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/authentication/windowsHelloForBusinessMethods` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 | GET | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 | DELETE | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| GET | `/users/{id}/authentication/applicationPushMethods` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthenticationMethod.Read (Delegated) |  |
+| GET | `/users/{id}/authentication/applicationPushMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthenticationMethod.Read (Delegated) |  |
+| DELETE | `/users/{id}/authentication/applicationPushMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.ReadWrite (Delegated) |  |
 | GET | `/users/{id}/authentication/emailmethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | POST | `/users/{id}/authentication/emailMethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.ReadWrite (Delegated) | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
 | GET | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |

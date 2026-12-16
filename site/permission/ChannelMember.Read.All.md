@@ -3,7 +3,7 @@
 > Read the members of channels, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ChannelMember.Read.All.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -43,8 +43,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/teams/{id}/channels/{id}/doesUserHaveAccess(userId='@userId',tenantId='@tenantId',userPrincipalName='@userPrincipalName')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgHaveTeamChannel, Invoke-MgBetaHaveTeamChannel |
 | GET | `/teams/{id}/channels/{id}/joinedUsers` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaTeamChannelJoinedUser |
 | GET | `/teams/{id}/channels/{id}/joinedUsers/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaTeamChannelJoinedUser |
-| GET | `/teams/{id}/channels/{id}/joinRequests` | v1.0, beta | Delegated | Delegated |  |  |
-| GET | `/teams/{id}/channels/{id}/joinRequests/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/teams/{id}/channels/{id}/joinRequests` | beta | Delegated | Delegated |  |  |
+| GET | `/teams/{id}/channels/{id}/joinRequests/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/channels/{id}/members` | v1.0, beta | Application, Delegated | Delegated | ChannelMember.Read.Group (Application) |  |
 | GET | `/teams/{id}/channels/{id}/members/{id}` | v1.0, beta | Application, Delegated | Delegated | ChannelMember.Read.Group (Application) |  |
 | GET | `/teams/{id}/channels/{id}/sharedWithTeams` | v1.0, beta | Application, Delegated | Delegated | ChannelMember.Read.Group (Application) | Get-MgTeamChannelSharedWithTeam, Get-MgBetaTeamChannelSharedWithTeam |

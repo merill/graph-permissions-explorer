@@ -3,8 +3,8 @@
 > Allows the app to read, create, update and delete the signed-in user's files.
 
 Source: https://graphpermissions.merill.net/permission/Files.ReadWrite.html
-Last changed: 2026-12-05 (634 APIs added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (4 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -21,7 +21,7 @@ Data checked: 2026-12-15
 
 For personal accounts, *Files.ReadWrite* also grant access to files shared with the signed-in user.
 
-## APIs (1668)
+## APIs (1672)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -114,6 +114,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/drives/{id}/items/{id}/releaseLock` | beta | Delegated | Delegated |  | Publish-MgBetaDriveItemLock |
 | GET | `/drives/{id}/items/{id}/thumbnails` | v1.0, beta | Delegated |  | Files.Read (Delegated) | Get-MgDriveItemThumbnail, Get-MgBetaDriveItemThumbnail |
 | POST | `/drives/{id}/items/{id}/unarchive` | beta | Delegated | Delegated |  | Invoke-MgBetaUnarchiveDriveItem |
+| GET | `/drives/{id}/items/{id}/uploadsession` | v1.0, beta | Delegated | Delegated |  |  |
+| POST | `/drives/{id}/items/{id}/uploadsession` | v1.0, beta | Delegated | Delegated |  |  |
+| PUT | `/drives/{id}/items/{id}/uploadsession` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/drives/{id}/items/{id}/uploadsession` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/drives/{id}/items/{id}/versions` | v1.0, beta | Delegated |  | Files.Read (Delegated) | Get-MgDriveItemVersion, Get-MgBetaDriveItemVersion |
 | GET | `/drives/{id}/items/{id}/versions/{id}` | v1.0, beta | Delegated |  | Files.Read (Delegated) | Get-MgDriveItemVersion, Get-MgBetaDriveItemVersion |
 | GET | `/drives/{id}/items/{id}/versions/{id}/content` | v1.0, beta | Delegated |  | Files.Read (Delegated) | Get-MgDriveItemVersionContent, Get-MgBetaDriveItemVersionContent |
@@ -423,12 +427,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/drive/items/{id}/workbook/worksheets/{id}/charts/{id}/axes/valueAxis` | v1.0, beta | Delegated | Delegated |  |  |
 | PATCH | `/me/drive/items/{id}/workbook/worksheets/{id}/charts/{id}/axes/valueAxis` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/drive/items/{id}/workbook/worksheets/{id}/charts/{id}/axes/valueAxis/format/font` | v1.0, beta | Delegated | Delegated |  |  |
-| PATCH | `/me/drive/items/{id}/workbook/worksheets/{id}/charts/{id}/axes/valueAxis/format/font` | v1.0, beta | Delegated | Delegated |  |  |
-| GET | `/me/drive/items/{id}/workbook/worksheets/{id}/charts/{id}/axes/valueAxis/majorGridlines` | v1.0, beta | Delegated | Delegated |  |  |
-| PATCH | `/me/drive/items/{id}/workbook/worksheets/{id}/charts/{id}/axes/valueAxis/majorGridlines` | v1.0, beta | Delegated | Delegated |  |  |
-| GET | `/me/drive/items/{id}/workbook/worksheets/{id}/charts/{id}/axes/valueAxis/minorGridlines` | v1.0, beta | Delegated | Delegated |  |  |
 
-1268 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
+1272 more APIs are listed in https://graphpermissions.merill.net/data/graph-permissions.json
 
 ## Data it exposes
 

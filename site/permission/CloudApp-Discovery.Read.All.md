@@ -3,7 +3,8 @@
 > Allows the app to read details of discovered cloud apps in the organization, on behalf of the signed in user.
 
 Source: https://graphpermissions.merill.net/permission/CloudApp-Discovery.Read.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (1 API added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -23,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (8)
+## APIs (9)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -31,6 +32,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/security/dataDiscovery/cloudAppDiscovery/uploadedStreams` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaSecurityDataDiscoveryCloudAppDiscoveryUploadedStream |
 | GET | `/security/dataDiscovery/cloudAppDiscovery/uploadedStreams/{id}/aggregatedAppsDetails` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/security/dataDiscovery/cloudAppDiscovery/uploadedStreams/{id}/aggregatedAppsDetails(period={id})` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/security/dataDiscovery/cloudAppDiscovery/uploadedStreams/{id}/microsoft.graph.security.aggregatedAppsDetails(period=duration'{id}')` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/security/dataDiscovery/cloudAppDiscovery/uploadedStreams/{id}/microsoft.graph.security.aggregatedAppsDetails(period=duration'{id}')/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/security/dataDiscovery/cloudAppDiscovery/uploadedStreams/{id}/microsoft.graph.security.aggregatedAppsDetails(period=duration'{id}')/{id}/appInfo` | beta | Application, Delegated | Application, Delegated |  |  |

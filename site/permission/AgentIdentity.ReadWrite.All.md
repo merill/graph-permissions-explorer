@@ -3,7 +3,7 @@
 > Allows the client to read, update, create, and delete agent identities on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentity.ReadWrite.All.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -32,7 +32,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/directory/deletedItems/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Remove-MgDirectoryDeletedItem, Remove-MgBetaDirectoryDeletedItem |
 | PATCH | `/servicePrincipals(appId='{id}')` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application) | Update-MgServicePrincipalByAppId, Update-MgBetaServicePrincipalByAppId |
 | PATCH | `/servicePrincipals/{id}` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application) | Update-MgServicePrincipal, Update-MgBetaServicePrincipal |
-| PATCH | `/servicePrincipals/{id}/microsoft.graph.agentIdentity` | v1.0, beta | Application, Delegated |  | AgentIdentity.EnableDisable.All (Application) |  |
+| PATCH | `/servicePrincipals/{id}/microsoft.graph.agentIdentity` | v1.0, beta | Application, Delegated |  | AgentIdentity.CreateAsManager (Application), AgentIdentity.EnableDisable.All (Delegated) |  |
 | POST | `/servicePrincipals/{id}/microsoft.graph.agentIdentity/microsoft.graph.identityGovernance.attest` | v1.0 | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/servicePrincipals/{id}/microsoft.graph.agentIdentity/owners/{id}/$ref` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/servicePrincipals/{id}/microsoft.graph.agentIdentity/owners/$ref` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |

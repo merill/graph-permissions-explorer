@@ -3,8 +3,8 @@
 > Allows the app to read and write the signed-in user's authentication methods, including phone numbers and Authenticator app settings.                       This does not allow the app to see secret information like the signed-in user's passwords, or                      to sign-in or otherwise use the signed-in user's authentication methods.  
 
 Source: https://graphpermissions.merill.net/permission/UserAuthenticationMethod.ReadWrite.html
-Last changed: 2026-12-05 (60 APIs added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (6 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -24,13 +24,16 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (140)
+## APIs (146)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | GET | `/identityGovernance/roleManagementAlerts/operations/{id}` | beta | Delegated |  | UserAuthenticationMethod.Read.All (Delegated) | Get-MgBetaIdentityGovernanceRoleManagementAlertOperation |
+| GET | `/me/authentication/applicationPushMethods` | v1.0, beta | Delegated |  | UserAuthenticationMethod.Read (Delegated) |  |
+| GET | `/me/authentication/applicationPushMethods/{id}` | v1.0, beta | Delegated |  | UserAuthenticationMethod.Read (Delegated) |  |
+| DELETE | `/me/authentication/applicationPushMethods/{id}` | v1.0, beta | Delegated |  |  |  |
 | POST | `/me/authentication/emailmethods` | v1.0, beta | Delegated | Delegated |  | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
 | GET | `/me/authentication/emailMethods` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | PATCH | `/me/authentication/emailmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgUserAuthenticationEmailMethod, Update-MgBetaUserAuthenticationEmailMethod |
@@ -97,6 +100,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/authentication/windowsHelloForBusinessMethods` | v1.0, beta | Delegated |  | UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 | GET | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 | DELETE | `/me/authentication/windowsHelloForBusinessMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| GET | `/users/{id}/authentication/applicationPushMethods` | v1.0, beta | Delegated |  | UserAuthenticationMethod.Read (Delegated) |  |
+| GET | `/users/{id}/authentication/applicationPushMethods/{id}` | v1.0, beta | Delegated |  | UserAuthenticationMethod.Read (Delegated) |  |
+| DELETE | `/users/{id}/authentication/applicationPushMethods/{id}` | v1.0, beta | Delegated |  |  |  |
 | GET | `/users/{id}/authentication/emailmethods` | v1.0, beta | Delegated |  | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | POST | `/users/{id}/authentication/emailMethods` | v1.0, beta | Delegated |  | UserAuthMethod-Email.ReadWrite (Delegated) | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
 | GET | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |

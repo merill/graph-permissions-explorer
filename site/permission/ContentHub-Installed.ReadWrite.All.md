@@ -3,7 +3,7 @@
 > Allows the app to read which Content Hub security content packages and content items your organization has installed, and to create, update, and delete installed packages and package-scoped content items in your organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ContentHub-Installed.ReadWrite.All.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -13,7 +13,7 @@ Data checked: 2026-12-15
 - Description: Allows the app to read which Content Hub security content packages and content items the organization has installed, and to create, update, and delete installed packages and package-scoped content items in the organization, without a signed-in user.
 - ID: 0c6404f6-8e7a-413b-adc0-e9b750d959c8
 - Admin consent required: Yes
-- Microsoft privilege level: unknown
+- Microsoft privilege level: 4 (Critical)
 
 ### Delegated
 
@@ -21,7 +21,7 @@ Data checked: 2026-12-15
 - Description: Allows the app to read which Content Hub security content packages and content items your organization has installed, and to create, update, and delete installed packages and package-scoped content items in your organization, on behalf of the signed-in user.
 - ID: 6e84bce8-6b4b-4249-80b9-04fe0dc4ca08
 - Admin consent required: Yes
-- Microsoft privilege level: unknown
+- Microsoft privilege level: 4 (Critical)
 
 ## APIs (9)
 

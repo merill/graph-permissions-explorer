@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/User.ReadWrite.All.html
 Last changed: 2026-12-05 (25 APIs added)
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -266,7 +266,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}` | v1.0 | Application, Delegated | Application, Delegated |  | Get-MgUser |
 | PATCH | `/users/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUser, Update-MgBetaUser |
 | DELETE | `/users/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUser, Remove-MgBetaUser |
-| GET | `/users/{id}/accessibleTenants` | v1.0, beta | Application, Delegated |  | User.Read.All (Application) |  |
+| GET | `/users/{id}/accessibleTenants` | beta | Application, Delegated |  | User.Read.All (Application) |  |
 | POST | `/users/{id}/assignLicense` | v1.0, beta | Application, Delegated |  | LicenseAssignment.ReadWrite.All (Application) | Set-MgUserLicense, Set-MgBetaUserLicense |
 | POST | `/users/{id}/checkmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
 | POST | `/users/{id}/checkmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |

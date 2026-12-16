@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/User.Read.All.html
 Last changed: 2026-12-05 (18 APIs added)
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -222,7 +222,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/teams/{id}/photo/$value` | v1.0, beta | Application, Delegated |  | Contacts.Read (Application) | Get-MgTeamPhotoContent, Get-MgBetaTeamPhotoContent |
 | GET | `/users` | v1.0, beta | Application, Delegated | Application | User.ReadBasic.All (Delegated) | Get-MgUser, Get-MgBetaUser |
 | GET | `/users/{id}` | v1.0 | Application, Delegated | Application | User.Read (Delegated) | Get-MgUser |
-| GET | `/users/{id}/accessibleTenants` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/users/{id}/accessibleTenants` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/users/{id}/checkmembergroups` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberGroup, Confirm-MgBetaUserMemberGroup |
 | POST | `/users/{id}/checkmemberobjects` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) | Confirm-MgUserMemberObject, Confirm-MgBetaUserMemberObject |
 | GET | `/users/{id}/cloudLicensing/assignmentErrors` | v1.0, beta | Application, Delegated |  | User.Read (Delegated) |  |

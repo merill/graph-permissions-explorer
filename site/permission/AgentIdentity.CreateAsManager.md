@@ -3,7 +3,7 @@
 > Allows the app to create agent identities as the parent agent identity blueprint and fully manage them, including reading, updating, and deleting, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentity.CreateAsManager.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -13,7 +13,7 @@ Data checked: 2026-12-15
 - Description: Allows the app to create agent identities as the parent agent identity blueprint and fully manage them, including reading, updating, and deleting, without a signed-in user.
 - ID: 4c390976-b2b7-42e0-9187-c6be3bead001
 - Admin consent required: Yes
-- Microsoft privilege level: 4 (Critical)
+- Microsoft privilege level: 3 (High)
 
 
 ## APIs (10)
@@ -31,7 +31,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/servicePrincipals/{id}/microsoft.graph.agentIdentity/owners/{id}/$ref` | v1.0, beta | Application | Application |  |  |
 | POST | `/servicePrincipals/{id}/microsoft.graph.agentIdentity/owners/$ref` | v1.0, beta | Application | Application |  |  |
 | GET | `/servicePrincipals/{id}/microsoft.graph.agentIdentity/transitiveMemberOf` | v1.0, beta | Application | Application |  |  |
-| POST | `/servicePrincipals/microsoft.graph.agentIdentity` | v1.0, beta | Application |  | AgentIdentity.Create.All (Application) |  |
+| POST | `/servicePrincipals/microsoft.graph.agentIdentity` | v1.0, beta | Application |  |  |  |
 
 ## Data it exposes
 

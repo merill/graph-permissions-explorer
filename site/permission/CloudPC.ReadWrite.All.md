@@ -3,8 +3,8 @@
 > Allows the app to read and write the properties of Cloud PCs on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CloudPC.ReadWrite.All.html
-Last changed: 2026-12-05 (3 APIs added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (16 APIs added, 5 removed)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -24,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (264)
+## APIs (275)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -83,6 +83,13 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/devicemanagement/virtualendpoint/cloudpcpools/{id}/operations/microsoft.graph.cloudpcpoolsyncmetadataoperation` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | GET | `/devicemanagement/virtualendpoint/cloudpcpools/microsoft.graph.cloudpcagentpool` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | GET | `/devicemanagement/virtualendpoint/cloudpcpools/microsoft.graph.cloudpcflexpool` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
+| GET | `/devicemanagement/virtualendpoint/cloudpcprivateresourceaccessconfigurations` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
+| POST | `/devicemanagement/virtualendpoint/cloudpcprivateresourceaccessconfigurations` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/devicemanagement/virtualendpoint/cloudpcprivateresourceaccessconfigurations/{id}` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
+| PATCH | `/devicemanagement/virtualendpoint/cloudpcprivateresourceaccessconfigurations/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| DELETE | `/devicemanagement/virtualendpoint/cloudpcprivateresourceaccessconfigurations/{id}` | v1.0, beta | Delegated | Delegated |  |  |
+| POST | `/devicemanagement/virtualendpoint/cloudpcprivateresourceaccessconfigurations/{id}/retry` | v1.0, beta | Delegated | Delegated |  |  |
+| POST | `/devicemanagement/virtualendpoint/cloudpcprivateresourceaccessconfigurations/validatedestination` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) | Get-MgDeviceManagementVirtualEndpointCloudPc, Get-MgBetaDeviceManagementVirtualEndpointCloudPc |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}` | v1.0 | Application, Delegated |  | CloudPC.Read.All (Application) | Get-MgDeviceManagementVirtualEndpointCloudPc |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/changeUserAccountType` | beta | Application, Delegated | Application, Delegated |  |  |
@@ -93,12 +100,14 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/getSupportedCloudPcRemoteActions` | beta | Application | Application |  |  |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/poweroff` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/poweron` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/devicemanagement/virtualendpoint/cloudpcs/{id}/reassignpolicy` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/reboot` | v1.0 | Application, Delegated | Application, Delegated |  | Restart-MgDeviceManagementVirtualEndpointCloudPc |
 | POST | `/devicemanagement/virtualendpoint/cloudpcs/{id}/relocate` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/rename` | v1.0 | Application, Delegated | Application, Delegated |  | Rename-MgDeviceManagementVirtualEndpointCloudPc |
 | POST | `/devicemanagement/virtualendpoint/cloudpcs/{id}/reprovision` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgReprovisionDeviceManagementVirtualEndpointCloudPc |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/resize` | v1.0, beta | Application, Delegated | Application, Delegated |  | Resize-MgDeviceManagementVirtualEndpointCloudPc |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/restore` | v1.0, beta | Application, Delegated | Application, Delegated |  | Restore-MgDeviceManagementVirtualEndpointCloudPc |
+| GET | `/devicemanagement/virtualendpoint/cloudpcs/{id}/retrievecloudpcconnectivityhistory` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/retrieveCloudPcRemoteActionResults` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/retrieveFlexCloudPcAccessConfiguration` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | GET | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/retrieveFlexCloudPcConfigurationDetail` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
@@ -181,9 +190,16 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/devicemanagement/virtualendpoint/provisioningpolicies/{id}/selfdeprovision` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/devicemanagement/virtualendpoint/provisioningpolicies/{id}/selfprovision` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/provisioningPolicies/applyConfig` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/devicemanagement/virtualendpoint/provisioningpolicies/retrievebyuserids` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | GET | `/devicemanagement/virtualendpoint/provisioningpolicies/retrieveUserProvisioningPolicies(userId={id})` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcClientAppUsageReport` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcConfigurationMonitoringReports` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcLicenseUtilizationReports` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcRecommendationReports` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgDeviceManagementVirtualEndpointReportCloudPcRecommendationReport |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcTabularReports` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcTenantMonitoringReports` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
+| POST | `/deviceManagement/virtualEndpoint/report/retrieveCloudPcUserDeviceReports` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
+| POST | `/devicemanagement/virtualendpoint/report/retrievedailyaggregatedremoteconnectionreports` | v1.0, beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/exportJobs` | beta | Application, Delegated | Application, Delegated |  | New-MgBetaDeviceManagementVirtualEndpointReportExportJob |
 | GET | `/deviceManagement/virtualEndpoint/reports/exportJobs/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaDeviceManagementVirtualEndpointReportExportJob |
 | POST | `/deviceManagement/virtualEndpoint/reports/getActionStatusReports` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
@@ -200,16 +216,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/deviceManagement/virtualEndpoint/reports/getSharedUseLicenseUsageReport` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/getTotalAggregatedRemoteConnectionReports` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveBulkActionStatusReport` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcConfigurationMonitoringReports` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcLicenseUtilizationReports` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcPerformanceMetricsReport` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcRecommendationReports` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcSettingStatusReport` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcTabularReports` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcTenantMetricsReport` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcTenantMonitoringReports` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcTroubleshootReports` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
-| POST | `/deviceManagement/virtualEndpoint/reports/retrieveCloudPcUserDeviceReports` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/deviceManagement/virtualEndpoint/reports/retrieveCrossRegionDisasterRecoveryReport` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | POST | `/devicemanagement/virtualendpoint/reports/retrievenotificationdeliveryhistoryreports` | beta | Application, Delegated |  | CloudPC.Read.All (Application) |  |
 | GET | `/deviceManagement/virtualEndpoint/retrieveOrganizationActionDetail(actionType='{id}')` | beta | Delegated | Delegated |  |  |

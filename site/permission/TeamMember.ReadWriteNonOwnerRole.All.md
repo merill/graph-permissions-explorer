@@ -3,7 +3,7 @@
 > Add and remove members from all teams, on behalf of the signed-in user. Does not allow adding or removing a member with the owner role. Additionally, does not allow the app to elevate an existing member to the owner role.
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.ReadWriteNonOwnerRole.All.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -30,8 +30,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | PATCH | `/teams/{id}/channels/{id}/members/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
-| POST | `/teams/{id}/joinRequests/approve` | v1.0, beta | Delegated | Delegated |  |  |
-| POST | `/teams/{id}/joinRequests/reject` | v1.0, beta | Delegated | Delegated |  |  |
+| POST | `/teams/{id}/joinRequests/approve` | beta | Delegated | Delegated |  |  |
+| POST | `/teams/{id}/joinRequests/reject` | beta | Delegated | Delegated |  |  |
 | POST | `/teams/{id}/members` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgTeamMember, New-MgBetaTeamMember |
 | PATCH | `/teams/{id}/members/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgBetaTeamMember, Update-MgTeamMember |
 | DELETE | `/teams/{id}/members/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgTeamMember, Remove-MgBetaTeamMember |

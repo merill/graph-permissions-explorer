@@ -3,7 +3,8 @@
 > Allows the app to request access to and management of access packages and related entitlement management resources on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EntitlementManagement.ReadWrite.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (2 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -30,7 +31,7 @@ Data checked: 2026-12-15
 >
 > With the _EntitlementManagement.ReadWrite.All_ permission, an application can manage authorizations for all resources that have been [onboarded by resource owners to entitlement management catalogs](https://docs.microsoft.com/entra/id-governance/entitlement-management-catalog-create). This includes Microsoft Entra role assignments, app role assignments and API permissions (including Microsoft Graph) of Microsoft Entra integrated apps, Azure resource roles, SharePoint site roles, group memberships, and more. For details, see [Add a resource to a catalog](https://docs.microsoft.com/graph/api/entitlementmanagement-post-resourcerequests).
 
-## APIs (212)
+## APIs (214)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -200,6 +201,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/identitygovernance/entitlementmanagement/connectedorganizations/{id}/internalsponsors/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/identityGovernance/entitlementManagement/connectedOrganizations/{id}/internalSponsors/{id}/$ref` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgEntitlementManagementConnectedOrganizationInternalSponsorDirectoryObjectByRef, Remove-MgBetaEntitlementManagementConnectedOrganizationInternalSponsorDirectoryObjectByRef |
 | POST | `/identityGovernance/entitlementManagement/connectedOrganizations/{id}/internalSponsors/$ref` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgEntitlementManagementConnectedOrganizationInternalSponsorByRef, New-MgBetaEntitlementManagementConnectedOrganizationInternalSponsorByRef |
+| GET | `/identitygovernance/entitlementmanagement/controlconfigurations/{id}` | v1.0, beta | Application, Delegated |  | EntitlementManagement.Read.All (Application) | Get-MgEntitlementManagementControlConfiguration, Get-MgBetaEntitlementManagementControlConfiguration |
+| PUT | `/identitygovernance/entitlementmanagement/controlconfigurations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Set-MgEntitlementManagementControlConfiguration, Set-MgBetaEntitlementManagementControlConfiguration |
 | GET | `/identityGovernance/entitlementManagement/controlConfigurations/endUserSettings` | v1.0, beta | Application, Delegated |  | EntitlementManagement.Read.All (Application) |  |
 | PUT | `/identityGovernance/entitlementManagement/controlConfigurations/endUserSettings` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identitygovernance/entitlementmanagement/dynamicaccessassignments/{id}` | v1.0, beta | Delegated |  | EntitlementMgmt-SubjectAccess.ReadWrite (Delegated) |  |

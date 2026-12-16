@@ -3,7 +3,8 @@
 > Allows the user to read all agent registration information
 
 Source: https://graphpermissions.merill.net/permission/AgentRegistration.Read.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (1 moved to v1.0)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -29,4 +30,4 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| GET | `/copilot/agentRegistrations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/copilot/agentRegistrations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |

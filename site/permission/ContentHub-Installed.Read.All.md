@@ -3,7 +3,7 @@
 > Allows the app to read which Content Hub security content packages and package-scoped content items your organization has installed and at what versions, on behalf of the signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content.
 
 Source: https://graphpermissions.merill.net/permission/ContentHub-Installed.Read.All.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -13,7 +13,7 @@ Data checked: 2026-12-15
 - Description: Allows the app to read which Content Hub security content packages and package-scoped content items the organization has installed and at what versions, without a signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content.
 - ID: cc44d51e-040e-4631-a93a-1982ea54b428
 - Admin consent required: Yes
-- Microsoft privilege level: unknown
+- Microsoft privilege level: 4 (Critical)
 
 ### Delegated
 
@@ -21,7 +21,7 @@ Data checked: 2026-12-15
 - Description: Allows the app to read which Content Hub security content packages and package-scoped content items your organization has installed and at what versions, on behalf of the signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content.
 - ID: 324ffa40-1e6c-4101-8757-802306798c4d
 - Admin consent required: Yes
-- Microsoft privilege level: unknown
+- Microsoft privilege level: 4 (Critical)
 
 ## APIs (5)
 

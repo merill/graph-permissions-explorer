@@ -3,7 +3,8 @@
 > Allows the app to read and write all network access information and configuration settings on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/NetworkAccess.ReadWrite.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (1 API added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -23,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
-## APIs (270)
+## APIs (271)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -220,6 +221,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/networkaccess/reports/getDomainControllerDiscoveryDevices(startDateTime={id},endDateTime={id},hostFqdn={id})` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) |  |
 | GET | `/networkaccess/reports/getDomainControllerDiscoveryOnPremisesAccounts(startDateTime={id},endDateTime={id},hostFqdn={id})` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) |  |
 | GET | `/networkaccess/reports/getDomainControllerDiscoveryServicePrincipals(startDateTime={id},endDateTime={id},hostFqdn={id})` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) |  |
+| GET | `/networkaccess/reports/getDomainControllerDiscoveryUsage(startDateTime={id},endDateTime={id},hostFqdn={id},aggregatedBy={id})` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) |  |
 | GET | `/networkaccess/reports/getDomainControllerDiscoveryUsers(startDateTime={id},endDateTime={id},hostFqdn={id})` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) |  |
 | GET | `/networkAccess/reports/getEnterpriseApplicationReport(startDateTime={id},endDateTime={id})` | beta | Delegated |  | NetworkAccess.Read.All (Delegated) | Get-MgBetaNetworkAccessReportEnterpriseApplicationReport |
 | GET | `/networkaccess/reports/getMcpDiscovery(startDateTime={id},endDateTime={id})` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) |  |

@@ -3,8 +3,8 @@
 > Allows the app to read applications and service principals on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Application.Read.All.html
-Last changed: 2026-12-05 (4 APIs added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (2 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -24,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (168)
+## APIs (170)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -37,8 +37,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/applications(appId='{id}')/federatedIdentityCredentials` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/applications(appId='{id}')/federatedIdentityCredentials/{id}` | beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application), AgentIdentityBlueprint.Read.All (Delegated) |  |
 | GET | `/applications(appId='{id}')/owners` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/applications(appid={id})/allowedipranges` | beta | Application, Delegated |  |  |  |
 | GET | `/applications(appid={id})/sponsors` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/applications/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgApplication, Get-MgBetaApplication |
+| GET | `/applications/{id}/allowedipranges` | v1.0, beta | Application, Delegated |  |  |  |
 | POST | `/applications/{id}/appmanagementpolicies` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/applications/{id}/appmanagementpolicies` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/applications/{id}/appManagementPolicies/{id}/$ref` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgApplicationAppManagementPolicyAppManagementPolicyByRef, Remove-MgBetaApplicationAppManagementPolicyAppManagementPolicyByRef |

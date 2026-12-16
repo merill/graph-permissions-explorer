@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/Device.ProvisionForVDI.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 

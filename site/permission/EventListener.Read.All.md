@@ -3,7 +3,8 @@
 > Allows the app to read your organization's authentication event listeners on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EventListener.Read.All.html
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (9 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -23,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (21)
+## APIs (30)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -50,6 +51,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identity/authenticationEventsFlows/{id}/microsoft.graph.externalUsersSelfServiceSignUpEventsFlow/onAttributeCollectionStart/microsoft.graph.onAttributeCollectionStartCustomExtensionHandler/customExtension` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identity/authenticationEventsFlows/{id}/microsoft.graph.externalUsersSelfServiceSignUpEventsFlow/onAttributeCollectionSubmit/microsoft.graph.onAttributeCollectionSubmitCustomExtensionHandler/customExtension` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identity/authenticationEventsFlows/{id}/microsoft.graph.externalUsersSelfServiceSignUpEventsFlow/onAuthenticationMethodLoadStart/microsoft.graph.onAuthenticationMethodLoadStartExternalUsersSelfServiceSignUp/identityProviders/` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgIdentityAuthenticationEventFlowAsOnAuthenticationMethodLoadStartExternalUserSelfServiceSignUpIdentityProvider, Get-MgBetaIdentityAuthenticationEventFlowAsOnAuthenticationMethodLoadStartExternalUserSelfServiceSignUpIdentityProvider |
+| GET | `/identity/authenticationEventsFlows/{id}/microsoft.graph.externalUsersSelfServiceSignUpEventsFlow/onAuthenticationMethodLoadStart/microsoft.graph.onAuthenticationMethodLoadStartExternalUsersSelfServiceSignUp/identityProviderSettings` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identity/authenticationEventsFlows/{id}/microsoft.graph.externalUsersSelfServiceSignUpEventsFlow/onAuthenticationMethodLoadStart/microsoft.graph.onAuthenticationMethodLoadStartExternalUsersSelfServiceSignUp/identityProviderSettings/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identity/authenticationEventsFlows/{id}/microsoft.graph.externalUsersSelfServiceSignUpEventsFlow/orchestrationPolicy` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identity/signUpOrchestrationPolicies` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identity/signUpOrchestrationPolicies/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identity/signUpOrchestrationPolicies/{id}/stages` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identity/signUpOrchestrationPolicies/{id}/stages/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identity/signUpOrchestrationPolicies/{id}/stages/{id}/steps` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identity/signUpOrchestrationPolicies/{id}/stages/{id}/steps/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 
 ## Data it exposes
 

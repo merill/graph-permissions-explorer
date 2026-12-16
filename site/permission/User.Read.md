@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/User.Read.html
 Last changed: 2026-12-05 (21 APIs added)
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -54,7 +54,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/groups/{id}/photo/$value` | v1.0, beta | Delegated |  | Contacts.Read (Delegated) | Get-MgGroupPhotoContent, Get-MgBetaGroupPhotoContent |
 | GET | `/groups/{id}/threads/{id}/posts/{id}/extensions/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgBetaGroupThreadPostExtension, Get-MgGroupThreadPostExtension |
 | GET | `/me` | v1.0, beta | Delegated | Delegated |  | Get-MgUser, Get-MgBetaUser |
-| GET | `/me/accessibleTenants` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/me/accessibleTenants` | beta | Delegated | Delegated |  |  |
 | GET | `/me/agentSignInSessions` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/agentSignInSessions/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/analytics/settings` | beta | Delegated | Delegated |  |  |

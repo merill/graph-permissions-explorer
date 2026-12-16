@@ -1,12 +1,19 @@
-# ChannelCallEvents.Read
+# Application.UpdateAllowedIpRanges.All
 
 > **Hidden permission.** Microsoft has set it up but not released it yet. It is not on the Microsoft Graph service principal, so apps cannot request or be granted it today. It might show up in the future, or not at all. Listed for reference only.
 
-Source: https://graphpermissions.merill.net/permission/ChannelCallEvents.Read.html
-Data checked: 2026-12-15
+Source: https://graphpermissions.merill.net/permission/Application.UpdateAllowedIpRanges.All.html
+Data checked: 2026-12-16
 
 ## Permission types
 
+### Application
+
+- Display name: 
+- Description: 
+- ID: n/a
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
 
 ### Delegated
 

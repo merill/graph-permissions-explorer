@@ -3,8 +3,8 @@
 > Allows the app to create, read, update and delete applications and service principals on behalf of the signed-in user. Allows management of app role assignments, except those exposed by Microsoft Graph. Does not allow management of delegated permission grants.
 
 Source: https://graphpermissions.merill.net/permission/Application.ReadWrite.All.html
-Last changed: 2026-12-05 (4 APIs added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (6 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -28,7 +28,7 @@ Data checked: 2026-12-15
 
 Permissions that allow managing credentials, such as *Application.ReadWrite.All*, allow an application to act as other entities, and use the privileges they were granted. Use caution when granting any of these permissions.
 
-## APIs (307)
+## APIs (313)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -65,6 +65,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/applications(appId='{id}')/tokenLifetimePolicies/{id}/$ref` | v1.0, beta | Application, Delegated | Delegated | Policy.Read.All (Application) |  |
 | POST | `/applications(appId='{id}')/tokenLifetimePolicies/$ref` | v1.0, beta | Application, Delegated | Delegated | Policy.Read.All (Application) |  |
 | POST | `/applications(appId='{id}')/unsetVerifiedPublisher` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/applications(appid={id})/allowedipranges` | beta | Application, Delegated |  | Application.Read.All (Application) |  |
+| PATCH | `/applications(appid={id})/allowedipranges` | beta | Application, Delegated |  |  |  |
+| DELETE | `/applications(appid={id})/allowedipranges` | beta | Application, Delegated |  |  |  |
 | POST | `/applications(appid={id})/extendlifecycle` | beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application) |  |
 | DELETE | `/applications(appid={id})/federatedidentitycredentials` | beta | Application, Delegated | Application, Delegated |  |  |
 | PUT | `/applications(appid={id})/logo` | beta | Application, Delegated | Delegated | Application.ReadWrite.OwnedBy (Application) |  |
@@ -82,6 +85,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/applications/{id}` | v1.0, beta | Application, Delegated | Delegated | Application.ReadWrite.OwnedBy (Application) | Remove-MgApplication, Remove-MgBetaApplication |
 | POST | `/applications/{id}/addKey` | v1.0, beta | Application, Delegated | Delegated | Application.ReadWrite.OwnedBy (Application) | Add-MgApplicationKey, Add-MgBetaApplicationKey |
 | POST | `/applications/{id}/addPassword` | v1.0, beta | Application, Delegated | Delegated | Application.ReadWrite.OwnedBy (Application) | Add-MgApplicationPassword, Add-MgBetaApplicationPassword |
+| GET | `/applications/{id}/allowedipranges` | v1.0, beta | Application, Delegated |  | Application.Read.All (Application) |  |
+| PATCH | `/applications/{id}/allowedipranges` | v1.0, beta | Application, Delegated |  |  |  |
+| DELETE | `/applications/{id}/allowedipranges` | v1.0, beta | Application, Delegated |  |  |  |
 | DELETE | `/applications/{id}/authorization` | v1.0, beta | Application, Delegated |  |  |  |
 | POST | `/applications/{id}/authorization/resourceSchema` | v1.0, beta | Application, Delegated |  |  |  |
 | DELETE | `/applications/{id}/authorization/resourceSchema` | v1.0, beta | Application, Delegated |  |  |  |

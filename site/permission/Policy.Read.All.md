@@ -3,8 +3,8 @@
 > Allows the app to read your organization's policies on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.All.html
-Last changed: 2026-12-05 (1 API added)
-Data checked: 2026-12-15
+Last changed: 2026-12-16 (2 APIs added)
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -24,7 +24,7 @@ Data checked: 2026-12-15
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (193)
+## APIs (195)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -113,6 +113,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/policies/authenticationFlowsPolicy` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgPolicyAuthenticationFlowPolicy, Get-MgBetaPolicyAuthenticationFlowPolicy |
 | GET | `/policies/authenticationMethodsPolicy` | v1.0, beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) | Get-MgPolicyAuthenticationMethodPolicy, Get-MgBetaPolicyAuthenticationMethodPolicy |
 | GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/{id}` | v1.0, beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) | Get-MgPolicyAuthenticationMethodPolicyAuthenticationMethodConfiguration, Get-MgBetaPolicyAuthenticationMethodPolicyAuthenticationMethodConfiguration |
+| GET | `/policies/authenticationmethodspolicy/authenticationmethodconfigurations/{id}/microsoft.graph.passwordauthenticationmethodconfiguration/passwordmanagementpolicy` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/VerifiableCredentials` | v1.0, beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) |  |
 | GET | `/policies/authenticationStrengthPolicies` | v1.0, beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) | Get-MgPolicyAuthenticationStrengthPolicy, Get-MgBetaPolicyAuthenticationStrengthPolicy |
 | GET | `/policies/authenticationStrengthPolicies/{id}` | v1.0, beta | Application, Delegated |  | Policy.Read.AuthenticationMethod (Application) | Get-MgPolicyAuthenticationStrengthPolicy, Get-MgBetaPolicyAuthenticationStrengthPolicy |
@@ -179,6 +180,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/policies/mobileDeviceManagementPolicies` | beta | Delegated | Delegated |  | Get-MgBetaPolicyMobileDeviceManagementPolicy |
 | GET | `/policies/mobileDeviceManagementPolicies/{id}` | beta | Delegated | Delegated |  | Get-MgBetaPolicyMobileDeviceManagementPolicy |
 | GET | `/policies/mobileDeviceManagementPolicies/{id}/includedGroups` | beta | Delegated | Delegated |  | Get-MgBetaPolicyMobileDeviceManagementPolicyIncludedGroup |
+| GET | `/policies/passwordmanagementpolicy` | beta | Application, Delegated |  |  |  |
 | GET | `/policies/tokenissuancepolicies` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgPolicyTokenIssuancePolicy, Get-MgBetaPolicyTokenIssuancePolicy |
 | GET | `/policies/tokenIssuancePolicies/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgPolicyTokenIssuancePolicy, Get-MgBetaPolicyTokenIssuancePolicy |
 | GET | `/policies/tokenIssuancePolicies/{id}/appliesTo` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgPolicyTokenIssuancePolicyApplyTo, Get-MgBetaPolicyTokenIssuancePolicyApplyTo |

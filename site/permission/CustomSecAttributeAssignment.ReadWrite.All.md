@@ -3,7 +3,7 @@
 > Allows the app to read and write custom security attribute assignments for all principals in the tenant on behalf of a signed in user.
 
 Source: https://graphpermissions.merill.net/permission/CustomSecAttributeAssignment.ReadWrite.All.html
-Data checked: 2026-12-15
+Data checked: 2026-12-16
 
 ## Permission types
 
@@ -33,7 +33,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/servicePrincipals(appId='{id}')` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application), Application.ReadWrite.All (Delegated) | Update-MgServicePrincipalByAppId, Update-MgBetaServicePrincipalByAppId |
 | PATCH | `/servicePrincipals/{id}` | v1.0, beta | Application, Delegated |  | Application.ReadWrite.OwnedBy (Application), Application.ReadWrite.All (Delegated) | Update-MgServicePrincipal, Update-MgBetaServicePrincipal |
 | PATCH | `/servicePrincipals/{id}/graph.agentIdentityBlueprintPrincipal` | beta | Application, Delegated |  | AgentIdentityBlueprintPrincipal.EnableDisable.All (Application) |  |
-| PATCH | `/servicePrincipals/{id}/microsoft.graph.agentIdentity` | v1.0, beta | Application, Delegated |  | AgentIdentity.EnableDisable.All (Application) |  |
+| PATCH | `/servicePrincipals/{id}/microsoft.graph.agentIdentity` | v1.0, beta | Application, Delegated |  | AgentIdentity.CreateAsManager (Application), AgentIdentity.EnableDisable.All (Delegated) |  |
 | PATCH | `/servicePrincipals/{id}/microsoft.graph.agentIdentityBlueprintPrincipal` | v1.0 | Application, Delegated |  | AgentIdentityBlueprintPrincipal.EnableDisable.All (Application) |  |
 | PATCH | `/users/microsoft.graph.agentUser/{id}` | v1.0, beta | Application, Delegated |  | User-Mail.ReadWrite.All (Application) |  |
 
