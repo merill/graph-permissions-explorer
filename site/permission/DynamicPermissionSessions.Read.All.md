@@ -8,6 +8,13 @@ Data checked: 2026-12-16
 
 ## Permission types
 
+### Application
+
+- Display name: Read all Dynamic Access sessions in the tenant
+- Description: Allows the app to read all Dynamic Access sessions in your organization for administrative inspection without a signed-in user. Includes intent and clarification content. Does not allow session creation, continuation, submission, or other changes.
+- ID: 174b773e-ed63-4e09-b048-b5699d78b84b
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
 
 ### Delegated
 

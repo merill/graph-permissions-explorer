@@ -5327,7 +5327,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 # AppRegistration.Create
 
-> 
+> Allows the app to create new registrations for applications on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AppRegistration.Create.html
 Data checked: 2026-12-16
@@ -5336,18 +5336,18 @@ Data checked: 2026-12-16
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Register new applications
+- Description: Allows the app to create new registrations for applications without a signed-in user.
+- ID: 080b5a9f-6dee-4e28-963e-5f258cc23d1d
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
 ### Delegated
 
-- Display name: 
-- Description: 
-- ID: n/a
-- Admin consent required: No
+- Display name: Register new applications
+- Description: Allows the app to create new registrations for applications on behalf of the signed-in user.
+- ID: b6401655-48ed-42aa-a4a5-298795b1e984
+- Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
 ## APIs (1)
@@ -5362,6 +5362,76 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [agentIdentityBlueprint](https://learn.microsoft.com/graph/api/resources/agentidentityblueprint?view=graph-rest-1.0)
 - [application](https://learn.microsoft.com/graph/api/resources/application?view=graph-rest-1.0)
+
+---
+
+# AppRegistration.DeleteRestore.All
+
+> Allows the app to soft delete and restore application objects on behalf of the signed-in user.
+
+Source: https://graphpermissions.merill.net/permission/AppRegistration.DeleteRestore.All.html
+Last changed: 2026-12-16 (new permission)
+Data checked: 2026-12-16
+
+## Permission types
+
+### Application
+
+- Display name: Delete and restore applications
+- Description: Allows the app to soft delete and restore application objects without a signed-in user.
+- ID: b8eb98ef-e333-4e3a-8fca-011c4648cea6
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+### Delegated
+
+- Display name: Delete and restore applications
+- Description: Allows the app to soft delete and restore application objects on behalf of the signed-in user.
+- ID: 6699c00e-72be-45bd-8364-c1daf7c4c7c6
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+## APIs (0)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+
+---
+
+# AppRegistration.EnableDisable.All
+
+> Allows the app to enable or disable application registrations on behalf of the signed-in user.
+
+Source: https://graphpermissions.merill.net/permission/AppRegistration.EnableDisable.All.html
+Last changed: 2026-12-16 (new permission)
+Data checked: 2026-12-16
+
+## Permission types
+
+### Application
+
+- Display name: Enable and disable applications
+- Description: Allows the app to enable or disable applications without a signed-in user.
+- ID: 0618d785-fdf6-4c3d-b6ab-6023546d8a44
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+### Delegated
+
+- Display name: Enable and disable application registrations
+- Description: Allows the app to enable or disable application registrations on behalf of the signed-in user.
+- ID: b346ff09-39e5-4aa9-8c00-39af28c8f29e
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+## APIs (0)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
 
 ---
 
@@ -30829,6 +30899,13 @@ Data checked: 2026-12-16
 
 ## Permission types
 
+### Application
+
+- Display name: Read all Dynamic Access assignments in the tenant
+- Description: Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection without a signed-in user. Does not authorize changes or linked request content, and is not an inventory of all native grants.
+- ID: 009809bc-2167-41d8-8c9d-17c0823c363f
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
 
 ### Delegated
 
@@ -30859,6 +30936,13 @@ Data checked: 2026-12-16
 
 ## Permission types
 
+### Application
+
+- Display name: Read all Dynamic Access requests in the tenant
+- Description: Allows the app to read all Dynamic Access requests in your organization for administrative inspection without a signed-in user. Includes assessment and approval history. Does not allow approval decisions, other changes, or access to session conversations.
+- ID: f6553d0b-5d3e-4772-a288-45682f5c59d4
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
 
 ### Delegated
 
@@ -30925,6 +31009,13 @@ Data checked: 2026-12-16
 
 ## Permission types
 
+### Application
+
+- Display name: Read all Dynamic Access sessions in the tenant
+- Description: Allows the app to read all Dynamic Access sessions in your organization for administrative inspection without a signed-in user. Includes intent and clarification content. Does not allow session creation, continuation, submission, or other changes.
+- ID: 174b773e-ed63-4e09-b048-b5699d78b84b
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
 
 ### Delegated
 
@@ -30942,6 +31033,76 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/identitygovernance/dynamicpermissionsmanagement/sessions` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identitygovernance/dynamicpermissionsmanagement/sessions/{id}` | beta | Application, Delegated | Application | DynamicPermissionSubjectAccess.ReadWrite (Delegated) |  |
+
+---
+
+# DynamicPermissionSettings.Read.All
+
+> Allows the app to read tenant-wide Dynamic Permissions resource eligibility settings on behalf of the signed-in user. The signed-in user must be a Global Administrator or Identity Governance Administrator. Does not allow changes or grant access to resources.
+
+Source: https://graphpermissions.merill.net/permission/DynamicPermissionSettings.Read.All.html
+Last changed: 2026-12-16 (new permission)
+Data checked: 2026-12-16
+
+## Permission types
+
+### Application
+
+- Display name: Read tenant-wide Dynamic Permissions settings
+- Description: Allows the app to read tenant-wide Dynamic Permissions resource eligibility settings without a signed-in user. Does not allow changes or grant access to resources.
+- ID: aaf8720f-b808-448b-bc0a-741b5034aa08
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+### Delegated
+
+- Display name: Read tenant-wide Dynamic Permissions settings
+- Description: Allows the app to read tenant-wide Dynamic Permissions resource eligibility settings on behalf of the signed-in user. The signed-in user must be a Global Administrator or Identity Governance Administrator. Does not allow changes or grant access to resources.
+- ID: 82b994dd-acd9-4e27-8daf-edac08c11b11
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+## APIs (0)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+
+---
+
+# DynamicPermissionSettings.ReadWrite.All
+
+> Allows the app to read and update tenant-wide Dynamic Permissions resource eligibility settings on behalf of the signed-in user. The signed-in user must be a Global Administrator or Identity Governance Administrator. Does not grant access to resources, register native resource providers, or bypass authorization policies.
+
+Source: https://graphpermissions.merill.net/permission/DynamicPermissionSettings.ReadWrite.All.html
+Last changed: 2026-12-16 (new permission)
+Data checked: 2026-12-16
+
+## Permission types
+
+### Application
+
+- Display name: Read and write tenant-wide Dynamic Permissions settings
+- Description: Allows the app to read and update tenant-wide Dynamic Permissions resource eligibility settings without a signed-in user. Does not grant access to resources, register native resource providers, or bypass authorization policies.
+- ID: 02ad201a-95a5-4296-86c7-2320d8356785
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+### Delegated
+
+- Display name: Read and write tenant-wide Dynamic Permissions settings
+- Description: Allows the app to read and update tenant-wide Dynamic Permissions resource eligibility settings on behalf of the signed-in user. The signed-in user must be a Global Administrator or Identity Governance Administrator. Does not grant access to resources, register native resource providers, or bypass authorization policies.
+- ID: 48740fac-edb3-4167-a955-897fa505fe40
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+## APIs (0)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
 
 ---
 
@@ -62686,6 +62847,41 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ---
 
+# ServicePrincipal.DeleteRestore.All
+
+> Allows the app to soft delete and restore service principals on behalf of the signed-in user.
+
+Source: https://graphpermissions.merill.net/permission/ServicePrincipal.DeleteRestore.All.html
+Last changed: 2026-12-16 (new permission)
+Data checked: 2026-12-16
+
+## Permission types
+
+### Application
+
+- Display name: Delete and restore service principals
+- Description: Allows the app to soft delete and restore service principals without a signed-in user.
+- ID: e842f9b2-a5da-4f6f-a654-ebecbec6a4cd
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+### Delegated
+
+- Display name: Delete and restore service principals
+- Description: Allows the app to soft delete and restore service principals on behalf of the signed-in user.
+- ID: bae3567d-aa12-4b7c-9aa8-b4c5966e2502
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+## APIs (0)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+
+---
+
 # ServicePrincipalEndpoint.Read.All
 
 > Allows the app to read service principal endpoints
@@ -73289,7 +73485,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 # ThreatHunting.ReadWrite.All
 
-> Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.
+> Allows the app to run hunting queries, read, create, update, and delete the signed-in user's private and the organization's shared Defender saved hunting queries, and read and write hunting functions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ThreatHunting.ReadWrite.All.html
 Last changed: 2026-12-16 (5 APIs added)
@@ -73299,16 +73495,16 @@ Data checked: 2026-12-16
 
 ### Application
 
-- Display name: Run hunting queries and manage shared hunting functions
-- Description: Allows the app to run hunting queries and to read and write shared hunting functions, without a signed-in user.
+- Display name: Run hunting queries and manage shared saved queries and functions
+- Description: Allows the app to run hunting queries, read, create, update, and delete the organization's shared Defender saved hunting queries, and read and write shared hunting functions, without a signed-in user.
 - ID: 6e251752-0d87-4158-b87b-b60e768fa657
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
 ### Delegated
 
-- Display name: Run hunting queries and manage hunting functions
-- Description: Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.
+- Display name: Run queries and manage saved queries and functions
+- Description: Allows the app to run hunting queries, read, create, update, and delete the signed-in user's private and the organization's shared Defender saved hunting queries, and read and write hunting functions, on behalf of the signed-in user.
 - ID: a2e55068-32fd-4091-a37c-120338337abd
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
@@ -77267,8 +77463,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/authentication/methods/{id}` | beta | Delegated |  | UserAuthenticationMethod.Read (Delegated) | Get-MgBetaUserAuthenticationMethod |
 | GET | `/users/{id}/authentication/methods/{id}/isUpdateSupported` | v1.0, beta | Delegated |  | UserAuthenticationMethod.Read (Delegated) |  |
 | GET | `/users/{id}/authentication/microsoftauthenticatormethods` | v1.0, beta | Delegated |  | UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
-| GET | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
-| DELETE | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationMicrosoftAuthenticatorMethod, Remove-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
+| GET | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
+| DELETE | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-MicrosoftAuthApp.ReadWrite (Delegated) | Remove-MgUserAuthenticationMicrosoftAuthenticatorMethod, Remove-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
 | GET | `/users/{id}/authentication/operations/{id}` | v1.0 | Delegated |  | UserAuthenticationMethod.Read.All (Delegated) | Get-MgUserAuthenticationOperation |
 | GET | `/users/{id}/authentication/passwordlessmicrosoftauthenticatormethods` | beta | Delegated |  | UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |
 | GET | `/users/{id}/authentication/passwordlessmicrosoftauthenticatormethods/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |
@@ -77284,8 +77480,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/authentication/phonemethods/{id}/disablesmssignin` | v1.0 | Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | Disable-MgUserAuthenticationPhoneMethodSmsSignIn |
 | POST | `/users/{id}/authentication/phonemethods/{id}/enablesmssignin` | v1.0 | Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | Enable-MgUserAuthenticationPhoneMethodSmsSignIn |
 | GET | `/users/{id}/authentication/platformCredentialMethods` | v1.0, beta | Delegated |  | UserAuthMethod-PlatformCred.Read (Delegated) | Get-MgUserAuthenticationPlatformCredentialMethod, Get-MgBetaUserAuthenticationPlatformCredentialMethod |
-| GET | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationPlatformCredentialMethod, Get-MgBetaUserAuthenticationPlatformCredentialMethod |
-| DELETE | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationPlatformCredentialMethod, Remove-MgBetaUserAuthenticationPlatformCredentialMethod |
+| GET | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-PlatformCred.Read (Delegated) | Get-MgUserAuthenticationPlatformCredentialMethod, Get-MgBetaUserAuthenticationPlatformCredentialMethod |
+| DELETE | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-PlatformCred.ReadWrite (Delegated) | Remove-MgUserAuthenticationPlatformCredentialMethod, Remove-MgBetaUserAuthenticationPlatformCredentialMethod |
 | PUT | `/users/{id}/authentication/qrcodepinmethod` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) |  |
 | PATCH | `/users/{id}/authentication/qrcodepinmethod` | beta | Delegated |  | UserAuthMethod-QR.ReadWrite (Delegated) |  |
 | GET | `/users/{id}/authentication/qrCodePinMethod` | v1.0 | Delegated |  | UserAuthMethod-QR.Read (Delegated) |  |
@@ -77302,15 +77498,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/authentication/signInPreferences` | beta | Application, Delegated |  | Policy.Read.All (Application), UserAuthenticationMethod.Read (Delegated) | Get-MgBetaUserAuthenticationSignInPreference |
 | PATCH | `/users/{id}/authentication/signInPreferences` | beta | Application, Delegated | Application, Delegated |  | Update-MgBetaUserAuthenticationSignInPreference |
 | GET | `/users/{id}/authentication/softwareoathmethods` | v1.0, beta | Delegated |  | UserAuthMethod-SoftwareOATH.Read (Delegated) | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
-| GET | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
-| DELETE | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationSoftwareOathMethod, Remove-MgBetaUserAuthenticationSoftwareOathMethod |
+| GET | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-SoftwareOATH.Read (Delegated) | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
+| DELETE | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-SoftwareOATH.ReadWrite (Delegated) | Remove-MgUserAuthenticationSoftwareOathMethod, Remove-MgBetaUserAuthenticationSoftwareOathMethod |
 | GET | `/users/{id}/authentication/temporaryaccesspassmethods` | v1.0, beta | Delegated |  | UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | POST | `/users/{id}/authentication/temporaryAccessPassMethods` | v1.0, beta | Delegated |  | UserAuthMethod-TAP.Read (Delegated) | New-MgUserAuthenticationTemporaryAccessPassMethod, New-MgBetaUserAuthenticationTemporaryAccessPassMethod |
-| GET | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
-| DELETE | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationTemporaryAccessPassMethod, Remove-MgBetaUserAuthenticationTemporaryAccessPassMethod |
+| GET | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
+| DELETE | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-TAP.ReadWrite (Delegated) | Remove-MgUserAuthenticationTemporaryAccessPassMethod, Remove-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | GET | `/users/{id}/authentication/windowshelloforbusinessmethods` | v1.0, beta | Delegated |  | UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
-| GET | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
-| DELETE | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| GET | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| DELETE | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-WindowsHello.ReadWrite (Delegated) | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 
 ## Data it exposes
 
@@ -77443,10 +77639,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/authentication/applicationPushMethods` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthenticationMethod.Read (Delegated) |  |
 | GET | `/users/{id}/authentication/applicationPushMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthenticationMethod.Read (Delegated) |  |
 | DELETE | `/users/{id}/authentication/applicationPushMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.ReadWrite (Delegated) |  |
-| GET | `/users/{id}/authentication/emailmethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
+| GET | `/users/{id}/authentication/emailmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Email.Read.All (Application), UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | POST | `/users/{id}/authentication/emailMethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.ReadWrite (Delegated) | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
-| GET | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
-| DELETE | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserAuthenticationEmailMethod, Remove-MgBetaUserAuthenticationEmailMethod |
+| GET | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Email.Read.All (Application), UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
+| DELETE | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Email.ReadWrite.All (Application), UserAuthMethod-Email.ReadWrite (Delegated) | Remove-MgUserAuthenticationEmailMethod, Remove-MgBetaUserAuthenticationEmailMethod |
 | PATCH | `/users/{id}/authentication/emailMethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserAuthenticationEmailMethod, Update-MgBetaUserAuthenticationEmailMethod |
 | GET | `/users/{id}/authentication/externalauthenticationmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-External.Read.All (Application), UserAuthMethod-External.Read (Delegated) | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |
 | POST | `/users/{id}/authentication/externalAuthenticationMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-External.ReadWrite.All (Application), UserAuthMethod-External.ReadWrite (Delegated) | New-MgUserAuthenticationExternalAuthenticationMethod, New-MgBetaUserAuthenticationExternalAuthenticationMethod |
@@ -77479,8 +77675,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/users/{id}/authentication/methods/{id}/enablesmssignin` | beta | Delegated | Delegated |  | Enable-MgBetaUserAuthenticationMethodSmsSignIn |
 | POST | `/users/{id}/authentication/methods/{id}/resetPassword` | v1.0, beta | Delegated | Delegated |  | Reset-MgUserAuthenticationMethodPassword, Reset-MgBetaUserAuthenticationMethodPassword |
 | GET | `/users/{id}/authentication/microsoftauthenticatormethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-MicrosoftAuthApp.Read.All (Application), UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
-| GET | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
-| DELETE | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgUserAuthenticationMicrosoftAuthenticatorMethod, Remove-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
+| GET | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-MicrosoftAuthApp.Read.All (Application), UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
+| DELETE | `/users/{id}/authentication/microsoftauthenticatormethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-MicrosoftAuthApp.ReadWrite.All (Application), UserAuthMethod-MicrosoftAuthApp.ReadWrite (Delegated) | Remove-MgUserAuthenticationMicrosoftAuthenticatorMethod, Remove-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
 | GET | `/users/{id}/authentication/operations/{id}` | v1.0 | Delegated |  | UserAuthenticationMethod.Read.All (Delegated) | Get-MgUserAuthenticationOperation |
 | GET | `/users/{id}/authentication/passwordlessmicrosoftauthenticatormethods` | beta | Application, Delegated |  | UserAuthMethod-MicrosoftAuthApp.Read.All (Application), UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |
 | GET | `/users/{id}/authentication/passwordlessmicrosoftauthenticatormethods/{id}` | beta | Application, Delegated | Application | UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |
@@ -77488,17 +77684,17 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/authentication/passwordmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Password.Read.All (Application), UserAuthMethod-Password.Read (Delegated) | Get-MgUserAuthenticationPasswordMethod, Get-MgBetaUserAuthenticationPasswordMethod |
 | GET | `/users/{id}/authentication/passwordmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Password.Read.All (Application), UserAuthMethod-Password.Read (Delegated) | Get-MgUserAuthenticationPasswordMethod, Get-MgBetaUserAuthenticationPasswordMethod |
 | POST | `/users/{id}/authentication/passwordmethods/{id}/resetpassword` | v1.0, beta | Delegated |  | UserAuthMethod-Password.ReadWrite.All (Delegated) |  |
-| GET | `/users/{id}/authentication/phonemethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
+| GET | `/users/{id}/authentication/phonemethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.Read.All (Application), UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
 | POST | `/users/{id}/authentication/phoneMethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Phone.ReadWrite (Delegated) | New-MgUserAuthenticationPhoneMethod, New-MgBetaUserAuthenticationPhoneMethod |
-| GET | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
+| GET | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.Read.All (Application), UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
 | PUT | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Delegated | Delegated |  |  |
-| DELETE | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserAuthenticationPhoneMethod, Remove-MgBetaUserAuthenticationPhoneMethod |
-| PATCH | `/users/{id}/authentication/phoneMethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserAuthenticationPhoneMethod, Update-MgBetaUserAuthenticationPhoneMethod |
+| DELETE | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.ReadWrite.All (Application), UserAuthMethod-Phone.ReadWrite (Delegated) | Remove-MgUserAuthenticationPhoneMethod, Remove-MgBetaUserAuthenticationPhoneMethod |
+| PATCH | `/users/{id}/authentication/phoneMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Phone.ReadWrite (Delegated) | Update-MgUserAuthenticationPhoneMethod, Update-MgBetaUserAuthenticationPhoneMethod |
 | POST | `/users/{id}/authentication/phonemethods/{id}/disablesmssignin` | v1.0 | Application, Delegated |  | UserAuthMethod-Phone.ReadWrite.All (Application), UserAuthMethod-Phone.ReadWrite (Delegated) | Disable-MgUserAuthenticationPhoneMethodSmsSignIn |
 | POST | `/users/{id}/authentication/phonemethods/{id}/enablesmssignin` | v1.0 | Application, Delegated |  | UserAuthMethod-Phone.ReadWrite.All (Application), UserAuthMethod-Phone.ReadWrite (Delegated) | Enable-MgUserAuthenticationPhoneMethodSmsSignIn |
 | GET | `/users/{id}/authentication/platformCredentialMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-PlatformCred.Read.All (Application), UserAuthMethod-PlatformCred.Read (Delegated) | Get-MgUserAuthenticationPlatformCredentialMethod, Get-MgBetaUserAuthenticationPlatformCredentialMethod |
-| GET | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-PlatformCred.Read (Delegated) | Get-MgUserAuthenticationPlatformCredentialMethod, Get-MgBetaUserAuthenticationPlatformCredentialMethod |
-| DELETE | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgUserAuthenticationPlatformCredentialMethod, Remove-MgBetaUserAuthenticationPlatformCredentialMethod |
+| GET | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-PlatformCred.Read.All (Application), UserAuthMethod-PlatformCred.Read (Delegated) | Get-MgUserAuthenticationPlatformCredentialMethod, Get-MgBetaUserAuthenticationPlatformCredentialMethod |
+| DELETE | `/users/{id}/authentication/platformCredentialMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-PlatformCred.ReadWrite.All (Application), UserAuthMethod-PlatformCred.ReadWrite (Delegated) | Remove-MgUserAuthenticationPlatformCredentialMethod, Remove-MgBetaUserAuthenticationPlatformCredentialMethod |
 | PUT | `/users/{id}/authentication/qrcodepinmethod` | beta | Application, Delegated |  | UserAuthMethod-QR.ReadWrite.All (Application), UserAuthMethod-QR.ReadWrite (Delegated) |  |
 | PATCH | `/users/{id}/authentication/qrcodepinmethod` | beta | Application, Delegated |  | UserAuthMethod-QR.ReadWrite.All (Application), UserAuthMethod-QR.ReadWrite (Delegated) |  |
 | GET | `/users/{id}/authentication/qrCodePinMethod` | v1.0 | Application, Delegated |  | UserAuthMethod-QR.Read.All (Application), UserAuthMethod-QR.Read (Delegated) |  |
@@ -77519,15 +77715,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/authentication/resourcekeyauthenticationmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-ResourceKey.ReadWrite.All (Application) |  |
 | PATCH | `/users/{id}/authentication/signInPreferences` | beta | Application, Delegated |  | Policy.ReadWrite.AuthenticationMethod (Application), UserAuthenticationMethod.ReadWrite (Delegated) | Update-MgBetaUserAuthenticationSignInPreference |
 | GET | `/users/{id}/authentication/softwareoathmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-SoftwareOATH.Read.All (Application), UserAuthMethod-SoftwareOATH.Read (Delegated) | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
-| GET | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-SoftwareOATH.Read (Delegated) | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
-| DELETE | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgUserAuthenticationSoftwareOathMethod, Remove-MgBetaUserAuthenticationSoftwareOathMethod |
+| GET | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-SoftwareOATH.Read.All (Application), UserAuthMethod-SoftwareOATH.Read (Delegated) | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
+| DELETE | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-SoftwareOATH.ReadWrite.All (Application), UserAuthMethod-SoftwareOATH.ReadWrite (Delegated) | Remove-MgUserAuthenticationSoftwareOathMethod, Remove-MgBetaUserAuthenticationSoftwareOathMethod |
 | GET | `/users/{id}/authentication/temporaryaccesspassmethods` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | POST | `/users/{id}/authentication/temporaryAccessPassMethods` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserAuthenticationTemporaryAccessPassMethod, New-MgBetaUserAuthenticationTemporaryAccessPassMethod |
-| GET | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
-| DELETE | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-TAP.ReadWrite (Delegated) | Remove-MgUserAuthenticationTemporaryAccessPassMethod, Remove-MgBetaUserAuthenticationTemporaryAccessPassMethod |
+| GET | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-TAP.Read.All (Application), UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
+| DELETE | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-TAP.ReadWrite.All (Application), UserAuthMethod-TAP.ReadWrite (Delegated) | Remove-MgUserAuthenticationTemporaryAccessPassMethod, Remove-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | GET | `/users/{id}/authentication/windowshelloforbusinessmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-WindowsHello.Read.All (Application), UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
-| GET | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
-| DELETE | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| GET | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-WindowsHello.Read.All (Application), UserAuthMethod-WindowsHello.Read (Delegated) | Get-MgUserAuthenticationWindowsHelloForBusinessMethod, Get-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
+| DELETE | `/users/{id}/authentication/windowshelloforbusinessmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-WindowsHello.ReadWrite.All (Application), UserAuthMethod-WindowsHello.ReadWrite (Delegated) | Remove-MgUserAuthenticationWindowsHelloForBusinessMethod, Remove-MgBetaUserAuthenticationWindowsHelloForBusinessMethod |
 
 ## Data it exposes
 
@@ -79649,7 +79845,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/me/authentication/softwareOathMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgUserAuthenticationSoftwareOathMethod, Remove-MgBetaUserAuthenticationSoftwareOathMethod |
 | GET | `/users/{id}/authentication/softwareoathmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-SoftwareOATH.Read.All (Application), UserAuthMethod-SoftwareOATH.Read (Delegated) | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
 | GET | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-SoftwareOATH.Read.All (Application), UserAuthMethod-SoftwareOATH.Read (Delegated) | Get-MgUserAuthenticationSoftwareOathMethod, Get-MgBetaUserAuthenticationSoftwareOathMethod |
-| DELETE | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgUserAuthenticationSoftwareOathMethod, Remove-MgBetaUserAuthenticationSoftwareOathMethod |
+| DELETE | `/users/{id}/authentication/softwareoathmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-SoftwareOATH.ReadWrite (Delegated) | Remove-MgUserAuthenticationSoftwareOathMethod, Remove-MgBetaUserAuthenticationSoftwareOathMethod |
 
 ## Data it exposes
 

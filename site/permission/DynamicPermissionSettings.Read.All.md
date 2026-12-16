@@ -1,26 +1,27 @@
 # DynamicPermissionSettings.Read.All
 
-> **Hidden permission.** Microsoft has set it up but not released it yet. It is not on the Microsoft Graph service principal, so apps cannot request or be granted it today. It might show up in the future, or not at all. Listed for reference only.
+> Allows the app to read tenant-wide Dynamic Permissions resource eligibility settings on behalf of the signed-in user. The signed-in user must be a Global Administrator or Identity Governance Administrator. Does not allow changes or grant access to resources.
 
 Source: https://graphpermissions.merill.net/permission/DynamicPermissionSettings.Read.All.html
+Last changed: 2026-12-16 (new permission)
 Data checked: 2026-12-16
 
 ## Permission types
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Read tenant-wide Dynamic Permissions settings
+- Description: Allows the app to read tenant-wide Dynamic Permissions resource eligibility settings without a signed-in user. Does not allow changes or grant access to resources.
+- ID: aaf8720f-b808-448b-bc0a-741b5034aa08
 - Admin consent required: Yes
 - Microsoft privilege level: unknown
 
 ### Delegated
 
-- Display name: 
-- Description: 
-- ID: n/a
-- Admin consent required: No
+- Display name: Read tenant-wide Dynamic Permissions settings
+- Description: Allows the app to read tenant-wide Dynamic Permissions resource eligibility settings on behalf of the signed-in user. The signed-in user must be a Global Administrator or Identity Governance Administrator. Does not allow changes or grant access to resources.
+- ID: 82b994dd-acd9-4e27-8daf-edac08c11b11
+- Admin consent required: Yes
 - Microsoft privilege level: unknown
 
 ## APIs (0)

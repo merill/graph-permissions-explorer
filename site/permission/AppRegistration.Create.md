@@ -1,6 +1,6 @@
 # AppRegistration.Create
 
-> 
+> Allows the app to create new registrations for applications on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AppRegistration.Create.html
 Data checked: 2026-12-16
@@ -9,18 +9,18 @@ Data checked: 2026-12-16
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Register new applications
+- Description: Allows the app to create new registrations for applications without a signed-in user.
+- ID: 080b5a9f-6dee-4e28-963e-5f258cc23d1d
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
 ### Delegated
 
-- Display name: 
-- Description: 
-- ID: n/a
-- Admin consent required: No
+- Display name: Register new applications
+- Description: Allows the app to create new registrations for applications on behalf of the signed-in user.
+- ID: b6401655-48ed-42aa-a4a5-298795b1e984
+- Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
 ## APIs (1)

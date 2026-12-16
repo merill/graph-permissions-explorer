@@ -8,6 +8,13 @@ Data checked: 2026-12-16
 
 ## Permission types
 
+### Application
+
+- Display name: Read all Dynamic Access assignments in the tenant
+- Description: Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection without a signed-in user. Does not authorize changes or linked request content, and is not an inventory of all native grants.
+- ID: 009809bc-2167-41d8-8c9d-17c0823c363f
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
 
 ### Delegated
 

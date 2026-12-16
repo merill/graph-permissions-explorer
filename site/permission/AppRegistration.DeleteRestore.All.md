@@ -1,26 +1,27 @@
 # AppRegistration.DeleteRestore.All
 
-> **Hidden permission.** Microsoft has set it up but not released it yet. It is not on the Microsoft Graph service principal, so apps cannot request or be granted it today. It might show up in the future, or not at all. Listed for reference only.
+> Allows the app to soft delete and restore application objects on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AppRegistration.DeleteRestore.All.html
+Last changed: 2026-12-16 (new permission)
 Data checked: 2026-12-16
 
 ## Permission types
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Delete and restore applications
+- Description: Allows the app to soft delete and restore application objects without a signed-in user.
+- ID: b8eb98ef-e333-4e3a-8fca-011c4648cea6
 - Admin consent required: Yes
 - Microsoft privilege level: unknown
 
 ### Delegated
 
-- Display name: 
-- Description: 
-- ID: n/a
-- Admin consent required: No
+- Display name: Delete and restore applications
+- Description: Allows the app to soft delete and restore application objects on behalf of the signed-in user.
+- ID: 6699c00e-72be-45bd-8364-c1daf7c4c7c6
+- Admin consent required: Yes
 - Microsoft privilege level: unknown
 
 ## APIs (0)

@@ -8,6 +8,13 @@ Data checked: 2026-12-16
 
 ## Permission types
 
+### Application
+
+- Display name: Read all Dynamic Access requests in the tenant
+- Description: Allows the app to read all Dynamic Access requests in your organization for administrative inspection without a signed-in user. Includes assessment and approval history. Does not allow approval decisions, other changes, or access to session conversations.
+- ID: f6553d0b-5d3e-4772-a288-45682f5c59d4
+- Admin consent required: Yes
+- Microsoft privilege level: 3 (High)
 
 ### Delegated
 

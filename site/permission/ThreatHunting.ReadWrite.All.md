@@ -1,6 +1,6 @@
 # ThreatHunting.ReadWrite.All
 
-> Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.
+> Allows the app to run hunting queries, read, create, update, and delete the signed-in user's private and the organization's shared Defender saved hunting queries, and read and write hunting functions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ThreatHunting.ReadWrite.All.html
 Last changed: 2026-12-16 (5 APIs added)
@@ -10,16 +10,16 @@ Data checked: 2026-12-16
 
 ### Application
 
-- Display name: Run hunting queries and manage shared hunting functions
-- Description: Allows the app to run hunting queries and to read and write shared hunting functions, without a signed-in user.
+- Display name: Run hunting queries and manage shared saved queries and functions
+- Description: Allows the app to run hunting queries, read, create, update, and delete the organization's shared Defender saved hunting queries, and read and write shared hunting functions, without a signed-in user.
 - ID: 6e251752-0d87-4158-b87b-b60e768fa657
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
 ### Delegated
 
-- Display name: Run hunting queries and manage hunting functions
-- Description: Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.
+- Display name: Run queries and manage saved queries and functions
+- Description: Allows the app to run hunting queries, read, create, update, and delete the signed-in user's private and the organization's shared Defender saved hunting queries, and read and write hunting functions, on behalf of the signed-in user.
 - ID: a2e55068-32fd-4091-a37c-120338337abd
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
