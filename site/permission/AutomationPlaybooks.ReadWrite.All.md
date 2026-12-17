@@ -3,7 +3,7 @@
 > Allows the app to list security playbooks and read, create, update, and delete generated playbooks on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AutomationPlaybooks.ReadWrite.All.html
-Last changed: 2026-12-08 (new permission)
+Last changed: 2026-12-17 (2 APIs added)
 Data checked: 2026-12-17
 
 ## Permission types
@@ -24,7 +24,7 @@ Data checked: 2026-12-17
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (5)
+## APIs (7)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -35,3 +35,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/security/automation/playbooks/{id}` | beta | Application, Delegated |  | AutomationPlaybooks.Read.All (Application) |  |
 | PATCH | `/security/automation/playbooks/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/security/automation/playbooks/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/security/automation/playbooks/{id}/executions` | beta | Application, Delegated |  | AutomationPlaybooks.ReadWriteExecutions.All (Application) |  |
+| GET | `/security/automation/playbooks/{id}/executions/{id}` | beta | Application, Delegated |  | AutomationPlaybooks.ReadExecutions.All (Application) |  |

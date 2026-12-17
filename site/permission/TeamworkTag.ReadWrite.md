@@ -3,6 +3,7 @@
 > Allows the app to read and write tags in Teams, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkTag.ReadWrite.html
+Last changed: 2026-12-17 (2 APIs added)
 Data checked: 2026-12-17
 
 ## Permission types
@@ -16,7 +17,7 @@ Data checked: 2026-12-17
 - Admin consent required: Yes
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (16)
+## APIs (18)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -28,6 +29,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/teams/{id}/channels/{id}/tags/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/teams/{id}/channels/{id}/tags/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/channels/{id}/tags/{id}/members` | beta | Delegated |  | TeamworkTag.Read (Delegated) |  |
+| POST | `/teams/{id}/channels/{id}/tags/{id}/members` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/channels/{id}/tags/{id}/members/{id}` | beta | Delegated |  | TeamworkTag.Read (Delegated) |  |
 | DELETE | `/teams/{id}/channels/{id}/tags/{id}/members/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/tags` | v1.0, beta | Delegated |  | TeamworkTag.Read (Delegated) | Get-MgTeamTag, Get-MgBetaTeamTag |
@@ -36,6 +38,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/teams/{id}/tags/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgTeamTag, Update-MgBetaTeamTag |
 | DELETE | `/teams/{id}/tags/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgTeamTag, Remove-MgBetaTeamTag |
 | GET | `/teams/{id}/tags/{id}/members` | v1.0, beta | Delegated |  | TeamworkTag.Read (Delegated) | Get-MgTeamTagMember, Get-MgBetaTeamTagMember |
+| POST | `/teams/{id}/tags/{id}/members` | v1.0, beta | Delegated | Delegated |  | New-MgTeamTagMember, New-MgBetaTeamTagMember |
 | GET | `/teams/{id}/tags/{id}/members/{id}` | v1.0, beta | Delegated |  | TeamworkTag.Read (Delegated) | Get-MgTeamTagMember, Get-MgBetaTeamTagMember |
 | DELETE | `/teams/{id}/tags/{id}/members/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgTeamTagMember, Remove-MgBetaTeamTagMember |
 

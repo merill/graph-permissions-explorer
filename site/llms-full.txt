@@ -6621,7 +6621,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 > Allows the app to list security playbooks and read, create, update, and delete generated playbooks on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AutomationPlaybooks.ReadWrite.All.html
-Last changed: 2026-12-08 (new permission)
+Last changed: 2026-12-17 (2 APIs added)
 Data checked: 2026-12-17
 
 ## Permission types
@@ -6642,7 +6642,7 @@ Data checked: 2026-12-17
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (5)
+## APIs (7)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -6653,6 +6653,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/security/automation/playbooks/{id}` | beta | Application, Delegated |  | AutomationPlaybooks.Read.All (Application) |  |
 | PATCH | `/security/automation/playbooks/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/security/automation/playbooks/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/security/automation/playbooks/{id}/executions` | beta | Application, Delegated |  | AutomationPlaybooks.ReadWriteExecutions.All (Application) |  |
+| GET | `/security/automation/playbooks/{id}/executions/{id}` | beta | Application, Delegated |  | AutomationPlaybooks.ReadExecutions.All (Application) |  |
 
 ---
 
@@ -44047,6 +44049,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 > Allows the app to read identity lifecycle policies for agent identities that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-AgentId.Read.All.html
+Last changed: 2026-12-17 (4 APIs added)
 Data checked: 2026-12-17
 
 ## Permission types
@@ -44067,7 +44070,7 @@ Data checked: 2026-12-17
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (12)
+## APIs (16)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -44077,12 +44080,16 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}` | v1.0 | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/{id}/actionHistory` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/{id}/actionHistory/{id}` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/versions` | v1.0 | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/microsoft.graph.identityGovernance.agentIdentityLifecyclePolicy/getActionHistory` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/microsoft.graph.identityGovernance.agentIdentityLifecyclePolicy/microsoft.graph.identityGovernance.getActionHistory` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 
@@ -44104,6 +44111,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 > Allows the app to read, create, update and delete identity lifecycle policies for agent identities that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-AgentId.ReadWrite.All.html
+Last changed: 2026-12-17 (4 APIs added)
 Data checked: 2026-12-17
 
 ## Permission types
@@ -44124,7 +44132,7 @@ Data checked: 2026-12-17
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (20)
+## APIs (24)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -44140,6 +44148,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/{id}/actionHistory` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/{id}/actionHistory/{id}` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
@@ -44147,6 +44157,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules/{id}` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/versions` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/microsoft.graph.identityGovernance.agentIdentityLifecyclePolicy/getActionHistory` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/microsoft.graph.identityGovernance.agentIdentityLifecyclePolicy/microsoft.graph.identityGovernance.getActionHistory` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
@@ -44202,6 +44214,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 > Allows the app to read identity lifecycle policies for external guests on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-Guests.Read.All.html
+Last changed: 2026-12-17 (4 APIs added)
 Data checked: 2026-12-17
 
 ## Permission types
@@ -44222,7 +44235,7 @@ Data checked: 2026-12-17
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (11)
+## APIs (15)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -44232,11 +44245,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identityGovernance/lifecycleWorkflows/deletedItems/lifecyclePolicies/{id}` | v1.0 | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/{id}/actionHistory` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/{id}/actionHistory/{id}` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/versions` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/microsoft.graph.identityGovernance.guestLifecyclePolicy/getActionHistory` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/microsoft.graph.identityGovernance.guestLifecyclePolicy/microsoft.graph.identityGovernance.getActionHistory` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/users/{id}/lifecycle` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 
@@ -44286,6 +44303,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 > Allows the app to create, update, and delete identity lifecycle policies for external guests on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-Guests.ReadWrite.All.html
+Last changed: 2026-12-17 (4 APIs added)
 Data checked: 2026-12-17
 
 ## Permission types
@@ -44306,7 +44324,7 @@ Data checked: 2026-12-17
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (19)
+## APIs (23)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -44322,11 +44340,15 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
 | DELETE | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/{id}/actionHistory` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/{id}/actionHistory/{id}` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/impact(startDateTime={id},endDateTime={id})` | beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/report/subjects` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/rules` | beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicies/{id}/versions` | v1.0 | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/microsoft.graph.identityGovernance.guestLifecyclePolicy/getActionHistory` | v1.0, beta | Application, Delegated |  |  |  |
+| GET | `/identitygovernance/lifecycleworkflows/lifecyclePolicies/microsoft.graph.identityGovernance.guestLifecyclePolicy/microsoft.graph.identityGovernance.getActionHistory` | v1.0, beta | Application, Delegated |  |  |  |
 | GET | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.Read.All (Application) |  |
 | PATCH | `/identityGovernance/lifecycleWorkflows/lifecyclePolicyPriorityConfigurations/{id}` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-AgentId.ReadWrite.All (Application) |  |
 | GET | `/users/{id}/lifecycle` | v1.0, beta | Application, Delegated |  | LifecyclePolicies-Guests.Read.All (Application) |  |
@@ -72566,6 +72588,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 > Allows the app to read and write tags in Teams, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkTag.ReadWrite.html
+Last changed: 2026-12-17 (2 APIs added)
 Data checked: 2026-12-17
 
 ## Permission types
@@ -72579,7 +72602,7 @@ Data checked: 2026-12-17
 - Admin consent required: Yes
 - Microsoft privilege level: 2 (Medium)
 
-## APIs (16)
+## APIs (18)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -72591,6 +72614,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/teams/{id}/channels/{id}/tags/{id}` | beta | Delegated | Delegated |  |  |
 | DELETE | `/teams/{id}/channels/{id}/tags/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/channels/{id}/tags/{id}/members` | beta | Delegated |  | TeamworkTag.Read (Delegated) |  |
+| POST | `/teams/{id}/channels/{id}/tags/{id}/members` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/channels/{id}/tags/{id}/members/{id}` | beta | Delegated |  | TeamworkTag.Read (Delegated) |  |
 | DELETE | `/teams/{id}/channels/{id}/tags/{id}/members/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/tags` | v1.0, beta | Delegated |  | TeamworkTag.Read (Delegated) | Get-MgTeamTag, Get-MgBetaTeamTag |
@@ -72599,6 +72623,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | PATCH | `/teams/{id}/tags/{id}` | v1.0, beta | Delegated | Delegated |  | Update-MgTeamTag, Update-MgBetaTeamTag |
 | DELETE | `/teams/{id}/tags/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgTeamTag, Remove-MgBetaTeamTag |
 | GET | `/teams/{id}/tags/{id}/members` | v1.0, beta | Delegated |  | TeamworkTag.Read (Delegated) | Get-MgTeamTagMember, Get-MgBetaTeamTagMember |
+| POST | `/teams/{id}/tags/{id}/members` | v1.0, beta | Delegated | Delegated |  | New-MgTeamTagMember, New-MgBetaTeamTagMember |
 | GET | `/teams/{id}/tags/{id}/members/{id}` | v1.0, beta | Delegated |  | TeamworkTag.Read (Delegated) | Get-MgTeamTagMember, Get-MgBetaTeamTagMember |
 | DELETE | `/teams/{id}/tags/{id}/members/{id}` | v1.0, beta | Delegated | Delegated |  | Remove-MgTeamTagMember, Remove-MgBetaTeamTagMember |
 
