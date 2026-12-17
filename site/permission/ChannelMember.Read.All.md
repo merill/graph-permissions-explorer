@@ -3,7 +3,7 @@
 > Read the members of channels, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ChannelMember.Read.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 
@@ -61,6 +61,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [callRecord](https://learn.microsoft.com/graph/api/resources/callrecords-callrecord?view=graph-rest-1.0)
 - [callTranscript](https://learn.microsoft.com/graph/api/resources/calltranscript?view=graph-rest-1.0)
 - [channel](https://learn.microsoft.com/graph/api/resources/channel?view=graph-rest-1.0)
+- [channelJoinRequest](https://learn.microsoft.com/graph/api/resources/channeljoinrequest?view=graph-rest-1.0)
 - [chat](https://learn.microsoft.com/graph/api/resources/chat?view=graph-rest-1.0)
 - [chatMessage](https://learn.microsoft.com/graph/api/resources/chatmessage?view=graph-rest-1.0)
 - [contact](https://learn.microsoft.com/graph/api/resources/contact?view=graph-rest-1.0)

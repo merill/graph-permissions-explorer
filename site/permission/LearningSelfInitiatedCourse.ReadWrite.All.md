@@ -3,7 +3,7 @@
 > Allows the app to create, update, read and delete all self-initiated courses in the organization's directory, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LearningSelfInitiatedCourse.ReadWrite.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 

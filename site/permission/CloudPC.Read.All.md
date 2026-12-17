@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/CloudPC.Read.All.html
 Last changed: 2026-12-16 (10 APIs added, 5 removed)
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 

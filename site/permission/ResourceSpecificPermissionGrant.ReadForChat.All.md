@@ -3,7 +3,7 @@
 > Allows the app to read the resource specific permissions granted on the chat without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ResourceSpecificPermissionGrant.ReadForChat.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 

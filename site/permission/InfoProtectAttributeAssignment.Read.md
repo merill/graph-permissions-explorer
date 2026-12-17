@@ -3,7 +3,7 @@
 > Allows the app to read the attribute values the signed-in user can apply to a document.
 
 Source: https://graphpermissions.merill.net/permission/InfoProtectAttributeAssignment.Read.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 

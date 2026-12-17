@@ -3,7 +3,7 @@
 > Add and remove members from channels, on behalf of the signed-in user. Also allows changing a member's role, for example from owner to non-owner.
 
 Source: https://graphpermissions.merill.net/permission/ChannelMember.ReadWrite.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 
@@ -56,6 +56,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [aadUserConversationMember](https://learn.microsoft.com/graph/api/resources/aaduserconversationmember?view=graph-rest-1.0)
 - [channel](https://learn.microsoft.com/graph/api/resources/channel?view=graph-rest-1.0)
+- [channelJoinRequest](https://learn.microsoft.com/graph/api/resources/channeljoinrequest?view=graph-rest-1.0)
+- [channelJoinRequestActionResult](https://learn.microsoft.com/graph/api/resources/channeljoinrequestactionresult?view=graph-rest-1.0)
 - [chatMessage](https://learn.microsoft.com/graph/api/resources/chatmessage?view=graph-rest-1.0)
 - [conversationMember](https://learn.microsoft.com/graph/api/resources/conversationmember?view=graph-rest-1.0)
 - [sharedWithChannelTeamInfo](https://learn.microsoft.com/graph/api/resources/sharedwithchannelteaminfo?view=graph-rest-1.0)

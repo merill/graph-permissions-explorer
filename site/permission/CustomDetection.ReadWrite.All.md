@@ -3,7 +3,7 @@
 > Allows the app to read and write custom detection rules on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CustomDetection.ReadWrite.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 
@@ -44,6 +44,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [alert](https://learn.microsoft.com/graph/api/resources/security-alert?view=graph-rest-1.0)
 - [detectionAction](https://learn.microsoft.com/graph/api/resources/security-detectionaction?view=graph-rest-1.0)
 - [detectionRule](https://learn.microsoft.com/graph/api/resources/security-detectionrule?view=graph-rest-1.0)
+- [entityMapping](https://learn.microsoft.com/graph/api/resources/security-entitymapping?view=graph-rest-1.0)
 - [entityMappingConfiguration](https://learn.microsoft.com/graph/api/resources/security-entitymappingconfiguration?view=graph-rest-1.0)
 - [queryCondition](https://learn.microsoft.com/graph/api/resources/security-querycondition?view=graph-rest-1.0)
 - [ruleSchedule](https://learn.microsoft.com/graph/api/resources/security-ruleschedule?view=graph-rest-1.0)

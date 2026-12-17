@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's application configuration policies on behalf of the signed-in user.  This includes policies such as activityBasedTimeoutPolicy, claimsMappingPolicy, homeRealmDiscoveryPolicy,  tokenIssuancePolicy and tokenLifetimePolicy.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.ApplicationConfiguration.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 
@@ -138,10 +138,12 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [activityBasedTimeoutPolicy](https://learn.microsoft.com/graph/api/resources/activitybasedtimeoutpolicy?view=graph-rest-1.0)
 - [application](https://learn.microsoft.com/graph/api/resources/application?view=graph-rest-1.0)
 - [appManagementApplicationConfiguration](https://learn.microsoft.com/graph/api/resources/appmanagementapplicationconfiguration?view=graph-rest-1.0)
+- [appManagementServicePrincipalConfiguration](https://learn.microsoft.com/graph/api/resources/appmanagementserviceprincipalconfiguration?view=graph-rest-1.0)
 - [authenticationListener](https://learn.microsoft.com/graph/api/resources/authenticationlistener?view=graph-rest-1.0)
 - [authenticationSourceFilter](https://learn.microsoft.com/graph/api/resources/authenticationsourcefilter?view=graph-rest-1.0)
 - [b2xIdentityUserFlow](https://learn.microsoft.com/graph/api/resources/b2xidentityuserflow?view=graph-rest-1.0)
 - [claimsMappingPolicy](https://learn.microsoft.com/graph/api/resources/claimsmappingpolicy?view=graph-rest-1.0)
+- [customAppManagementConfiguration](https://learn.microsoft.com/graph/api/resources/customappmanagementconfiguration?view=graph-rest-1.0)
 - [customClaimBase](https://learn.microsoft.com/graph/api/resources/customclaimbase?view=graph-rest-1.0)
 - [customClaimsPolicy](https://learn.microsoft.com/graph/api/resources/customclaimspolicy?view=graph-rest-1.0)
 - [homeRealmDiscoveryPolicy](https://learn.microsoft.com/graph/api/resources/homerealmdiscoverypolicy?view=graph-rest-1.0)
@@ -149,5 +151,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [policyBase](https://learn.microsoft.com/graph/api/resources/policybase?view=graph-rest-1.0)
 - [redirectUriConfiguration](https://learn.microsoft.com/graph/api/resources/redirecturiconfiguration?view=graph-rest-1.0)
 - [servicePrincipal](https://learn.microsoft.com/graph/api/resources/serviceprincipal?view=graph-rest-1.0)
+- [servicePrincipalCredentialConfiguration](https://learn.microsoft.com/graph/api/resources/serviceprincipalcredentialconfiguration?view=graph-rest-1.0)
 - [tokenIssuancePolicy](https://learn.microsoft.com/graph/api/resources/tokenissuancepolicy?view=graph-rest-1.0)
 - [tokenLifetimePolicy](https://learn.microsoft.com/graph/api/resources/tokenlifetimepolicy?view=graph-rest-1.0)

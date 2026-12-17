@@ -3,7 +3,7 @@
 > Allows the app to evaluate resource policies, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ResourcePolicyEvaluation.Read.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 
@@ -38,4 +38,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [fetchResponse](https://learn.microsoft.com/graph/api/resources/fetchresponse?view=graph-rest-1.0)
 - [json](https://learn.microsoft.com/graph/api/resources/json?view=graph-rest-1.0)
 - [policiesEvaluationResult](https://learn.microsoft.com/graph/api/resources/policiesevaluationresult?view=graph-rest-1.0)
+- [privilegedReadSetting](https://learn.microsoft.com/graph/api/resources/privilegedreadsetting?view=graph-rest-1.0)
 - [resourcePolicyRoot](https://learn.microsoft.com/graph/api/resources/resourcepolicyroot?view=graph-rest-1.0)

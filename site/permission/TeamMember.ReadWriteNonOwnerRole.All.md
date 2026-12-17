@@ -3,7 +3,7 @@
 > Add and remove members from all teams, on behalf of the signed-in user. Does not allow adding or removing a member with the owner role. Additionally, does not allow the app to elevate an existing member to the owner role.
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.ReadWriteNonOwnerRole.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 
@@ -44,3 +44,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [channel](https://learn.microsoft.com/graph/api/resources/channel?view=graph-rest-1.0)
 - [conversationMember](https://learn.microsoft.com/graph/api/resources/conversationmember?view=graph-rest-1.0)
 - [team](https://learn.microsoft.com/graph/api/resources/team?view=graph-rest-1.0)
+- [teamJoinRequest](https://learn.microsoft.com/graph/api/resources/teamjoinrequest?view=graph-rest-1.0)
+- [teamJoinRequestActionResult](https://learn.microsoft.com/graph/api/resources/teamjoinrequestactionresult?view=graph-rest-1.0)

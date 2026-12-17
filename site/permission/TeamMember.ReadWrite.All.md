@@ -3,7 +3,7 @@
 > Add and remove members from teams, on behalf of the signed-in user. Also allows changing a member's role, for example from owner to non-owner.
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.ReadWrite.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 
@@ -83,6 +83,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [subscription](https://learn.microsoft.com/graph/api/resources/subscription?view=graph-rest-1.0)
 - [swapShiftsChangeRequest](https://learn.microsoft.com/graph/api/resources/swapshiftschangerequest?view=graph-rest-1.0)
 - [team](https://learn.microsoft.com/graph/api/resources/team?view=graph-rest-1.0)
+- [teamJoinRequest](https://learn.microsoft.com/graph/api/resources/teamjoinrequest?view=graph-rest-1.0)
+- [teamJoinRequestActionResult](https://learn.microsoft.com/graph/api/resources/teamjoinrequestactionresult?view=graph-rest-1.0)
 - [timeOffRequest](https://learn.microsoft.com/graph/api/resources/timeoffrequest?view=graph-rest-1.0)
 - [todoTask](https://learn.microsoft.com/graph/api/resources/todotask?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)

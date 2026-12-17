@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/CloudPC.ReadWrite.All.html
 Last changed: 2026-12-16 (16 APIs added, 5 removed)
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 
@@ -102,7 +102,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/poweron` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/devicemanagement/virtualendpoint/cloudpcs/{id}/reassignpolicy` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/reboot` | v1.0 | Application, Delegated | Application, Delegated |  | Restart-MgDeviceManagementVirtualEndpointCloudPc |
-| POST | `/devicemanagement/virtualendpoint/cloudpcs/{id}/relocate` | beta | Application, Delegated | Application, Delegated |  |  |
+| POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/relocate` | beta | Application, Delegated | Application, Delegated |  |  |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/rename` | v1.0 | Application, Delegated | Application, Delegated |  | Rename-MgDeviceManagementVirtualEndpointCloudPc |
 | POST | `/devicemanagement/virtualendpoint/cloudpcs/{id}/reprovision` | v1.0, beta | Application, Delegated | Application, Delegated |  | Invoke-MgReprovisionDeviceManagementVirtualEndpointCloudPc |
 | POST | `/deviceManagement/virtualEndpoint/cloudPCs/{id}/resize` | v1.0, beta | Application, Delegated | Application, Delegated |  | Resize-MgDeviceManagementVirtualEndpointCloudPc |

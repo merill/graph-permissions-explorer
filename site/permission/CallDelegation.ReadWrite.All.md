@@ -3,7 +3,7 @@
 > Allows the app to read and write delegation settings of you
 
 Source: https://graphpermissions.merill.net/permission/CallDelegation.ReadWrite.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 

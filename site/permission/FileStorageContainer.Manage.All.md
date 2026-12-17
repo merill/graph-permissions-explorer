@@ -3,7 +3,7 @@
 > Allows the application to utilize the file storage container administration capabilities on behalf of an administrator user.
 
 Source: https://graphpermissions.merill.net/permission/FileStorageContainer.Manage.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 

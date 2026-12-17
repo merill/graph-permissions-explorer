@@ -3,7 +3,7 @@
 > Allows the app to create, read, update and delete internal federation configuration for a domain.
 
 Source: https://graphpermissions.merill.net/permission/Domain-InternalFederation.ReadWrite.All.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 

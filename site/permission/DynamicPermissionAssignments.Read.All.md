@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/DynamicPermissionAssignments.Read.All.html
 Last changed: 2026-12-16 (2 APIs added)
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 

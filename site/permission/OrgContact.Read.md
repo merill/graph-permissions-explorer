@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/OrgContact.Read.html
-Data checked: 2026-12-16
+Data checked: 2026-12-17
 
 ## Permission types
 
