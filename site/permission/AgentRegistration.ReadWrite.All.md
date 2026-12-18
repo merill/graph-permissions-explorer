@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/AgentRegistration.ReadWrite.All.html
 Last changed: 2026-12-16 (4 moved to v1.0)
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 

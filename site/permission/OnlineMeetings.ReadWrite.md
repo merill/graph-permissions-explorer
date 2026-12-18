@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/OnlineMeetings.ReadWrite.html
 Last changed: 2026-12-05 (16 APIs added)
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 

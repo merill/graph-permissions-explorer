@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/ThreatHunting.ReadWrite.All.html
 Last changed: 2026-12-16 (5 APIs added)
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 
@@ -31,7 +31,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | GET | `/security/getHuntingSchemaTables` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
-| GET | `/security/getHuntingSchemaTables(workspaceId={id})` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
+| GET | `/security/getHuntingSchemaTables(workspaceId={id})` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) | Get-MgBetaSecurityHuntingSchemaTable |
 | GET | `/security/getrunhuntingquery` | beta | Application, Delegated |  | ThreatHunting.Read.All (Application) |  |
 | PATCH | `/security/huntingsavedfunctions` | beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/security/huntingsavedfunctions` | beta | Application, Delegated | Application, Delegated |  |  |

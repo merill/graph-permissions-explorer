@@ -3,7 +3,7 @@
 > Allows the app to read all One Drive service activity, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ServiceActivity-OneDrive.Read.All.html
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 

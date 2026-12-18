@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/CloudPC.ReadWrite.All.html
 Last changed: 2026-12-16 (16 APIs added, 5 removed)
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 
@@ -403,5 +403,4 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [microsoftManagedDesktop](https://learn.microsoft.com/graph/api/resources/microsoftmanageddesktop?view=graph-rest-1.0)
 - [unifiedRoleAssignment](https://learn.microsoft.com/graph/api/resources/unifiedroleassignment?view=graph-rest-1.0)
 - [unifiedRoleAssignmentMultiple](https://learn.microsoft.com/graph/api/resources/unifiedroleassignmentmultiple?view=graph-rest-1.0)
-- [unifiedRoleDefinition](https://learn.microsoft.com/graph/api/resources/unifiedroledefinition?view=graph-rest-1.0)
 - [unifiedRolePermission](https://learn.microsoft.com/graph/api/resources/unifiedrolepermission?view=graph-rest-1.0)

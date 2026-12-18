@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.All.html
 Last changed: 2026-12-16 (2 APIs added)
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 
@@ -270,7 +270,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [homeRealmDiscoveryPolicy](https://learn.microsoft.com/graph/api/resources/homerealmdiscoverypolicy?view=graph-rest-1.0)
 - [identitySecurityDefaultsEnforcementPolicy](https://learn.microsoft.com/graph/api/resources/identitysecuritydefaultsenforcementpolicy?view=graph-rest-1.0)
 - [invokeUserFlowListener](https://learn.microsoft.com/graph/api/resources/invokeuserflowlistener?view=graph-rest-1.0)
-- [ipNamedLocation](https://learn.microsoft.com/graph/api/resources/ipnamedlocation?view=graph-rest-1.0)
 - [ipRange](https://learn.microsoft.com/graph/api/resources/iprange?view=graph-rest-1.0)
 - [m365-cross-tenant-access-policy-overview](https://learn.microsoft.com/graph/api/resources/m365-cross-tenant-access-policy-overview?view=graph-rest-1.0)
 - [m365CapabilityBase](https://learn.microsoft.com/graph/api/resources/m365capabilitybase?view=graph-rest-1.0)

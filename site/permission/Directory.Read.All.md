@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Directory.Read.All.html
 Last changed: 2026-12-11 (8 APIs added)
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 
@@ -501,7 +501,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [tokenIssuancePolicy](https://learn.microsoft.com/graph/api/resources/tokenissuancepolicy?view=graph-rest-1.0)
 - [tokenLifetimePolicy](https://learn.microsoft.com/graph/api/resources/tokenlifetimepolicy?view=graph-rest-1.0)
 - [unifiedRoleAssignment](https://learn.microsoft.com/graph/api/resources/unifiedroleassignment?view=graph-rest-1.0)
-- [unifiedRoleDefinition](https://learn.microsoft.com/graph/api/resources/unifiedroledefinition?view=graph-rest-1.0)
 - [usageRight](https://learn.microsoft.com/graph/api/resources/usageright?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)
 - [users](https://learn.microsoft.com/graph/api/resources/users?view=graph-rest-1.0)

@@ -3,7 +3,7 @@
 > Allows the client to delete and restore agent identities on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentity.DeleteRestore.All.html
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 

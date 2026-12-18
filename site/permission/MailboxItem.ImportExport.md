@@ -3,7 +3,7 @@
 > Allows the app to export and import the user's mailbox items, on behalf of the the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/MailboxItem.ImportExport.html
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 

@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/CloudPC.Read.All.html
 Last changed: 2026-12-16 (10 APIs added, 5 removed)
-Data checked: 2026-12-17
+Data checked: 2026-12-18
 
 ## Permission types
 
@@ -241,4 +241,3 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [cloudPcOverview](https://learn.microsoft.com/graph/api/resources/managedtenants-cloudpcoverview?view=graph-rest-1.0)
 - [unifiedRoleAssignment](https://learn.microsoft.com/graph/api/resources/unifiedroleassignment?view=graph-rest-1.0)
 - [unifiedRoleAssignmentMultiple](https://learn.microsoft.com/graph/api/resources/unifiedroleassignmentmultiple?view=graph-rest-1.0)
-- [unifiedRoleDefinition](https://learn.microsoft.com/graph/api/resources/unifiedroledefinition?view=graph-rest-1.0)
