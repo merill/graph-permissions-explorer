@@ -3,7 +3,7 @@
 > Allows the app to read the properties of Cloud PCs on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CloudPC.Read.All.html
-Last changed: 2026-12-16 (10 APIs added, 5 removed)
+Last changed: 2026-12-18 (2 APIs added)
 Data checked: 2026-12-18
 
 ## Permission types
@@ -24,7 +24,7 @@ Data checked: 2026-12-18
 - Admin consent required: No
 - Microsoft privilege level: 3 (High)
 
-## APIs (152)
+## APIs (154)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -86,6 +86,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/deviceManagement/virtualEndpoint/externalPartners/{id}/retrieveDeployAgentActionResults(activityId='{id}',cloudPcId='{id}')` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/externalPartnerSettings` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaDeviceManagementVirtualEndpointExternalPartnerSetting |
 | GET | `/deviceManagement/virtualEndpoint/externalPartnerSettings/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaDeviceManagementVirtualEndpointExternalPartnerSetting |
+| GET | `/devicemanagement/virtualendpoint/flexserviceplans` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/devicemanagement/virtualendpoint/flexserviceplans/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/deviceManagement/virtualEndpoint/frontLineServicePlans` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaDeviceManagementVirtualEndpointFrontLineServicePlan |
 | GET | `/deviceManagement/virtualEndpoint/frontLineServicePlans/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaDeviceManagementVirtualEndpointFrontLineServicePlan |
 | GET | `/deviceManagement/virtualEndpoint/galleryImages` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgDeviceManagementVirtualEndpointGalleryImage, Get-MgBetaDeviceManagementVirtualEndpointGalleryImage |
