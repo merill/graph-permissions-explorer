@@ -3,7 +3,7 @@
 > Allows the app to delete and recover deleted chats, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Chat.ManageDeletion.All.html
-Data checked: 2026-12-18
+Data checked: 2026-12-19
 
 ## Permission types
 

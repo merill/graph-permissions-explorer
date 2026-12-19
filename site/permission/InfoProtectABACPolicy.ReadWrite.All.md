@@ -3,7 +3,7 @@
 > Allows the app to read and write ABAC policies in the organization's policy catalog, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/InfoProtectABACPolicy.ReadWrite.All.html
-Data checked: 2026-12-18
+Data checked: 2026-12-19
 
 ## Permission types
 

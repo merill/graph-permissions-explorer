@@ -3,8 +3,8 @@
 > Allows an app to read all service usage reports on behalf of the signed-in user.  Services that provide usage reports include Office 365 and Azure Active Directory.
 
 Source: https://graphpermissions.merill.net/permission/Reports.Read.All.html
-Last changed: 2026-12-16 (10 APIs added)
-Data checked: 2026-12-18
+Last changed: 2026-12-19 (3 APIs added, 3 removed)
+Data checked: 2026-12-19
 
 ## Permission types
 
@@ -69,9 +69,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/reports/getBrowserDistributionUserCounts(period='{id}')` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportBrowserDistributionUserCount |
 | GET | `/reports/getBrowserUserCounts(period='{id}')` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportBrowserUserCount |
 | GET | `/reports/getBrowserUserDetail(period='{id}')` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportBrowserUserDetail |
-| GET | `/reports/getclipchampactivityusercounts(period={id})` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/reports/getclipchampactivityusercountstrend(period={id})` | beta | Application, Delegated | Application, Delegated |  |  |
-| GET | `/reports/getclipchampactivityuserdetail(period={id})` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/reports/getClipchampActivityUserCounts(period='{id}')` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/reports/getClipchampActivityUserCountsTrend(period='{id}')` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/reports/getClipchampActivityUserDetail(period='{id}')` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/reports/getCredentialUsageSummary(period='{id}')` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportCredentialUsageSummary |
 | GET | `/reports/getCredentialUserRegistrationCount` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaReportCredentialUserRegistrationCount |
 | GET | `/reports/getEmailActivityCounts(period='{id}')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgReportEmailActivityCount, Get-MgBetaReportEmailActivityCount |
@@ -278,6 +278,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [printUsageByUser](https://learn.microsoft.com/graph/api/resources/printusagebyuser?view=graph-rest-1.0)
 - [relyingPartyDetailedSummary](https://learn.microsoft.com/graph/api/resources/relyingpartydetailedsummary?view=graph-rest-1.0)
 - [report](https://learn.microsoft.com/graph/api/resources/report?view=graph-rest-1.0)
+- [reportRoot](https://learn.microsoft.com/graph/api/resources/reportroot?view=graph-rest-1.0)
 - [serviceActivityValueMetric](https://learn.microsoft.com/graph/api/resources/serviceactivityvaluemetric?view=graph-rest-1.0)
 - [sharePointApiUsageDataPoint](https://learn.microsoft.com/graph/api/resources/sharepointapiusagedatapoint?view=graph-rest-1.0)
 - [userCredentialUsageDetails](https://learn.microsoft.com/graph/api/resources/usercredentialusagedetails?view=graph-rest-1.0)

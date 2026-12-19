@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/CopilotCostManagement-UserData.Read.All.html
 Last changed: 2026-12-16 (3 APIs added)
-Data checked: 2026-12-18
+Data checked: 2026-12-19
 
 ## Permission types
 

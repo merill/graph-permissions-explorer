@@ -3,7 +3,7 @@
 > Allows the app to read audit logs for events that contain information about custom security attributes, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CustomSecAttributeAuditLogs.Read.All.html
-Data checked: 2026-12-18
+Data checked: 2026-12-19
 
 ## Permission types
 

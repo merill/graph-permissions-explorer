@@ -3,7 +3,7 @@
 > Allows the app to read and write all security automation rules, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AutomationRules.ReadWrite.All.html
-Data checked: 2026-12-18
+Data checked: 2026-12-19
 
 ## Permission types
 
@@ -34,3 +34,12 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/security/automation/rules/{id}` | beta | Application, Delegated |  | AutomationRules.Read.All (Application) |  |
 | PATCH | `/security/automation/rules/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/security/automation/rules/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+
+## Data it exposes
+
+- [propertyCondition](https://learn.microsoft.com/graph/api/resources/security-automation-propertycondition?view=graph-rest-1.0)
+- [rule](https://learn.microsoft.com/graph/api/resources/security-automation-rule?view=graph-rest-1.0)
+- [ruleAction](https://learn.microsoft.com/graph/api/resources/security-automation-ruleaction?view=graph-rest-1.0)
+- [security-automation-rulecondition](https://learn.microsoft.com/graph/api/resources/security-automation-rulecondition?view=graph-rest-1.0)
+- [security-automation-rules-overview](https://learn.microsoft.com/graph/api/resources/security-automation-rules-overview?view=graph-rest-1.0)
+- [ruleTrigger](https://learn.microsoft.com/graph/api/resources/security-automation-ruletrigger?view=graph-rest-1.0)

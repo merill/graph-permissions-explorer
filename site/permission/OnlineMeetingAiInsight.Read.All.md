@@ -3,8 +3,8 @@
 > Allows the app to read all AI Insights for online meetings, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OnlineMeetingAiInsight.Read.All.html
-Last changed: 2026-12-05 (2 APIs added)
-Data checked: 2026-12-18
+Last changed: 2026-12-19 (6 moved to v1.0)
+Data checked: 2026-12-19
 
 ## Permission types
 
@@ -34,12 +34,12 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/copilot/users/{id}/onlinemeetings/{id}/aiInsights/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/onlinemeetings/{id}/aiInsights` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingAiInsight |
 | GET | `/me/onlinemeetings/{id}/aiInsights/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingAiInsight |
-| GET | `/subscriptions` | beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgBetaSubscription |
-| POST | `/subscriptions` | beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | New-MgBetaSubscription |
-| GET | `/subscriptions/{id}` | beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgBetaSubscription |
-| PATCH | `/subscriptions/{id}` | beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Update-MgBetaSubscription |
-| DELETE | `/subscriptions/{id}` | beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Remove-MgBetaSubscription |
-| POST | `/subscriptions/{id}/reauthorize` | beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Invoke-MgBetaReauthorizeSubscription |
+| GET | `/subscriptions` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgSubscription, Get-MgBetaSubscription |
+| POST | `/subscriptions` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | New-MgSubscription, New-MgBetaSubscription |
+| GET | `/subscriptions/{id}` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgSubscription, Get-MgBetaSubscription |
+| PATCH | `/subscriptions/{id}` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Update-MgSubscription, Update-MgBetaSubscription |
+| DELETE | `/subscriptions/{id}` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Remove-MgSubscription, Remove-MgBetaSubscription |
+| POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
 | GET | `/users/{id}/onlinemeetings/{id}/aiInsights` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingAiInsight |
 | GET | `/users/{id}/onlinemeetings/{id}/aiInsights/{id}` | beta | Delegated | Delegated |  | Get-MgBetaUserOnlineMeetingAiInsight |
 

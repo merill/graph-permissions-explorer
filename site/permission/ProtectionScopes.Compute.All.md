@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/ProtectionScopes.Compute.All.html
 Last changed: 2026-12-16 (1 API added)
-Data checked: 2026-12-18
+Data checked: 2026-12-19
 
 ## Permission types
 

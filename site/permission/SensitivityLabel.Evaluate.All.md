@@ -3,7 +3,7 @@
 > Allows the app to evaluate all sensitivity label.
 
 Source: https://graphpermissions.merill.net/permission/SensitivityLabel.Evaluate.All.html
-Data checked: 2026-12-18
+Data checked: 2026-12-19
 
 ## Permission types
 

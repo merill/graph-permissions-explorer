@@ -3,7 +3,7 @@
 > Allows the app to read and write the organizational branding information, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OrganizationalBranding.ReadWrite.All.html
-Data checked: 2026-12-18
+Data checked: 2026-12-19
 
 ## Permission types
 

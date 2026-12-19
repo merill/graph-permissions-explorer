@@ -3,7 +3,7 @@
 > Allows the app to read, write, and delete the user's mailbox items, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/MailboxItem.ReadWrite.html
-Data checked: 2026-12-18
+Data checked: 2026-12-19
 
 ## Permission types
 
