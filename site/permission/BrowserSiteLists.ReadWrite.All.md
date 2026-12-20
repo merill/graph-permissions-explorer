@@ -3,7 +3,7 @@
 > Allows an app to read and write the browser site lists configured for your organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/BrowserSiteLists.ReadWrite.All.html
-Data checked: 2026-12-19
+Data checked: 2026-12-20
 
 ## Permission types
 

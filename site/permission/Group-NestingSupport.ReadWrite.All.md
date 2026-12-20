@@ -3,7 +3,7 @@
 > Allows the app to read and write groups' disableNesting property on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Group-NestingSupport.ReadWrite.All.html
-Data checked: 2026-12-19
+Data checked: 2026-12-20
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read internal federation configuration for a domain.
 
 Source: https://graphpermissions.merill.net/permission/Domain-InternalFederation.Read.All.html
-Data checked: 2026-12-19
+Data checked: 2026-12-20
 
 ## Permission types
 

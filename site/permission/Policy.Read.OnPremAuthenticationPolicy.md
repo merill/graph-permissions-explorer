@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.OnPremAuthenticationPolicy.html
-Data checked: 2026-12-19
+Data checked: 2026-12-20
 
 ## Permission types
 

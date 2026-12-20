@@ -3,7 +3,7 @@
 > Allows the app to read all PSTN and direct routing call log data without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CallRecord-PstnCalls.Read.All.html
-Data checked: 2026-12-19
+Data checked: 2026-12-20
 
 ## Permission types
 

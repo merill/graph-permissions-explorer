@@ -3,7 +3,7 @@
 > Allows the app to read custom security attribute definitions for the tenant on behalf of a signed in user.
 
 Source: https://graphpermissions.merill.net/permission/CustomSecAttributeDefinition.Read.All.html
-Data checked: 2026-12-19
+Data checked: 2026-12-20
 
 ## Permission types
 

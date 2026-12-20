@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Directory.ReadWrite.All.html
 Last changed: 2026-12-11 (8 APIs added)
-Data checked: 2026-12-19
+Data checked: 2026-12-20
 
 ## Permission types
 

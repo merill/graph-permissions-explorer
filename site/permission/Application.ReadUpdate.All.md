@@ -3,7 +3,7 @@
 > Allows the app to read and update all apps in your organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Application.ReadUpdate.All.html
-Data checked: 2026-12-19
+Data checked: 2026-12-20
 
 ## Permission types
 
