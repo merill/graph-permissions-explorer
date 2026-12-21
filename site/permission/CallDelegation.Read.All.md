@@ -3,7 +3,7 @@
 > Allows the app to read delegation settings of you
 
 Source: https://graphpermissions.merill.net/permission/CallDelegation.Read.All.html
-Data checked: 2026-12-20
+Data checked: 2026-12-21
 
 ## Permission types
 

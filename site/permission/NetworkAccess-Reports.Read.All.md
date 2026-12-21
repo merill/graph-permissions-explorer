@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/NetworkAccess-Reports.Read.All.html
 Last changed: 2026-12-16 (1 API added)
-Data checked: 2026-12-20
+Data checked: 2026-12-21
 
 ## Permission types
 

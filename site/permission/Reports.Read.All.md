@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Reports.Read.All.html
 Last changed: 2026-12-19 (3 APIs added, 3 removed)
-Data checked: 2026-12-20
+Data checked: 2026-12-21
 
 ## Permission types
 
