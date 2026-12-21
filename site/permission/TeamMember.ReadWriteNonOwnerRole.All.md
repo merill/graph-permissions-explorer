@@ -3,6 +3,7 @@
 > Add and remove members from all teams, on behalf of the signed-in user. Does not allow adding or removing a member with the owner role. Additionally, does not allow the app to elevate an existing member to the owner role.
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.ReadWriteNonOwnerRole.All.html
+Last changed: 2026-12-21 (2 APIs added)
 Data checked: 2026-12-21
 
 ## Permission types
@@ -23,13 +24,15 @@ Data checked: 2026-12-21
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (7)
+## APIs (9)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | PATCH | `/teams/{id}/channels/{id}/members/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/teams/{id}/joinRequests` | beta | Delegated | Delegated |  |  |
+| GET | `/teams/{id}/joinRequests/{id}` | beta | Delegated | Delegated |  |  |
 | POST | `/teams/{id}/joinRequests/approve` | beta | Delegated | Delegated |  |  |
 | POST | `/teams/{id}/joinRequests/reject` | beta | Delegated | Delegated |  |  |
 | POST | `/teams/{id}/members` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgTeamMember, New-MgBetaTeamMember |
