@@ -49,6 +49,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [acronym](https://learn.microsoft.com/graph/api/resources/search-acronym?view=graph-rest-1.0)
+- [answerVariant](https://learn.microsoft.com/graph/api/resources/search-answervariant?view=graph-rest-1.0)
 - [search-api-answers-overview](https://learn.microsoft.com/graph/api/resources/search-api-answers-overview?view=graph-rest-1.0)
 - [bookmark](https://learn.microsoft.com/graph/api/resources/search-bookmark?view=graph-rest-1.0)
 - [qna](https://learn.microsoft.com/graph/api/resources/search-qna?view=graph-rest-1.0)

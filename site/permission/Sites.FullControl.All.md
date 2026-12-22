@@ -206,6 +206,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [BaseItem](https://learn.microsoft.com/graph/api/resources/baseitem?view=graph-rest-1.0)
+- [contentType](https://learn.microsoft.com/graph/api/resources/contenttype?view=graph-rest-1.0)
 - [createFromPageTemplate](https://learn.microsoft.com/graph/api/resources/createfromtemplate?view=graph-rest-1.0)
 - [documentSetVersion](https://learn.microsoft.com/graph/api/resources/documentsetversion?view=graph-rest-1.0)
 - [drive](https://learn.microsoft.com/graph/api/resources/drive?view=graph-rest-1.0)

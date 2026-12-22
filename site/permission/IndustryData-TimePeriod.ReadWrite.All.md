@@ -40,4 +40,3 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [referenceDefinition](https://learn.microsoft.com/graph/api/resources/industrydata-referencedefinition?view=graph-rest-1.0)
 - [yearReferenceValue](https://learn.microsoft.com/graph/api/resources/industrydata-yearreferencevalue?view=graph-rest-1.0)
-- [yearTimePeriodDefinition](https://learn.microsoft.com/graph/api/resources/industrydata-yeartimeperioddefinition?view=graph-rest-1.0)

@@ -55,7 +55,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
 - [printerCapabilities](https://learn.microsoft.com/graph/api/resources/printercapabilities?view=graph-rest-1.0)
 - [printerShare](https://learn.microsoft.com/graph/api/resources/printershare?view=graph-rest-1.0)
-- [printJob](https://learn.microsoft.com/graph/api/resources/printjob?view=graph-rest-1.0)
 - [printJobStatus](https://learn.microsoft.com/graph/api/resources/printjobstatus?view=graph-rest-1.0)
 - [printService](https://learn.microsoft.com/graph/api/resources/printservice?view=graph-rest-1.0)
 - [printServiceEndpoint](https://learn.microsoft.com/graph/api/resources/printserviceendpoint?view=graph-rest-1.0)

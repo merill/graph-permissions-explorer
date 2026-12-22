@@ -33,3 +33,4 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [channel](https://learn.microsoft.com/graph/api/resources/channel?view=graph-rest-1.0)
 - [chat](https://learn.microsoft.com/graph/api/resources/chat?view=graph-rest-1.0)
+- [chatMessage](https://learn.microsoft.com/graph/api/resources/chatmessage?view=graph-rest-1.0)

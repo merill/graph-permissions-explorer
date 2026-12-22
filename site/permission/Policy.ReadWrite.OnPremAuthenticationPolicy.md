@@ -33,6 +33,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [directoryObject](https://learn.microsoft.com/graph/api/resources/directoryobject?view=graph-rest-1.0)
-- [onPremAuthenticationPolicy](https://learn.microsoft.com/graph/api/resources/onpremauthenticationpolicy?view=graph-rest-1.0)
 - [policyBase](https://learn.microsoft.com/graph/api/resources/policybase?view=graph-rest-1.0)
 - [stsPolicy](https://learn.microsoft.com/graph/api/resources/stspolicy?view=graph-rest-1.0)

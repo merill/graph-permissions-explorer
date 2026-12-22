@@ -42,6 +42,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [application](https://learn.microsoft.com/graph/api/resources/application?view=graph-rest-1.0)
 - [deviceTemplate](https://learn.microsoft.com/graph/api/resources/devicetemplate?view=graph-rest-1.0)
+- [directoryObject](https://learn.microsoft.com/graph/api/resources/directoryobject?view=graph-rest-1.0)
 - [mutualTlsOauthConfiguration](https://learn.microsoft.com/graph/api/resources/mutualtlsoauthconfiguration?view=graph-rest-1.0)
 - [servicePrincipal](https://learn.microsoft.com/graph/api/resources/serviceprincipal?view=graph-rest-1.0)
 - [users](https://learn.microsoft.com/graph/api/resources/users?view=graph-rest-1.0)

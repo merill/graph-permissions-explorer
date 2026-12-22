@@ -51,18 +51,18 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/mailFolders/{id}/childFolders` | v1.0, beta | Application, Delegated |  | Mail.ReadWrite (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderChildFolder, Get-MgBetaUserMailFolderChildFolder |
 | GET | `/me/mailfolders/{id}/childfolders/{id}/.../messages/{id}/attachments/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/me/mailFolders/{id}/messages` | v1.0, beta | Application, Delegated |  | Mail.ReadWrite (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
-| GET | `/me/mailFolders/{id}/messages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
+| GET | `/me/mailFolders/{id}/messages/{id}` | v1.0, beta | Application, Delegated |  | Contacts.Read (Delegated) | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
 | GET | `/me/mailFolders/{id}/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
-| GET | `/me/mailFolders/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
+| GET | `/me/mailFolders/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolderMessage, Get-MgBetaUserMailFolderMessage |
 | GET | `/me/mailfolders/{id}/messages/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMailFolderMessageAttachment, Get-MgBetaUserMailFolderMessageAttachment |
 | GET | `/me/mailFolders/{id}/messages/delta` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderMessageDelta, Get-MgBetaUserMailFolderMessageDelta |
 | GET | `/me/mailFolders/{id}/operations` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserMailFolderOperation |
 | GET | `/me/mailFolders/{id}/operations/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserMailFolderOperation |
 | GET | `/me/mailFolders/delta` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderDelta, Get-MgBetaUserMailFolderDelta |
 | GET | `/me/messages` | v1.0, beta | Application, Delegated |  | Mail.ReadWrite (Application), Mail.ReadBasic (Delegated) | Get-MgUserMessage, Get-MgBetaUserMessage |
-| GET | `/me/messages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
+| GET | `/me/messages/{id}` | v1.0, beta | Application, Delegated |  | Contacts.Read (Delegated) | Get-MgUserMessage, Get-MgBetaUserMessage |
 | GET | `/me/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
-| GET | `/me/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
+| GET | `/me/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
 | GET | `/me/messages/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMessageAttachment, Get-MgBetaUserMessageAttachment |
 | GET | `/organization/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgOrganizationExtension, Get-MgBetaOrganizationExtension |
 | POST | `/search/query` | v1.0, beta | Delegated | Delegated |  | Invoke-MgQuerySearch, Invoke-MgBetaQuerySearch |
@@ -94,9 +94,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/mailFolders/{id}/operations/{id}` | beta | Application, Delegated | Application, Delegated |  | Get-MgBetaUserMailFolderOperation |
 | GET | `/users/{id}/mailFolders/delta` | v1.0, beta | Application, Delegated |  | Mail.ReadBasic.All (Application), Mail.ReadBasic (Delegated) | Get-MgUserMailFolderDelta, Get-MgBetaUserMailFolderDelta |
 | GET | `/users/{id}/messages` | v1.0, beta | Application, Delegated |  | Mail.ReadWrite (Application), Mail.ReadBasic (Delegated) | Get-MgUserMessage, Get-MgBetaUserMessage |
-| GET | `/users/{id}/messages/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
+| GET | `/users/{id}/messages/{id}` | v1.0, beta | Application, Delegated |  | Contacts.Read (Delegated) | Get-MgUserMessage, Get-MgBetaUserMessage |
 | GET | `/users/{id}/messages/{id}?$expand=multiValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
-| GET | `/users/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
+| GET | `/users/{id}/messages/{id}?$expand=singleValueExtendedProperties($filter=ideq'{id}')` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMessage, Get-MgBetaUserMessage |
 | GET | `/users/{id}/messages/{id}/attachments` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserMessageAttachment, Get-MgBetaUserMessageAttachment |
 | GET | `/users/{id}/messages/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Get-MgUserMessageExtension, Get-MgBetaUserMessageExtension |
 | GET | `/users/{id}/notes/{id}/extensions/{id}` | v1.0, beta | Application, Delegated | Delegated |  |  |

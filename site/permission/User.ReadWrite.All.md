@@ -313,7 +313,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/users/{id}/getTeamsLicensingDetails` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/users/{id}/joinedTeams` | v1.0, beta | Delegated |  | Team.ReadBasic.All (Delegated) | Get-MgUserJoinedTeam, Get-MgBetaUserJoinedTeam |
 | GET | `/users/{id}/licenseDetails` | v1.0, beta | Delegated |  | LicenseAssignment.Read.All (Delegated) | Get-MgUserLicenseDetail, Get-MgBetaUserLicenseDetail |
-| GET | `/users/{id}/manager` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgUserManager, Get-MgBetaUserManager |
+| GET | `/users/{id}/manager` | v1.0, beta | Application, Delegated | Delegated | User.Read.All (Application) | Get-MgUserManager, Get-MgBetaUserManager |
 | PUT | `/users/{id}/manager` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/users/{id}/manager` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
 | DELETE | `/users/{id}/manager/{id}/$ref` | v1.0, beta | Application, Delegated |  | AgentIdUser.ReadWrite.IdentityParentedBy (Application) |  |
@@ -486,6 +486,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [localeInfo](https://learn.microsoft.com/graph/api/resources/localeinfo?view=graph-rest-1.0)
 - [message](https://learn.microsoft.com/graph/api/resources/message?view=graph-rest-1.0)
 - [note](https://learn.microsoft.com/graph/api/resources/note?view=graph-rest-1.0)
+- [objectIdentity](https://learn.microsoft.com/graph/api/resources/objectidentity?view=graph-rest-1.0)
 - [onPremisesExtensionAttributes](https://learn.microsoft.com/graph/api/resources/onpremisesextensionattributes?view=graph-rest-1.0)
 - [opentypeextension](https://learn.microsoft.com/graph/api/resources/opentypeextension?view=graph-rest-1.0)
 - [organization](https://learn.microsoft.com/graph/api/resources/organization?view=graph-rest-1.0)
@@ -506,6 +507,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [post](https://learn.microsoft.com/graph/api/resources/post?view=graph-rest-1.0)
 - [profile](https://learn.microsoft.com/graph/api/resources/profile?view=graph-rest-1.0)
 - [profilePhoto](https://learn.microsoft.com/graph/api/resources/profilephoto?view=graph-rest-1.0)
+- [projectParticipation](https://learn.microsoft.com/graph/api/resources/projectparticipation?view=graph-rest-1.0)
 - [regionalAndLanguageSettings](https://learn.microsoft.com/graph/api/resources/regionalandlanguagesettings?view=graph-rest-1.0)
 - [relatedPerson](https://learn.microsoft.com/graph/api/resources/relatedperson?view=graph-rest-1.0)
 - [serviceInformation](https://learn.microsoft.com/graph/api/resources/serviceinformation?view=graph-rest-1.0)

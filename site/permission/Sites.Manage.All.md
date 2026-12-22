@@ -201,6 +201,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [contentModel](https://learn.microsoft.com/graph/api/resources/contentmodel?view=graph-rest-1.0)
 - [contentModelUsage](https://learn.microsoft.com/graph/api/resources/contentmodelusage?view=graph-rest-1.0)
+- [contentType](https://learn.microsoft.com/graph/api/resources/contenttype?view=graph-rest-1.0)
 - [createFromPageTemplate](https://learn.microsoft.com/graph/api/resources/createfromtemplate?view=graph-rest-1.0)
 - [documentProcessingJob](https://learn.microsoft.com/graph/api/resources/documentprocessingjob?view=graph-rest-1.0)
 - [documentSetVersion](https://learn.microsoft.com/graph/api/resources/documentsetversion?view=graph-rest-1.0)

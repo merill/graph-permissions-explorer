@@ -35,4 +35,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ## Data it exposes
 
+- [riskyServicePrincipal](https://learn.microsoft.com/graph/api/resources/riskyserviceprincipal?view=graph-rest-1.0)
 - [riskyServicePrincipalHistoryItem](https://learn.microsoft.com/graph/api/resources/riskyserviceprincipalhistoryitem?view=graph-rest-1.0)

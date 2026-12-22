@@ -185,6 +185,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [attachment](https://learn.microsoft.com/graph/api/resources/attachment?view=graph-rest-1.0)
+- [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [basetasklist](https://learn.microsoft.com/graph/api/resources/basetasklist?view=graph-rest-1.0)
 - [bucket](https://learn.microsoft.com/graph/api/resources/bucket?view=graph-rest-1.0)
 - [calendar](https://learn.microsoft.com/graph/api/resources/calendar?view=graph-rest-1.0)

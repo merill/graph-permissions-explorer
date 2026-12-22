@@ -255,7 +255,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [ediscoveryAddToReviewSetOperation](https://learn.microsoft.com/graph/api/resources/security-ediscoveryaddtoreviewsetoperation?view=graph-rest-1.0)
 - [ediscoveryCase](https://learn.microsoft.com/graph/api/resources/security-ediscoverycase?view=graph-rest-1.0)
 - [ediscoveryCaseMember](https://learn.microsoft.com/graph/api/resources/security-ediscoverycasemember?view=graph-rest-1.0)
-- [ediscoveryCaseSettings](https://learn.microsoft.com/graph/api/resources/security-ediscoverycasesettings?view=graph-rest-1.0)
 - [ediscoveryCustodian](https://learn.microsoft.com/graph/api/resources/security-ediscoverycustodian?view=graph-rest-1.0)
 - [ediscoveryEstimateOperation](https://learn.microsoft.com/graph/api/resources/security-ediscoveryestimateoperation?view=graph-rest-1.0)
 - [ediscoveryExportOperation](https://learn.microsoft.com/graph/api/resources/security-ediscoveryexportoperation?view=graph-rest-1.0)
