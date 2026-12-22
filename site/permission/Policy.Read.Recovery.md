@@ -3,7 +3,7 @@
 > Allows the application to read the organization's recovery policy on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.Recovery.html
-Data checked: 2026-12-21
+Data checked: 2026-12-22
 
 ## Permission types
 

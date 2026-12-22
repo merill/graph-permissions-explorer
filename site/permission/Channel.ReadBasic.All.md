@@ -3,7 +3,7 @@
 > Read channel names and channel descriptions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Channel.ReadBasic.All.html
-Data checked: 2026-12-21
+Data checked: 2026-12-22
 
 ## Permission types
 

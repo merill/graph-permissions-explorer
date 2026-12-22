@@ -3,7 +3,7 @@
 > Allows the app to delete Microsoft 365 Copilot conversations on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CopilotConversation.Delete.html
-Data checked: 2026-12-21
+Data checked: 2026-12-22
 
 ## Permission types
 
