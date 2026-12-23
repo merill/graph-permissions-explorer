@@ -1,6 +1,6 @@
 # CredentialProvenance.ReadWrite.All
 
-> 
+> Allows the app to read and write identity-verification provenance (Chain of Trust) on user credentials on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CredentialProvenance.ReadWrite.All.html
 Data checked: 2026-12-23
@@ -9,18 +9,18 @@ Data checked: 2026-12-23
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Read and write all credential provenance
+- Description: Allows the app to read and write identity-verification provenance (Chain of Trust) on user credentials without a signed-in user.
+- ID: 5b1d22d5-cbeb-445b-9131-ed913637fc52
 - Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
 ### Delegated
 
-- Display name: 
-- Description: 
-- ID: n/a
-- Admin consent required: No
+- Display name: Read and write credential provenance
+- Description: Allows the app to read and write identity-verification provenance (Chain of Trust) on user credentials on behalf of the signed-in user.
+- ID: ac2b85ca-15ec-4c9e-8394-dcef92d78a5d
+- Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
 ## APIs (2)

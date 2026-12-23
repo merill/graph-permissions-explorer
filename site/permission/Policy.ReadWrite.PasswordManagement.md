@@ -1,27 +1,27 @@
 # Policy.ReadWrite.PasswordManagement
 
-> **Hidden permission.** Microsoft has set it up but not released it yet. It is not on the Microsoft Graph service principal, so apps cannot request or be granted it today. It might show up in the future, or not at all. Listed for reference only.
+> Allows the application to read and update the organization's password management policy on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.PasswordManagement.html
-Last changed: 2026-12-22 (new permission)
+Last changed: 2026-12-23 (new permission)
 Data checked: 2026-12-23
 
 ## Permission types
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Read and write your organization's password management policy
+- Description: Allows the application to read and update the organization's password management policy without a signed-in user.
+- ID: 12a20b21-a3b9-4d98-8402-ceb45cb0f4b5
 - Admin consent required: Yes
 - Microsoft privilege level: unknown
 
 ### Delegated
 
-- Display name: 
-- Description: 
-- ID: n/a
-- Admin consent required: No
+- Display name: Read and write your organization's password management policy
+- Description: Allows the application to read and update the organization's password management policy on behalf of the signed-in user.
+- ID: 979045ce-25b9-49db-850c-43f63d282a44
+- Admin consent required: Yes
 - Microsoft privilege level: unknown
 
 ## APIs (0)

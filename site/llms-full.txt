@@ -3775,6 +3775,34 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ---
 
+# AiTeammate.ManageSelected
+
+> Allows the app to create AI teammates and read lifecycle operation status for selected AI teammates the signed-in user can access, on behalf of the signed-in user.
+
+Source: https://graphpermissions.merill.net/permission/AiTeammate.ManageSelected.html
+Last changed: 2026-12-23 (new permission)
+Data checked: 2026-12-23
+
+## Permission types
+
+
+### Delegated
+
+- Display name: Manage creation and lifecycle operations of selected AI teammates
+- Description: Allows the app to create AI teammates and read lifecycle operation status for selected AI teammates the signed-in user can access, on behalf of the signed-in user.
+- ID: ce7ca1e9-ddc9-4606-8872-1125dabc593e
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+## APIs (0)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+
+---
+
 # Analytics.Read
 
 > Allows the app to read the signed-in user's activity statistics, such as how much time the user has spent on emails, in meetings, or in chat sessions.
@@ -16628,7 +16656,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 # CredentialProvenance.ReadWrite.All
 
-> 
+> Allows the app to read and write identity-verification provenance (Chain of Trust) on user credentials on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CredentialProvenance.ReadWrite.All.html
 Data checked: 2026-12-23
@@ -16637,18 +16665,18 @@ Data checked: 2026-12-23
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Read and write all credential provenance
+- Description: Allows the app to read and write identity-verification provenance (Chain of Trust) on user credentials without a signed-in user.
+- ID: 5b1d22d5-cbeb-445b-9131-ed913637fc52
 - Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
 ### Delegated
 
-- Display name: 
-- Description: 
-- ID: n/a
-- Admin consent required: No
+- Display name: Read and write credential provenance
+- Description: Allows the app to read and write identity-verification provenance (Chain of Trust) on user credentials on behalf of the signed-in user.
+- ID: ac2b85ca-15ec-4c9e-8394-dcef92d78a5d
+- Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
 ## APIs (2)
@@ -42055,9 +42083,38 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ---
 
+# IdentityVerification.Read
+
+> Allows the app to read the signed-in user's identity verification status on their behalf.
+
+Source: https://graphpermissions.merill.net/permission/IdentityVerification.Read.html
+Last changed: 2026-12-23 (new permission)
+Data checked: 2026-12-23
+
+## Permission types
+
+
+### Delegated
+
+- Display name: Read your identity verification status
+- Description: Allows the app to read the signed-in user's identity verification status on their behalf.
+- ID: 1a7a9f37-571e-4ae4-89f0-b7ab88b0c41c
+- Admin consent required: No
+- Microsoft privilege level: 2 (Medium)
+
+## APIs (1)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+| GET | `/me/identityVerificationStatus` | beta | Delegated | Delegated |  |  |
+
+---
+
 # IdentityVerification.Read.All
 
-> 
+> Allows the app to read identity verification status and verification events for users in your organization on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/IdentityVerification.Read.All.html
 Last changed: 2026-12-05 (1 API added)
@@ -42067,18 +42124,18 @@ Data checked: 2026-12-23
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Read identity verification status
+- Description: Allows the app to read identity verification status and verification events for all users in your organization without a signed-in user.
+- ID: 7a49f33e-03b5-4057-8880-d584615272b4
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
 ### Delegated
 
-- Display name: 
-- Description: 
-- ID: n/a
-- Admin consent required: No
+- Display name: Read identity verification status
+- Description: Allows the app to read identity verification status and verification events for users in your organization on behalf of the signed-in user.
+- ID: 4e60629d-9e61-4231-bad2-65a4ca5c916b
+- Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
 ## APIs (2)
@@ -42098,7 +42155,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 # IdentityVerification.ReadWrite.All
 
-> 
+> Allows the app to read and update identity verification status and verification events for users in your organization on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/IdentityVerification.ReadWrite.All.html
 Last changed: 2026-12-05 (1 API added)
@@ -42108,18 +42165,18 @@ Data checked: 2026-12-23
 
 ### Application
 
-- Display name: 
-- Description: 
-- ID: n/a
+- Display name: Read and write identity verification status
+- Description: Allows the app to read and update identity verification status and verification events for all users in your organization without a signed-in user.
+- ID: f8156ad0-2dfb-423c-80bc-1faa9e353464
 - Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
 ### Delegated
 
-- Display name: 
-- Description: 
-- ID: n/a
-- Admin consent required: No
+- Display name: Read and write identity verification status
+- Description: Allows the app to read and update identity verification status and verification events for users in your organization on behalf of the signed-in user.
+- ID: b5200931-a7d5-49f6-a10a-0e1308ad01d2
+- Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
 ## APIs (7)
@@ -42128,7 +42185,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
-| GET | `/me/identityVerificationStatus` | beta | Application, Delegated |  | IdentityVerification.Read.All (Application) |  |
+| GET | `/me/identityVerificationStatus` | beta | Application, Delegated |  | IdentityVerification.Read.All (Application), IdentityVerification.Read (Delegated) |  |
 | GET | `/users/{id}/identityVerificationStatus` | beta | Application, Delegated |  | IdentityVerification.Read.All (Application) |  |
 | POST | `/users/{id}/identityVerificationStatus/verificationEvents` | beta | Application, Delegated | Application, Delegated |  |  |
 | PATCH | `/users/{id}/identityVerificationStatus/verificationEvents/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
@@ -52803,6 +52860,41 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ---
 
+# Policy.Read.PasswordManagement
+
+> Allows the application to read the organization's password management policy on behalf of the signed-in user.
+
+Source: https://graphpermissions.merill.net/permission/Policy.Read.PasswordManagement.html
+Last changed: 2026-12-23 (new permission)
+Data checked: 2026-12-23
+
+## Permission types
+
+### Application
+
+- Display name: Read your organization's password management policy
+- Description: Allows the application to read the organization's password management policy without a signed-in user.
+- ID: 1fe2dcde-7d57-48c4-abb4-2024c8318b49
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+### Delegated
+
+- Display name: Read your organization's password management policy
+- Description: Allows the application to read the organization's password management policy on behalf of the signed-in user.
+- ID: 66af3171-7391-463d-a19f-37465be46f4c
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+## APIs (0)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
+
+---
+
 # Policy.Read.PermissionGrant
 
 > Allows the app to read policies related to consent and permission grants for applications, on behalf of the signed-in user.
@@ -54157,6 +54249,41 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [onPremAuthenticationPolicy](https://learn.microsoft.com/graph/api/resources/onpremauthenticationpolicy?view=graph-rest-1.0)
 - [policyBase](https://learn.microsoft.com/graph/api/resources/policybase?view=graph-rest-1.0)
 - [stsPolicy](https://learn.microsoft.com/graph/api/resources/stspolicy?view=graph-rest-1.0)
+
+---
+
+# Policy.ReadWrite.PasswordManagement
+
+> Allows the application to read and update the organization's password management policy on behalf of the signed-in user.
+
+Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.PasswordManagement.html
+Last changed: 2026-12-23 (new permission)
+Data checked: 2026-12-23
+
+## Permission types
+
+### Application
+
+- Display name: Read and write your organization's password management policy
+- Description: Allows the application to read and update the organization's password management policy without a signed-in user.
+- ID: 12a20b21-a3b9-4d98-8402-ceb45cb0f4b5
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+### Delegated
+
+- Display name: Read and write your organization's password management policy
+- Description: Allows the application to read and update the organization's password management policy on behalf of the signed-in user.
+- ID: 979045ce-25b9-49db-850c-43f63d282a44
+- Admin consent required: Yes
+- Microsoft privilege level: unknown
+
+## APIs (0)
+
+Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
+
+| Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
+|---|---|---|---|---|---|---|
 
 ---
 
