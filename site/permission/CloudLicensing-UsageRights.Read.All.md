@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/CloudLicensing-UsageRights.Read.All.html
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 

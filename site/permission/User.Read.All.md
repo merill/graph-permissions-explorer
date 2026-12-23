@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/User.Read.All.html
 Last changed: 2026-12-05 (18 APIs added)
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 
@@ -403,7 +403,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [localeInfo](https://learn.microsoft.com/graph/api/resources/localeinfo?view=graph-rest-1.0)
 - [message](https://learn.microsoft.com/graph/api/resources/message?view=graph-rest-1.0)
 - [note](https://learn.microsoft.com/graph/api/resources/note?view=graph-rest-1.0)
-- [objectIdentity](https://learn.microsoft.com/graph/api/resources/objectidentity?view=graph-rest-1.0)
 - [offerShiftRequest](https://learn.microsoft.com/graph/api/resources/offershiftrequest?view=graph-rest-1.0)
 - [onlineMeeting](https://learn.microsoft.com/graph/api/resources/onlinemeeting?view=graph-rest-1.0)
 - [onPremisesExtensionAttributes](https://learn.microsoft.com/graph/api/resources/onpremisesextensionattributes?view=graph-rest-1.0)

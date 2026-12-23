@@ -3,7 +3,7 @@
 > Allows the app to report the signed-in user's app activity information to Microsoft Timeline.
 
 Source: https://graphpermissions.merill.net/permission/UserTimelineActivity.Write.CreatedByApp.html
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 

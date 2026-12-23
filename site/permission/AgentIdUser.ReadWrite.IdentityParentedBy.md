@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/AgentIdUser.ReadWrite.IdentityParentedBy.html
 Last changed: 2026-12-05 (29 APIs added)
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 
@@ -434,7 +434,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [physicalAddress](https://learn.microsoft.com/graph/api/resources/physicaladdress?view=graph-rest-1.0)
 - [positionDetail](https://learn.microsoft.com/graph/api/resources/positiondetail?view=graph-rest-1.0)
 - [profile](https://learn.microsoft.com/graph/api/resources/profile?view=graph-rest-1.0)
-- [projectParticipation](https://learn.microsoft.com/graph/api/resources/projectparticipation?view=graph-rest-1.0)
 - [relatedPerson](https://learn.microsoft.com/graph/api/resources/relatedperson?view=graph-rest-1.0)
 - [serviceInformation](https://learn.microsoft.com/graph/api/resources/serviceinformation?view=graph-rest-1.0)
 - [servicePrincipal](https://learn.microsoft.com/graph/api/resources/serviceprincipal?view=graph-rest-1.0)

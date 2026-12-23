@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete administrative units and manage administrative unit membership on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AdministrativeUnit.ReadWrite.All.html
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 

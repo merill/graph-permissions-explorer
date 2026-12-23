@@ -3,7 +3,7 @@
 > Allows the app to read call event information for an organization for the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CallEvents.Read.html
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 

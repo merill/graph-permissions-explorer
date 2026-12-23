@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Application.Read.All.html
 Last changed: 2026-12-16 (2 APIs added)
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 
@@ -223,6 +223,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [delegatedPermissionClassification](https://learn.microsoft.com/graph/api/resources/delegatedpermissionclassification?view=graph-rest-1.0)
 - [device](https://learn.microsoft.com/graph/api/resources/device?view=graph-rest-1.0)
 - [directory](https://learn.microsoft.com/graph/api/resources/directory?view=graph-rest-1.0)
+- [directoryObject](https://learn.microsoft.com/graph/api/resources/directoryobject?view=graph-rest-1.0)
 - [directoryRole](https://learn.microsoft.com/graph/api/resources/directoryrole?view=graph-rest-1.0)
 - [extensionproperty](https://learn.microsoft.com/graph/api/resources/extensionproperty?view=graph-rest-1.0)
 - [externalUserProfile](https://learn.microsoft.com/graph/api/resources/externaluserprofile?view=graph-rest-1.0)

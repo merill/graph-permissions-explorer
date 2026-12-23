@@ -3,7 +3,7 @@
 > Allows the app to read the threat submissions and threat submission policies owned by the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ThreatSubmission.Read.html
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 

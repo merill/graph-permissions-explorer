@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/User.ReadWrite.html
 Last changed: 2026-12-05 (26 APIs added)
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 
@@ -446,7 +446,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [post](https://learn.microsoft.com/graph/api/resources/post?view=graph-rest-1.0)
 - [profile](https://learn.microsoft.com/graph/api/resources/profile?view=graph-rest-1.0)
 - [profilePhoto](https://learn.microsoft.com/graph/api/resources/profilephoto?view=graph-rest-1.0)
-- [projectParticipation](https://learn.microsoft.com/graph/api/resources/projectparticipation?view=graph-rest-1.0)
 - [regionalAndLanguageSettings](https://learn.microsoft.com/graph/api/resources/regionalandlanguagesettings?view=graph-rest-1.0)
 - [relatedPerson](https://learn.microsoft.com/graph/api/resources/relatedperson?view=graph-rest-1.0)
 - [serviceInformation](https://learn.microsoft.com/graph/api/resources/serviceinformation?view=graph-rest-1.0)

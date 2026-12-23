@@ -3,7 +3,7 @@
 > Allows the app to read and write time period definitions on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/IndustryData-TimePeriod.ReadWrite.All.html
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 
@@ -40,3 +40,4 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 - [referenceDefinition](https://learn.microsoft.com/graph/api/resources/industrydata-referencedefinition?view=graph-rest-1.0)
 - [yearReferenceValue](https://learn.microsoft.com/graph/api/resources/industrydata-yearreferencevalue?view=graph-rest-1.0)
+- [yearTimePeriodDefinition](https://learn.microsoft.com/graph/api/resources/industrydata-yeartimeperioddefinition?view=graph-rest-1.0)

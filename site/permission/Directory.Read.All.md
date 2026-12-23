@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Directory.Read.All.html
 Last changed: 2026-12-11 (8 APIs added)
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 
@@ -448,6 +448,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [delegatedPermissionClassification](https://learn.microsoft.com/graph/api/resources/delegatedpermissionclassification?view=graph-rest-1.0)
 - [device](https://learn.microsoft.com/graph/api/resources/device?view=graph-rest-1.0)
 - [directoryAudit](https://learn.microsoft.com/graph/api/resources/directoryaudit?view=graph-rest-1.0)
+- [directoryObject](https://learn.microsoft.com/graph/api/resources/directoryobject?view=graph-rest-1.0)
 - [directoryObjectPartnerReference](https://learn.microsoft.com/graph/api/resources/directoryobjectpartnerreference?view=graph-rest-1.0)
 - [directoryRole](https://learn.microsoft.com/graph/api/resources/directoryrole?view=graph-rest-1.0)
 - [directoryRoleTemplate](https://learn.microsoft.com/graph/api/resources/directoryroletemplate?view=graph-rest-1.0)

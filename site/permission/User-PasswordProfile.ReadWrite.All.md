@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/User-PasswordProfile.ReadWrite.All.html
 Last changed: 2026-12-05 (1 API added)
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 
@@ -44,7 +44,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [assignedLicense](https://learn.microsoft.com/graph/api/resources/assignedlicense?view=graph-rest-1.0)
 - [customSecurityAttributeValue](https://learn.microsoft.com/graph/api/resources/customsecurityattributevalue?view=graph-rest-1.0)
 - [employeeOrgData](https://learn.microsoft.com/graph/api/resources/employeeorgdata?view=graph-rest-1.0)
-- [objectIdentity](https://learn.microsoft.com/graph/api/resources/objectidentity?view=graph-rest-1.0)
 - [onPremisesExtensionAttributes](https://learn.microsoft.com/graph/api/resources/onpremisesextensionattributes?view=graph-rest-1.0)
 - [organization](https://learn.microsoft.com/graph/api/resources/organization?view=graph-rest-1.0)
 - [passwordProfile](https://learn.microsoft.com/graph/api/resources/passwordprofile?view=graph-rest-1.0)

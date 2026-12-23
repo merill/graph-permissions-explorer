@@ -3,7 +3,7 @@
 > Allows the app to read the user's mailbox folders, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/MailboxFolder.Read.html
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 

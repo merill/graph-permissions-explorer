@@ -3,7 +3,7 @@
 > Allows the app to get sensitivity labels.
 
 Source: https://graphpermissions.merill.net/permission/SensitivityLabel.Read.html
-Data checked: 2026-12-22
+Data checked: 2026-12-23
 
 ## Permission types
 
