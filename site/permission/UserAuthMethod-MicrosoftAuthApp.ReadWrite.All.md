@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-MicrosoftAuthApp.ReadWrite.All.html
 Last changed: 2026-12-05 (6 APIs added)
-Data checked: 2026-12-23
+Data checked: 2026-12-24
 
 ## Permission types
 
@@ -32,7 +32,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/me/authentication/microsoftAuthenticatorMethods` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
 | GET | `/me/authentication/microsoftAuthenticatorMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgUserAuthenticationMicrosoftAuthenticatorMethod, Get-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
-| DELETE | `/me/authentication/microsoftAuthenticatorMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgUserAuthenticationMicrosoftAuthenticatorMethod, Remove-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
+| DELETE | `/me/authentication/microsoftAuthenticatorMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgUserAuthenticationMicrosoftAuthenticatorMethod, Remove-MgBetaUserAuthenticationMicrosoftAuthenticatorMethod |
 | GET | `/me/authentication/passwordlessMicrosoftAuthenticatorMethods` | beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |
 | GET | `/me/authentication/passwordlessMicrosoftAuthenticatorMethods/{id}` | beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthMethod-MicrosoftAuthApp.Read (Delegated) | Get-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |
 | DELETE | `/me/authentication/passwordlessMicrosoftAuthenticatorMethods/{id}` | beta | Application, Delegated |  | UserAuthenticationMethod.ReadWrite (Delegated) | Remove-MgBetaUserAuthenticationPasswordlessMicrosoftAuthenticatorMethod |

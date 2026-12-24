@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/UserAuthenticationMethod.ReadWrite.All.html
 Last changed: 2026-12-16 (6 APIs added)
-Data checked: 2026-12-23
+Data checked: 2026-12-24
 
 ## Permission types
 
@@ -40,7 +40,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/authentication/emailMethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | PATCH | `/me/authentication/emailmethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.ReadWrite (Delegated) | Update-MgUserAuthenticationEmailMethod, Update-MgBetaUserAuthenticationEmailMethod |
 | GET | `/me/authentication/emailMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
-| DELETE | `/me/authentication/emailMethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserAuthenticationEmailMethod, Remove-MgBetaUserAuthenticationEmailMethod |
+| DELETE | `/me/authentication/emailMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.ReadWrite (Delegated) | Remove-MgUserAuthenticationEmailMethod, Remove-MgBetaUserAuthenticationEmailMethod |
 | GET | `/me/authentication/externalAuthenticationMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-External.Read.All (Application), UserAuthMethod-External.Read (Delegated) | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |
 | GET | `/me/authentication/externalAuthenticationMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-External.Read.All (Application), UserAuthMethod-External.Read (Delegated) | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |
 | POST | `/me/authentication/fido2Methods` | v1.0 | Application, Delegated |  | UserAuthMethod-Passkey.ReadWrite.All (Application), UserAuthMethod-Passkey.ReadWrite (Delegated) |  |
@@ -102,10 +102,10 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/authentication/applicationPushMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.Read.All (Application), UserAuthenticationMethod.Read (Delegated) |  |
 | DELETE | `/users/{id}/authentication/applicationPushMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthenticationMethod.ReadWrite (Delegated) |  |
 | GET | `/users/{id}/authentication/emailmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Email.Read.All (Application), UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
-| POST | `/users/{id}/authentication/emailMethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Email.ReadWrite (Delegated) | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
+| POST | `/users/{id}/authentication/emailMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Email.ReadWrite.All (Application), UserAuthMethod-Email.ReadWrite (Delegated) | New-MgUserAuthenticationEmailMethod, New-MgBetaUserAuthenticationEmailMethod |
 | GET | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Email.Read.All (Application), UserAuthMethod-Email.Read (Delegated) | Get-MgUserAuthenticationEmailMethod, Get-MgBetaUserAuthenticationEmailMethod |
 | DELETE | `/users/{id}/authentication/emailmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Email.ReadWrite.All (Application), UserAuthMethod-Email.ReadWrite (Delegated) | Remove-MgUserAuthenticationEmailMethod, Remove-MgBetaUserAuthenticationEmailMethod |
-| PATCH | `/users/{id}/authentication/emailMethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Update-MgUserAuthenticationEmailMethod, Update-MgBetaUserAuthenticationEmailMethod |
+| PATCH | `/users/{id}/authentication/emailMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Email.ReadWrite.All (Application), UserAuthMethod-Email.ReadWrite (Delegated) | Update-MgUserAuthenticationEmailMethod, Update-MgBetaUserAuthenticationEmailMethod |
 | GET | `/users/{id}/authentication/externalauthenticationmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-External.Read.All (Application), UserAuthMethod-External.Read (Delegated) | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |
 | POST | `/users/{id}/authentication/externalAuthenticationMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-External.ReadWrite.All (Application), UserAuthMethod-External.ReadWrite (Delegated) | New-MgUserAuthenticationExternalAuthenticationMethod, New-MgBetaUserAuthenticationExternalAuthenticationMethod |
 | GET | `/users/{id}/authentication/externalauthenticationmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-External.Read.All (Application), UserAuthMethod-External.Read (Delegated) | Get-MgUserAuthenticationExternalAuthenticationMethod, Get-MgBetaUserAuthenticationExternalAuthenticationMethod |
@@ -147,11 +147,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/users/{id}/authentication/passwordmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Password.Read.All (Application), UserAuthMethod-Password.Read (Delegated) | Get-MgUserAuthenticationPasswordMethod, Get-MgBetaUserAuthenticationPasswordMethod |
 | POST | `/users/{id}/authentication/passwordmethods/{id}/resetpassword` | v1.0, beta | Delegated |  | UserAuthMethod-Password.ReadWrite.All (Delegated) |  |
 | GET | `/users/{id}/authentication/phonemethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.Read.All (Application), UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
-| POST | `/users/{id}/authentication/phoneMethods` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Phone.ReadWrite (Delegated) | New-MgUserAuthenticationPhoneMethod, New-MgBetaUserAuthenticationPhoneMethod |
+| POST | `/users/{id}/authentication/phoneMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.ReadWrite.All (Application), UserAuthMethod-Phone.ReadWrite (Delegated) | New-MgUserAuthenticationPhoneMethod, New-MgBetaUserAuthenticationPhoneMethod |
 | GET | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.Read.All (Application), UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
 | PUT | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Delegated | Delegated |  |  |
 | DELETE | `/users/{id}/authentication/phonemethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.ReadWrite.All (Application), UserAuthMethod-Phone.ReadWrite (Delegated) | Remove-MgUserAuthenticationPhoneMethod, Remove-MgBetaUserAuthenticationPhoneMethod |
-| PATCH | `/users/{id}/authentication/phoneMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Phone.ReadWrite (Delegated) | Update-MgUserAuthenticationPhoneMethod, Update-MgBetaUserAuthenticationPhoneMethod |
+| PATCH | `/users/{id}/authentication/phoneMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.ReadWrite.All (Application), UserAuthMethod-Phone.ReadWrite (Delegated) | Update-MgUserAuthenticationPhoneMethod, Update-MgBetaUserAuthenticationPhoneMethod |
 | POST | `/users/{id}/authentication/phonemethods/{id}/disablesmssignin` | v1.0 | Application, Delegated |  | UserAuthMethod-Phone.ReadWrite.All (Application), UserAuthMethod-Phone.ReadWrite (Delegated) | Disable-MgUserAuthenticationPhoneMethodSmsSignIn |
 | POST | `/users/{id}/authentication/phonemethods/{id}/enablesmssignin` | v1.0 | Application, Delegated |  | UserAuthMethod-Phone.ReadWrite.All (Application), UserAuthMethod-Phone.ReadWrite (Delegated) | Enable-MgUserAuthenticationPhoneMethodSmsSignIn |
 | GET | `/users/{id}/authentication/platformCredentialMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-PlatformCred.Read.All (Application), UserAuthMethod-PlatformCred.Read (Delegated) | Get-MgUserAuthenticationPlatformCredentialMethod, Get-MgBetaUserAuthenticationPlatformCredentialMethod |

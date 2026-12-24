@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-Phone.ReadWrite.All.html
 Last changed: 2026-12-05 (7 APIs added)
-Data checked: 2026-12-23
+Data checked: 2026-12-24
 
 ## Permission types
 
@@ -34,7 +34,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/me/authentication/phoneMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.Read.All (Application), UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
 | PATCH | `/me/authentication/phonemethods/{id}` | v1.0, beta | Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | Update-MgUserAuthenticationPhoneMethod, Update-MgBetaUserAuthenticationPhoneMethod |
 | GET | `/me/authentication/phoneMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.Read.All (Application), UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |
-| DELETE | `/me/authentication/phoneMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.ReadWrite (Delegated) | Remove-MgUserAuthenticationPhoneMethod, Remove-MgBetaUserAuthenticationPhoneMethod |
+| DELETE | `/me/authentication/phoneMethods/{id}` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Phone.ReadWrite (Delegated) | Remove-MgUserAuthenticationPhoneMethod, Remove-MgBetaUserAuthenticationPhoneMethod |
 | POST | `/me/authentication/phoneMethods/{id}/disableSmsSignIn` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Phone.ReadWrite (Delegated) | Disable-MgUserAuthenticationPhoneMethodSmsSignIn |
 | POST | `/me/authentication/phoneMethods/{id}/enableSmsSignIn` | v1.0, beta | Application, Delegated | Application | UserAuthMethod-Phone.ReadWrite (Delegated) | Enable-MgUserAuthenticationPhoneMethodSmsSignIn |
 | GET | `/users/{id}/authentication/phonemethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-Phone.Read.All (Application), UserAuthMethod-Phone.Read (Delegated) | Get-MgUserAuthenticationPhoneMethod, Get-MgBetaUserAuthenticationPhoneMethod |

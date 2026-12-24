@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/AppRegistration.DeleteRestore.All.html
 Last changed: 2026-12-16 (new permission)
-Data checked: 2026-12-23
+Data checked: 2026-12-24
 
 ## Permission types
 

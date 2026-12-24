@@ -3,7 +3,8 @@
 > Read the members of teams, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.Read.All.html
-Data checked: 2026-12-23
+Last changed: 2026-12-24 (2 removed)
+Data checked: 2026-12-24
 
 ## Permission types
 
@@ -23,7 +24,7 @@ Data checked: 2026-12-23
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (11)
+## APIs (9)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -36,8 +37,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | DELETE | `/subscriptions/{id}` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Remove-MgSubscription, Remove-MgBetaSubscription |
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
 | GET | `/subscriptions/getVapidPublicKey` | v1.0, beta | Application, Delegated | Delegated | ChatMember.Read.Chat (Application) | Get-MgSubscriptionVapidPublicKey, Get-MgBetaSubscriptionVapidPublicKey |
-| GET | `/teams/{id}/joinRequests` | beta | Delegated | Delegated |  |  |
-| GET | `/teams/{id}/joinRequests/{id}` | beta | Delegated | Delegated |  |  |
 | GET | `/teams/{id}/members` | v1.0, beta | Application, Delegated | Delegated | TeamMember.Read.Group (Application) | Get-MgTeamMember, Get-MgBetaTeamMember |
 | GET | `/teams/{id}/members/{id}` | v1.0, beta | Application, Delegated | Delegated | TeamMember.Read.Group (Application) | Get-MgTeamMember, Get-MgBetaTeamMember |
 
@@ -72,7 +71,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [subscription](https://learn.microsoft.com/graph/api/resources/subscription?view=graph-rest-1.0)
 - [swapShiftsChangeRequest](https://learn.microsoft.com/graph/api/resources/swapshiftschangerequest?view=graph-rest-1.0)
 - [team](https://learn.microsoft.com/graph/api/resources/team?view=graph-rest-1.0)
-- [teamJoinRequest](https://learn.microsoft.com/graph/api/resources/teamjoinrequest?view=graph-rest-1.0)
 - [timeOffRequest](https://learn.microsoft.com/graph/api/resources/timeoffrequest?view=graph-rest-1.0)
 - [todoTask](https://learn.microsoft.com/graph/api/resources/todotask?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)

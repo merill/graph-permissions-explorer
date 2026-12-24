@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-TAP.ReadWrite.All.html
 Last changed: 2026-12-05 (4 APIs added)
-Data checked: 2026-12-23
+Data checked: 2026-12-24
 
 ## Permission types
 
@@ -33,7 +33,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/authentication/temporaryaccesspassmethods` | v1.0, beta | Delegated |  | UserAuthMethod-TAP.ReadWrite (Delegated) | New-MgUserAuthenticationTemporaryAccessPassMethod, New-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | GET | `/me/authentication/temporaryAccessPassMethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-TAP.Read.All (Application), UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | GET | `/me/authentication/temporaryAccessPassMethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-TAP.Read.All (Application), UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
-| DELETE | `/me/authentication/temporaryAccessPassMethods/{id}` | v1.0, beta | Application, Delegated | Delegated |  | Remove-MgUserAuthenticationTemporaryAccessPassMethod, Remove-MgBetaUserAuthenticationTemporaryAccessPassMethod |
+| DELETE | `/me/authentication/temporaryAccessPassMethods/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Remove-MgUserAuthenticationTemporaryAccessPassMethod, Remove-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | GET | `/users/{id}/authentication/temporaryaccesspassmethods` | v1.0, beta | Application, Delegated |  | UserAuthMethod-TAP.Read.All (Application), UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | POST | `/users/{id}/authentication/temporaryAccessPassMethods` | v1.0, beta | Application, Delegated | Application, Delegated |  | New-MgUserAuthenticationTemporaryAccessPassMethod, New-MgBetaUserAuthenticationTemporaryAccessPassMethod |
 | GET | `/users/{id}/authentication/temporaryaccesspassmethods/{id}` | v1.0, beta | Application, Delegated |  | UserAuthMethod-TAP.Read.All (Application), UserAuthMethod-TAP.Read (Delegated) | Get-MgUserAuthenticationTemporaryAccessPassMethod, Get-MgBetaUserAuthenticationTemporaryAccessPassMethod |

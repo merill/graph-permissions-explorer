@@ -3,7 +3,7 @@
 > Add and remove members from teams, on behalf of the signed-in user. Also allows changing a member's role, for example from owner to non-owner.
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.ReadWrite.All.html
-Data checked: 2026-12-23
+Data checked: 2026-12-24
 
 ## Permission types
 
@@ -37,8 +37,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/subscriptions/{id}/reauthorize` | v1.0, beta | Application |  | ChatMember.Read.Chat (Application) | Invoke-MgReauthorizeSubscription, Invoke-MgBetaReauthorizeSubscription |
 | GET | `/subscriptions/getVapidPublicKey` | beta | Application |  | ChatMember.Read.Chat (Application) | Get-MgBetaSubscriptionVapidPublicKey |
 | PATCH | `/teams/{id}/channels/{id}/members/{id}` | beta | Application, Delegated |  | ChannelMember.ReadWrite.Group (Application), ChannelMember.ReadWrite.All (Delegated) |  |
-| GET | `/teams/{id}/joinRequests` | beta | Delegated |  | TeamMember.Read.All (Delegated) |  |
-| GET | `/teams/{id}/joinRequests/{id}` | beta | Delegated |  | TeamMember.Read.All (Delegated) |  |
+| GET | `/teams/{id}/joinRequests` | beta | Delegated |  | TeamMember.ReadWriteNonOwnerRole.All (Delegated) |  |
+| GET | `/teams/{id}/joinRequests/{id}` | beta | Delegated |  | TeamMember.ReadWriteNonOwnerRole.All (Delegated) |  |
 | POST | `/teams/{id}/joinRequests/approve` | beta | Delegated |  | TeamMember.ReadWriteNonOwnerRole.All (Delegated) |  |
 | POST | `/teams/{id}/joinRequests/reject` | beta | Delegated |  | TeamMember.ReadWriteNonOwnerRole.All (Delegated) |  |
 | GET | `/teams/{id}/members` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgTeamMember, Get-MgBetaTeamMember |

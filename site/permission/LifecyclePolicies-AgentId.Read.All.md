@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-AgentId.Read.All.html
 Last changed: 2026-12-17 (4 APIs added)
-Data checked: 2026-12-23
+Data checked: 2026-12-24
 
 ## Permission types
 

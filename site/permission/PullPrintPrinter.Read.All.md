@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/PullPrintPrinter.Read.All.html
 Last changed: 2026-12-11 (7 APIs added)
-Data checked: 2026-12-23
+Data checked: 2026-12-24
 
 ## Permission types
 

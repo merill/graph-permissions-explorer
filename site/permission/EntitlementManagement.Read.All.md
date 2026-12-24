@@ -3,8 +3,8 @@
 > Allows the app to read access packages and related entitlement management resources on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EntitlementManagement.Read.All.html
-Last changed: 2026-12-16 (1 API added)
-Data checked: 2026-12-23
+Last changed: 2026-12-24 (2 APIs added)
+Data checked: 2026-12-24
 
 ## Permission types
 
@@ -24,7 +24,7 @@ Data checked: 2026-12-23
 - Admin consent required: Yes
 - Microsoft privilege level: 3 (High)
 
-## APIs (104)
+## APIs (106)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -107,6 +107,8 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/identityGovernance/entitlementManagement/connectedOrganizations/{id}/internalSponsors` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgEntitlementManagementConnectedOrganizationInternalSponsor, Get-MgBetaEntitlementManagementConnectedOrganizationInternalSponsor |
 | GET | `/identitygovernance/entitlementmanagement/controlconfigurations/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgEntitlementManagementControlConfiguration, Get-MgBetaEntitlementManagementControlConfiguration |
 | GET | `/identityGovernance/entitlementManagement/controlConfigurations/endUserSettings` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identityGovernance/entitlementManagement/controlConfigurations/entraIdProtectionRiskyUserApproval` | beta | Application, Delegated | Application, Delegated |  |  |
+| GET | `/identityGovernance/entitlementManagement/controlConfigurations/insiderRiskyUserApproval` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/identitygovernance/entitlementmanagement/dynamicaccessassignments/{id}` | v1.0, beta | Delegated |  | EntitlementMgmt-SubjectAccess.ReadWrite (Delegated) |  |
 | GET | `/identitygovernance/entitlementmanagement/dynamicaccessassignments/{id}/request` | v1.0, beta | Delegated |  | EntitlementMgmt-SubjectAccess.ReadWrite (Delegated) |  |
 | GET | `/identitygovernance/entitlementmanagement/dynamicaccessassignments/filterbycurrentidentity(on={id})` | v1.0, beta | Delegated |  | EntitlementMgmt-SubjectAccess.ReadWrite (Delegated) |  |
@@ -175,9 +177,11 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [endUserSettings](https://learn.microsoft.com/graph/api/resources/endusersettings?view=graph-rest-1.0)
 - [entitlementmanagement-overview](https://learn.microsoft.com/graph/api/resources/entitlementmanagement-overview?view=graph-rest-1.0)
 - [entitlementManagementSettings](https://learn.microsoft.com/graph/api/resources/entitlementmanagementsettings?view=graph-rest-1.0)
+- [entraIdProtectionRiskyUserApproval](https://learn.microsoft.com/graph/api/resources/entraidprotectionriskyuserapproval?view=graph-rest-1.0)
 - [externalOriginResourceConnector](https://learn.microsoft.com/graph/api/resources/externaloriginresourceconnector?view=graph-rest-1.0)
 - [externalSponsors](https://learn.microsoft.com/graph/api/resources/externalsponsors?view=graph-rest-1.0)
 - [group](https://learn.microsoft.com/graph/api/resources/group?view=graph-rest-1.0)
+- [insiderRiskyUserApproval](https://learn.microsoft.com/graph/api/resources/insiderriskyuserapproval?view=graph-rest-1.0)
 - [internalSponsors](https://learn.microsoft.com/graph/api/resources/internalsponsors?view=graph-rest-1.0)
 - [privilegedAccessGroupAssignmentScheduleRequest](https://learn.microsoft.com/graph/api/resources/privilegedaccessgroupassignmentschedulerequest?view=graph-rest-1.0)
 - [privilegedidentitymanagement-for-groups-api-overview](https://learn.microsoft.com/graph/api/resources/privilegedidentitymanagement-for-groups-api-overview?view=graph-rest-1.0)
