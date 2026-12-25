@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/ServicePrincipal.DeleteRestore.All.html
 Last changed: 2026-12-16 (new permission)
-Data checked: 2026-12-24
+Data checked: 2026-12-25
 
 ## Permission types
 

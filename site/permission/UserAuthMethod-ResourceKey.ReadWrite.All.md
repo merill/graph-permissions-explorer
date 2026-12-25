@@ -3,7 +3,7 @@
 > Allows the app to read and delete the keys associated with the user representing a resource account.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-ResourceKey.ReadWrite.All.html
-Data checked: 2026-12-24
+Data checked: 2026-12-25
 
 ## Permission types
 

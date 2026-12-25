@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/EntitlementManagement.Read.All.html
 Last changed: 2026-12-24 (2 APIs added)
-Data checked: 2026-12-24
+Data checked: 2026-12-25
 
 ## Permission types
 

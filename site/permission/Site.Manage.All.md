@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/Site.Manage.All.html
-Data checked: 2026-12-24
+Data checked: 2026-12-25
 
 ## Permission types
 

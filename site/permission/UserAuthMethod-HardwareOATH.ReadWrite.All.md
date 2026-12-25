@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-HardwareOATH.ReadWrite.All.html
 Last changed: 2026-12-05 (8 APIs added)
-Data checked: 2026-12-24
+Data checked: 2026-12-25
 
 ## Permission types
 
