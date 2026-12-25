@@ -3,7 +3,7 @@
 > Allows the app to read and write all network access information and configuration settings on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/NetworkAccess.ReadWrite.All.html
-Last changed: 2026-12-16 (1 API added)
+Last changed: 2026-12-25 (1 API added)
 Data checked: 2026-12-25
 
 ## Permission types
@@ -24,7 +24,7 @@ Data checked: 2026-12-25
 - Admin consent required: Yes
 - Microsoft privilege level: 4 (Critical)
 
-## APIs (271)
+## APIs (272)
 
 Least = this permission is the least privileged one for the API. Smaller = a lower privileged permission that also works.
 
@@ -179,6 +179,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/networkAccess/logs/connections` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) | Get-MgBetaNetworkAccessLogConnection |
 | GET | `/networkAccess/logs/connections/{id}` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) | Get-MgBetaNetworkAccessLogConnection |
 | GET | `/networkAccess/logs/generativeAiInsights` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) | Get-MgBetaNetworkAccessLogGenerativeAiInsight |
+| GET | `/networkaccess/logs/generativeAIInsights/{id}` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) | Get-MgBetaNetworkAccessLogGenerativeAiInsight |
 | GET | `/networkAccess/logs/remoteNetworks` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) | Get-MgBetaNetworkAccessLogRemoteNetwork |
 | GET | `/networkAccess/logs/traffic` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) | Get-MgBetaNetworkAccessLogTraffic |
 | GET | `/networkAccess/logs/traffic/{id}` | beta | Application, Delegated |  | NetworkAccess-Reports.Read.All (Application) | Get-MgBetaNetworkAccessLogTraffic |
