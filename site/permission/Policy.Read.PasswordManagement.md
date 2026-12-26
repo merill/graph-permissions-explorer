@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Policy.Read.PasswordManagement.html
 Last changed: 2026-12-23 (new permission)
-Data checked: 2026-12-25
+Data checked: 2026-12-26
 
 ## Permission types
 

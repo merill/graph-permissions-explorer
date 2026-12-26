@@ -3,7 +3,7 @@
 > Allows the app to read service principal endpoints
 
 Source: https://graphpermissions.merill.net/permission/ServicePrincipalEndpoint.Read.All.html
-Data checked: 2026-12-25
+Data checked: 2026-12-26
 
 ## Permission types
 

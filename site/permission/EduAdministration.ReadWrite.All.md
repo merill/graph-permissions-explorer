@@ -3,7 +3,7 @@
 > Manage the state and settings of all Microsoft education apps.
 
 Source: https://graphpermissions.merill.net/permission/EduAdministration.ReadWrite.All.html
-Data checked: 2026-12-25
+Data checked: 2026-12-26
 
 ## Permission types
 

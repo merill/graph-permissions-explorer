@@ -3,7 +3,7 @@
 > Allows the app to read all scenario health monitoring alert configurations
 
 Source: https://graphpermissions.merill.net/permission/HealthMonitoringAlertConfig.Read.All.html
-Data checked: 2026-12-25
+Data checked: 2026-12-26
 
 ## Permission types
 
