@@ -3,7 +3,7 @@
 > Allows the app to create new business scenarios and fully manage the configurations of scenarios it owns, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/BusinessScenarioConfig.ReadWrite.OwnedBy.html
-Data checked: 2026-12-26
+Data checked: 2026-12-27
 
 ## Permission types
 
