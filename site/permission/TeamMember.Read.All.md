@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.Read.All.html
 Last changed: 2026-12-24 (2 removed)
-Data checked: 2026-12-27
+Data checked: 2026-12-28
 
 ## Permission types
 

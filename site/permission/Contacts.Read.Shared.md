@@ -3,7 +3,7 @@
 > Allows the app to read contacts a user has permissions to access, including their own and shared contacts.
 
 Source: https://graphpermissions.merill.net/permission/Contacts.Read.Shared.html
-Data checked: 2026-12-27
+Data checked: 2026-12-28
 
 ## Permission types
 
