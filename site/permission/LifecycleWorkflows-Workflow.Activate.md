@@ -3,7 +3,7 @@
 > Allows the app to run workflows on-demand on behalf of a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecycleWorkflows-Workflow.Activate.html
-Data checked: 2026-12-28
+Data checked: 2026-12-29
 
 ## Permission types
 

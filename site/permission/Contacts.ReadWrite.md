@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Contacts.ReadWrite.html
 Last changed: 2026-12-05 (15 APIs added)
-Data checked: 2026-12-28
+Data checked: 2026-12-29
 
 ## Permission types
 

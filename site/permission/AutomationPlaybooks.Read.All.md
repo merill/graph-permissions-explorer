@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/AutomationPlaybooks.Read.All.html
 Last changed: 2026-12-08 (new permission)
-Data checked: 2026-12-28
+Data checked: 2026-12-29
 
 ## Permission types
 
@@ -32,3 +32,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | GET | `/security/automation/playbooks` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/security/automation/playbooks/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+
+## Data it exposes
+
+- [playbook](https://learn.microsoft.com/graph/api/resources/security-automation-playbook?view=graph-rest-1.0)

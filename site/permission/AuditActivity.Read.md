@@ -3,7 +3,7 @@
 > Read activity audit log from the audit store.
 
 Source: https://graphpermissions.merill.net/permission/AuditActivity.Read.html
-Data checked: 2026-12-28
+Data checked: 2026-12-29
 
 ## Permission types
 

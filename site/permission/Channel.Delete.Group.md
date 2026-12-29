@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/Channel.Delete.Group.html
-Data checked: 2026-12-28
+Data checked: 2026-12-29
 
 ## Permission types
 

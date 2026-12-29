@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/LifecyclePolicies-Guests.Read.All.html
 Last changed: 2026-12-17 (4 APIs added)
-Data checked: 2026-12-28
+Data checked: 2026-12-29
 
 ## Permission types
 

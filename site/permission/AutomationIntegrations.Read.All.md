@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/AutomationIntegrations.Read.All.html
 Last changed: 2026-12-08 (new permission)
-Data checked: 2026-12-28
+Data checked: 2026-12-29
 
 ## Permission types
 
@@ -33,3 +33,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/security/automation/integrations` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/security/automation/integrations/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/security/automation/integrations/$count` | beta | Application, Delegated | Application, Delegated |  |  |
+
+## Data it exposes
+
+- [integration](https://learn.microsoft.com/graph/api/resources/security-automation-integration?view=graph-rest-1.0)

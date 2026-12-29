@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/AutomationPlaybooks.ReadExecutions.All.html
 Last changed: 2026-12-08 (new permission)
-Data checked: 2026-12-28
+Data checked: 2026-12-29
 
 ## Permission types
 
@@ -31,3 +31,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | Method | Path | Versions | Works as | Least | Smaller permission | PowerShell |
 |---|---|---|---|---|---|---|
 | GET | `/security/automation/playbooks/{id}/executions/{id}` | beta | Application, Delegated | Application, Delegated |  |  |
+
+## Data it exposes
+
+- [playbookExecution](https://learn.microsoft.com/graph/api/resources/security-automation-playbookexecution?view=graph-rest-1.0)

@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/AutomationPlaybooks.ReadWriteExecutions.All.html
 Last changed: 2026-12-08 (new permission)
-Data checked: 2026-12-28
+Data checked: 2026-12-29
 
 ## Permission types
 
@@ -32,3 +32,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 |---|---|---|---|---|---|---|
 | POST | `/security/automation/playbooks/{id}/executions` | beta | Application, Delegated | Application, Delegated |  |  |
 | GET | `/security/automation/playbooks/{id}/executions/{id}` | beta | Application, Delegated |  | AutomationPlaybooks.ReadExecutions.All (Application) |  |
+
+## Data it exposes
+
+- [playbook](https://learn.microsoft.com/graph/api/resources/security-automation-playbook?view=graph-rest-1.0)
+- [playbookExecution](https://learn.microsoft.com/graph/api/resources/security-automation-playbookexecution?view=graph-rest-1.0)
+- [playbookExecutionTarget](https://learn.microsoft.com/graph/api/resources/security-automation-playbookexecutiontarget?view=graph-rest-1.0)
