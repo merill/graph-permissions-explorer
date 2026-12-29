@@ -14,7 +14,7 @@ Data checked: 2026-12-29
 - Description: Allows the app to create, read, update, and delete email, including contents of non-draft emails in user mailboxes, on behalf of the signed-in user. Does not include permission to send mail.
 - ID: f3af82f6-18e0-4a41-8dc8-a03c11854a8d
 - Admin consent required: Yes
-- Microsoft privilege level: unknown
+- Microsoft privilege level: 2 (Medium)
 
 ## APIs (2)
 

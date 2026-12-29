@@ -13,7 +13,7 @@ Data checked: 2026-12-29
 - Description: Allows the app to create, read, update, and delete all email, including contents of non-draft emails in user mailboxes, without a signed-in user. Does not include permission to send mail.
 - ID: e118f1da-5c1c-46cf-bff6-8858d786f46f
 - Admin consent required: Yes
-- Microsoft privilege level: unknown
+- Microsoft privilege level: 3 (High)
 
 
 ## APIs (2)
