@@ -3,7 +3,7 @@
 > Read custom emoji without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkCustomEmoji.Read.All.html
-Data checked: 2026-12-29
+Data checked: 2026-12-30
 
 ## Permission types
 
