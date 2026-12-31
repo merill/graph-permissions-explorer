@@ -3,7 +3,7 @@
 > Allows the app to read organization-wide apps and services settings on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OrgSettings-AppsAndServices.Read.All.html
-Data checked: 2026-12-30
+Data checked: 2026-12-31
 
 ## Permission types
 

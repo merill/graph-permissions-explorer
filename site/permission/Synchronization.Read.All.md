@@ -3,7 +3,7 @@
 > Allows the app to read Azure AD synchronization information, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Synchronization.Read.All.html
-Data checked: 2026-12-30
+Data checked: 2026-12-31
 
 ## Permission types
 
