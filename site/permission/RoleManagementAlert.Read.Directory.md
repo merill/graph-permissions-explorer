@@ -57,4 +57,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [tooManyGlobalAdminsAssignedToTenantAlertIncident](https://learn.microsoft.com/graph/api/resources/toomanyglobaladminsassignedtotenantalertincident?view=graph-rest-1.0)
 - [unifiedRoleManagementAlert](https://learn.microsoft.com/graph/api/resources/unifiedrolemanagementalert?view=graph-rest-1.0)
 - [unifiedRoleManagementAlertConfiguration](https://learn.microsoft.com/graph/api/resources/unifiedrolemanagementalertconfiguration?view=graph-rest-1.0)
+- [unifiedRoleManagementAlertDefinition](https://learn.microsoft.com/graph/api/resources/unifiedrolemanagementalertdefinition?view=graph-rest-1.0)
 - [unifiedRoleManagementAlertIncident](https://learn.microsoft.com/graph/api/resources/unifiedrolemanagementalertincident?view=graph-rest-1.0)

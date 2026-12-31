@@ -29,5 +29,4 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 
 ## Data it exposes
 
-- [educationModule](https://learn.microsoft.com/graph/api/resources/educationmodule?view=graph-rest-1.0)
 - [educationModuleResource](https://learn.microsoft.com/graph/api/resources/educationmoduleresource?view=graph-rest-1.0)

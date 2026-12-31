@@ -47,6 +47,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [agentIdentity](https://learn.microsoft.com/graph/api/resources/agentidentity?view=graph-rest-1.0)
-- [oAuth2PermissionGrant](https://learn.microsoft.com/graph/api/resources/oauth2permissiongrant?view=graph-rest-1.0)
 - [servicePrincipal](https://learn.microsoft.com/graph/api/resources/serviceprincipal?view=graph-rest-1.0)
 - [user](https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0)

@@ -228,7 +228,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/drive/items/{id}/checkout` | v1.0, beta | Application, Delegated | Application | Files.ReadWrite (Delegated) |  |
 | GET | `/me/drive/items/{id}/children` | v1.0, beta | Application, Delegated | Application | Files.Read (Delegated) |  |
 | POST | `/me/drive/items/{id}/children` | v1.0, beta | Application, Delegated | Application | Files.ReadWrite (Delegated) |  |
-| GET | `/me/drive/items/{id}/content` | v1.0, beta | Application, Delegated | Application | Files.Read (Delegated) |  |
+| GET | `/me/drive/items/{id}/content` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
 | PUT | `/me/drive/items/{id}/content` | v1.0, beta | Application, Delegated | Application | Files.ReadWrite (Delegated) |  |
 | GET | `/me/drive/items/{id}/content?format={id}` | v1.0, beta | Application, Delegated | Application | Files.Read (Delegated) |  |
 | GET | `/me/drive/items/{id}/contentStream` | beta | Application, Delegated | Application | Files.Read (Delegated) |  |
@@ -436,6 +436,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 ## Data it exposes
 
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
+- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [callRecording](https://learn.microsoft.com/graph/api/resources/callrecording?view=graph-rest-1.0)
 - [callRecord](https://learn.microsoft.com/graph/api/resources/callrecords-callrecord?view=graph-rest-1.0)

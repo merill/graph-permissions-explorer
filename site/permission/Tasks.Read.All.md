@@ -153,4 +153,5 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [singleValueLegacyExtendedProperty](https://learn.microsoft.com/graph/api/resources/singlevaluelegacyextendedproperty?view=graph-rest-1.0)
 - [task](https://learn.microsoft.com/graph/api/resources/task?view=graph-rest-1.0)
 - [taskFileAttachment](https://learn.microsoft.com/graph/api/resources/taskfileattachment?view=graph-rest-1.0)
+- [todoTask](https://learn.microsoft.com/graph/api/resources/todotask?view=graph-rest-1.0)
 - [todoTaskList](https://learn.microsoft.com/graph/api/resources/todotasklist?view=graph-rest-1.0)

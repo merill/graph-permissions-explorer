@@ -274,7 +274,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [office365GroupsActivityStorage](https://learn.microsoft.com/graph/api/resources/office365groupsactivitystorage?view=graph-rest-1.0)
 - [office365ServicesUserCounts](https://learn.microsoft.com/graph/api/resources/office365servicesusercounts?view=graph-rest-1.0)
 - [printer](https://learn.microsoft.com/graph/api/resources/printer?view=graph-rest-1.0)
-- [printUsageByPrinter](https://learn.microsoft.com/graph/api/resources/printusagebyprinter?view=graph-rest-1.0)
 - [printUsageByUser](https://learn.microsoft.com/graph/api/resources/printusagebyuser?view=graph-rest-1.0)
 - [relyingPartyDetailedSummary](https://learn.microsoft.com/graph/api/resources/relyingpartydetailedsummary?view=graph-rest-1.0)
 - [report](https://learn.microsoft.com/graph/api/resources/report?view=graph-rest-1.0)

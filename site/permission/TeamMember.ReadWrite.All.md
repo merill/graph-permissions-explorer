@@ -54,6 +54,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [aadUserConversationMember](https://learn.microsoft.com/graph/api/resources/aaduserconversationmember?view=graph-rest-1.0)
 - [actionResultPart](https://learn.microsoft.com/graph/api/resources/actionresultpart?view=graph-rest-1.0)
 - [alert](https://learn.microsoft.com/graph/api/resources/alert?view=graph-rest-1.0)
+- [approvalItem](https://learn.microsoft.com/graph/api/resources/approvalitem?view=graph-rest-1.0)
 - [basetask](https://learn.microsoft.com/graph/api/resources/basetask?view=graph-rest-1.0)
 - [callRecording](https://learn.microsoft.com/graph/api/resources/callrecording?view=graph-rest-1.0)
 - [callRecord](https://learn.microsoft.com/graph/api/resources/callrecords-callrecord?view=graph-rest-1.0)

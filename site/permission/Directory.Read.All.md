@@ -474,7 +474,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [multiTenantOrganizationMember](https://learn.microsoft.com/graph/api/resources/multitenantorganizationmember?view=graph-rest-1.0)
 - [mutualTlsOauthConfiguration](https://learn.microsoft.com/graph/api/resources/mutualtlsoauthconfiguration?view=graph-rest-1.0)
 - [note](https://learn.microsoft.com/graph/api/resources/note?view=graph-rest-1.0)
-- [oAuth2PermissionGrant](https://learn.microsoft.com/graph/api/resources/oauth2permissiongrant?view=graph-rest-1.0)
 - [opentypeextension](https://learn.microsoft.com/graph/api/resources/opentypeextension?view=graph-rest-1.0)
 - [organization](https://learn.microsoft.com/graph/api/resources/organization?view=graph-rest-1.0)
 - [orgContact](https://learn.microsoft.com/graph/api/resources/orgcontact?view=graph-rest-1.0)

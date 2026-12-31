@@ -206,9 +206,9 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | POST | `/me/drive/items/{id}/checkout` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/drive/items/{id}/children` | v1.0, beta | Delegated | Delegated |  |  |
 | POST | `/me/drive/items/{id}/children` | v1.0, beta | Delegated | Delegated |  |  |
-| GET | `/me/drive/items/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
+| GET | `/me/drive/items/{id}/content` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
 | PUT | `/me/drive/items/{id}/content` | v1.0, beta | Delegated | Delegated |  |  |
-| GET | `/me/drive/items/{id}/content?format={id}` | v1.0, beta | Delegated |  | Files.Read (Delegated) |  |
+| GET | `/me/drive/items/{id}/content?format={id}` | v1.0, beta | Delegated | Delegated |  |  |
 | GET | `/me/drive/items/{id}/contentStream` | beta | Delegated | Delegated |  |  |
 | PUT | `/me/drive/items/{id}/contentStream` | v1.0, beta | Delegated | Delegated |  |  |
 | POST | `/me/drive/items/{id}/copy` | v1.0, beta | Delegated | Delegated |  |  |

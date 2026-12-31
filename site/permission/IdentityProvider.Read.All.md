@@ -48,5 +48,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [identityProviderBase](https://learn.microsoft.com/graph/api/resources/identityproviderbase?view=graph-rest-1.0)
 - [oidcIdentityProvider](https://learn.microsoft.com/graph/api/resources/oidcidentityprovider?view=graph-rest-1.0)
 - [openIdConnectIdentityProvider](https://learn.microsoft.com/graph/api/resources/openidconnectidentityprovider?view=graph-rest-1.0)
+- [openidconnectprovider](https://learn.microsoft.com/graph/api/resources/openidconnectprovider?view=graph-rest-1.0)
 - [samlOrWsFedExternalDomainFederation](https://learn.microsoft.com/graph/api/resources/samlorwsfedexternaldomainfederation?view=graph-rest-1.0)
 - [socialIdentityProvider](https://learn.microsoft.com/graph/api/resources/socialidentityprovider?view=graph-rest-1.0)

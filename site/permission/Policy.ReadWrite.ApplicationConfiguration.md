@@ -138,6 +138,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [activityBasedTimeoutPolicy](https://learn.microsoft.com/graph/api/resources/activitybasedtimeoutpolicy?view=graph-rest-1.0)
 - [application](https://learn.microsoft.com/graph/api/resources/application?view=graph-rest-1.0)
 - [appManagementApplicationConfiguration](https://learn.microsoft.com/graph/api/resources/appmanagementapplicationconfiguration?view=graph-rest-1.0)
+- [appManagementConfiguration](https://learn.microsoft.com/graph/api/resources/appmanagementconfiguration?view=graph-rest-1.0)
 - [appManagementServicePrincipalConfiguration](https://learn.microsoft.com/graph/api/resources/appmanagementserviceprincipalconfiguration?view=graph-rest-1.0)
 - [authenticationListener](https://learn.microsoft.com/graph/api/resources/authenticationlistener?view=graph-rest-1.0)
 - [authenticationSourceFilter](https://learn.microsoft.com/graph/api/resources/authenticationsourcefilter?view=graph-rest-1.0)

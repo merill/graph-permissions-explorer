@@ -356,7 +356,6 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [addIn](https://learn.microsoft.com/graph/api/resources/addin?view=graph-rest-1.0)
 - [administrativeUnit](https://learn.microsoft.com/graph/api/resources/administrativeunit?view=graph-rest-1.0)
 - [agentIdentity](https://learn.microsoft.com/graph/api/resources/agentidentity?view=graph-rest-1.0)
-- [agentIdentityBlueprint](https://learn.microsoft.com/graph/api/resources/agentidentityblueprint?view=graph-rest-1.0)
 - [agentIdentityBlueprintPrincipal](https://learn.microsoft.com/graph/api/resources/agentidentityblueprintprincipal?view=graph-rest-1.0)
 - [agentUser](https://learn.microsoft.com/graph/api/resources/agentuser?view=graph-rest-1.0)
 - [allowedTenantsAudience](https://learn.microsoft.com/graph/api/resources/allowedtenantsaudience?view=graph-rest-1.0)

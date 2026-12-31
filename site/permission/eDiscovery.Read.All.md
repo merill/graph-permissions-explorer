@@ -235,6 +235,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 - [ediscoveryFile](https://learn.microsoft.com/graph/api/resources/security-ediscoveryfile?view=graph-rest-1.0)
 - [ediscoveryHoldOperation](https://learn.microsoft.com/graph/api/resources/security-ediscoveryholdoperation?view=graph-rest-1.0)
 - [ediscoveryHoldPolicy](https://learn.microsoft.com/graph/api/resources/security-ediscoveryholdpolicy?view=graph-rest-1.0)
+- [ediscoveryIndexOperation](https://learn.microsoft.com/graph/api/resources/security-ediscoveryindexoperation?view=graph-rest-1.0)
 - [ediscoveryNoncustodialDataSource](https://learn.microsoft.com/graph/api/resources/security-ediscoverynoncustodialdatasource?view=graph-rest-1.0)
 - [ediscoveryReviewSet](https://learn.microsoft.com/graph/api/resources/security-ediscoveryreviewset?view=graph-rest-1.0)
 - [ediscoveryReviewSetQuery](https://learn.microsoft.com/graph/api/resources/security-ediscoveryreviewsetquery?view=graph-rest-1.0)

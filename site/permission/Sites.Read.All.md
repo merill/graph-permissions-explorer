@@ -193,7 +193,7 @@ Least = this permission is the least privileged one for the API. Smaller = a low
 | GET | `/shares/{id}/driveItem/content` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgShareDriveItemContent, Get-MgBetaShareDriveItemContent |
 | GET | `/shares/{id}/driveItem/contentStream` | beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) | Get-MgBetaShareDriveItemContentStream |
 | POST | `/shares/{id}/driveItem/preview` | v1.0, beta | Application, Delegated |  | Files.Read.All (Application), Files.Read (Delegated) |  |
-| GET | `/sites` | v1.0, beta | Application | Application |  | Get-MgSite, Get-MgBetaSite |
+| GET | `/sites` | v1.0, beta | Application |  |  | Get-MgSite, Get-MgBetaSite |
 | GET | `/sites?search={id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgSite, Get-MgBetaSite |
 | GET | `/sites/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  | Get-MgSite, Get-MgBetaSite |
 | GET | `/sites/{id}:/{id}` | v1.0, beta | Application, Delegated | Application, Delegated |  |  |
