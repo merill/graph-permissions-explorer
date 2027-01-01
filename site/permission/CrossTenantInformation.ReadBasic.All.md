@@ -3,7 +3,7 @@
 > Allows the application to obtain basic tenant information about another target tenant within the Azure AD ecosystem on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CrossTenantInformation.ReadBasic.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to report synthetic media detections for participants in calls, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Calls.ReportSyntheticMedia.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to export data (e.g. customer content or system-generated logs), associated with any user in your company, when the app is used by a privileged user (e.g. a Company Administrator).
 
 Source: https://graphpermissions.merill.net/permission/User.Export.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

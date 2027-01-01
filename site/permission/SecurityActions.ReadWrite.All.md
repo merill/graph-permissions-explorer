@@ -3,7 +3,7 @@
 > Allows the app to read or update security actions, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SecurityActions.ReadWrite.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

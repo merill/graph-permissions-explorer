@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/Files.ReadWrite.html
 Last changed: 2026-12-16 (4 APIs added)
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

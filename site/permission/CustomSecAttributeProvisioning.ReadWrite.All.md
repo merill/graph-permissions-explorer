@@ -3,7 +3,7 @@
 > Allows the app to read and edit the provisioning configuration of all active custom security attributes on behalf of a signed in user.
 
 Source: https://graphpermissions.merill.net/permission/CustomSecAttributeProvisioning.ReadWrite.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

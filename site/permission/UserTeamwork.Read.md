@@ -3,7 +3,7 @@
 > Allows the app to read the teamwork settings of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/UserTeamwork.Read.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

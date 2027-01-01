@@ -3,7 +3,7 @@
 > Allows the app to read security alerts of customer with CSP relationship on behalf of the partner signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PartnerSecurity.Read.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

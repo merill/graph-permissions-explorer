@@ -3,7 +3,7 @@
 > Allows the app to read synchronization job metadata and object connection linkage information only for provisioning jobs associated with (owned by) its service principals.
 
 Source: https://graphpermissions.merill.net/permission/SynchronizationMetadata.Read.OwnedBy.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

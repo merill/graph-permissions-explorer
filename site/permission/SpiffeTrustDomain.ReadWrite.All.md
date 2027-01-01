@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's SPIFFE trust domains and child resources on behalf of the user.
 
 Source: https://graphpermissions.merill.net/permission/SpiffeTrustDomain.ReadWrite.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

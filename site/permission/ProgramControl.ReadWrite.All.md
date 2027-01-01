@@ -3,7 +3,7 @@
 > Allows the app to read, update, delete and perform actions on programs and program controls that the signed-in user has access to in the organization.
 
 Source: https://graphpermissions.merill.net/permission/ProgramControl.ReadWrite.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

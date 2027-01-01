@@ -3,7 +3,7 @@
 > Allows the app to export Viva Engage data for compliance, GDPR, and admin scenarios without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EngagementExport.Read.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

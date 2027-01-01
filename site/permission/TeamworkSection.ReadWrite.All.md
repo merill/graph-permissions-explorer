@@ -3,7 +3,7 @@
 > Allows the app to read and write all users' sections (folders) for organizing chats and channels in Teams, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkSection.ReadWrite.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

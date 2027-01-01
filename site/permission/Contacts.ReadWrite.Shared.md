@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete contacts a user has permissions to, including their own and shared contacts.
 
 Source: https://graphpermissions.merill.net/permission/Contacts.ReadWrite.Shared.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

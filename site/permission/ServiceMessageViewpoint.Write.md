@@ -3,7 +3,7 @@
 > Allows the app to update service announcement messages' user status on behalf of the signed-in user. The message status can be marked as read, archive, or favorite.
 
 Source: https://graphpermissions.merill.net/permission/ServiceMessageViewpoint.Write.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

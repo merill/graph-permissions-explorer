@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/TeamMember.ReadWriteNonOwnerRole.All.html
 Last changed: 2026-12-21 (2 APIs added)
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

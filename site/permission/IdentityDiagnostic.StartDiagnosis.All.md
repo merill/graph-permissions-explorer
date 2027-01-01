@@ -3,7 +3,7 @@
 > Allows the app to start identity diagnostic processes for all users in the organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/IdentityDiagnostic.StartDiagnosis.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

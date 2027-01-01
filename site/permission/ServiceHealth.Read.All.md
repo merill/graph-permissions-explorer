@@ -3,7 +3,7 @@
 > Allows the app to read your tenant's service health information on behalf of the signed-in user. Health information may include service issues or service health overviews.
 
 Source: https://graphpermissions.merill.net/permission/ServiceHealth.Read.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

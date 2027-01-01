@@ -3,7 +3,7 @@
 > Allows the app to read and write other apps' remote desktop security configuration, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Application-RemoteDesktopConfig.ReadWrite.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 

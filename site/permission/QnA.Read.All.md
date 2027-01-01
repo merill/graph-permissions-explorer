@@ -3,7 +3,7 @@
 > Allows an app to read all question and answer sets that the signed-in user can access.
 
 Source: https://graphpermissions.merill.net/permission/QnA.Read.All.html
-Data checked: 2026-12-31
+Data checked: 2027-01-01
 
 ## Permission types
 
