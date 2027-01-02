@@ -3,7 +3,7 @@
 > Allows an app to read and write bookings appointments, businesses, customers, services, and staff on behalf of the signed-in user. Does not allow create, delete and publish of booking businesses.
 
 Source: https://graphpermissions.merill.net/permission/Bookings.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

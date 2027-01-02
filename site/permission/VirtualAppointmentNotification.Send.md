@@ -3,7 +3,7 @@
 > Allows an application to send notifications for virtual appointments for the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/VirtualAppointmentNotification.Send.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

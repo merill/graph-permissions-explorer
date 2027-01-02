@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization’s identity (authentication) providers’ properties on behalf of the user.
 
 Source: https://graphpermissions.merill.net/permission/IdentityProvider.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

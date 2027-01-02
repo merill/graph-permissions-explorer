@@ -3,7 +3,7 @@
 > Allows the app to read and write information protection attribute definitions in the organization's attribute catalog, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/InfoProtectAttributeDefinition.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

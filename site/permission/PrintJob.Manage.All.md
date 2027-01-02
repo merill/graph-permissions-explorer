@@ -3,7 +3,7 @@
 > Allows the application to perform advanced operations like redirecting a print job to another printer without a signed-in user. Also allows the application to read and update the metadata of print jobs.
 
 Source: https://graphpermissions.merill.net/permission/PrintJob.Manage.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

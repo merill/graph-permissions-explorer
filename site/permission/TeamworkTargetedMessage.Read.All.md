@@ -3,7 +3,7 @@
 > Allows the app to read all group chat or channel targeted messages in Microsoft Teams.
 
 Source: https://graphpermissions.merill.net/permission/TeamworkTargetedMessage.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

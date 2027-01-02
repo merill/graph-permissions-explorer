@@ -3,7 +3,7 @@
 > Allows the app to read, create, and delete time-based assignment schedules for access to Azure AD groups, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAssignmentSchedule.ReadWrite.AzureADGroup.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

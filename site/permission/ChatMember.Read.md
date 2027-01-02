@@ -3,7 +3,7 @@
 > Read the members of chats, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ChatMember.Read.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

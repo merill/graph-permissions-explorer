@@ -3,7 +3,7 @@
 > Allows the app to create, read, update and delete all class assignments without grades for all users without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EduAssignments.ReadWriteBasic.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

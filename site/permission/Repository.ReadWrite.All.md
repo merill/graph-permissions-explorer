@@ -3,7 +3,7 @@
 > Allows the app to read and manage connected security content source-control repositories, including connecting and disconnecting repositories, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Repository.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

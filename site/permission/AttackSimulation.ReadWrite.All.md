@@ -3,7 +3,7 @@
 > Allows the app to read, create, and update attack simulation and training data for an organization for the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AttackSimulation.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

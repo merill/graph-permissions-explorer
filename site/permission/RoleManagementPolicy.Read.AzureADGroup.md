@@ -3,7 +3,7 @@
 > Allows the app to read policies in Privileged Identity Management for Groups, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/RoleManagementPolicy.Read.AzureADGroup.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

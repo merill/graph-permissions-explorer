@@ -3,7 +3,7 @@
 > Allows the app to read and write all chat messages in Microsoft Teams for chats where the associated Teams application is installed, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Chat.ReadWrite.WhereInstalled.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

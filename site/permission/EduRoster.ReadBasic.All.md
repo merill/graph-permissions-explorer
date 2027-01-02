@@ -3,7 +3,7 @@
 > Allows the app to read a limited subset of properties from both the structure of schools and classes in the organization's roster and education-specific information about all users. Includes name, status, role, email address and photo.
 
 Source: https://graphpermissions.merill.net/permission/EduRoster.ReadBasic.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to update certificate user IDs for all users, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/UserCertificateIds.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

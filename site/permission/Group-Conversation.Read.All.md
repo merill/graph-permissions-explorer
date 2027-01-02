@@ -3,7 +3,7 @@
 > Allows the app to read group conversations that the signed-in user has access to.
 
 Source: https://graphpermissions.merill.net/permission/Group-Conversation.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

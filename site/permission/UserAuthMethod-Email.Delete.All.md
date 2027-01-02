@@ -3,7 +3,7 @@
 > Allows the application to delete email methods of all users in your organization, without a signed-in user. This does not allow the app to read, create, or modify email methods.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthMethod-Email.Delete.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

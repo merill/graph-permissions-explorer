@@ -3,7 +3,7 @@
 > Allows the application to read and update print task definitions without a signed-in user. 
 
 Source: https://graphpermissions.merill.net/permission/PrintTaskDefinition.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

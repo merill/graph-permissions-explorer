@@ -3,7 +3,7 @@
 > Allows the app to read user's UserConfiguration objects, on behalf of the the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/MailboxConfigItem.Read.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

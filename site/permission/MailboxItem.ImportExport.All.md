@@ -3,7 +3,7 @@
 > Allows the app to export and import all the users' mailbox items, without signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/MailboxItem.ImportExport.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

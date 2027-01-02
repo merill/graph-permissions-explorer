@@ -3,7 +3,7 @@
 > Allows the app to read basic BitLocker key properties on behalf of the signed-in user, for their owned devices. Does not allow read of the recovery key itself.
 
 Source: https://graphpermissions.merill.net/permission/BitlockerKey.ReadBasic.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

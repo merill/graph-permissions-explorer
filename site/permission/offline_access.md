@@ -3,7 +3,7 @@
 > Allows the app to see and update the data you gave it access to, even when users are not currently using the app. This does not give the app any additional permissions.
 
 Source: https://graphpermissions.merill.net/permission/offline_access.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

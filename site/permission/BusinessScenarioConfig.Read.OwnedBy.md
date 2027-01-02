@@ -3,7 +3,7 @@
 > Allows the app to read the configurations of business scenarios it owns, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/BusinessScenarioConfig.Read.OwnedBy.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

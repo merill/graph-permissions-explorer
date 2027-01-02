@@ -3,7 +3,7 @@
 > Allows the app to read or modify data that the signed-in user has access to. This includes all sets, groups and terms in the term store.
 
 Source: https://graphpermissions.merill.net/permission/TermStore.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

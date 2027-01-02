@@ -3,7 +3,7 @@
 > Allows the app to read all approvals and create, update, or remove approval item subscriptions, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ApprovalSolution.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

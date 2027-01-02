@@ -3,7 +3,7 @@
 > Allows the app to modify the Viva Engage storyline and read all storyline properties on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Storyline.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

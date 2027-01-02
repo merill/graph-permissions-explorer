@@ -3,7 +3,7 @@
 > Allows the app to read and write all external connections on behalf of a signed-in user. The signed-in user must be an administrator.
 
 Source: https://graphpermissions.merill.net/permission/ExternalConnection.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

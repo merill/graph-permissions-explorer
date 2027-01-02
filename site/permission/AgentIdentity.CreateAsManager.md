@@ -3,7 +3,7 @@
 > Allows the app to create agent identities as the parent agent identity blueprint and fully manage them, including reading, updating, and deleting, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentity.CreateAsManager.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

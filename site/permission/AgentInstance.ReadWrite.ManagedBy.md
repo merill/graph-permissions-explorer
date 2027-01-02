@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete agent instances that designate the calling app as their manager in your organization's Agent Registry without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentInstance.ReadWrite.ManagedBy.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

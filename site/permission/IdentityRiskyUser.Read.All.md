@@ -3,7 +3,7 @@
 > Allows the app to read identity risky user information for all users in your organization on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/IdentityRiskyUser.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

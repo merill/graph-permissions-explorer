@@ -3,7 +3,7 @@
 > Allows the app to read all the identity security available user actions of signed user
 
 Source: https://graphpermissions.merill.net/permission/SecurityIdentitiesUserActions.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

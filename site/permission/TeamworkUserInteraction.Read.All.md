@@ -3,7 +3,7 @@
 > Allows the app to read all of the possible Teams interactions between the signed-in user and other users
 
 Source: https://graphpermissions.merill.net/permission/TeamworkUserInteraction.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

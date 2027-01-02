@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's device configuration policies on behalf of the signed-in user.  For example, device registration policy can limit initial provisioning controls using quota restrictions, additional authentication and authorization checks.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.DeviceConfiguration.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

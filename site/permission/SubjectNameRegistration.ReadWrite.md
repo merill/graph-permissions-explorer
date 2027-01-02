@@ -3,7 +3,7 @@
 > Allows the app to read and write all the subject name registration properties on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/SubjectNameRegistration.ReadWrite.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

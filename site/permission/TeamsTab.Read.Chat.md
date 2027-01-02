@@ -3,7 +3,7 @@
 > 
 
 Source: https://graphpermissions.merill.net/permission/TeamsTab.Read.Chat.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

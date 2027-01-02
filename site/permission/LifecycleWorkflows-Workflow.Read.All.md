@@ -3,7 +3,7 @@
 > Allows the app to list and read all workflows and tasks on behalf of a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecycleWorkflows-Workflow.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

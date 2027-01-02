@@ -3,7 +3,7 @@
 > Allows the app to read and write anonymous users' virtual event registrations, without a signed-in user
 
 Source: https://graphpermissions.merill.net/permission/VirtualEventRegistration-Anon.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

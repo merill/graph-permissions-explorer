@@ -3,7 +3,7 @@
 > Allows the app to read the resource specific permissions granted on the team without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ResourceSpecificPermissionGrant.ReadForTeam.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

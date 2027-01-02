@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's feature rollout policies on behalf of the signed-in user. Includes abilities to assign and remove users and groups to rollout of a specific feature.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.FeatureRollout.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

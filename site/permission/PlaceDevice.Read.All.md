@@ -3,7 +3,7 @@
 > Allows the app to read all workplace devices, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PlaceDevice.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read events of all calendars, except for properties such as body, attachments, and extensions, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Calendars.ReadBasic.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

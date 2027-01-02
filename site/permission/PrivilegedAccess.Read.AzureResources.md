@@ -3,7 +3,7 @@
 > Allows the app to read time-based assignment and just-in-time elevation of Azure resources (like your subscriptions, resource groups, storage, compute) on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAccess.Read.AzureResources.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to create, read, update, and delete apps in the app catalogs.
 
 Source: https://graphpermissions.merill.net/permission/AppCatalog.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

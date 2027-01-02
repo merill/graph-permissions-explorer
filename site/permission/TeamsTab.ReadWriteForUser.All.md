@@ -3,7 +3,7 @@
 > Allows a Teams app to read, install, upgrade, and uninstall all tabs for any user, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamsTab.ReadWriteForUser.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

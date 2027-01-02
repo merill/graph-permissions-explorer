@@ -3,7 +3,7 @@
 > Allows the app to read properties of Microsoft Intune-managed device configuration and device compliance policies and their assignment to groups.
 
 Source: https://graphpermissions.merill.net/permission/DeviceManagementConfiguration.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

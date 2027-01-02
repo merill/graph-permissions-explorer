@@ -3,7 +3,7 @@
 > Allows the app to manage hybrid identity service configuration by creating, viewing, updating and deleting on-premises published resources, on-premises agents and agent groups, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/OnPremisesPublishingProfiles.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

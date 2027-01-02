@@ -3,7 +3,7 @@
 > Allows the app to read tasks a user has permissions to access, including their own and shared tasks.
 
 Source: https://graphpermissions.merill.net/permission/Tasks.Read.Shared.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

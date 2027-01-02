@@ -3,7 +3,7 @@
 > Allows the application to read and update printers on behalf of the signed-in user. Does not allow creating (registering) or deleting (unregistering) printers.
 
 Source: https://graphpermissions.merill.net/permission/Printer.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the client to enable or disable agent identities on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AgentIdentity.EnableDisable.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

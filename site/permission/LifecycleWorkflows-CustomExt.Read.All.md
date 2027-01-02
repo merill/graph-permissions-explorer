@@ -3,7 +3,7 @@
 > Allows the app to read all Lifecycle workflows custom task extensions on behalf of a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LifecycleWorkflows-CustomExt.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

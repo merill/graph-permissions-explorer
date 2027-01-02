@@ -3,7 +3,7 @@
 > Allows the app to list a user's Viva Engage roles, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/EngagementRole.Read.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

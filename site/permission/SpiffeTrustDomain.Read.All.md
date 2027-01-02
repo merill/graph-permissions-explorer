@@ -3,7 +3,7 @@
 > Allows the app to read your organization's SPIFFE trust domains and child resources on behalf of the user.
 
 Source: https://graphpermissions.merill.net/permission/SpiffeTrustDomain.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

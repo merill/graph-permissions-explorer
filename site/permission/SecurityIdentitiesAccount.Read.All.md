@@ -3,7 +3,7 @@
 > Allows the app to read all the identity security available identity accounts
 
 Source: https://graphpermissions.merill.net/permission/SecurityIdentitiesAccount.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

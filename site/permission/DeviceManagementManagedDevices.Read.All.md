@@ -3,7 +3,7 @@
 > Allows the app to read the properties of devices managed by Microsoft Intune.
 
 Source: https://graphpermissions.merill.net/permission/DeviceManagementManagedDevices.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

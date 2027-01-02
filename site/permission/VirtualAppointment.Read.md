@@ -3,7 +3,7 @@
 > Allows an application to read virtual appointments for the signed-in user. Only an organizer or participant user can read their virtual appointments.  
 
 Source: https://graphpermissions.merill.net/permission/VirtualAppointment.Read.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

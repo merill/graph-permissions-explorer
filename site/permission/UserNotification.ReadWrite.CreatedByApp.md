@@ -3,7 +3,7 @@
 > Allows the app to send, read, update and delete user’s notifications.
 
 Source: https://graphpermissions.merill.net/permission/UserNotification.ReadWrite.CreatedByApp.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

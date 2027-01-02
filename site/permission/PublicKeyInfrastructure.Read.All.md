@@ -3,7 +3,7 @@
 > Allows the application to read certificate-based authentication configuration such as all public key infrastructures (PKI) and certificate authorities (CA) configured for the organization, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PublicKeyInfrastructure.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

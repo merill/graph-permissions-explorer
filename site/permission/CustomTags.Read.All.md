@@ -3,7 +3,7 @@
 > Read custom tags data on behalf of the signed-in user
 
 Source: https://graphpermissions.merill.net/permission/CustomTags.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

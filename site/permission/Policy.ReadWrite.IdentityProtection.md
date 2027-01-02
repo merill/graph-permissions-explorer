@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization’s identity protection policy on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.IdentityProtection.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

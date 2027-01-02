@@ -4,7 +4,7 @@
 
 Source: https://graphpermissions.merill.net/permission/DynamicPermissionSubjectAccess.ReadWrite.html
 Last changed: 2026-12-16 (12 APIs added)
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read the memberships of hidden groups and administrative units on behalf of the signed-in user, for those hidden groups and administrative units that the signed-in user has access to.
 
 Source: https://graphpermissions.merill.net/permission/Member.Read.Hidden.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

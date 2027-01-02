@@ -3,7 +3,7 @@
 > Allows the app to update Microsoft Teams 1-to-1 or group chat messages by patching a set of Data Loss Prevention (DLP) policy violation properties to handle the output of DLP processing.
 
 Source: https://graphpermissions.merill.net/permission/Chat.UpdatePolicyViolation.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

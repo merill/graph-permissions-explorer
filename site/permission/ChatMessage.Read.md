@@ -3,7 +3,7 @@
 > Allows an app to read one-to-one and group chat messages, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ChatMessage.Read.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

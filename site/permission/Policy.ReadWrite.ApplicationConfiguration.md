@@ -3,7 +3,7 @@
 > Allows the app to read and write your organization's application configuration policies on behalf of the signed-in user.  This includes policies such as activityBasedTimeoutPolicy, claimsMappingPolicy, homeRealmDiscoveryPolicy,  tokenIssuancePolicy and tokenLifetimePolicy.
 
 Source: https://graphpermissions.merill.net/permission/Policy.ReadWrite.ApplicationConfiguration.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

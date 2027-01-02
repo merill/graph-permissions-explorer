@@ -3,7 +3,7 @@
 > Allows the application to list, read, create, and delete Tenant Governance invitations on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TenantGovernance-Invitation.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read learning content in the organization's directory, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/LearningContent.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

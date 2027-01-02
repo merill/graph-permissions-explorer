@@ -3,7 +3,7 @@
 > Allows the app to read and write your tenant's all cross tenant identity mapping job details on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/CrossTenantIdentityMapping.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

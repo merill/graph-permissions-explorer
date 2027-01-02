@@ -3,7 +3,7 @@
 > Allows the app to read Agentic Security resources, create sessions and request cancellation on behalf of the signed-in user, subject to the user's access.
 
 Source: https://graphpermissions.merill.net/permission/Perception.Manage.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

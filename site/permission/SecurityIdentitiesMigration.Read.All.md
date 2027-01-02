@@ -3,7 +3,7 @@
 > Allows the app to read all the identity security sensor migration information of signed user
 
 Source: https://graphpermissions.merill.net/permission/SecurityIdentitiesMigration.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

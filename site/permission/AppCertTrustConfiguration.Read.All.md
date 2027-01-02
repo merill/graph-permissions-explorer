@@ -3,7 +3,7 @@
 > Allows the app to read the trusted certificate authority configuration which can be used to restrict application certificates based on their issuing authority, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/AppCertTrustConfiguration.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read time-based assignment and just-in-time elevation (including scheduled elevation) of Azure AD built-in and custom administrative roles, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PrivilegedAccess.Read.AzureAD.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

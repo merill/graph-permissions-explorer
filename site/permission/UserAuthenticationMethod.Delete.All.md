@@ -3,7 +3,7 @@
 > Allows the app to delete authentication methods of all users in your organization, without a signed-in user. Authentication methods include things like a user's phone numbers and Authenticator app settings. This does not allow the app to read, create, or modify authentication methods.
 
 Source: https://graphpermissions.merill.net/permission/UserAuthenticationMethod.Delete.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

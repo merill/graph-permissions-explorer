@@ -3,7 +3,7 @@
 > Allows the application to read and write tenant-wide people settings on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/PeopleSettings.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

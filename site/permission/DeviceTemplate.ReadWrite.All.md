@@ -3,7 +3,7 @@
 > Allows the app to create, read, update and delete the device template, on behalf of the signed in user. It also allows the app to add or remove owners on any device template.
 
 Source: https://graphpermissions.merill.net/permission/DeviceTemplate.ReadWrite.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

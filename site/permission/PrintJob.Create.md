@@ -3,7 +3,7 @@
 > Allows the application to create print jobs on behalf of the signed-in user and upload document content to print jobs that the signed-in user created.
 
 Source: https://graphpermissions.merill.net/permission/PrintJob.Create.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

@@ -3,7 +3,7 @@
 > Allows the app to read the tenant-wide resource policy configuration, including the configured privileged-read app ID, on behalf of the signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/ResourcePolicyConfiguration.Read.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 

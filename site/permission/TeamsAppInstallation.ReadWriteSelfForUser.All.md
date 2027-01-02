@@ -3,7 +3,7 @@
 > Allows a Teams app to read, install, upgrade, and uninstall itself to any user, without a signed-in user.
 
 Source: https://graphpermissions.merill.net/permission/TeamsAppInstallation.ReadWriteSelfForUser.All.html
-Data checked: 2027-01-01
+Data checked: 2027-01-02
 
 ## Permission types
 
